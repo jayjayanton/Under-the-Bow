@@ -37,7 +37,7 @@ window.addEventListener('hashchange', () => {
 
 const translations = {
   "es": {
-    "skip": "Ir al catálogo",
+    "retailStrip":"Piezas seleccionadas · Disponibilidad limitada · Quito, Ecuador","browseTitle":"Encuentra tu próximo favorito","browseSubtitle":"Explora por marca, producto o talla.","searchLabel":"Buscar productos","skip": "Ir al catálogo",
     "shopWomen": "Ver ropa de mujer",
     "shopBeauty": "Ver belleza",
     "how": "Cómo comprar",
@@ -66,7 +66,7 @@ const translations = {
     "current": "Ver la colección disponible"
   },
   "en": {
-    "skip": "Skip to catalog",
+    "retailStrip":"Selected pieces · Limited availability · Quito, Ecuador","browseTitle":"Find your next favorite","browseSubtitle":"Explore by brand, product or size.","searchLabel":"Search products","skip": "Skip to catalog",
     "shopWomen": "Shop women",
     "shopBeauty": "Shop beauty",
     "how": "How to buy",
@@ -293,6 +293,13 @@ for (const section of caseSections) {
   }));
 }
 function setLanguage(lang){translateCase(lang);document.querySelector(".departments").setAttribute("aria-label",lang==="es"?"Departamentos":"Departments");document.querySelector(".women-filters").setAttribute("aria-label",lang==="es"?"Filtrar ropa de mujer":"Filter women’s clothing");document.querySelectorAll('[data-text]').forEach(el => { el.textContent = translations[lang][el.dataset.text]; });
-document.title = 'Trama & Charol | ' + (lang === 'es' ? 'Moda y belleza' : 'Fashion & Beauty');
+document.title = 'Maison Élan | ' + (lang === 'es' ? 'Moda y belleza' : 'Fashion & Beauty');
 document.documentElement.lang=lang;document.querySelector('#language-toggle').textContent=lang==='es'?'EN':'ES';document.querySelector('#language-toggle').setAttribute('aria-label',lang==='es'?'Switch language to English':'Cambiar idioma a español');try{localStorage.setItem('store-language',lang)}catch{}}
 let lang='es';try{lang=localStorage.getItem('store-language')||'es'}catch{}if(!translations[lang])lang='es';setLanguage(lang);document.querySelector('#language-toggle').addEventListener('click',()=>{lang=lang==='es'?'en':'es';setLanguage(lang)});
+
+const catalogSearch=document.querySelector('#catalog-search');
+function applyCatalogSearch(){const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();const terms=normalize(catalogSearch.value.trim()).split(/\s+/).filter(Boolean);let count=0;for(const card of document.querySelectorAll('.women-card,.beauty-product')){const match=terms.every(t=>normalize(card.textContent).includes(t));card.hidden=!match;if(match&&!card.closest('.department').hidden)count++}document.querySelector('#catalog-results').textContent=terms.length?(document.documentElement.lang==='es'?count+' resultados':count+' results'):'';}
+catalogSearch.addEventListener('input',()=>{if(catalogSearch.value.trim()){showDepartment('all');document.querySelector('[data-women-filter="all"]').click()}applyCatalogSearch()});
+new MutationObserver(applyCatalogSearch).observe(document.querySelector('#women-product-grid'),{childList:true});
+for(const button of filters)button.addEventListener('click',applyCatalogSearch);
+document.querySelector('#language-toggle').addEventListener('click',applyCatalogSearch);
