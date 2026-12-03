@@ -136,6 +136,88 @@
 
   window.BOW_CATALOG = [
     {
+      "id": "ann-navy-pleated-v",
+      "department": "women",
+      "category": "tops",
+      "brand": "Ann Taylor",
+      "name": {
+        "es": "Blusa azul con escote en V plisado",
+        "en": "Navy Pleated V-Neck Shell"
+      },
+      "price": 55,
+      "size": "M",
+      "color": {
+        "es": "Azul marino",
+        "en": "Navy"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible",
+        "en": "1 available"
+      },
+      "description": {
+        "es": "Blusa sin mangas de acabado satinado. Los pliegues diagonales se cruzan en el centro del escote en V. Espalda lisa.",
+        "en": "Sleeveless shell with a satin sheen, overlapping pleats at the V-neck and a plain back."
+      },
+      priceUnit: noUnit, photoNote: mensPhotoNote,
+      images: garmentGallery('ann-navy-pleated-v', false).concat(productImages('clothes/ann-navy-pleated-v', [['detail.webp', 'Pliegues cruzados · foto original', 'Original detail photograph']]))
+    },
+    {
+      "id": "ann-petite-blue-tab-blouse",
+      "department": "women",
+      "category": "tops",
+      "brand": "Ann Taylor",
+      "name": {
+        "es": "Blusa petite azul con mangas recogidas",
+        "en": "Petite Blue Roll-Tab Blouse"
+      },
+      "price": 55,
+      "size": "XSP",
+      "color": {
+        "es": "Azul y crema",
+        "en": "Blue and cream"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible",
+        "en": "1 available"
+      },
+      "description": {
+        "es": "Blusa petite con estampado gráfico azul y crema, escote con abertura y mangas recogidas con presillas y botones. Un pliegue central cae desde el canesú de la espalda.",
+        "en": "Blue and cream graphic-print petite blouse with a split neckline, button-tab sleeves and a center pleat below the back yoke."
+      },
+      priceUnit: noUnit, photoNote: mensPhotoNote,
+      images: garmentGallery('ann-petite-blue-tab-blouse', false).concat(productImages('clothes/ann-petite-blue-tab-blouse', [['detail.webp', 'Presilla con botón · foto original', 'Original detail photograph']]))
+    },
+    {
+      "id": "ann-plum-gold-brushstroke",
+      "department": "women",
+      "category": "tops",
+      "brand": "Ann Taylor",
+      "name": {
+        "es": "Top de pinceladas ciruela y mostaza",
+        "en": "Plum and Mustard Brushstroke Top"
+      },
+      "price": 55,
+      "size": "M",
+      "color": {
+        "es": "Marfil, ciruela y mostaza",
+        "en": "Ivory, plum and mustard"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible",
+        "en": "1 available"
+      },
+      "description": {
+        "es": "Top sin mangas con pinceladas verticales en ciruela, mostaza y carbón. Los pliegues nacen en el escote redondo y la espalda es de color marfil liso.",
+        "en": "Sleeveless scoop-neck top with soft front pleats, vertical plum, mustard and charcoal brushstrokes, and a plain ivory back."
+      },
+      priceUnit: noUnit, photoNote: mensPhotoNote,
+      images: garmentGallery('ann-plum-gold-brushstroke', false).concat(productImages('clothes/ann-plum-gold-brushstroke', [['detail.webp', 'Estampado original · foto original', 'Original detail photograph']]))
+    },
+
+    {
       "id": "jones-collection-fuchsia-draped-top",
       "department": "women",
       "category": "tops",
