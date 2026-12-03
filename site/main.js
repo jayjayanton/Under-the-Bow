@@ -39,6 +39,7 @@ const translations = {
   "es": {
     "retailStrip":"La tienda de regalos navideños · Quito, Ecuador","browseTitle":"Encuentra tu próximo favorito","browseSubtitle":"Explora por marca, producto o talla.","searchLabel":"Buscar productos","skip": "Ir al catálogo",
     "shopWomen": "Ver ropa de mujer",
+    "shopMen": "Ver ropa de hombre",
     "shopBeauty": "Ver belleza",
     "how": "Cómo comprar",
     "intro": "Encuentra regalos especiales: moda, fragancias, maquillaje y accesorios. Piezas seleccionadas en cantidades limitadas.",
@@ -67,8 +68,9 @@ const translations = {
   },
   "en": {
     "retailStrip":"The Holiday Gift Shop · Quito, Ecuador","browseTitle":"Find your next favorite","browseSubtitle":"Explore by brand, product or size.","searchLabel":"Search products","skip": "Skip to catalog",
-    "shopWomen": "Shop women",
-    "shopBeauty": "Shop beauty",
+    "shopWomen": "Shop Women",
+    "shopMen": "Shop Men",
+    "shopBeauty": "Shop Beauty",
     "how": "How to buy",
     "intro": "Discover special gifts: clothing, fragrance, makeup and accessories. Selected pieces in limited quantities.",
     "headline": "Find a little",
