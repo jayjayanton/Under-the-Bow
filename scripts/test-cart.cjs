@@ -272,7 +272,7 @@ test('knit socks are selected and priced by the pair with one unit per design', 
   assert.equal(model.resolve(selection(id)), null);
   let lines = [];
   for (const variant of product.variants) {
-    assert.ok(product.images[variant.imageIndex].src.endsWith('/' + variant.id + '.webp'));
+    assert.ok(product.images[variant.imageIndex].src.split('?')[0].endsWith('/' + variant.id + '.webp'));
     lines = model.add(lines, id, variant.id, 2);
     assert.equal(lines.at(-1).quantity, 1);
   }

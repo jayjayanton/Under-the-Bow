@@ -82,9 +82,9 @@
     ];
   }
 
-  function productImages(folder, views) {
+  function productImages(folder, views, version) {
     return views.map(function (view) {
-      const path = 'assets/products/' + folder + '/' + view[0];
+      const path = 'assets/products/' + folder + '/' + view[0] + (version ? '?v=' + version : '');
       return {src: path, full: path, label: {es: view[1], en: view[2]}};
     });
   }
@@ -160,14 +160,14 @@
         en: 'Two knit sock designs with ribbed cuffs. The charcoal pair has fuchsia, pink and slate-blue stripes. The mauve pair has a heathered pink-and-gray knit. Both styles fit shoe sizes 6–12.'
       },
       photoNote: {
-        es: 'El collage reúne los dos pares. Cada foto individual muestra el par correspondiente a partir de la fotografía original.',
-        en: 'The collage shows both pairs. Each individual view shows the corresponding pair from its original photograph.'
+        es: 'Las imágenes muestran una media de cada par de perfil sobre un maniquí invisible. Se crearon con IA a partir de las fotos originales. La forma y el calce son ilustrativos. Los acercamientos del tejido provienen de las fotos originales.',
+        en: 'One sock from each pair is shown in profile on an invisible foot and lower leg. These AI-assisted views are based on the original photos. Shape and fit are illustrative. The knit close-ups come from the original photos.'
       },
       images: productImages('clothes/winter-knit-socks', [
         ['collage.webp', 'Ambos diseños', 'Both designs'],
         ['charcoal-stripes.webp', 'Gris carbón a rayas', 'Charcoal stripe'],
         ['mauve-heather.webp', 'Malva jaspeado', 'Heathered mauve']
-      ])
+      ], '20261203-sock-ghost-1')
     },
     {
       id: 'princess-graphic-tee',
