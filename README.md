@@ -80,7 +80,7 @@ The owner's latest counts supersede the earlier plain-black count. All six style
 | Black, lace trim | 4 | `IMG_3484.jpeg` (earlier `IMG_3472.jpeg`) | `IMG_3485.jpeg` |
 | Plain black, logo waistband | 2 | `IMG_3490.jpeg` | `IMG_3491.jpeg` |
 
-Keep the two black styles separate. The plain black logo-waistband style is corrected from four units to **two**; the black lace-trim style remains **four**. All underwear galleries follow collage, front, back, side order and live within one dedicated collection at `underwear.html`.
+Keep the two black styles separate. The plain black logo-waistband style is corrected from four units to **two**; the black lace-trim style remains **four**. All underwear galleries follow collage, front, back, side order and live within one dedicated collection at `underwear.html`. Collection cards use the fitted front image for a consistent product grid; the collage remains the first view inside each gallery.
 
 ## Accessory and beauty product photography
 
