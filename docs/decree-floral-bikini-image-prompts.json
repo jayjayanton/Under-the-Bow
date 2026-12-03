@@ -1,0 +1,153 @@
+{
+  "product": "Decree floral two-piece bikini set, red floral halter top and chocolate-brown floral ruffle-waist bottom, size S",
+  "mode": "built-in image_gen",
+  "prefix": "decree_floral_bikini_red_brown_S",
+  "source_mapping": {
+    "outside_top_front_and_bottom_front": "/workspace/scratch/69e2ac4f117a/upload/IMG_3442(2).jpeg",
+    "inside_top_cups_and_bottom_rear": "/workspace/scratch/69e2ac4f117a/upload/IMG_3443(2).jpeg"
+  },
+  "size_evidence": "Owner explicitly confirms Decree S set; upside-down top label appears S/CH. Bottom size is not independently readable from photographs.",
+  "verified_facts": [
+    "Red floral triangle/halter top with broad red printed straps",
+    "Narrow chocolate-brown under-cup/back tie with red/pink dots and visible gold-tone tips",
+    "Top inner cups are solid red",
+    "Chocolate-brown bottom with separate smaller pink/orange/yellow/lilac/cream floral print",
+    "Brown ruffled waistband with printed edging",
+    "Pink/red bottom lining is inside, not exterior side panels",
+    "No hip ties on bottoms",
+    "No verified fiber composition or exact dimensions"
+  ],
+  "cautions": [
+    "Source2 shows the inner cups rather than a worn back view; top back tie placement and side fit are conservative visualizations.",
+    "Do not match the brown bottom to the red top.",
+    "No fabricated brand/size/fine-print details in product views; root supplies original label imagery separately."
+  ],
+  "history": [
+    {
+      "key": "front_initial",
+      "prompt": "Use case: product-mockup.\nCreate ONE product-only FRONT studio photograph, portrait 4:5 PNG, of the exact two-piece Decree floral bikini set shown in the two references. Show both the entire top and entire bottom together, aligned as worn on ONE completely invisible ADULT FEMALE size-S mannequin. Natural neutral proportions, gently fitted realistic three-dimensional swimwear, no exaggerated curves. There is only white background in the invisible waist/torso/neck/leg space, no human, skin, visible mannequin, body insert, hanger or support.\n\nReference1 shows the exterior FRONT of the top and the FRONT of the bottom, laid open. Reference2 shows INSIDE of top cups and the exterior REAR of the bottom. Use reference2 for construction/lining only; the solid red inner cups are NOT the exterior front design. The pink/red fabric exposed inside the bottom in reference1 is LINING, not exterior red side panels.\n\nFaithful TOP:\nRed ground triangular/halter bikini cups with the exact scattered multicolor flower print from reference1: medium/large stylized blossoms in orange, teal, chocolate brown, cream/white and pink. Preserve print family, scale and approximate positions instead of adding a generic tropical pattern. The two triangular cups meet at a small gathered center. Broad RED FLORAL fabric straps rise from the cup points and join/tie behind the invisible neck as a halter. Do not turn them into thin straps, shoulder/bra straps or a racerback. Preserve the narrow dark CHOCOLATE-BROWN band/tie under cups, printed with small red/pink dots. This is a thin cord/band that goes around the torso and ties behind; it is not a wide brown chest panel. Its gold-tone tips may only appear where naturally visible. No invented clasp, extra straps, underwire detail, push-up padding, added chest embroidery or exterior brand label.\n\nFaithful BOTTOM:\nA DIFFERENT print from the top: CHOCOLATE BROWN ground densely scattered with smaller rounded floral/dot motifs in bright pink/magenta, orange, yellow, lilac and cream/white, matching the actual bottom. It must remain brown with this print, never red, and never be recolored to match the top. Low-rise standard bikini-brief shape, natural size S, full front crotch coverage. Preserve the soft BROWN ruffled waist edge, with its visible printed edging/secondary ruffle, as in both references. Ruffle runs across the waist. No skirt, hip strings/ties, belts, bow on front, added pockets, hardware, lace or invented seams. The pink/red LINING stays inside; at most a very small true interior glimpse along the open waist edge. Do not make exterior sides pink.\n\nComposition:\nStraight-on FRONT view, centered complete set. Top is positioned naturally above bottom on the same invisible body, with a believable modest waist gap; do not overlap the pieces or arrange them side-by-side. All halter/cord ends and the full bottom fit within generous margins. Clearly visible front triangle cups and front brown-floral briefs, natural slight folds and fabric tension, softly elliptical waistband opening. Pure white background, bright soft studio light, subtle natural shadows, realistic textile texture and crisp garment edges. Preserve actual colors without oversaturating or substituting other swimwear from the room.\n\nNo headline, captions, text, logo panel, label inset, size badge, measurements, price, stock, brand-new labels, fine print, watermark or collage. This image is only the two clothing pieces, with no model.",
+      "refs": [
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3442(2).jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3443(2).jpeg"
+      ],
+      "intended_repo_path": "assets/products/clothes/decree_floral_bikini_red_brown_S_front.png",
+      "intended_absolute_path": "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/decree_floral_bikini_red_brown_S_front.png",
+      "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-0cb66663-ea3c-4ba3-a3d4-722f35966a40.png",
+      "status": "rejected-extra-halter-strap-ends",
+      "output_hint": "Generated images are saved to /workspace/scratch/69e2ac4f117a/generated_images as /workspace/scratch/69e2ac4f117a/generated_images/exec-0cb66663-ea3c-4ba3-a3d4-722f35966a40.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "visual_notes": "Accurate contrasting floral colors and brown ruffled bottom, but the top includes extra loose red strap flaps along the cup outer edges in addition to the neck tie ends."
+    },
+    {
+      "key": "front",
+      "attempt": 2,
+      "prompt": "Use case: precise-object-edit.\nEdit reference1, the generated product-only front bikini image. Correct ONLY the erroneous duplicate red halter strap extensions; keep the actual red floral cups, separate brown floral bottom, ruffled waistband, body proportions, lighting, white background and complete set placement unchanged. References2 and3 are the actual physical swimsuit and govern its construction.\n\nThe real top has exactly TWO broad red floral halter straps: ONE continuous strap originates at the top apex of each triangle cup and rises toward the back of the invisible neck. These two straps tie once behind the invisible neck, leaving exactly TWO natural short loose tie tails near that knot. There must be no additional broad loose ends running down OUTSIDE the cups, no doubled shoulder straps and no four-ended collar. In the target, remove both extra long red loose strap flaps hanging along the outer left and outer right cup sides. Reconnect the remaining two broad straps naturally from the two cup apices to the neck tie.\n\nKeep the narrow brown cord/band with red/pink dots under the cups, and both original distinct floral prints exactly as target and source. Top stays RED with multicolor medium blossoms; bottom stays CHOCOLATE BROWN with smaller pink/orange/yellow/cream flowers and brown ruffled waist. Pink/red bottom fabric is inner lining only, no exterior color-block panels. No new seams or hardware. Fully invisible ADULT FEMALE natural size-S form, no human/skin/mannequin/support. Product-only ONE front view, no caption, label, logo panel, fine print or inset. Portrait4:5, pure white background, complete garment and all ties within margins.",
+      "refs": [
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-0cb66663-ea3c-4ba3-a3d4-722f35966a40.png",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3442(2).jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3443(2).jpeg"
+      ],
+      "intended_repo_path": "assets/products/clothes/decree_floral_bikini_red_brown_S_front.png",
+      "intended_absolute_path": "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/decree_floral_bikini_red_brown_S_front.png",
+      "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-6ac1e930-f1f5-4d32-9b57-5d6ceeb6baa7.png",
+      "status": "visually-approved-selected-copied-to-repo-not-staged-not-published",
+      "output_hint": "Generated images are saved to /workspace/scratch/69e2ac4f117a/generated_images as /workspace/scratch/69e2ac4f117a/generated_images/exec-6ac1e930-f1f5-4d32-9b57-5d6ceeb6baa7.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "visual_notes": "Corrected duplicate halter strap ends. Exactly two broad red floral straps connect cup tips to one neck tie; correct separate red-top/brown-bottom prints, brown dotted under-cup band and brown ruffled waist. Red/pink bottom lining remains inside. Full set, white background, no body, text or label fabrication.",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1615588,
+      "sha256": "00af14cbe4f270c4b90c149e661469e088e7324aacb8b95d5d137269805403c1",
+      "local_git_blob_sha1": "d1ee4ee549ac83346669b749e3549821a52d3e36"
+    },
+    {
+      "key": "back",
+      "attempt": 1,
+      "prompt": "Use case: product-mockup.\nProduce ONE product-only portrait4:5 studio PNG of the SAME exact Decree two-piece bikini set, adult women's size S, matching the approved front in reference1. Reference2 is original outer FRONT top/bottom. Reference3 shows the RED INNER LINING of the top cups plus actual exterior REAR brown bottom. Preserve the actual mixed prints and all basic construction.\n\nFull top AND bottom together on ONE completely invisible ADULT FEMALE mannequin, natural neutral size-small shape, no exaggerated anatomy, no human, skin, visible mannequin, torso insert, legs, head, hands, hanger or stand. Pure white background in all hollow spaces. Product-only photography, full uncropped pieces and all straps/tails, comfortable margins, soft studio light and restrained natural shadows. Match reference1's scale, alignment, spacing, colors and fabric texture.\n\nTOP: red triangle/halter cups with original large scattered orange, teal, chocolate, white/cream floral print on the OUTSIDE. Solid red cup LINING on the INSIDE. Exactly TWO broad red floral halter straps, ONE from each cup apex, tied once behind the neck with exactly TWO loose fabric ends near the knot. No duplicate straps or extra long dangling side flaps. Thin chocolate-brown under-cup/back cord with small red/pink dots goes around torso and ties at back; small gold-tone end tips evidenced in source3. No clasp, new straps, extra panels, shoulder/racerback conversion, underwire hardware or sewn-on outside label. Do not make the red cup linings into a continuous back panel.\nBOTTOM: chocolate-brown ground with the different original smaller dense pink/magenta, orange, yellow, lilac, white/cream floral motifs. It NEVER becomes red or matches the top's floral pattern. Soft brown ruffled waist with its printed edging/secondary frill. The ruffled waist runs around the body, gentle oval opening. Pink/red lining stays INSIDE. Standard low-rise bikini brief, no thong conversion, no skirt, hip ties, front bow, added waistband belt or pockets. No guessed fiber/size dimensions. No logo/text/label panels, captions, inset, price, watermark or collage.\n\nVIEW: Straight-on REAR/BACK of the invisible form. Show the halter knot/two short tails at back of invisible neck; the two broad red floral straps continue forward naturally to the cups. Show ONE thin brown dotted cord wrapping across the back at under-bust level with a small natural center-back tie/bow and its two cord ends. There is NO broad back fabric panel. As the torso is invisible, any cup interiors seen beyond the open back must be concave SOLID RED LINING receding toward the FRONT of the body, consistent with source3; do not turn cups into exterior panels covering the back. Keep shape plausible and restrained. Bottom must show the wider FULL REAR panel from original source3: uninterrupted chocolate-brown multicolor floral fabric over a standard brief rear, brown ruffled waist, normal leg openings. Do not use the front's narrow triangular panel as the rear. All items complete in frame.",
+      "refs": [
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-6ac1e930-f1f5-4d32-9b57-5d6ceeb6baa7.png",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3442(2).jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3443(2).jpeg"
+      ],
+      "intended_repo_path": "assets/products/clothes/decree_floral_bikini_red_brown_S_back.png",
+      "intended_absolute_path": "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/decree_floral_bikini_red_brown_S_back.png",
+      "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-5b61cbd3-851e-43bf-bc9b-063e99b278d5.png",
+      "status": "visually-approved-selected-copied-to-repo-not-staged-not-published",
+      "output_hint": "Generated images are saved to /workspace/scratch/69e2ac4f117a/generated_images as /workspace/scratch/69e2ac4f117a/generated_images/exec-5b61cbd3-851e-43bf-bc9b-063e99b278d5.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "visual_notes": "Back/inside view consistent with source2: solid red inner cup linings through invisible torso, two broad halter straps/two tails, thin dotted center-back tie with visible gold-tone tips, wider brown floral rear panel and ruffled waist. No invented label.",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1560868,
+      "sha256": "6c0fb989df0ec6920c4608615775158a3eb4d603338c209c03191da5118a6245",
+      "local_git_blob_sha1": "bfc9de45aac2768e18e54508407a3a28335f8c37"
+    },
+    {
+      "key": "side_initial",
+      "attempt": 1,
+      "prompt": "Use case: product-mockup.\nProduce ONE product-only portrait4:5 studio PNG of the SAME exact Decree two-piece bikini set, adult women's size S, matching the approved front in reference1. Reference2 is original outer FRONT top/bottom. Reference3 shows the RED INNER LINING of the top cups plus actual exterior REAR brown bottom. Preserve the actual mixed prints and all basic construction.\n\nFull top AND bottom together on ONE completely invisible ADULT FEMALE mannequin, natural neutral size-small shape, no exaggerated anatomy, no human, skin, visible mannequin, torso insert, legs, head, hands, hanger or stand. Pure white background in all hollow spaces. Product-only photography, full uncropped pieces and all straps/tails, comfortable margins, soft studio light and restrained natural shadows. Match reference1's scale, alignment, spacing, colors and fabric texture.\n\nTOP: red triangle/halter cups with original large scattered orange, teal, chocolate, white/cream floral print on the OUTSIDE. Solid red cup LINING on the INSIDE. Exactly TWO broad red floral halter straps, ONE from each cup apex, tied once behind the neck with exactly TWO loose fabric ends near the knot. No duplicate straps or extra long dangling side flaps. Thin chocolate-brown under-cup/back cord with small red/pink dots goes around torso and ties at back; small gold-tone end tips evidenced in source3. No clasp, new straps, extra panels, shoulder/racerback conversion, underwire hardware or sewn-on outside label. Do not make the red cup linings into a continuous back panel.\nBOTTOM: chocolate-brown ground with the different original smaller dense pink/magenta, orange, yellow, lilac, white/cream floral motifs. It NEVER becomes red or matches the top's floral pattern. Soft brown ruffled waist with its printed edging/secondary frill. The ruffled waist runs around the body, gentle oval opening. Pink/red lining stays INSIDE. Standard low-rise bikini brief, no thong conversion, no skirt, hip ties, front bow, added waistband belt or pockets. No guessed fiber/size dimensions. No logo/text/label panels, captions, inset, price, watermark or collage.\n\nVIEW: Conservative SIDE/THREE-QUARTER, approximately70 degrees, front facing LEFT. Preserve same natural neutral size-S form and alignment as reference1. Show one near red floral triangular cup with correct floral exterior and other cup only as perspective allows. Exactly two broad halter straps run from cup apices to back of neck, one knot/two tails. Brown dotted thin cord runs around under-bust with its back tie partly visible on right/rear; no new closures. Bottom shows the natural narrow side panel, brown floral front and fuller brown floral rear in perspective, continuous brown ruffled waist. Side fit is a conservative inference only: no added ties, straps, panels or cutouts. Entire top, bottom, neck-tie ends and cord tails within frame.",
+      "refs": [
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-6ac1e930-f1f5-4d32-9b57-5d6ceeb6baa7.png",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3442(2).jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3443(2).jpeg"
+      ],
+      "intended_repo_path": "assets/products/clothes/decree_floral_bikini_red_brown_S_side.png",
+      "intended_absolute_path": "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/decree_floral_bikini_red_brown_S_side.png",
+      "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-846ec0e4-f37f-4843-b2d7-0200331c2e72.png",
+      "status": "rejected-interior-lining-pattern",
+      "output_hint": "Generated images are saved to /workspace/scratch/69e2ac4f117a/generated_images as /workspace/scratch/69e2ac4f117a/generated_images/exec-846ec0e4-f37f-4843-b2d7-0200331c2e72.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "visual_notes": "Exterior form and prints accurate, but visible inner fabric through the near leg opening incorrectly carries brown floral exterior print instead of red/pink lining."
+    },
+    {
+      "key": "side",
+      "attempt": 2,
+      "prompt": "Use case: precise-object-edit.\nEdit ONLY the visible INNER LINING surface in the bottom of reference1, the generated side-view Decree bikini. Keep all exterior top and bottom shapes, patterns, colors, folds, ties, orientation, scale, spacing and background exactly unchanged.\nReferences2 and3 are the actual swimsuit. They clearly show that the bikini bottom is LINED with solid pink/red fabric; brown flowers are ONLY the outer fabric.\n\nIn the target, look at the large visible near leg opening on the RIGHT side of the bottom. The fabric surface seen INSIDE this opening, beyond its curved dark edge, is incorrectly showing brown floral printing. Replace only that inner surface with the actual SOLID DEEP PINK/RED LINING matching the red inner waistband already visible in the target and actual source. Preserve a believable shadow inside the leg opening and white empty space where appropriate. Do not paint over the outside brown floral side/rear panels or the front floral triangle. The outer bottom remains CHOCOLATE BROWN with all its pink/orange/yellow/cream flowers, and the brown ruffled waist stays unchanged. No new seam or added panel.\n\nKeep the complete red floral triangle halter TOP unchanged, including exactly TWO straps to one neck knot with two tails, and the thin brown dotted back cord with gold-tone tips. Keep both pieces together on the same completely invisible ADULT FEMALE size-S form; no skin, body or mannequin. Product-only side view, full frame white background, no text, label, logo panel, caption, inset or other addition. Return ONE corrected portrait4:5 PNG.",
+      "refs": [
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-846ec0e4-f37f-4843-b2d7-0200331c2e72.png",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3442(2).jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3443(2).jpeg"
+      ],
+      "intended_repo_path": "assets/products/clothes/decree_floral_bikini_red_brown_S_side.png",
+      "intended_absolute_path": "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/decree_floral_bikini_red_brown_S_side.png",
+      "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-cd653206-f51e-4c2b-a057-5715ae116fbe.png",
+      "status": "visually-approved-selected-copied-to-repo-not-staged-not-published",
+      "output_hint": "Generated images are saved to /workspace/scratch/69e2ac4f117a/generated_images as /workspace/scratch/69e2ac4f117a/generated_images/exec-cd653206-f51e-4c2b-a057-5715ae116fbe.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "visual_notes": "Targeted correction made visible inside leg opening solid deep pink/red lining. Exterior brown floral print and brown ruffled waist preserved, along with red floral halter top and thin dotted back tie. Conservative side/three-quarter fit, both garments complete, no skin/mannequin, text, fine-print or label invention.",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1505832,
+      "sha256": "f16c0b1ceb791a3c1f156091e38e06af97f864d24f6278aab7e1f59fa051113e",
+      "local_git_blob_sha1": "acd2ecaa030fecd3b8899b165446071677e44eee"
+    }
+  ],
+  "outputs": [
+    {
+      "key": "front",
+      "path": "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/decree_floral_bikini_red_brown_S_front.png",
+      "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-6ac1e930-f1f5-4d32-9b57-5d6ceeb6baa7.png",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1615588,
+      "sha256": "00af14cbe4f270c4b90c149e661469e088e7324aacb8b95d5d137269805403c1",
+      "local_git_blob_sha1": "d1ee4ee549ac83346669b749e3549821a52d3e36"
+    },
+    {
+      "key": "back",
+      "path": "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/decree_floral_bikini_red_brown_S_back.png",
+      "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-5b61cbd3-851e-43bf-bc9b-063e99b278d5.png",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1560868,
+      "sha256": "6c0fb989df0ec6920c4608615775158a3eb4d603338c209c03191da5118a6245",
+      "local_git_blob_sha1": "bfc9de45aac2768e18e54508407a3a28335f8c37"
+    },
+    {
+      "key": "side",
+      "path": "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/decree_floral_bikini_red_brown_S_side.png",
+      "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-cd653206-f51e-4c2b-a057-5715ae116fbe.png",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1505832,
+      "sha256": "f16c0b1ceb791a3c1f156091e38e06af97f864d24f6278aab7e1f59fa051113e",
+      "local_git_blob_sha1": "acd2ecaa030fecd3b8899b165446071677e44eee"
+    }
+  ],
+  "validation": "Three selected PNGs visually inspected; front duplicate halter ends and side inner-lining pattern corrected in imagegen. No catalog, README, build, git, or publication changes."
+}

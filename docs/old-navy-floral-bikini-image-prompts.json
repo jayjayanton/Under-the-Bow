@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "product": {
+    "brand": "Old Navy",
+    "description": "Magenta/purple floral bikini two-piece set",
+    "size": "S",
+    "inventory_note": "One complete set; its photographs do not represent separate units.",
+    "asset_prefix": "assets/products/clothes/old_navy_floral_bikini_magenta_S"
+  },
+  "scope": "Three separate product-only studio PNGs: front, back and side. Root creates the fourth image, a collage, using exact source branding and label pixels. No catalog, build, pricing, README or publication changes in this image task.",
+  "generator": {
+    "tool": "image_gen.imagegen",
+    "transparent_background": false,
+    "method": "Built-in image generation/editing only. Final selected generated files copied without pixel modification to project paths."
+  },
+  "source_mapping": [
+    {
+      "path": "/workspace/scratch/69e2ac4f117a/upload/IMG_3439(3).jpeg",
+      "role": "Exterior floral top and bottom laid sideways/overlapping. Shows cloth pattern, broad halter/hip ties, printed band and a small dark rectangular strap hardware component.",
+      "limitations": "Not a worn front/back measurement reference; some areas folded and obscured. Unrelated blue/green striped swimwear and table clutter excluded."
+    },
+    {
+      "path": "/workspace/scratch/69e2ac4f117a/upload/IMG_3440(3).jpeg",
+      "role": "Top turned to show plain magenta cup lining and printed edges/band; another exterior bottom view; broad halter ties tied at neck.",
+      "limitations": "This is an inside-out laydown, not an independently photographed worn rear. Back and side geometry require conservative reconstruction."
+    },
+    {
+      "path": "/workspace/scratch/69e2ac4f117a/upload/IMG_3441(3).jpeg",
+      "role": "Own original older-script Old Navy sewn brand tab and care/size label.",
+      "visible_facts": [
+        "Size S (also owner-confirmed)",
+        "Made in China",
+        "Shell: 82% nylon / 18% spandex",
+        "Original round sticker states pads are removable"
+      ],
+      "use": "For source verification and root's exact-pixel brand/label collage layers only; not a generation reference and not redrawn in studio images."
+    }
+  ],
+  "verified_visual_features": [
+    "One coordinated bikini top and bottom, magenta/purple ground with pink/coral blossoms, orange flower accents and dark navy/black leafy branches.",
+    "Soft triangular top cups with broad printed cloth halter ties and printed under-bust/back band.",
+    "Plain magenta cup lining in the inside-out original photograph.",
+    "Matching bottom with broad printed band and wide cloth ties at both hips.",
+    "Small dark rectangular strap hardware component visible in the exterior source; its exact worn rear placement/geometry is only conservatively reconstructed."
+  ],
+  "presentation_rules": [
+    "Invisible adult female form only; no visible body, skin, mannequin shell or posed person.",
+    "Complete top and bottom aligned as one set in each image, white background, full straps/ties within margins.",
+    "No added logo, fine text, price, stock, badge, border or collage in these separate studio views.",
+    "No fabricated material label, claims, measurements, or unseen decorative construction."
+  ],
+  "limitations": [
+    "These are AI-generated studio reconstructions based on the owner's original garment photographs; they are not exact source pixels or pixel-identical copies of the textile.",
+    "Displayed fit and three-dimensional shape are illustrative and do not establish physical size measurements.",
+    "Reverse and side geometry, hidden fastening detail, rear coverage/print placement and folds are conservative interpretations because the supplied photos do not show the set worn from those angles.",
+    "Original branding, sewn label, material/size text and other fine print must be composited by root from exact original-photo pixels in the separate collage, not inferred from these studio views."
+  ],
+  "selected_outputs": [
+    {
+      "view": "front",
+      "repo_path": "assets/products/clothes/old_navy_floral_bikini_magenta_S_front.png",
+      "absolute_path": "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/old_navy_floral_bikini_magenta_S_front.png",
+      "selected_generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-a6fe56ac-732e-4c3e-bbf1-0dd5384ee578.png",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1675585,
+      "git_blob_sha": "db5513ede9141d1ff5af51a92b7d756ae9430a88",
+      "blob_uploaded": false,
+      "review": "Approved after correction: complete top and bottom, source-consistent floral palette and broad ties, continuous front under-bust band without the initially misplaced visible clasp, neutral white background and no labels/text.",
+      "final_prompt": "Make ONE tiny product-accuracy edit to the FIRST reference image, preserving every other aspect of this complete magenta Old Navy floral bikini set. It is a straight FRONT studio view on an invisible adult female form, with no visible person or skin. REMOVE the small dark plastic clasp that is incorrectly visible directly in the center underneath the FRONT under-bust band. The front under-bust band is continuous printed fabric; the real tiny dark hardware belongs at the BACK and is hidden behind the front band from this camera angle. Carefully complete only that very small front-band area with the same continuous floral fabric/stitching. Preserve the entire existing triangle top, gentle realistic shape, wide printed halter ties and bow, the bottom and its broad printed hip ties, every flower and color, existing natural moderate coverage, white portrait 4:5 background, exact scale/alignment and unclipped margins. Source refs two and three show the actual article and confirm the front band; do not import the green/blue striped swimsuit or background. No additional text, logo, label, person, new hardware, extra garments or layout changes. Output one complete set image, not a collage.",
+      "ordered_references": [
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-36b3aad4-770a-46ba-ab38-9bd65b4fd6b5.png",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3439(3).jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3440(3).jpeg"
+      ],
+      "generation_history": [
+        {
+          "prompt": "Create ONE neutral commercial studio product photograph of the EXACT Old Navy MAGENTA/PURPLE FLORAL BIKINI TWO-PIECE SET, adult size S, shown in the supplied photos. Reference 1 shows the floral exterior pieces laid sideways/overlapping. Reference 2 shows the TOP'S PLAIN MAGENTA LINING and another exterior view of the BOTTOM. These are two views of ONE matching bikini set, not separate products. Ignore and exclude the unrelated lime/blue/black striped swimsuit, holiday tablecloth, cables, containers and other background items.\n\nShow BOTH the bikini TOP and matching BOTTOM together, vertically aligned on the SAME completely INVISIBLE ADULT FEMALE form in the same orientation and scale: top above bottom, a modest natural white gap between them. Both garments must have conservative natural three-dimensional size-S shape, not flat paper cutouts, with mild fabric depth and natural edges. No visible person, skin, anatomy, torso, mannequin shell, face, arms or legs; do not add body-based styling or a pose. Neutral product presentation, no exaggerated bust, waist or hips.\n\nPRESERVE THE ACTUAL SET: magenta/purple base; the same relatively large pink/coral blossom clusters and orange flowers/buds; dark navy/black branching stems and broad leaves. Match pattern scale, arrangement and colors from the photographed garment panels, not a new generic floral print or a mirrored motif. Never import green/blue stripes or poinsettias from the background. The top has triangular cups, broad printed halter neck ties and the actual printed under-bust/back band. A small dark rectangular adjuster/closure is visible on the band in reference 1; preserve only evidence-supported minimal hardware and do not invent a large rear bow, metal rings, underwire or a new fastening design. The bottom has its photographed floral waistband/band and wide printed fabric SIDE TIES at both hips, with the actual moderate bikini coverage; not a thong, high-waisted brief, one-piece suit or tiny string-only design. Preserve all garment straps and ties, their fabric width and attachments, with their full ends visible. Do not replace wide fabric ties with thin cords. Plain magenta lining appears only where the interior would actually show.\n\nPure-white or very soft neutral-white opaque portrait 4:5 studio canvas, even diffused light, subtle shadows. Complete top AND bottom centered with generous outer margins, all straps, tie loops/ends and hems unclipped. Keep the two pieces separate with no added connecting fabric. No collage panels, front/back/side captions, heading, price, size text, brand/logo overlay, watermark, extra duplicate pieces or additional garments. Remove retail paper hangtags, stickers and loose care labels from the studio presentation; do not invent or regenerate any tiny brand/care text. Root will use exact source label pixels separately in the final collage. Do not invent fabric composition or measurements.\n\nFRONT VIEW: Show the whole set straight-on from the FRONT. The top's two outward-facing triangular cups display the photographed FLORAL OUTER FABRIC, gently shaped without rigid push-up forms. Preserve their true cup geometry and broad halter ties rising naturally toward the invisible neck; any tie at the rear of the neck should be modest and source-consistent, not a new oversized ornament. Preserve the printed under-bust band. The bottom displays its actual front exterior panel with its matching printed band and broad tied hip straps; retain ordinary moderate front coverage and realistic empty waist/leg openings. Do not show an inside-out plain magenta top as the exterior front. The front of the bottom is narrower than the full-coverage rear, not a thong or an invented high cut. Present one coherent aligned two-piece front view, product-only.",
+          "referenced_image_paths": [
+            "/workspace/scratch/69e2ac4f117a/upload/IMG_3439(3).jpeg",
+            "/workspace/scratch/69e2ac4f117a/upload/IMG_3440(3).jpeg"
+          ],
+          "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-36b3aad4-770a-46ba-ab38-9bd65b4fd6b5.png",
+          "status": "superseded: misplaced clasp visibly appeared at front band",
+          "selected": false
+        },
+        {
+          "prompt": "Make ONE tiny product-accuracy edit to the FIRST reference image, preserving every other aspect of this complete magenta Old Navy floral bikini set. It is a straight FRONT studio view on an invisible adult female form, with no visible person or skin. REMOVE the small dark plastic clasp that is incorrectly visible directly in the center underneath the FRONT under-bust band. The front under-bust band is continuous printed fabric; the real tiny dark hardware belongs at the BACK and is hidden behind the front band from this camera angle. Carefully complete only that very small front-band area with the same continuous floral fabric/stitching. Preserve the entire existing triangle top, gentle realistic shape, wide printed halter ties and bow, the bottom and its broad printed hip ties, every flower and color, existing natural moderate coverage, white portrait 4:5 background, exact scale/alignment and unclipped margins. Source refs two and three show the actual article and confirm the front band; do not import the green/blue striped swimsuit or background. No additional text, logo, label, person, new hardware, extra garments or layout changes. Output one complete set image, not a collage.",
+          "referenced_image_paths": [
+            "/workspace/scratch/69e2ac4f117a/generated_images/exec-36b3aad4-770a-46ba-ab38-9bd65b4fd6b5.png",
+            "/workspace/scratch/69e2ac4f117a/upload/IMG_3439(3).jpeg",
+            "/workspace/scratch/69e2ac4f117a/upload/IMG_3440(3).jpeg"
+          ],
+          "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-a6fe56ac-732e-4c3e-bbf1-0dd5384ee578.png",
+          "status": "selected after visual inspection",
+          "selected": true
+        }
+      ]
+    },
+    {
+      "view": "back",
+      "repo_path": "assets/products/clothes/old_navy_floral_bikini_magenta_S_back.png",
+      "absolute_path": "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/old_navy_floral_bikini_magenta_S_back.png",
+      "selected_generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-9e037cef-16e2-45f3-9579-45511ce62348.png",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1731933,
+      "git_blob_sha": "fc0a88ff5d00ff3536a4701103280b94c6dae9c2",
+      "blob_uploaded": false,
+      "review": "Approved after correction: plain magenta inner cup surfaces are visible through the invisible form, printed back band with discreet inferred rear fastening, fuller moderate rear bottom coverage. True worn rear geometry and exact fastening details are not fully shown in originals.",
+      "final_prompt": "CORRECT THE CAMERA VIEW of the FIRST reference image to a true straight-on REAR view of this SAME complete two-piece Old Navy magenta floral bikini set, size S, on an invisible ADULT FEMALE form with NO person, body, skin or mannequin surface. The first reference was mistakenly rendered as a second front view; the second reference is the actual garment turned inside-out and is the authority for the plain magenta interior. Third reference shows the exterior floral print. Fourth reference is the approved FRONT for identical scale, set identity, colors and matching tie construction.\n\nThe upper top MUST now show the PLAIN SOLID MAGENTA LINING of both triangular cups, seen from behind through the invisible form. The cups are concave inside surfaces, not convex outer cups. They have thin floral bound edges, and no floral print on these inner cup panels. A narrow printed BACK UNDER-BUST BAND spans horizontally in the foreground across the bases of the cups, connecting the left and right sides around the invisible torso, with a small dark rectangular closure/adjuster at rear center as evidenced in original exterior photo. Keep this hardware very small and plausible; no large rear bow, no solid rear bandeau panel, no rings or new fastening system. Broad printed halter ties continue from both cup tops and meet in the same modest neck bow shown in the front reference. Tie tails remain complete and natural. Do not turn floral outer cups toward the camera.\n\nThe lower piece MUST show the ordinary fuller REAR exterior panel of the matching bottom, moderately broad seat coverage, not the narrow front triangle, not thong/Brazilian/high-waist. Preserve the magenta ground with large pink/coral blossoms, orange accents, and dark navy/black leaf branches at the original print scale. Preserve the source's matching wide printed top band and wide cloth hip ties on both sides. Keep a natural rear garment shape and empty leg openings, no body or buttock anatomy. Do not add a center seam or hidden construction not evidenced. Conservative reconstruction where the source does not reveal exact worn geometry.\n\nBoth top and bottom face REAR together, vertically aligned as one complete matching set at the same scale with a modest white gap; no extra pieces or front duplication. Keep product-only studio presentation, soft even light, pure white background, portrait 4:5, margins around all ties and edges. Exclude the unrelated striped swimsuit and all original table clutter. No text, branding, label, price, size badge, border or collage. Do not invent tags, logos, material claims, tiny print or decorative features.",
+      "ordered_references": [
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-263a4b37-1113-4486-b238-32c1db70a8b9.png",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3440(3).jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3439(3).jpeg",
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-36b3aad4-770a-46ba-ab38-9bd65b4fd6b5.png"
+      ],
+      "generation_history": [
+        {
+          "prompt": "Create ONE neutral commercial studio product photograph of the EXACT Old Navy MAGENTA/PURPLE FLORAL BIKINI TWO-PIECE SET, adult size S, shown in the supplied photos. Reference 1 shows the floral exterior pieces laid sideways/overlapping. Reference 2 shows the TOP'S PLAIN MAGENTA LINING and another exterior view of the BOTTOM. These are two views of ONE matching bikini set, not separate products. Ignore and exclude the unrelated lime/blue/black striped swimsuit, holiday tablecloth, cables, containers and other background items.\n\nShow BOTH the bikini TOP and matching BOTTOM together, vertically aligned on the SAME completely INVISIBLE ADULT FEMALE form in the same orientation and scale: top above bottom, a modest natural white gap between them. Both garments must have conservative natural three-dimensional size-S shape, not flat paper cutouts, with mild fabric depth and natural edges. No visible person, skin, anatomy, torso, mannequin shell, face, arms or legs; do not add body-based styling or a pose. Neutral product presentation, no exaggerated bust, waist or hips.\n\nPRESERVE THE ACTUAL SET: magenta/purple base; the same relatively large pink/coral blossom clusters and orange flowers/buds; dark navy/black branching stems and broad leaves. Match pattern scale, arrangement and colors from the photographed garment panels, not a new generic floral print or a mirrored motif. Never import green/blue stripes or poinsettias from the background. The top has triangular cups, broad printed halter neck ties and the actual printed under-bust/back band. A small dark rectangular adjuster/closure is visible on the band in reference 1; preserve only evidence-supported minimal hardware and do not invent a large rear bow, metal rings, underwire or a new fastening design. The bottom has its photographed floral waistband/band and wide printed fabric SIDE TIES at both hips, with the actual moderate bikini coverage; not a thong, high-waisted brief, one-piece suit or tiny string-only design. Preserve all garment straps and ties, their fabric width and attachments, with their full ends visible. Do not replace wide fabric ties with thin cords. Plain magenta lining appears only where the interior would actually show.\n\nPure-white or very soft neutral-white opaque portrait 4:5 studio canvas, even diffused light, subtle shadows. Complete top AND bottom centered with generous outer margins, all straps, tie loops/ends and hems unclipped. Keep the two pieces separate with no added connecting fabric. No collage panels, front/back/side captions, heading, price, size text, brand/logo overlay, watermark, extra duplicate pieces or additional garments. Remove retail paper hangtags, stickers and loose care labels from the studio presentation; do not invent or regenerate any tiny brand/care text. Root will use exact source label pixels separately in the final collage. Do not invent fabric composition or measurements.\n\nBACK/REVERSE VIEW: Show the complete SAME aligned two-piece set viewed straight-on from the REAR, consistent with the supplied reverse/lining photo. The top's inside surfaces, where visible through the empty invisible form, are PLAIN MAGENTA LINING as reference 2 clearly shows; preserve concave interior cup shape rather than duplicating the printed front face as a fake rear panel. The actual printed back band sits across the rear, with conservative minimal dark adjuster/closure consistent with reference 1; do not invent a large back bow or a new solid printed bandeau closing the entire back. Preserve the wide halter straps/tie behind the invisible neck. No added hardware or cutouts. The bottom shows the fuller rear exterior floral panel and its real printed band plus broad side-tie attachments, with ordinary moderate rear coverage and natural three-dimensional waist/leg openings; no thong/brazilian cut or new rear seam unless actually evidenced. Keep the top and bottom facing the same rear direction, not a front top paired with a rear bottom. Hidden fastening details and worn rear geometry must remain conservative, consistent with the two actual source photos.",
+          "referenced_image_paths": [
+            "/workspace/scratch/69e2ac4f117a/upload/IMG_3439(3).jpeg",
+            "/workspace/scratch/69e2ac4f117a/upload/IMG_3440(3).jpeg"
+          ],
+          "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-263a4b37-1113-4486-b238-32c1db70a8b9.png",
+          "status": "superseded: supposed back image incorrectly duplicated floral exterior front cups",
+          "selected": false
+        },
+        {
+          "prompt": "CORRECT THE CAMERA VIEW of the FIRST reference image to a true straight-on REAR view of this SAME complete two-piece Old Navy magenta floral bikini set, size S, on an invisible ADULT FEMALE form with NO person, body, skin or mannequin surface. The first reference was mistakenly rendered as a second front view; the second reference is the actual garment turned inside-out and is the authority for the plain magenta interior. Third reference shows the exterior floral print. Fourth reference is the approved FRONT for identical scale, set identity, colors and matching tie construction.\n\nThe upper top MUST now show the PLAIN SOLID MAGENTA LINING of both triangular cups, seen from behind through the invisible form. The cups are concave inside surfaces, not convex outer cups. They have thin floral bound edges, and no floral print on these inner cup panels. A narrow printed BACK UNDER-BUST BAND spans horizontally in the foreground across the bases of the cups, connecting the left and right sides around the invisible torso, with a small dark rectangular closure/adjuster at rear center as evidenced in original exterior photo. Keep this hardware very small and plausible; no large rear bow, no solid rear bandeau panel, no rings or new fastening system. Broad printed halter ties continue from both cup tops and meet in the same modest neck bow shown in the front reference. Tie tails remain complete and natural. Do not turn floral outer cups toward the camera.\n\nThe lower piece MUST show the ordinary fuller REAR exterior panel of the matching bottom, moderately broad seat coverage, not the narrow front triangle, not thong/Brazilian/high-waist. Preserve the magenta ground with large pink/coral blossoms, orange accents, and dark navy/black leaf branches at the original print scale. Preserve the source's matching wide printed top band and wide cloth hip ties on both sides. Keep a natural rear garment shape and empty leg openings, no body or buttock anatomy. Do not add a center seam or hidden construction not evidenced. Conservative reconstruction where the source does not reveal exact worn geometry.\n\nBoth top and bottom face REAR together, vertically aligned as one complete matching set at the same scale with a modest white gap; no extra pieces or front duplication. Keep product-only studio presentation, soft even light, pure white background, portrait 4:5, margins around all ties and edges. Exclude the unrelated striped swimsuit and all original table clutter. No text, branding, label, price, size badge, border or collage. Do not invent tags, logos, material claims, tiny print or decorative features.",
+          "referenced_image_paths": [
+            "/workspace/scratch/69e2ac4f117a/generated_images/exec-263a4b37-1113-4486-b238-32c1db70a8b9.png",
+            "/workspace/scratch/69e2ac4f117a/upload/IMG_3440(3).jpeg",
+            "/workspace/scratch/69e2ac4f117a/upload/IMG_3439(3).jpeg",
+            "/workspace/scratch/69e2ac4f117a/generated_images/exec-36b3aad4-770a-46ba-ab38-9bd65b4fd6b5.png"
+          ],
+          "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-9e037cef-16e2-45f3-9579-45511ce62348.png",
+          "status": "selected after visual inspection",
+          "selected": true
+        }
+      ]
+    },
+    {
+      "view": "side",
+      "repo_path": "assets/products/clothes/old_navy_floral_bikini_magenta_S_side.png",
+      "absolute_path": "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/old_navy_floral_bikini_magenta_S_side.png",
+      "selected_generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-ca8624a4-c5da-4808-9600-bb031f5ed9bc.png",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1525523,
+      "git_blob_sha": "6aa06394c9c5ec2a7b89d575ad721c1880ac605c",
+      "blob_uploaded": false,
+      "review": "Approved: complete matching top and bottom in a three-quarter side view, source-consistent broad halter and hip ties, empty interior, no skin or visible mannequin. The actual result is a three-quarter side visualization, not a measured 70-degree orthographic view.",
+      "final_prompt": "Create ONE separate studio SIDE / three-quarter SIDE product photograph of the EXACT SAME complete Old Navy magenta floral two-piece bikini set shown in the first and second references. The first reference is the accepted FRONT, the second is the accepted BACK; the last two are the original garment photographs and are the authority for actual cloth, construction and floral motif. Rotate BOTH top and bottom together about 70 degrees from the front, so their shared near side is clearly visible and they still align as one set on the same invisible ADULT FEMALE form. Keep their proportions, vertical spacing, scale and neutral conservative size-S shape consistent. This is a commercial garment-only ghost-form image, no visible person, skin, anatomy, head, limb, mannequin material, pose or exaggerated shaping.\n\nPreserve this exact vibrant magenta/purple cloth, pink/coral blossoms and orange flowers/buds with dark navy/black leafy branches. Keep the original floral motif shapes and scale; show the same set's print, no stripes, poinsettias or new flower pattern. The top consists of two soft triangular cups with source-supported gentle shape, broad PRINTED CLOTH halter straps that meet at a modest rear-neck bow, and a narrow printed band wrapping around under the cups. From this side angle show the appropriate near exterior cup profile and only the actually exposed portion of the far cup/interior. Plain magenta lining is visible only where looking into an inner surface, not as an exterior panel. No underwire, rigid push-up cups, vertical shoulder straps, rings, extra strings or invented rear panel. The small dark rear fastening, if it is within this side view, must remain discreet at the rear band, never put on the front.\n\nThe separate matching bottom has moderate ordinary bikini coverage, the same wide printed waist/band and broad printed cloth ties at both hips. Show the near hip knot and tails clearly with source-consistent attachment geometry, the rear and front portions wrapping naturally around an empty waist and leg openings. Preserve moderate coverage and ordinary original cut; no thong, Brazilian cut, high-waist, added seams, extra hardware or invented lining/labels. The rear panel should be fuller than the front. It is a conservative inferred side fit, so avoid dramatic curves or invented design detail.\n\nKeep the ENTIRE top AND ENTIRE bottom, every strap, bow and tie tail, fully inside the canvas with clean white margins. Both pieces rotate in the SAME direction and at the SAME angle. Maintain the modest white gap between them. Soft even studio light with slight natural fabric shadows, pure white background, crisp faithful textile detail, portrait 4:5 output. Remove paper tags, stickers and loose care tags. Exclude unrelated blue/green striped swimwear and original room/table clutter. No text, logo, brand heading, fine print, border, collage, size label, stock, price or extra product. One aligned two-piece set only.",
+      "ordered_references": [
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-a6fe56ac-732e-4c3e-bbf1-0dd5384ee578.png",
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-9e037cef-16e2-45f3-9579-45511ce62348.png",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3439(3).jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3440(3).jpeg"
+      ],
+      "generation_history": [
+        {
+          "prompt": "Create ONE separate studio SIDE / three-quarter SIDE product photograph of the EXACT SAME complete Old Navy magenta floral two-piece bikini set shown in the first and second references. The first reference is the accepted FRONT, the second is the accepted BACK; the last two are the original garment photographs and are the authority for actual cloth, construction and floral motif. Rotate BOTH top and bottom together about 70 degrees from the front, so their shared near side is clearly visible and they still align as one set on the same invisible ADULT FEMALE form. Keep their proportions, vertical spacing, scale and neutral conservative size-S shape consistent. This is a commercial garment-only ghost-form image, no visible person, skin, anatomy, head, limb, mannequin material, pose or exaggerated shaping.\n\nPreserve this exact vibrant magenta/purple cloth, pink/coral blossoms and orange flowers/buds with dark navy/black leafy branches. Keep the original floral motif shapes and scale; show the same set's print, no stripes, poinsettias or new flower pattern. The top consists of two soft triangular cups with source-supported gentle shape, broad PRINTED CLOTH halter straps that meet at a modest rear-neck bow, and a narrow printed band wrapping around under the cups. From this side angle show the appropriate near exterior cup profile and only the actually exposed portion of the far cup/interior. Plain magenta lining is visible only where looking into an inner surface, not as an exterior panel. No underwire, rigid push-up cups, vertical shoulder straps, rings, extra strings or invented rear panel. The small dark rear fastening, if it is within this side view, must remain discreet at the rear band, never put on the front.\n\nThe separate matching bottom has moderate ordinary bikini coverage, the same wide printed waist/band and broad printed cloth ties at both hips. Show the near hip knot and tails clearly with source-consistent attachment geometry, the rear and front portions wrapping naturally around an empty waist and leg openings. Preserve moderate coverage and ordinary original cut; no thong, Brazilian cut, high-waist, added seams, extra hardware or invented lining/labels. The rear panel should be fuller than the front. It is a conservative inferred side fit, so avoid dramatic curves or invented design detail.\n\nKeep the ENTIRE top AND ENTIRE bottom, every strap, bow and tie tail, fully inside the canvas with clean white margins. Both pieces rotate in the SAME direction and at the SAME angle. Maintain the modest white gap between them. Soft even studio light with slight natural fabric shadows, pure white background, crisp faithful textile detail, portrait 4:5 output. Remove paper tags, stickers and loose care tags. Exclude unrelated blue/green striped swimwear and original room/table clutter. No text, logo, brand heading, fine print, border, collage, size label, stock, price or extra product. One aligned two-piece set only.",
+          "referenced_image_paths": [
+            "/workspace/scratch/69e2ac4f117a/generated_images/exec-a6fe56ac-732e-4c3e-bbf1-0dd5384ee578.png",
+            "/workspace/scratch/69e2ac4f117a/generated_images/exec-9e037cef-16e2-45f3-9579-45511ce62348.png",
+            "/workspace/scratch/69e2ac4f117a/upload/IMG_3439(3).jpeg",
+            "/workspace/scratch/69e2ac4f117a/upload/IMG_3440(3).jpeg"
+          ],
+          "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-ca8624a4-c5da-4808-9600-bb031f5ed9bc.png",
+          "status": "selected after visual inspection",
+          "selected": true
+        }
+      ]
+    }
+  ],
+  "review_summary": "All three selected outputs visually inspected against the originals. Complete matching set, original palette and broad-tie construction preserved within illustrative reconstruction limits. No branding/fine-text generation; no unrelated striped swimwear. Parent retains final integration review."
+}

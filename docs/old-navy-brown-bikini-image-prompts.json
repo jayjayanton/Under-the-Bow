@@ -1,0 +1,152 @@
+{
+  "mode": "built-in image_gen",
+  "useCase": "product-mockup",
+  "product": "Old Navy solid chocolate-brown string bikini two-piece set",
+  "size": "XS",
+  "sourcePhotos": {
+    "front": "/workspace/scratch/69e2ac4f117a/upload/IMG_3445(2).jpeg",
+    "back": "/workspace/scratch/69e2ac4f117a/upload/IMG_3446(2).jpeg",
+    "label": "/workspace/scratch/69e2ac4f117a/upload/IMG_3447(2).jpeg"
+  },
+  "sourceFacts": [
+    "Owner identifies Old Navy; size XS is clearly legible on the supplied close label.",
+    "MADE IN CHINA is clearly legible on the supplied label.",
+    "LINING/DOUBLURE 100% POLYESTER is legible and describes lining only; shell composition is not established.",
+    "Solid chocolate-brown triangle top with gathered sliding cup bases and rounded neck/back ties.",
+    "Matching bottom has string ties at both hips; rear has more coverage than front."
+  ],
+  "limitations": [
+    "Three-dimensional fit is a conservative illustration from flat source photographs.",
+    "Side view is inferred from photographed front/back; no separate side photograph was supplied.",
+    "No paper tag or tiny label-text reconstruction is requested; root composes original label/logo evidence separately."
+  ],
+  "history": [
+    {
+      "view": "front",
+      "stage": "initial",
+      "prompt": "Use case: product-mockup.\nCreate ONE photorealistic studio FRONT view of the exact solid chocolate-brown Old Navy string bikini TWO-PIECE SET in the source photographs. Product-only ecommerce image, portrait 4:5 composition.\n\nREFERENCE ROLES:\nImage 1 is the actual front view of both garments and governs the front cut, proportions, color, thin strings, cup gathers and front bottom coverage.\nImage 2 shows the rear bottom and the other face of the top and governs the fuller rear coverage and string construction.\nImage 3 is the actual close label, confirming XS. It is identification evidence only; do not recreate or sharpen tiny label text. Ignore the hands, holiday tablecloth, paper tags, clear packaging and unrelated striped textile in the source scene.\n\nSHOW BOTH PIECES TOGETHER:\nThe triangle top sits above the matching side-tie bottom in their natural worn positions on an INVISIBLE ADULT FEMALE MANNEQUIN of neutral XS proportions. Leave a natural open waist gap between the pieces. There must be no visible body, skin, person, face, anatomical surface, plastic mannequin, hanger or stand. The garment itself has gentle realistic three-dimensional fitted volume, with restrained natural cup shaping and rounded bottom contours; this is a neutral product photograph.\n\nFIDELITY:\nKeep a visible deep chocolate-brown hue throughout, matching the original solid color. Plain smooth swim fabric with a soft matte/slightly satin surface, subtle realistic fabric texture. Exactly two sliding triangular cups, narrow rounded halter strings from their top corners, and a thin rounded underbust string threaded through gently gathered cup bases. The strings tie behind the neck and behind the back. Match the original front bottom shape and coverage, with adjustable string ties at BOTH hip sides, small natural tied loops and loose tails. Narrow sewn edges and gentle source-consistent gathers only. Keep the top and bottom as two separate pieces, never a connected one-piece. Do not add a pattern, decorative logo, molded cup structure, underwire, cups seams, clasps, metal hardware, beads, extra straps or embroidery. Do not make padding or fabric-composition claims.\n\nCAMERA / PRESENTATION:\nStraight-on front product viewpoint, complete top and bottom visible, including all string loops and ends. Natural balanced symmetry without erasing the real soft fabric drape. Centered composition, comfortable white margins on every side, pure white seamless studio background, soft even studio light and very subtle fabric shadows. Maintain clearly brown color and readable garment edges; no clipped highlights or blackened fabric.\n\nNo captions, headings, collage panels, borders, size badges, inset photos, price, stock, watermark or added text. Return a single finished FRONT photograph of only this two-piece brown set.",
+      "references": [
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3445(2).jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3446(2).jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3447(2).jpeg"
+      ],
+      "transparent_background": false,
+      "status": "selected",
+      "intendedOutput": "assets/products/clothes/old_navy_string_bikini_brown_XS_front.png",
+      "generatedPath": "/workspace/scratch/69e2ac4f117a/generated_images/exec-aabd958a-0b3e-4c2b-8c47-92a8a73a3c95.png",
+      "review": "Full two-piece front; brown hue, sliding triangle cups, gentle gathered bases, rounded strings and both hip ties retained. No person, captions, decorative logos or added hardware."
+    },
+    {
+      "view": "back",
+      "stage": "initial",
+      "prompt": "Use case: product-mockup.\nCreate ONE photorealistic studio product photograph of the exact solid chocolate-brown Old Navy string bikini TWO-PIECE SET, adult size XS. Product only, invisible ADULT FEMALE mannequin, portrait 4:5.\n\nREFERENCE ROLES:\nImage 1 is the photographed rear bottom and the other face of the top; it governs rear coverage and actual string construction.\nImage 2 is the actual front of both garments; it governs triangle cups, gathered sliding bases, front coverage and rounded ties.\nImage 3 is the approved generated FRONT photograph, a matching reference for studio lighting, chocolate-brown hue, XS scale, realistic fabric finish and positioning of top above bottom.\nImage 4 is the original close label confirming XS, for identification only; do not reconstruct tiny label text or add any tag text.\n\nKeep precisely this solid brown TWO-PIECE: two sliding triangular cups with lightly gathered bottom edges threaded onto a thin underbust string, thin rounded halter ties behind the neck, thin string tie behind the back, and a separate moderate-coverage bottom tied at both hips with small loops and loose knotted string ends. Preserve the source's broader rear brief coverage. Plain smooth brown swim fabric, subdued realistic sheen and soft folds. No pattern, ornament, external logo, underwire, molded padding structure, new cup seams, clasp, buckle, beads or invented construction. No fiber-composition claims. Ignore source-table clutter, paper tags, plastic packaging, hands and unrelated striped textile.\n\nThe two pieces sit at natural worn positions with a white open waist gap between them. Gentle neutral XS adult three-dimensional shaping, no exaggerated cup volume or body emphasis. No visible person, skin, anatomy, face, mannequin, hanger or stand. Complete top and bottom and all tie ends remain inside generous white margins. Pure white seamless background, soft even studio lighting, subtle natural garment shadows, same color and scale as image 3. No captions, text, border, collage, inset, logo heading, badges, price or stock.\n\nVIEW REQUEST: ONE straight-on REAR view of the same set. Correct string-bikini construction from behind: the top's narrow halter straps meet in a tied knot at the back of the neck, and its narrow horizontal underbust/back string ties at the center back with loose tails. The triangular cups remain on the FRONT of the garment; do not put a duplicate pair of cups or a wide fabric bandeau across the back. Only naturally visible lateral/inner cup edges may show from this rear angle. Keep the center upper back and waist negative space white. Show the broad, plain curved REAR panel of the bottom as evidenced in image 1, with a softly rounded three-dimensional seat and both hip-side string ties. Do not turn the bottom into a thong or add a center ruching seam. Match all existing stitch edges conservatively. Return one finished BACK product photograph.",
+      "references": [
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3446(2).jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3445(2).jpeg",
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-aabd958a-0b3e-4c2b-8c47-92a8a73a3c95.png",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3447(2).jpeg"
+      ],
+      "transparent_background": false,
+      "status": "selected",
+      "intendedOutput": "assets/products/clothes/old_navy_string_bikini_brown_XS_back.png",
+      "generatedPath": "/workspace/scratch/69e2ac4f117a/generated_images/exec-ceb211b7-cead-47e8-96e5-7b603d29b6eb.png",
+      "review": "Back closure is a narrow string tie; inner/side cup faces remain visible around the white negative space, not a new rear bandeau. Broader plain rear brief panel and both hip ties are preserved. No added logo, text or hardware."
+    },
+    {
+      "view": "side",
+      "stage": "initial",
+      "prompt": "Use case: product-mockup.\nCreate ONE photorealistic studio product photograph of the exact solid chocolate-brown Old Navy string bikini TWO-PIECE SET, adult size XS. Product only, invisible ADULT FEMALE mannequin, portrait 4:5.\n\nREFERENCE ROLES:\nImage 1 is the photographed rear bottom and the other face of the top; it governs rear coverage and actual string construction.\nImage 2 is the actual front of both garments; it governs triangle cups, gathered sliding bases, front coverage and rounded ties.\nImage 3 is the approved generated FRONT photograph, a matching reference for studio lighting, chocolate-brown hue, XS scale, realistic fabric finish and positioning of top above bottom.\nImage 4 is the original close label confirming XS, for identification only; do not reconstruct tiny label text or add any tag text.\n\nKeep precisely this solid brown TWO-PIECE: two sliding triangular cups with lightly gathered bottom edges threaded onto a thin underbust string, thin rounded halter ties behind the neck, thin string tie behind the back, and a separate moderate-coverage bottom tied at both hips with small loops and loose knotted string ends. Preserve the source's broader rear brief coverage. Plain smooth brown swim fabric, subdued realistic sheen and soft folds. No pattern, ornament, external logo, underwire, molded padding structure, new cup seams, clasp, buckle, beads or invented construction. No fiber-composition claims. Ignore source-table clutter, paper tags, plastic packaging, hands and unrelated striped textile.\n\nThe two pieces sit at natural worn positions with a white open waist gap between them. Gentle neutral XS adult three-dimensional shaping, no exaggerated cup volume or body emphasis. No visible person, skin, anatomy, face, mannequin, hanger or stand. Complete top and bottom and all tie ends remain inside generous white margins. Pure white seamless background, soft even studio lighting, subtle natural garment shadows, same color and scale as image 3. No captions, text, border, collage, inset, logo heading, badges, price or stock.\n\nVIEW REQUEST: ONE conservative SIDE view, approximately 70 degrees from the front, with the front of the garment toward the LEFT of the image. Show the near triangle cup's gentle natural volume, its real halter string rising behind the neck, and the underbust string continuing around the invisible torso. The far cup/strap recedes correctly. Show the bottom's near hip-side knot with hanging ties, front panel toward left and broader rear panel toward right, naturally rounded in three dimensions. Maintain the photographed moderate front/rear coverage and the same narrow side-tie construction; no thong back, invented panel seams or extra straps. Keep the complete top and complete bottom within the frame, separated by natural white waist space. This is an illustrative side reconstruction from front/back sources, not a new garment design. Return one finished SIDE product photograph.",
+      "references": [
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3446(2).jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3445(2).jpeg",
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-aabd958a-0b3e-4c2b-8c47-92a8a73a3c95.png",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3447(2).jpeg"
+      ],
+      "transparent_background": false,
+      "status": "rejected",
+      "intendedOutput": "assets/products/clothes/old_navy_string_bikini_brown_XS_side.png",
+      "generatedPath": "/workspace/scratch/69e2ac4f117a/generated_images/exec-24f383c8-02ba-4f74-8983-184459a46965.png",
+      "review": "Material correction needed: the upper halter-neck bow has three loose knotted ends instead of two. Preserve the rest of the conservative side view."
+    },
+    {
+      "view": "side",
+      "stage": "remove-extra-neck-tail",
+      "prompt": "Use case: precise-object-edit.\nImage 1 is the SIDE-view edit target of this chocolate-brown string bikini two-piece set. Image 2 is its approved FRONT reference, showing the correct halter-neck tie construction.\n\nMake ONE small correction only: at the top halter-neck bow, image 1 currently has THREE loose dangling knotted string ends. Remove the EXTRA farthest-right dangling tail, the long near-vertical string ending with a small knot above the right side of the cups. The finished halter-neck tie must have EXACTLY TWO loose ends, as in image 2. Preserve both functional halter straps running from the neck knot to the two triangle-cup tips and preserve the tied bow loops. Do not remove a functional cup strap.\n\nKeep the entire rest of image 1 unchanged: exact chocolate-brown color, thin rounded strings, both triangular cups, gathered sliding cup bases, underbust back tie, side-tie bottom with broader rear coverage, its hip knots and tails, gentle three-dimensional neutral adult XS fit, side angle, top/bottom placement, white waist gap, pure white background, lighting, shadows, full frame and margins. No body, skin, mannequin, person or added text. No extra edits, no new straps, hardware or labels. Return ONE corrected SIDE photograph.",
+      "references": [
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-24f383c8-02ba-4f74-8983-184459a46965.png",
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-aabd958a-0b3e-4c2b-8c47-92a8a73a3c95.png"
+      ],
+      "transparent_background": false,
+      "status": "rejected",
+      "intendedOutput": "assets/products/clothes/old_navy_string_bikini_brown_XS_side.png",
+      "generatedPath": "/workspace/scratch/69e2ac4f117a/generated_images/exec-cd8bd274-1c00-4528-a682-1262411ab3b1.png",
+      "review": "The extra dangling tail was removed, but the correction fused one tail knot into the near functional halter strap. That unsupported mid-strap knot must be removed."
+    },
+    {
+      "view": "side",
+      "stage": "remove-mid-strap-knot",
+      "prompt": "Use case: precise-object-edit.\nThe sole reference is the edit target, a side product photo of the same chocolate-brown two-piece string bikini.\n\nMake exactly ONE local cleanup: remove the small rounded knot halfway along the NEAR CUP'S HALTER STRAP. It is at approximately x645,y286 in this 1122x1402 image, just above the near triangle cup. Replace that small knotted bulge with smooth continuous narrow brown string connecting the same strap sections. The near cup must connect to the upper neck bow by an unbroken ordinary rounded strap, without an intermediate knot.\n\nKeep both functional halter straps connected to their existing cup tips and the same upper neck bow. Do not add any new dangling neck tail; the far free tie end may be hidden from this side angle. Keep the existing separate loose neck tail on the left of this strap and its endpoint unchanged.\n\nPreserve every other part of this exact image: two triangular cups, cup gathers, brown color and texture, underbust string/bow, side-tie bottom, all hip ties, side angle, neutral adult XS ghost-mannequin fit, white background, white waist gap, studio lighting, framing and margins. No body, visible mannequin, person, text, tags or other edits. Return one corrected SIDE product photograph.",
+      "references": [
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-cd8bd274-1c00-4528-a682-1262411ab3b1.png"
+      ],
+      "transparent_background": false,
+      "status": "selected",
+      "intendedOutput": "assets/products/clothes/old_navy_string_bikini_brown_XS_side.png",
+      "generatedPath": "/workspace/scratch/69e2ac4f117a/generated_images/exec-cf0c904f-e69c-4c7a-9cc6-d86f1321d083.png",
+      "review": "Selected conservative side view: unsupported extra halter tail and mid-strap knot removed. Both functional halter straps are continuous; one loose neck-tie tail is visible from this angle. Brown color, triangle cups, gathered bases, back tie, separate side-tie bottom, white background and neutral adult fit retained."
+    }
+  ],
+  "outputs": {
+    "front": {
+      "generatedPath": "/workspace/scratch/69e2ac4f117a/generated_images/exec-aabd958a-0b3e-4c2b-8c47-92a8a73a3c95.png",
+      "output": "assets/products/clothes/old_navy_string_bikini_brown_XS_front.png",
+      "bytes": 1490843,
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "sha256": "97a48558e04e7983a693668a04df33030db854685043d33b818aa6004b61f36a",
+      "gitBlobSha": "431eaaf0ee308ded6adb22f7be862bfee121e56c",
+      "review": "Full two-piece front; brown hue, sliding triangle cups, gentle gathered bases, rounded strings and both hip ties retained. No person, captions, decorative logos or added hardware."
+    },
+    "back": {
+      "generatedPath": "/workspace/scratch/69e2ac4f117a/generated_images/exec-ceb211b7-cead-47e8-96e5-7b603d29b6eb.png",
+      "output": "assets/products/clothes/old_navy_string_bikini_brown_XS_back.png",
+      "bytes": 1386676,
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "sha256": "ec354b23e2e113af709729cb8a5f320c9409eeed51f1749fffd52da85f082747",
+      "gitBlobSha": "0437f0feea3f8a07358872dad6a4dc39e9ded4c6",
+      "review": "Back closure is a narrow string tie; inner/side cup faces remain visible around the white negative space, not a new rear bandeau. Broader plain rear brief panel and both hip ties are preserved. No added logo, text or hardware."
+    },
+    "side": {
+      "generatedPath": "/workspace/scratch/69e2ac4f117a/generated_images/exec-cf0c904f-e69c-4c7a-9cc6-d86f1321d083.png",
+      "output": "assets/products/clothes/old_navy_string_bikini_brown_XS_side.png",
+      "bytes": 1606120,
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "sha256": "f36fa76f9499c47301e609349cd25d49b633d17a483f7712627b61ab9315933c",
+      "gitBlobSha": "8a3109d8d3ea2b228718a9f6ae16882bb25eadab",
+      "review": "Selected conservative side view: unsupported extra halter tail and mid-strap knot removed. Both functional halter straps are continuous; one loose neck-tie tail is visible from this angle. Brown color, triangle cups, gathered bases, back tie, separate side-tie bottom, white background and neutral adult fit retained."
+    }
+  },
+  "status": "complete",
+  "validation": {
+    "selectedViews": [
+      "front",
+      "back",
+      "side"
+    ],
+    "selectedGenerationCount": 3,
+    "rejectedSideVariants": 2,
+    "notes": [
+      "All three selected images were visually reviewed against the original photographs.",
+      "Each view contains both the top and bottom; no captions, logos or reconstructed tiny tag text.",
+      "The side view and displayed fit remain illustrative reconstructions from the two flat source views."
+    ]
+  }
+}

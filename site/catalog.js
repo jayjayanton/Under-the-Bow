@@ -27,6 +27,10 @@
     es: 'Visualización de catálogo sobre maniquí invisible, creada con IA a partir de las fotos originales. La forma y el ajuste mostrados son ilustrativos.',
     en: 'Ghost-mannequin catalog visualization created with AI from the original photographs. The displayed shape and fit are illustrative.'
   };
+  const swimwearNote = {
+    es: 'Visualizaciones de catálogo sobre maniquí invisible, creadas con IA a partir de las fotos originales. La vista lateral, las partes no visibles de la espalda y el ajuste son ilustrativos. El collage incluye una fotografía de la etiqueta original.',
+    en: 'Ghost-mannequin catalog visualizations created with AI from the original photographs. The side view, unseen rear details, and displayed fit are illustrative. The collage includes a photograph of the original label.'
+  };
   const noUnit = {es: '', en: ''};
   const noColor = {es: '', en: ''};
 
@@ -101,6 +105,66 @@
   }
 
   window.BOW_CATALOG = [
+    {
+      id: 'old-navy-magenta-floral-bikini-set',
+      department: 'women',
+      category: 'swimwear',
+      brand: 'Old Navy',
+      name: {es: 'Bikini de dos piezas floral magenta', en: 'Magenta Floral Two-Piece Bikini Set'},
+      price: 35,
+      priceUnit: {es: 'el conjunto', en: 'per set'},
+      size: 'S',
+      color: {es: 'Magenta con flores rosas y naranjas', en: 'Magenta with pink and orange flowers'},
+      quantity: 1,
+      stock: {es: 'Nuevo · 1 conjunto disponible', en: 'New · 1 set available'},
+      description: {
+        es: 'Conjunto de bikini Old Navy de dos piezas: top triangular con tirantes anchos para anudar al cuello y parte inferior con lazos laterales. Estampado floral rosa y naranja con follaje oscuro sobre fondo magenta, con forro magenta. Talla S, confirmada por la etiqueta y la propietaria. Hecho en China; conserva etiquetas originales. El precio incluye las dos piezas del conjunto fotografiado.',
+        en: 'Old Navy two-piece bikini set with a triangle top, broad halter ties, and side-tie bottoms. Pink and orange flowers with dark foliage on a magenta background, with magenta lining. Size S, confirmed by the label and the owner. Made in China; original tags are attached. The price includes both pieces of the photographed set.'
+      },
+      photoNote: swimwearNote,
+      confirmShelfLife: false,
+      images: studioClothingImages('old_navy_floral_bikini_magenta_S')
+    },
+    {
+      id: 'decree-red-brown-floral-bikini-set',
+      department: 'women',
+      category: 'swimwear',
+      brand: 'Decree',
+      name: {es: 'Bikini floral rojo y café con volantes', en: 'Red & Brown Floral Ruffle Bikini Set'},
+      price: 35,
+      priceUnit: {es: 'el conjunto', en: 'per set'},
+      size: 'S',
+      color: {es: 'Rojo y café con flores multicolor', en: 'Red and brown with multicolor flowers'},
+      quantity: 1,
+      stock: {es: 'Nuevo · 1 conjunto disponible', en: 'New · 1 set available'},
+      description: {
+        es: 'Conjunto de bikini Decree de dos piezas en talla S. Top triangular rojo con flores multicolor, tirantes anchos para anudar al cuello y cinta fina café con puntos. Parte inferior café chocolate con un estampado floral diferente y volante en la cintura. Forro rojo. Se conserva la combinación de las dos piezas mostradas en las fotos originales; el precio corresponde al conjunto completo.',
+        en: 'Decree two-piece bikini set in size S. Red triangle top with multicolor flowers, broad halter ties, and a slim dotted brown band. Chocolate-brown bottoms have a different floral print and a ruffled waistband. Red lining. The set preserves the two-piece combination shown in the original photographs; the price is for the complete set.'
+      },
+      photoNote: swimwearNote,
+      confirmShelfLife: false,
+      images: studioClothingImages('decree_floral_bikini_red_brown_S')
+    },
+    {
+      id: 'old-navy-brown-string-bikini-set',
+      department: 'women',
+      category: 'swimwear',
+      brand: 'Old Navy',
+      name: {es: 'Bikini de dos piezas café con lazos', en: 'Chocolate Brown String Bikini Set'},
+      price: 30,
+      priceUnit: {es: 'el conjunto', en: 'per set'},
+      size: 'XS',
+      color: {es: 'Café chocolate', en: 'Chocolate brown'},
+      quantity: 1,
+      stock: {es: 'Nuevo · 1 conjunto disponible', en: 'New · 1 set available'},
+      description: {
+        es: 'Conjunto de bikini Old Navy de dos piezas en café chocolate liso. Top triangular con base fruncida sobre cordón fino y parte inferior con lazos a los lados. Talla XS, confirmada por la etiqueta y la propietaria. Hecho en China; conserva etiquetas originales. El precio incluye el top y la parte inferior del conjunto fotografiado.',
+        en: 'Old Navy two-piece bikini set in solid chocolate brown. Triangle top with gathered cup bases on a fine string, paired with side-tie bottoms. Size XS, confirmed by the label and the owner. Made in China; original tags are attached. The price includes the top and bottoms of the photographed set.'
+      },
+      photoNote: swimwearNote,
+      confirmShelfLife: false,
+      images: studioClothingImages('old_navy_string_bikini_brown_XS')
+    },
     {
       id: 'american-eagle-favorite-t-long-sleeve',
       department: 'women',

@@ -1,0 +1,46 @@
+{
+  "batch": "20261203-swimwear-1",
+  "layout": "Native 1400 x 1600 SVG/Sharp composition using three separate imagegen photo masters. No brand or label lettering is generated.",
+  "script": "scripts/build-swimwear-collages.mjs",
+  "rebuild": "node scripts/build-swimwear-collages.mjs",
+  "prepareOriginalCrops": "node scripts/build-swimwear-collages.mjs --prepare-sources",
+  "sourceCropRecord": "assets/products/source-details/swimwear-label-crops.json",
+  "oldNavyHeader": {
+    "sourcePage": "https://www.gapinc.com/en-us/about/old-navy",
+    "sourceAsset": "https://gapinc-prod-a6bndyfubmc5d9ey.z03.azurefd.net/gapmedia/gapcorporatesite/media/images/brand/on/on_careerspage_blue_oval_150.svg?ext=.svg",
+    "svg": "assets/brands/old-navy-official-oval.svg",
+    "png": "assets/brands/old-navy-official-oval.png",
+    "treatment": "Official SVG rasterized without altered colors, proportions or letterforms. Used only as a brand-identification heading. Each bikini's own photographed older script label is included separately; the two variants are not claimed to be identical."
+  },
+  "decreeHeader": {
+    "sourcePhoto": "IMG_3443(2).jpeg",
+    "asset": "assets/products/source-details/decree-bikini-brand-tag-upright.png",
+    "treatment": "Direct crop of this item's own sewn label, rotated 180 degrees. No invented logo, smoothing, sharpening, replacement text or fabric retouching. Original source resolution is retained."
+  },
+  "products": [
+    {
+      "id": "old-navy-magenta-floral-bikini-set",
+      "prefix": "old_navy_floral_bikini_magenta_S",
+      "size": "S",
+      "originalLabel": "assets/products/source-details/old-navy-floral-bikini-original-label.png",
+      "callouts": ["FLORAL PRINT", "HALTER TIES", "SIDE-TIE BOTTOMS"]
+    },
+    {
+      "id": "decree-red-brown-floral-bikini-set",
+      "prefix": "decree_floral_bikini_red_brown_S",
+      "size": "S",
+      "originalLabel": "assets/products/source-details/decree-bikini-original-label-upright.png",
+      "callouts": ["TWO FLORAL PRINTS", "HALTER TIES", "RUFFLED WAIST"]
+    },
+    {
+      "id": "old-navy-brown-string-bikini-set",
+      "prefix": "old_navy_string_bikini_brown_XS",
+      "size": "XS",
+      "originalLabel": "assets/products/source-details/old-navy-brown-bikini-original-label.png",
+      "callouts": ["CHOCOLATE BROWN", "TRIANGLE TOP", "SIDE-TIE BOTTOMS"]
+    }
+  ],
+  "photoTreatment": "Layout only crops white studio margins, preserves garment pixels, and scales each complete-set photo proportionally. Generated view-specific prompts, selected files and QA are in the three individual image records.",
+  "galleryOrder": ["collage", "front", "back", "side"],
+  "inventory": "One new complete two-piece set per listing; sizes S, S, XS confirmed by the owner."
+}

@@ -26,6 +26,22 @@ Women, Men, and Beauty are separate documents, with ordinary links that work on 
 
 The Pages workflow continues to deploy static files from `main`. Product cards lead to full product pages; gallery controls support buttons, thumbnails, keyboard arrows, and horizontal touch gestures. Photographs edited with AI are disclosed in the catalog and individual product details. Product condition descriptions follow the owner’s latest clarifications.
 
+### Swimwear arrivals — 3 December 2026
+
+Three complete bikini sets are listed under Women → **Trajes de baño / Swimwear**. Each has one available set; the listed price includes its top and bottom. These products are not part of the Victoria's Secret underwear offer.
+
+| Product ID | Brand / set | Size | Price |
+| --- | --- | --- | --- |
+| `old-navy-magenta-floral-bikini-set` | Old Navy magenta floral, with broad halter ties and side-tie bottoms | S | US$35 per set |
+| `decree-red-brown-floral-bikini-set` | Decree red floral top and differently patterned brown floral ruffle bottoms | S | US$35 per set |
+| `old-navy-brown-string-bikini-set` | Old Navy solid chocolate-brown string bikini | XS | US$30 per set |
+
+Source files are `IMG_3439(3).jpeg`–`IMG_3443(2).jpeg` and `IMG_3445(2).jpeg`–`IMG_3447(2).jpeg`; the exact mappings are in the image production records. Preserve the Decree set's two different exterior prints. Its source label is upside down and is displayed rotated 180 degrees, with the original lettering intact. The Old Navy brown label's 100% polyester claim refers only to its lining.
+
+Each gallery contains four separate PNGs in **collage, front, back, side** order. The individual views are AI-assisted invisible-mannequin visualizations; the side view, unseen rear details and fit remain illustrative. Native collage composition in `scripts/build-swimwear-collages.mjs` adds exact source artwork, photographed label insets, sizes and verified features. The two Old Navy headers use the authentic oval asset from Gap Inc.'s official Old Navy page; their own older script labels remain visible separately. The Decree header uses its actual photographed tag, not a substituted font or regenerated wordmark.
+
+See [pricing and comparator limits](docs/swimwear-arrivals-pricing.md), [collage artwork provenance](docs/swimwear-collage-artwork.json), and the three individual image records: [Old Navy floral](docs/old-navy-floral-bikini-image-prompts.json), [Decree](docs/decree-floral-bikini-image-prompts.json), [Old Navy brown](docs/old-navy-brown-bikini-image-prompts.json).
+
 ### Local backend prototype
 
 Clothing and beauty accessories storefront. Zero-subscription-cost MVP: FastAPI + SQLite locally (PostgreSQL-ready) + vanilla HTML/CSS/JS. Multiple images per clothing or beauty accessory product, inventory dashboard, storefront, and contact inquiries. This legacy local prototype has no cart or online checkout; the public GitHub Pages storefront has the inquiry cart described below. No AI APIs or paid services required.

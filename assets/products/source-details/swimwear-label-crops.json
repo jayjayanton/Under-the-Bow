@@ -1,0 +1,49 @@
+{
+  "method": "Direct photographic crops and 180-degree rotation for the upside-down Decree tag. No text regeneration, font replacement, retouching or sharpening.",
+  "crops": [
+    {
+      "file": "old-navy-floral-bikini-original-label.png",
+      "source": "IMG_3441(3).jpeg",
+      "rectangle": {
+        "left": 405,
+        "top": 575,
+        "width": 635,
+        "height": 635
+      },
+      "rotation": 0
+    },
+    {
+      "file": "old-navy-brown-bikini-original-label.png",
+      "source": "IMG_3447(2).jpeg",
+      "rectangle": {
+        "left": 330,
+        "top": 550,
+        "width": 520,
+        "height": 520
+      },
+      "rotation": 0
+    },
+    {
+      "file": "decree-bikini-original-label-upright.png",
+      "source": "IMG_3443(2).jpeg",
+      "rectangle": {
+        "left": 710,
+        "top": 305,
+        "width": 190,
+        "height": 190
+      },
+      "rotation": 180
+    },
+    {
+      "file": "decree-bikini-brand-tag-upright.png",
+      "source": "IMG_3443(2).jpeg",
+      "rectangle": {
+        "left": 733,
+        "top": 356,
+        "width": 134,
+        "height": 82
+      },
+      "rotation": 180
+    }
+  ]
+}
