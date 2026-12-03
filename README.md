@@ -69,7 +69,7 @@ The original label identifies **Planet Gold Couture**, **70% polyester / 25% ray
 | `IMG_3437.jpeg` | Original tag and verified garment information |
 | `IMG_3438.jpeg` / `IMG_3438(1).jpeg` | Rear/inside reference; the owner confirms that the visible center neckline notch belongs to the front |
 
-The four catalog images use `assets/products/clothes/planet_gold_couture_strapless_top_black_S_{collage,front,back,side}.png`, in **collage, front, back, side** gallery order. Their `src` and `full` URLs include `?v=20261203-shape-zip-1` so corrected photographs replace cached versions without changing the base filenames. Include the original-label reference within the collage; it is not a fifth gallery image. Disclose the AI reconstruction from original photographs and owner clarifications, the estimated side view, and the illustrative shape and fit. Women's clothing cards use the clean front view when one is available; this does not change their gallery order.
+The four catalog images use `assets/products/clothes/planet_gold_couture_strapless_top_black_S_{collage,front,back,side}.png`, in **collage, front, back, side** gallery order. Their `src` and `full` URLs include `?v=20261203-shape-zip-1` so corrected photographs replace cached versions without changing the base filenames. Include the original-label reference within the collage; it is not a fifth gallery image. Disclose the AI reconstruction from original photographs and owner clarifications, the estimated side view, and the illustrative shape and fit.
 
 The suggested asking price is **US$25**, at the upper end of the intended local positioning for this piece. The [Mango Ecuador textured strapless top at US$27.99](https://shop.mango.com/ec/es/p/teen/chica/tops/top-palabra-de-honor-textura/37067929/99/00) is a local retail comparator only. It is not the same garment or SKU, and an exact online match for the Planet Gold Couture style has not been verified. The comparison does not establish this item's original retail price.
 
@@ -98,7 +98,11 @@ The owner's latest counts supersede the earlier plain-black count. All six style
 | Black, lace trim | 4 | `IMG_3484.jpeg` (earlier `IMG_3472.jpeg`) | `IMG_3485.jpeg` |
 | Plain black, logo waistband | 2 | `IMG_3490.jpeg` | `IMG_3491.jpeg` |
 
-Keep the two black styles separate. The plain black logo-waistband style is corrected from four units to **two**; the black lace-trim style remains **four**. All underwear galleries follow collage, front, back, side order and live within one dedicated collection at `underwear.html`. Collection cards use the fitted front image for a consistent product grid; the collage remains the first view inside each gallery.
+Keep the two black styles separate. The plain black logo-waistband style is corrected from four units to **two**; the black lace-trim style remains **four**. All underwear galleries follow collage, front, back, side order and live within one dedicated collection at `underwear.html`.
+
+## Default product image
+
+For every product with a collage, put the collage first in `site/catalog.js`. Use that same first image for collection cards, homepage featured products, related products, and the initial product gallery view. Clothing galleries follow **collage, front, back, side** order. Beauty sets lead with their collage or group view, followed by the existing individual views. Products without a collage keep their existing first image.
 
 ## Accessory and beauty product photography
 

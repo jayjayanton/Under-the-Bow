@@ -21,14 +21,14 @@
     const front = clothingFolder + prefix + '_front';
     return [
       {
-        src: front + '.webp',
-        full: front + (correctedFront ? '_corrected' : '') + '.png',
-        label: {es: 'Frente', en: 'Front'}
-      },
-      {
         src: clothingFolder + prefix + '_collage.png',
         full: clothingFolder + prefix + '_collage.png',
         label: {es: 'Collage', en: 'Collage'}
+      },
+      {
+        src: front + '.webp',
+        full: front + (correctedFront ? '_corrected' : '') + '.png',
+        label: {es: 'Frente', en: 'Front'}
       },
       {
         src: clothingFolder + prefix + '_back.png',
