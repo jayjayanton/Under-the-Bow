@@ -173,9 +173,9 @@
     {
       id: 'jones-new-york-signature-black-white',
       department: 'women',
-      category: 'apparel',
+      category: 'tops',
       brand: 'Jones New York Signature',
-      name: {es: 'Prenda sin mangas con escote calado', en: 'Sleeveless Style with Openwork V-Neck'},
+      name: {es: 'Blusa sin mangas con escote en V calado', en: 'Sleeveless Top with Openwork V-Neck'},
       price: 45,
       priceUnit: noUnit,
       size: 'M',
