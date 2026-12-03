@@ -37,13 +37,13 @@ window.addEventListener('hashchange', () => {
 
 const translations = {
   "es": {
-    "retailStrip":"Piezas seleccionadas · Disponibilidad limitada · Quito, Ecuador","browseTitle":"Encuentra tu próximo favorito","browseSubtitle":"Explora por marca, producto o talla.","searchLabel":"Buscar productos","skip": "Ir al catálogo",
+    "retailStrip":"La tienda de regalos navideños · Quito, Ecuador","browseTitle":"Encuentra tu próximo favorito","browseSubtitle":"Explora por marca, producto o talla.","searchLabel":"Buscar productos","skip": "Ir al catálogo",
     "shopWomen": "Ver ropa de mujer",
     "shopBeauty": "Ver belleza",
     "how": "Cómo comprar",
-    "intro": "Ropa, maquillaje y accesorios en Quito. Consulta la disponibilidad de cada pieza en el catálogo.",
-    "headline": "Moda y",
-    "accent": "belleza.",
+    "intro": "Encuentra regalos especiales: moda, fragancias, maquillaje y accesorios. Piezas seleccionadas en cantidades limitadas.",
+    "headline": "Un toque de",
+    "accent": "magia navideña.",
     "explore": "Explorar la colección",
     "all": "Todo",
     "clothing": "Mujer",
@@ -66,13 +66,13 @@ const translations = {
     "current": "Ver la colección disponible"
   },
   "en": {
-    "retailStrip":"Selected pieces · Limited availability · Quito, Ecuador","browseTitle":"Find your next favorite","browseSubtitle":"Explore by brand, product or size.","searchLabel":"Search products","skip": "Skip to catalog",
+    "retailStrip":"The Holiday Gift Shop · Quito, Ecuador","browseTitle":"Find your next favorite","browseSubtitle":"Explore by brand, product or size.","searchLabel":"Search products","skip": "Skip to catalog",
     "shopWomen": "Shop women",
     "shopBeauty": "Shop beauty",
     "how": "How to buy",
-    "intro": "Clothing, makeup and accessories in Quito. Check each listing for availability.",
-    "headline": "Fashion &",
-    "accent": "beauty.",
+    "intro": "Discover special gifts: clothing, fragrance, makeup and accessories. Selected pieces in limited quantities.",
+    "headline": "Find a little",
+    "accent": "Christmas magic.",
     "explore": "Explore the collection",
     "all": "All",
     "clothing": "Women",
@@ -293,7 +293,7 @@ for (const section of caseSections) {
   }));
 }
 function setLanguage(lang){translateCase(lang);document.querySelector(".departments").setAttribute("aria-label",lang==="es"?"Departamentos":"Departments");document.querySelector(".women-filters").setAttribute("aria-label",lang==="es"?"Filtrar ropa de mujer":"Filter women’s clothing");document.querySelectorAll('[data-text]').forEach(el => { el.textContent = translations[lang][el.dataset.text]; });
-document.title = 'Maison Élan | ' + (lang === 'es' ? 'Moda y belleza' : 'Fashion & Beauty');
+document.title = 'Under the Bow | ' + (lang === 'es' ? 'Moda y belleza' : 'Fashion & Beauty');
 document.documentElement.lang=lang;document.querySelector('#language-toggle').textContent=lang==='es'?'EN':'ES';document.querySelector('#language-toggle').setAttribute('aria-label',lang==='es'?'Switch language to English':'Cambiar idioma a español');try{localStorage.setItem('store-language',lang)}catch{}}
 let lang='es';try{lang=localStorage.getItem('store-language')||'es'}catch{}if(!translations[lang])lang='es';setLanguage(lang);document.querySelector('#language-toggle').addEventListener('click',()=>{lang=lang==='es'?'en':'es';setLanguage(lang)});
 
