@@ -49,7 +49,9 @@ const jobs = [
 ];
 
 const officialOldNavy = await fs.readFile(path.join(brands,'old-navy-official-oval.png'));
-const actualDecree = await fs.readFile(path.join(details,'decree-bikini-brand-tag-upright.png'));
+// Original Decree crest and wordmark extracted from JCPenney's 2008 annual
+// report. The garment's photographed sewn label remains in the inset below.
+const officialDecree = await fs.readFile(path.join(brands,'decree-original-2008.png'));
 const labelCircle = (b,cx,cy,r,color,id) => `<defs><clipPath id="${id}"><circle cx="${cx}" cy="${cy}" r="${r}"/></clipPath></defs>${image(b,cx-r,cy-r,2*r,2*r,`clip-path="url(#${id})"`)}<circle cx="${cx}" cy="${cy}" r="${r+4}" fill="none" stroke="${color}" stroke-width="3"/>`;
 const caption = (text,x,y,tint,color,w=170) => `<rect x="${x-w/2}" y="${y-29}" width="${w}" height="42" rx="18" fill="${tint}"/><text x="${x}" y="${y}" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" letter-spacing="2" fill="${color}">${text}</text>`;
 
@@ -81,7 +83,7 @@ for(const job of jobs) {
   const label=await fs.readFile(path.join(details,job.label));
   const header=job.brand==='old-navy'
     ? image(officialOldNavy,470,43,460,166)
-    : image(actualDecree,550,39,300,183);
+    : image(officialDecree,595,30,210,184);
   const page=svg(1400,1600,`
     <rect width="1400" height="1600" fill="white"/>
     <rect x="18" y="18" width="1364" height="1564" fill="none" stroke="${job.accent}" stroke-width="2"/>

@@ -1,0 +1,50 @@
+{
+  "source_url": "https://media.corporate-ir.net/media_files/irol/70/70528/ar08/images/JC_Penney-AR2008.pdf",
+  "source_pdf_sha256": "3b6a09aa8eef0378b95eeb733dd09268b713041517e739779d9e3d10d151ba27",
+  "pdf_page_index": 9,
+  "pdf_page_number": 10,
+  "page_content_xref": [
+    93
+  ],
+  "pdf_drawing_sequence": [
+    3,
+    65
+  ],
+  "native_path_count": 63,
+  "clip_path_ids": [
+    "clip_10",
+    "clip_11",
+    "clip_8",
+    "clip_9"
+  ],
+  "source_artwork_bounds_points_top_left_origin": [
+    369.9219970703125,
+    181.56500244140625,
+    401.593994140625,
+    236.23101806640625
+  ],
+  "viewport_points": [
+    369,
+    181,
+    34,
+    56
+  ],
+  "png_dimensions": [
+    1360,
+    2240
+  ],
+  "fill_colors": [
+    "#572600",
+    "#b31f24",
+    "#d4a57c",
+    "#e1ceb9"
+  ],
+  "source_path_attributes_identical": true,
+  "source_clip_path_attributes_identical": true,
+  "svg_path": "assets/brands/decree-original-2008.svg",
+  "svg_sha256": "0ee739de7164e7500e1a4a00cc822a0c2cac25a47f9cc0fb6a4327b600ea7022",
+  "png_path": "assets/brands/decree-original-2008.png",
+  "png_sha256": "d75e87ae58139aaa0494a35bb55c8673f22e1513cfb1390f358808fe4a7eeaa6",
+  "notes": "All 63 source vector paths retain their original d, transform, fill and fill-rule attributes. Original clipping structure is retained. No image, live text, font, traced geometry, replacement lettering or color correction is present. The page photograph beneath the logo is excluded because only the native logo drawing group is extracted.",
+  "extraction": "PyMuPDF page.get_svg_image(text_as_path=True), native group with clip-path url(#clip_8), retaining its original referenced clipping paths. SVG viewport only changes to isolate the logo; Sharp rasterizes the source SVG."
+}

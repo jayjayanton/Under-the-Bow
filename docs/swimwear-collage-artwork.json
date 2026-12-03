@@ -13,9 +13,14 @@
     "treatment": "Official SVG rasterized without altered colors, proportions or letterforms. Used only as a brand-identification heading. Each bikini's own photographed older script label is included separately; the two variants are not claimed to be identical."
   },
   "decreeHeader": {
-    "sourcePhoto": "IMG_3443(2).jpeg",
-    "asset": "assets/products/source-details/decree-bikini-brand-tag-upright.png",
-    "treatment": "Direct crop of this item's own sewn label, rotated 180 degrees. No invented logo, smoothing, sharpening, replacement text or fabric retouching. Original source resolution is retained."
+    "revision": "20261203-decree-original-logo-1",
+    "sourceDocument": "https://media.corporate-ir.net/media_files/irol/70/70528/ar08/images/JC_Penney-AR2008.pdf",
+    "sourcePage": 10,
+    "svg": "assets/brands/decree-original-2008.svg",
+    "png": "assets/brands/decree-original-2008.png",
+    "provenance": "docs/decree-original-logo-provenance.json",
+    "treatment": "Original Decree crest and wordmark extracted from the native vector artwork in JCPenney's 2008 annual report. Source paths, colors and proportions are retained; no tracing, replacement font or generative recreation. This is historical brand artwork, not a claim about the garment's manufacture date.",
+    "garmentLabel": "The upright photograph from IMG_3443(2).jpeg remains in the separate Original label inset. The earlier enlarged sewn-tag header was a photographic label reference, not a standalone official logo."
   },
   "products": [
     {

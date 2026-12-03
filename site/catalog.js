@@ -7,6 +7,7 @@
   const clothingFolder = 'assets/products/clothes/';
   const brandCollageVersion = '20261203-brand-collages-1';
   const authenticBrandingVersion = '20261203-authentic-branding-1';
+  const decreeLogoVersion = '20261203-decree-original-logo-1';
   const authenticBrandingViews = {
     american_eagle_favorite_t_gray_S: ['collage'],
     american_eagle_striped_racerback_coral_gray_S: ['collage', 'front'],
@@ -74,7 +75,9 @@
       ['back', 'Espalda', 'Back'],
       ['side', 'Lado', 'Side']
     ].map(([view, es, en]) => {
-      const revision = authenticBrandingViews[prefix]?.includes(view) ? '?v=' + authenticBrandingVersion : '';
+      const revision = prefix === 'decree_floral_bikini_red_brown_S' && view === 'collage'
+        ? '?v=' + decreeLogoVersion
+        : authenticBrandingViews[prefix]?.includes(view) ? '?v=' + authenticBrandingVersion : '';
       const path = clothingFolder + prefix + '_' + view + '.png' + revision;
       return {src: path, full: path, label: {es, en}};
     });
