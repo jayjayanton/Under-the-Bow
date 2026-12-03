@@ -25,7 +25,8 @@
       all: 'Todas', tshirts: 'Camisetas', tops: 'Tops', skirts: 'Faldas', underwear: 'Ropa interior', cases: 'Estuches', makeup: 'Maquillaje', lips: 'Labiales y brillos', size: 'Talla', color: 'Color', pricePending: 'Precio por confirmar', photos: 'fotos', result: 'producto', results: 'productos', resultsFor: 'Resultados para', clearSearch: 'Quitar búsqueda',
       request: 'Solicitar compra', availability: 'Consultar disponibilidad', requestNote: 'Confirma precio, disponibilidad y entrega con la tienda. La solicitud no reserva el artículo.', photoDetails: 'Acerca de estas fotografías', previous: 'Foto anterior', next: 'Foto siguiente', enlarge: 'Ampliar foto', gallery: 'Galería del producto', viewPhoto: 'Ver foto', notFound: 'No encontramos esta pieza.', notFoundHelp: 'Puedes seguir explorando la colección disponible.',
       close: 'Cerrar', requestMessage: 'Tu mensaje', copyRequest: 'Copiar solicitud', copied: 'Solicitud copiada. Compártela con la tienda para continuar.', copyFallback: 'Selecciona y copia el mensaje para compartirlo con la tienda.', dialogNote: 'Copia el mensaje y compártelo con la persona de la tienda que te dio este catálogo. Preparar esta solicitud no envía un pedido ni realiza un pago.', whatsapp: 'Enviar por WhatsApp', email: 'Enviar por correo',
-      titleHome: 'Moda, belleza y regalos', titleWomen: 'Ropa de mujer', titleMen: 'Ropa de hombre · Próximamente', titleBeauty: 'Belleza y accesorios', titleShop: 'La colección', titleHelp: 'Cómo comprar', titleProduct: 'Detalle del producto'
+      titleHome: 'Moda, belleza y regalos', titleWomen: 'Ropa de mujer', titleMen: 'Ropa de hombre · Próximamente', titleBeauty: 'Belleza y accesorios', titleShop: 'La colección', titleHelp: 'Cómo comprar', titleProduct: 'Detalle del producto',
+      titleUnderwear: 'Ropa interior', underwearTitle: 'Ropa interior', underwearIntro: 'Victoria’s Secret, talla M. Elige entre lisos, encaje y corazones; descubre cada estilo desde todos sus ángulos.', plain: 'Lisos', lace: 'Encaje', print: 'Estampados', style: 'estilo', styles: 'estilos', pairAvailable: 'par disponible', pairsAvailable: 'pares disponibles'
     },
     en: {
       skip: 'Skip to content', announcement: 'Little details. Lovely gifts.', searchLabel: 'Search products', searchPlaceholder: 'Find your next favorite', search: 'Search', departments: 'Departments', home: 'Home', women: 'Women', men: 'Men', beauty: 'Beauty', shopAll: 'Shop all', how: 'How to buy',
@@ -40,7 +41,8 @@
       all: 'All', tshirts: 'T-shirts', tops: 'Tops', skirts: 'Skirts', underwear: 'Underwear', cases: 'Cases', makeup: 'Makeup', lips: 'Lip color & gloss', size: 'Size', color: 'Color', pricePending: 'Price to be confirmed', photos: 'photos', result: 'product', results: 'products', resultsFor: 'Results for', clearSearch: 'Clear search',
       request: 'Request to buy', availability: 'Ask about availability', requestNote: 'Confirm price, availability, and delivery with the shop. An inquiry does not reserve the item.', photoDetails: 'About these photographs', previous: 'Previous photo', next: 'Next photo', enlarge: 'Enlarge photo', gallery: 'Product gallery', viewPhoto: 'View photo', notFound: 'We could not find this piece.', notFoundHelp: 'You can keep exploring the available collection.',
       close: 'Close', requestMessage: 'Your message', copyRequest: 'Copy inquiry', copied: 'Inquiry copied. Share it with the shop to continue.', copyFallback: 'Select and copy the message to share it with the shop.', dialogNote: 'Copy the message and share it with the person at the shop who gave you this catalog. Preparing this inquiry does not send an order or make a payment.', whatsapp: 'Send via WhatsApp', email: 'Send by email',
-      titleHome: 'Fashion, beauty & gifts', titleWomen: 'Women’s clothing', titleMen: 'Menswear · Coming soon', titleBeauty: 'Beauty & accessories', titleShop: 'The collection', titleHelp: 'How to buy', titleProduct: 'Product details'
+      titleHome: 'Fashion, beauty & gifts', titleWomen: 'Women’s clothing', titleMen: 'Menswear · Coming soon', titleBeauty: 'Beauty & accessories', titleShop: 'The collection', titleHelp: 'How to buy', titleProduct: 'Product details',
+      titleUnderwear: 'Underwear', underwearTitle: 'Underwear', underwearIntro: 'Victoria’s Secret, size M. Choose from plain styles, lace trims, and hearts; explore every style from every angle.', plain: 'Plain', lace: 'Lace trim', print: 'Prints', style: 'style', styles: 'styles', pairAvailable: 'pair available', pairsAvailable: 'pairs available'
     }
   };
   const t = key => copy[language][key] || key;
@@ -74,7 +76,7 @@
   let category = params.get('category') || 'all';
   let sort = ['featured', 'price-asc', 'price-desc', 'name'].includes(params.get('sort')) ? params.get('sort') : 'featured';
   let query = params.get('q') || '';
-  const categoryKeys = page === 'women' ? ['all', 'tshirts', 'tops', 'skirts', 'underwear'] : page === 'beauty' ? ['all', 'cases', 'makeup', 'lips'] : ['all', 'women', 'beauty'];
+  const categoryKeys = page === 'underwear' ? ['all', 'plain', 'lace', 'print'] : page === 'women' ? ['all', 'tshirts', 'tops', 'skirts', 'underwear'] : page === 'beauty' ? ['all', 'cases', 'makeup', 'lips'] : ['all', 'women', 'beauty'];
   if (!categoryKeys.includes(category)) category = 'all';
 
   function syncListingURL() {
@@ -95,7 +97,7 @@
   }
 
   function matchesSearch(product) {
-    const searchable = normalize([product.brand, product.name.es, product.name.en, product.size, product.color.es, product.color.en, product.description.es, product.description.en, product.category, copy.es[product.category], copy.en[product.category]].join(' '));
+    const searchable = normalize([product.brand, product.name.es, product.name.en, product.size, product.color.es, product.color.en, product.description.es, product.description.en, product.category, copy.es[product.category], copy.en[product.category], product.underwearStyle, copy.es[product.underwearStyle], copy.en[product.underwearStyle]].join(' '));
     const tokens = searchable.split(/[^a-z0-9]+/).filter(Boolean);
     return normalize(query.trim()).split(/\s+/).filter(Boolean).every(term => term.length <= 2 ? tokens.includes(term) : searchable.includes(term));
   }
@@ -109,7 +111,10 @@
       syncListingURL(); renderListing();
       $(`#category-filters [data-category="${category}"]`).focus({preventScroll: true});
     }));
-    let products = catalog.filter(product => (page === 'shop' || product.department === page) && (category === 'all' || product.category === category || product.department === category) && matchesSearch(product));
+    let products = catalog.filter(product =>
+      (page === 'shop' || (page === 'underwear' ? product.category === 'underwear' : product.department === page)) &&
+      (category === 'all' || (page === 'underwear' ? product.underwearStyle === category : product.category === category || product.department === category)) &&
+      matchesSearch(product));
     if (sort.startsWith('price')) products.sort((a, b) => {
       // Unconfirmed prices always remain at the end, in both price directions.
       if (a.price == null && b.price == null) return 0;
@@ -120,7 +125,10 @@
     if (sort === 'name') products.sort((a, b) => local(a.name).localeCompare(local(b.name), language));
     $('#sort').value = sort;
     $('#product-grid').innerHTML = products.map(productCard).join('');
-    $('#product-count').textContent = `${products.length} ${t(products.length === 1 ? 'result' : 'results')}`;
+    const pairCount = products.reduce((total, product) => total + (product.quantity || 0), 0);
+    $('#product-count').textContent = page === 'underwear'
+      ? `${products.length} ${t(products.length === 1 ? 'style' : 'styles')} · ${pairCount} ${t(pairCount === 1 ? 'pairAvailable' : 'pairsAvailable')} · ${t('size')} M`
+      : `${products.length} ${t(products.length === 1 ? 'result' : 'results')}`;
     $('#empty-results').hidden = products.length !== 0;
     const summary = $('#search-summary');
     summary.hidden = !query.trim();
@@ -146,8 +154,8 @@
     const department = product.department;
     document.title = name + ' | Under the Bow';
     $('meta[name="description"]').content = local(product.description);
-    $(`[data-nav="${department}"]`)?.setAttribute('aria-current', 'page');
-    container.innerHTML = `<nav class="breadcrumbs" aria-label="${t('breadcrumbs')}"><a href="./">${t('home')}</a><span aria-hidden="true">/</span><a href="${department}.html">${t(department)}</a><span aria-hidden="true">/</span><span aria-current="page">${escape(name)}</span></nav>
+    $(`[data-nav="${product.category === 'underwear' ? 'underwear' : department}"]`)?.setAttribute('aria-current', 'page');
+    container.innerHTML = `<nav class="breadcrumbs" aria-label="${t('breadcrumbs')}"><a href="./">${t('home')}</a><span aria-hidden="true">/</span><a href="${department}.html">${t(department)}</a><span aria-hidden="true">/</span>${product.category === 'underwear' ? `<a href="underwear.html">${t('underwear')}</a><span aria-hidden="true">/</span>` : ''}<span aria-current="page">${escape(name)}</span></nav>
       <div class="product-detail"><section class="product-gallery" aria-label="${t('gallery')}"><div class="gallery-stage" id="gallery-stage" tabindex="0" aria-label="${t('gallery')}"><img id="gallery-main-image" class="gallery-main-image" src="${escape(product.images[imageIndex].src)}" alt="${escape(name)}" width="800" height="850"><button type="button" class="gallery-button prev" id="gallery-prev" aria-label="${t('previous')}">${chevron(-1)}</button><button type="button" class="gallery-button next" id="gallery-next" aria-label="${t('next')}">${chevron(1)}</button><span id="gallery-counter" class="gallery-counter" role="status" aria-live="polite"></span></div><div class="gallery-thumbnails" role="group" aria-label="${t('photos')}">${product.images.map((image, index) => `<button type="button" class="gallery-thumbnail" data-image-index="${index}" aria-pressed="${index === imageIndex}" aria-label="${escape(t('viewPhoto') + ': ' + local(image.label))}"><img src="${escape(image.src)}" alt="" loading="lazy" width="72" height="78"></button>`).join('')}</div><div class="gallery-caption"><span id="gallery-label"></span><a id="gallery-full-image" href="${escape(product.images[imageIndex].full)}" target="_blank" rel="noopener noreferrer">${t('enlarge')}</a></div></section>
       <section class="detail-info" aria-labelledby="product-name"><p class="product-brand">${escape(product.brand)}</p><h1 id="product-name">${escape(name)}</h1><p class="detail-price${product.price == null ? ' is-pending' : ''}">${priceMarkup(product)}</p><p class="detail-stock">${escape(local(product.stock))}</p>${product.size || local(product.color) ? `<dl class="detail-meta">${product.size ? `<div><dt>${t('size')}</dt><dd><span class="size-tag">${escape(product.size)}</span></dd></div>` : ''}${local(product.color) ? `<div><dt>${t('color')}</dt><dd>${escape(local(product.color))}</dd></div>` : ''}</dl>` : ''}<p class="detail-description">${escape(local(product.description))}</p><button class="button button-primary detail-inquiry" id="request-purchase" type="button">${t(product.confirmShelfLife ? 'availability' : 'request')}</button><p class="detail-request-note">${t('requestNote')}</p><details class="detail-disclosure"><summary>${t('photoDetails')}</summary><p>${escape(local(product.photoNote))}</p></details><a class="detail-help" href="how-to-buy.html">${t('how')}</a></section></div>`;
     const stage = $('#gallery-stage');
@@ -182,7 +190,8 @@
     });
     $('#request-purchase').addEventListener('click', () => openPurchaseRequest(product));
     updateImage();
-    const related = catalog.filter(item => item.id !== product.id && item.department === product.department).slice(0, 4);
+    const related = catalog.filter(item => item.id !== product.id && item.department === product.department)
+      .sort((a, b) => Number(b.category === product.category) - Number(a.category === product.category)).slice(0, 4);
     $('#related-products').innerHTML = related.map(productCard).join('');
     $('#related-section').hidden = related.length === 0;
   }

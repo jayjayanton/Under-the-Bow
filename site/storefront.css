@@ -317,8 +317,8 @@ h1, h2, h3, p { margin: 0; }
   .language-toggle { min-width: 44px; min-height: 44px; }
   .header-search { min-height: 44px; margin-bottom: 1px; }
   .header-search input { font-size: 1rem; padding: 9px 12px; }
-  .nav-inner { gap: 0; justify-content: space-around; width: calc(100% - 24px); min-height: 48px; }
-  .main-nav a { font-size: .875rem; min-height: 48px; padding-inline: 8px; }
+  .nav-inner { gap: 0; justify-content: space-between; width: calc(100% - 24px); min-height: 48px; overflow-x: auto; }
+  .main-nav a { flex: 0 0 auto; white-space: nowrap; font-size: .875rem; min-height: 48px; padding-inline: 8px; }
   .hero { grid-template-columns: 1fr; margin-top: 16px; min-height: 0; }
   .hero-copy { padding: 30px 25px 28px; }
   .hero .eyebrow { font-size: .75rem; }

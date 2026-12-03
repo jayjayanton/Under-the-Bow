@@ -4,12 +4,13 @@ import {dirname, resolve} from 'node:path';
 
 // The generated HTML documents are published directly by GitHub Pages.
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const version = '20261202-underwear-fit';
+const version = '20261202-underwear-collection';
 const icon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>';
 const gift = '<svg viewBox="0 0 160 160" fill="none" stroke="currentColor" aria-hidden="true"><path stroke-width="2" d="M29 72h102v60H29zM22 55h116v19H22zM71 55h18v77"/><path stroke-width="2.4" d="M80 55C34 56 35 20 53 24c16 4 27 31 27 31Zm0 0c46 1 45-35 27-31-16 4-27 31-27 31Z"/><path stroke-width="1.4" d="m74 54-15 25m27-25 15 25"/></svg>';
 
 const nav = page => [
   ['women', 'women.html', 'women', 'Mujer'],
+  ['underwear', 'underwear.html', 'underwear', 'Ropa interior'],
   ['men', 'men.html', 'men', 'Hombre'],
   ['beauty', 'beauty.html', 'beauty', 'Belleza'],
   ['shop', 'shop.html', 'shopAll', 'Ver todo']
@@ -30,7 +31,7 @@ function header(page) {
 function footer() {
   return `<footer class="site-footer"><div class="wrap footer-main">
     <div class="footer-brand"><a href="./">Under the Bow<span>The Holiday Gift Shop</span></a><p data-i18n="footerIntro">Moda, belleza y detalles para regalar. Una pequeña selección, elegida con intención.</p></div>
-    <div><h2 data-i18n="explore">Explora</h2><a href="women.html" data-i18n="women">Mujer</a><a href="men.html" data-i18n="men">Hombre</a><a href="beauty.html" data-i18n="beauty">Belleza</a><a href="shop.html" data-i18n="shopAll">Ver todo</a></div>
+    <div><h2 data-i18n="explore">Explora</h2><a href="women.html" data-i18n="women">Mujer</a><a href="underwear.html" data-i18n="underwear">Ropa interior</a><a href="men.html" data-i18n="men">Hombre</a><a href="beauty.html" data-i18n="beauty">Belleza</a><a href="shop.html" data-i18n="shopAll">Ver todo</a></div>
     <div><h2 data-i18n="yourPurchase">Tu compra</h2><a href="how-to-buy.html" data-i18n="how">Cómo comprar</a><p data-i18n="footerHelp">Consulta por la pieza que te gusta. Confirmamos precio y disponibilidad antes del pago.</p></div>
   </div><div class="wrap footer-bottom"><span>© <span id="year">2026</span> Under the Bow</span><span data-i18n="locationCurrency">Quito, Ecuador · Precios en USD</span><span data-i18n="limitedSelection">Selección en cantidades limitadas</span></div></footer>`;
 }
@@ -51,7 +52,7 @@ const home = `<main id="main" tabindex="-1">
 </main>`;
 
 function collection(page, title, description) {
-  return `<main id="main" class="wrap collection-main" tabindex="-1">${breadcrumbs(title, page === 'women' ? 'women' : page === 'beauty' ? 'beauty' : 'shopAll')}
+  return `<main id="main" class="wrap collection-main" tabindex="-1">${breadcrumbs(title, page === 'shop' ? 'shopAll' : page)}
     <section class="collection-intro"><p class="eyebrow" data-i18n="collectionEyebrow">La colección Under the Bow</p><div><h1 data-i18n="${page}Title">${title}</h1><p data-i18n="${page}Intro">${description}</p></div></section>
     <section aria-label="Catálogo" data-aria="catalog"><div id="search-summary" class="search-summary" hidden></div><div class="catalog-toolbar"><div id="category-filters" class="category-filters" role="group" aria-label="Filtrar productos" data-aria="filterProducts"></div><div class="sort-control"><label for="sort" data-i18n="sortBy">Ordenar</label><select id="sort"><option value="featured" data-i18n="sortFeatured">Selección de la tienda</option><option value="price-asc" data-i18n="sortLow">Precio: menor a mayor</option><option value="price-desc" data-i18n="sortHigh">Precio: mayor a menor</option><option value="name" data-i18n="sortName">Nombre: A–Z</option></select></div></div><p id="product-count" class="product-count" role="status" aria-live="polite"></p><div id="product-grid" class="product-grid"></div><div id="empty-results" class="empty-results" hidden><h2 data-i18n="noResults">No encontramos esa combinación.</h2><p data-i18n="noResultsHelp">Prueba con otra marca, producto o talla.</p><button id="clear-filters" class="button button-primary" type="button" data-i18n="clearFilters">Restablecer búsqueda</button></div><p class="catalog-note" data-i18n="catalogNote">Fotografías editadas con IA a partir de los artículos originales. Revisa las vistas y los detalles en cada producto.</p></section>
     <section class="collection-crosslink"><p data-i18n="${page === 'beauty' ? 'crossWomen' : 'crossBeauty'}">${page === 'beauty' ? 'Completa el detalle con una pieza de nuestra colección de mujer.' : 'Encuentra más ideas en belleza y accesorios.'}</p><a class="text-link" href="${page === 'beauty' ? 'women' : 'beauty'}.html" data-i18n="${page === 'beauty' ? 'shopWomen' : 'shopBeauty'}">${page === 'beauty' ? 'Explorar mujer' : 'Explorar belleza'}</a></section>
@@ -67,6 +68,7 @@ const help = `<main id="main" class="wrap help-main" tabindex="-1">${breadcrumbs
 const pages = [
   ['index.html', 'home', 'Moda, belleza y regalos', 'Descubre la selección de moda, belleza y accesorios de Under the Bow en Quito. Piezas en cantidades limitadas para regalar.', home],
   ['women.html', 'women', 'Ropa de mujer', 'Explora tops, camisetas, faldas y ropa interior de Under the Bow. Consulta fotografías, tallas y disponibilidad.', collection('women', 'Mujer', 'Piezas para vestir a tu manera. Tops, camisetas, faldas y ropa interior en una selección de cantidades limitadas.')],
+  ['underwear.html', 'underwear', 'Ropa interior', 'Explora los seis estilos de ropa interior Victoria’s Secret, todos en talla M. Fotografías y disponibilidad por estilo.', collection('underwear', 'Ropa interior', 'Victoria’s Secret, talla M. Elige entre lisos, encaje y corazones; descubre cada estilo desde todos sus ángulos.')],
   ['men.html', 'men', 'Ropa de hombre · Próximamente', 'La primera selección de ropa de hombre de Under the Bow está en preparación.', men],
   ['beauty.html', 'beauty', 'Belleza y accesorios', 'Explora estuches Lancôme, maquillaje y labiales. Revisa el estado, las fotos y la disponibilidad de cada artículo.', collection('beauty', 'Belleza y accesorios', 'Un toque de color, un detalle especial. Descubre maquillaje, labiales y estuches Lancôme.')],
   ['shop.html', 'shop', 'La colección', 'Toda la colección de ropa de mujer, belleza y accesorios de Under the Bow. Busca por marca, producto o talla.', collection('shop', 'La colección', 'Todos nuestros favoritos en un solo lugar. Encuentra el detalle que estabas buscando.')],

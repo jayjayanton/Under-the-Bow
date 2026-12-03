@@ -8,6 +8,7 @@ A bilingual fashion, beauty, and gift catalog in Quito, Ecuador. The public stor
 | --- | --- |
 | `index.html` | Seasonal homepage and department links |
 | `women.html` | Women's clothing with category filters |
+| `underwear.html` | Six individually browsable underwear styles, with style filters and stock counts |
 | `men.html` | Men's department; coming soon until real inventory is added |
 | `beauty.html` | Beauty products and accessories |
 | `shop.html` | All products, search, and price/name sorting |
@@ -66,7 +67,20 @@ Present underwear fitted and gently stretched on an **invisible adult mannequin*
 - **Every underwear item in the current batch is size M.** Use an adult size-M fit without assigning arbitrary dimensions. Do not apply that size to future batches without confirmation.
 - Track each style's stock independently from its photographs. Multiple views do not represent multiple units, and a new style must not inherit another style's quantity.
 
-Current batch distinction: `IMG_3490` (front) and `IMG_3491` (back) show a plain black logo-waistband style, separate from the earlier lace-trim style. **Four size-M units are confirmed for each style**, for eight pairs in total.
+### Current underwear inventory
+
+The owner's latest counts supersede the earlier plain-black count. All six styles below are **size M**, sold individually at **US$15 each**, for **18 pairs total**. Front/back photographs are views of the same style and do not increase stock.
+
+| Style | Units | Original front | Original back |
+| --- | ---: | --- | --- |
+| Navy blue, logo waistband | 1 | `IMG_3475.jpeg` | `IMG_3483.jpeg` |
+| White, lace trim | 6 | `IMG_3480.jpeg` | `IMG_3481.jpeg` |
+| Pale blush, black hearts and dots | 3 | `IMG_3486.jpeg` | `IMG_3487.jpeg` |
+| Pale pink, logo waistband | 2 | `IMG_3488.jpeg` | `IMG_3489.jpeg` |
+| Black, lace trim | 4 | `IMG_3484.jpeg` (earlier `IMG_3472.jpeg`) | `IMG_3485.jpeg` |
+| Plain black, logo waistband | 2 | `IMG_3490.jpeg` | `IMG_3491.jpeg` |
+
+Keep the two black styles separate. The plain black logo-waistband style is corrected from four units to **two**; the black lace-trim style remains **four**. All underwear galleries follow collage, front, back, side order and live within one dedicated collection at `underwear.html`.
 
 ## Accessory and beauty product photography
 
