@@ -44,3 +44,5 @@ Each gallery opens with a Spanish collage and offers separate front, back and si
 The Jones New York photographs end below the waist tie. The gallery shows only the photographed portion.
 
 The 7th Avenue Design Studio blouse uses the [New York & Company website wordmark](https://www.nyandcompany.com/cdn/shop/files/NYCO-logo-v2.webp?v=1763706873&width=600). IMG_3501 and IMG_3503 show front and back, IMG_3502 confirms size M and Vietnam, and IMG_3505 supplies the original knit cuff detail for the collage and gallery.
+
+Jones New York Collection uses the Collection wordmark on page 3 of the [Jones Apparel Group report](https://www.sec.gov/Archives/edgar/vprr/0402/04026909.pdf#page=3). Original collar photo IMG_3556 and original front sequin photo IMG_3557 supply the detail views.

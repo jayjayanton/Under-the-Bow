@@ -136,6 +136,61 @@
 
   window.BOW_CATALOG = [
     {
+      "id": "jones-collection-fuchsia-draped-top",
+      "department": "women",
+      "category": "tops",
+      "brand": "Jones New York Collection",
+      "name": {
+        "es": "Top fucsia con escote drapeado",
+        "en": "Fuchsia Draped-Neck Top"
+      },
+      "price": 45,
+      "size": "L",
+      "color": {
+        "es": "Fucsia",
+        "en": "Fuchsia"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible",
+        "en": "1 available"
+      },
+      "description": {
+        "es": "Una banda ancha de la misma tela cae en pliegues entre los hombros sobre el escote delantero. Manga corta y espalda lisa.",
+        "en": "A wide band of matching fuchsia fabric falls in loose folds between the shoulders across the front neckline. Short sleeves and a plain back."
+      },
+      priceUnit: noUnit, photoNote: mensPhotoNote,
+      images: garmentGallery('jones-collection-fuchsia-draped-top', false).concat(productImages('clothes/jones-collection-fuchsia-draped-top', [['neckline-detail.webp', 'Drapeado del escote · foto original', 'Original detail photograph']]))
+    },
+    {
+      "id": "jones-collection-black-sequin-top",
+      "department": "women",
+      "category": "tops",
+      "brand": "Jones New York Collection",
+      "name": {
+        "es": "Top negro de lentejuelas",
+        "en": "Black Sequin Tank Top"
+      },
+      "price": 45,
+      "size": "M",
+      "color": {
+        "es": "Negro",
+        "en": "Black"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible",
+        "en": "1 available"
+      },
+      "description": {
+        "es": "Top sin mangas con lentejuelas cuadradas en el delantero, espalda lisa de punto y una capa fina que asoma bajo el dobladillo.",
+        "en": "Sleeveless top with square sequins across the front, a plain knit back and a fine black layer extending below the hem."
+      },
+      priceUnit: noUnit, photoNote: mensPhotoNote,
+      images: garmentGallery('jones-collection-black-sequin-top', false).concat(productImages('clothes/jones-collection-black-sequin-top', [['sequin-detail.webp', 'Lentejuelas cuadradas · foto original', 'Original detail photograph']]))
+    },
+
+    {
       id: 'nyco-knit-cuff-blouse',
       department: 'women', category: 'tops', brand: 'New York & Company',
       name: {es: 'Blusa blanca con puños de punto cruzado', en: 'White Blouse with Crisscross Knit Cuffs'},
