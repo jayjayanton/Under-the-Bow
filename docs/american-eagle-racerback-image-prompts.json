@@ -1,0 +1,253 @@
+{
+  "date": "2026-12-03",
+  "mode": "built-in image_gen",
+  "productId": "american-eagle-striped-racerback-tank",
+  "prefix": "american_eagle_striped_racerback_coral_gray_S",
+  "sourcePhotos": {
+    "front": "/workspace/scratch/69e2ac4f117a/upload/IMG_3410.jpeg",
+    "back": "/workspace/scratch/69e2ac4f117a/upload/IMG_3413.jpeg",
+    "brandLabel": "/workspace/scratch/69e2ac4f117a/upload/IMG_3411(1).jpeg"
+  },
+  "sizeEvidence": "Owner confirmed S in the active conversation; the photographed lower size tag is blurred and must not be reconstructed as readable label evidence.",
+  "verifiedFacts": [
+    "American Eagle Outfitters cream sewn brand strip",
+    "Size S confirmed by owner",
+    "Coral and light-gray mottled knit appearance; no fiber composition or country of origin verified",
+    "Scoop front neckline and racerback with center-back seam",
+    "One broad pale band, one broad coral band, and FOUR fine coral lines in lower pale panel",
+    "Four coral lines are separated by three pale gaps",
+    "Relaxed slightly flared body and curved hem"
+  ],
+  "sourceReview": {
+    "method": "Independent visual review by three agents and read-only original-pixel check; no source image edited.",
+    "frontFineCoralBandYRangesAtX550to600": [
+      [
+        1078,
+        1087
+      ],
+      [
+        1096,
+        1106
+      ],
+      [
+        1116,
+        1126
+      ],
+      [
+        1135,
+        1145
+      ]
+    ],
+    "backFineCoralBandYRangesAtX550to600": [
+      [
+        989,
+        1000
+      ],
+      [
+        1008,
+        1019
+      ],
+      [
+        1027,
+        1038
+      ],
+      [
+        1046,
+        1056
+      ]
+    ]
+  },
+  "history": [
+    {
+      "stage": "initial",
+      "view": "collage",
+      "prompt": "Use case: product-mockup. Create a faithful ecommerce studio photograph of the exact American Eagle Outfitters coral and very light gray striped racerback tank in references 1–3. Reference 1 is the FRONT: deep rounded scoop neckline and coral binding, narrow shoulder straps, relaxed slightly flared silhouette, rounded hem; reference 2 is the BACK: a narrow central racerback bridge, deep curved armholes, and a fine center-back seam. Both front and back have the SAME striped design: mottled vivid coral upper body, one broad very light gray stripe around mid-body, one broad coral band below it, then a light gray lower body containing EXACTLY THREE thin, parallel coral stripes above the substantial plain light-gray hem area. Preserve the original widths, stripe positions, coral/light-gray colors, subtle burnout/mottled knit texture, armhole shape, seams, proportions, and gentle translucency. Do not add more thin stripes. The owner confirms size S. Reference 3 is its own cream sewn label, which is blurry; the brand AMERICAN EAGLE OUTFITTERS is also visible in the full front reference. Do not invent unreadable text, country, material composition, hangtags or extra icons. No external chest logo. Display the garment on an invisible adult female mannequin with natural small-size proportions and relaxed drape, no exaggerated bust or narrowed waist; no visible mannequin/body/skin, no hanger. Pure white seamless background, balanced studio light and subtle grounding shadow. Complete uncut garment centered in frame, crisp fabric detail. Produce ONE detailed square product COLLAGE based on the fourth reference's clean white, restrained pink border and callout-chip layout. Use THIS tank only, no other garment. Main large FRONT on left, smaller BACK upper right, conservative SIDE lower right, each completely visible and clearly labeled FRONT / BACK / SIDE. At the top reproduce the ORIGINAL AMERICAN EAGLE OUTFITTERS wordmark from THIS tank's cream narrow sewn brand label (references 1 and 3), preserving the exact narrow dark uppercase letterforms on cream; enlarge it cleanly as the main brand heading, do not substitute a generic font or navy label from another garment, and do not add an eagle icon that this tag does not show. Add small title 'STRIPED RACERBACK TANK'. Include a circular inset of its actual cream brand label from the source photograph, cropping the lower blurred size/care tag out; do not fabricate sharpened unreadable label text. Separately include prominent badge 'SIZE S', based on the owner's confirmation. Three concise factual bottom callouts only: 'RACERBACK', 'SCOOP NECK', 'CORAL STRIPES'. No price, fiber, condition, or origin claims. The fourth image is layout inspiration only, never its logo/skirt/words.",
+      "references": [
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3410.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3413.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3411(1).jpeg",
+        "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/bebe_skirt_snakeskin_S_collage.png"
+      ],
+      "source": "/workspace/scratch/69e2ac4f117a/generated_images/exec-2c33c443-2b24-453b-813e-7a124ebf1636.png",
+      "status": "superseded",
+      "note": "Initial prompt mistakenly specified three thin stripes; the photographed originals have four. The generated back and side actually preserve the correct four."
+    },
+    {
+      "stage": "initial",
+      "view": "front",
+      "prompt": "Use case: product-mockup. Create a faithful ecommerce studio photograph of the exact American Eagle Outfitters coral and very light gray striped racerback tank in references 1–3. Reference 1 is the FRONT: deep rounded scoop neckline and coral binding, narrow shoulder straps, relaxed slightly flared silhouette, rounded hem; reference 2 is the BACK: a narrow central racerback bridge, deep curved armholes, and a fine center-back seam. Both front and back have the SAME striped design: mottled vivid coral upper body, one broad very light gray stripe around mid-body, one broad coral band below it, then a light gray lower body containing EXACTLY THREE thin, parallel coral stripes above the substantial plain light-gray hem area. Preserve the original widths, stripe positions, coral/light-gray colors, subtle burnout/mottled knit texture, armhole shape, seams, proportions, and gentle translucency. Do not add more thin stripes. The owner confirms size S. Reference 3 is its own cream sewn label, which is blurry; the brand AMERICAN EAGLE OUTFITTERS is also visible in the full front reference. Do not invent unreadable text, country, material composition, hangtags or extra icons. No external chest logo. Display the garment on an invisible adult female mannequin with natural small-size proportions and relaxed drape, no exaggerated bust or narrowed waist; no visible mannequin/body/skin, no hanger. Pure white seamless background, balanced studio light and subtle grounding shadow. Complete uncut garment centered in frame, crisp fabric detail. Produce ONE single straight-on FRONT product photograph. Full garment with gentle three-dimensional adult ghost-mannequin volume. Show the scoop front neckline; the racerback back-neck/bridge may be naturally visible through its opening, with only the real cream brand label there, not an exterior tag. Match reference 1's three lower thin stripes and all wide band placements. No collage, frame, overlay text, badges, insets or captions.",
+      "references": [
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3410.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3413.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3411(1).jpeg"
+      ],
+      "source": "/workspace/scratch/69e2ac4f117a/generated_images/exec-591ae89f-895a-4d60-8408-b43311d440ec.png",
+      "status": "superseded",
+      "note": "Initial prompt mistakenly specified three thin stripes; the photographed originals have four. The generated back and side actually preserve the correct four."
+    },
+    {
+      "stage": "initial",
+      "view": "back",
+      "prompt": "Use case: product-mockup. Create a faithful ecommerce studio photograph of the exact American Eagle Outfitters coral and very light gray striped racerback tank in references 1–3. Reference 1 is the FRONT: deep rounded scoop neckline and coral binding, narrow shoulder straps, relaxed slightly flared silhouette, rounded hem; reference 2 is the BACK: a narrow central racerback bridge, deep curved armholes, and a fine center-back seam. Both front and back have the SAME striped design: mottled vivid coral upper body, one broad very light gray stripe around mid-body, one broad coral band below it, then a light gray lower body containing EXACTLY THREE thin, parallel coral stripes above the substantial plain light-gray hem area. Preserve the original widths, stripe positions, coral/light-gray colors, subtle burnout/mottled knit texture, armhole shape, seams, proportions, and gentle translucency. Do not add more thin stripes. The owner confirms size S. Reference 3 is its own cream sewn label, which is blurry; the brand AMERICAN EAGLE OUTFITTERS is also visible in the full front reference. Do not invent unreadable text, country, material composition, hangtags or extra icons. No external chest logo. Display the garment on an invisible adult female mannequin with natural small-size proportions and relaxed drape, no exaggerated bust or narrowed waist; no visible mannequin/body/skin, no hanger. Pure white seamless background, balanced studio light and subtle grounding shadow. Complete uncut garment centered in frame, crisp fabric detail. Produce ONE single straight-on BACK product photograph. Precisely follow reference 2's racerback, deep armholes and visible center-back seam down the back. Preserve the three thin lower stripes and wide bands. No exterior sewn label. No collage, frame, overlay text, badges, insets or captions.",
+      "references": [
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3410.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3413.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3411(1).jpeg"
+      ],
+      "source": "/workspace/scratch/69e2ac4f117a/generated_images/exec-fb6b7791-433b-4356-9235-8ca17243435b.png",
+      "status": "selected after source review",
+      "note": "Initial prompt mistakenly specified three thin stripes; the photographed originals have four. The generated back and side actually preserve the correct four."
+    },
+    {
+      "stage": "initial",
+      "view": "side",
+      "prompt": "Use case: product-mockup. Create a faithful ecommerce studio photograph of the exact American Eagle Outfitters coral and very light gray striped racerback tank in references 1–3. Reference 1 is the FRONT: deep rounded scoop neckline and coral binding, narrow shoulder straps, relaxed slightly flared silhouette, rounded hem; reference 2 is the BACK: a narrow central racerback bridge, deep curved armholes, and a fine center-back seam. Both front and back have the SAME striped design: mottled vivid coral upper body, one broad very light gray stripe around mid-body, one broad coral band below it, then a light gray lower body containing EXACTLY THREE thin, parallel coral stripes above the substantial plain light-gray hem area. Preserve the original widths, stripe positions, coral/light-gray colors, subtle burnout/mottled knit texture, armhole shape, seams, proportions, and gentle translucency. Do not add more thin stripes. The owner confirms size S. Reference 3 is its own cream sewn label, which is blurry; the brand AMERICAN EAGLE OUTFITTERS is also visible in the full front reference. Do not invent unreadable text, country, material composition, hangtags or extra icons. No external chest logo. Display the garment on an invisible adult female mannequin with natural small-size proportions and relaxed drape, no exaggerated bust or narrowed waist; no visible mannequin/body/skin, no hanger. Pure white seamless background, balanced studio light and subtle grounding shadow. Complete uncut garment centered in frame, crisp fabric detail. Produce ONE single true SIDE profile photograph facing left, conservatively reconstructed from the photographed front and back. Keep front scoop neckline toward left, racerback bridge toward right, deep armhole, relaxed natural drape, soft adult bust volume, gently curved hem and exact wrapping stripes. Maintain precisely three lower thin coral stripes. No new seam details or invented fasteners. No collage, frame, overlay text, badges, insets or captions.",
+      "references": [
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3410.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3413.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3411(1).jpeg"
+      ],
+      "source": "/workspace/scratch/69e2ac4f117a/generated_images/exec-f81ac23e-b159-4b78-9d1d-1278ad52f11c.png",
+      "status": "selected after source review",
+      "note": "Initial prompt mistakenly specified three thin stripes; the photographed originals have four. The generated back and side actually preserve the correct four."
+    },
+    {
+      "view": "collage",
+      "prompt": "Use case: precise-object-edit. Correct only the lower narrow stripe group in the FIRST image (the edit target), using the original photographed tank in images 2 and 3 as the factual reference. The first draft incorrectly has FOUR narrow coral stripes on the lower light-gray area. The real garment has exactly THREE. Replace that entire narrow-stripe group with precisely THREE separate parallel thin coral-red stripes, with two light-gray gaps between them. Remove the fourth line completely by filling it with the matching light-gray mottled fabric. Keep the group near the same lower-body height and preserve its clean wrapping alignment. There must be exactly three red narrow lines, count them individually: top line, middle line, bottom line. Preserve the broad mid-body coral band and broad light-gray bands unchanged. Apply this correction to EVERY view of the tank within the collage: main front, small back and side; all must have three narrow stripes. Keep the actual cream brand-label heading, own-label inset, size S badge, all layout, text, border, product colors, silhouette and detail callouts unchanged. No other edits.",
+      "references": [
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-2c33c443-2b24-453b-813e-7a124ebf1636.png",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3410.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3413.jpeg"
+      ],
+      "source": "/workspace/scratch/69e2ac4f117a/generated_images/exec-bd713918-ba0c-4f6e-97b7-c522bca274a5.png",
+      "replaces": "/workspace/scratch/69e2ac4f117a/generated_images/exec-2c33c443-2b24-453b-813e-7a124ebf1636.png",
+      "reason": "Correct lower narrow stripes from four to exactly three; front also restores unreadable lower tag text.",
+      "stage": "discarded stripe revision",
+      "status": "rejected",
+      "note": "Do not publish. This revision was based on an incorrect reading of the source. Both originals show four fine coral stripes with three pale gaps."
+    },
+    {
+      "view": "front",
+      "prompt": "Use case: precise-object-edit. Correct only the lower narrow stripe group in the FIRST image (the edit target), using the original photographed tank in images 2 and 3 as the factual reference. The first draft incorrectly has FOUR narrow coral stripes on the lower light-gray area. The real garment has exactly THREE. Replace that entire narrow-stripe group with precisely THREE separate parallel thin coral-red stripes, with two light-gray gaps between them. Remove the fourth line completely by filling it with the matching light-gray mottled fabric. Keep the group near the same lower-body height and preserve its clean wrapping alignment. There must be exactly three red narrow lines, count them individually: top line, middle line, bottom line. Preserve the broad mid-body coral band and broad light-gray bands unchanged. Keep the existing front angle, garment silhouette, color, texture, seams, white background, lighting and scale unchanged. No added text, inset or caption. The first draft also invented a crisply printed S on the lower inner size tag. Keep the original cream AMERICAN EAGLE OUTFITTERS brand tag, but leave the tiny lower size tag text naturally indistinct as in the original photo; no newly readable S or invented tag text. No other edits.",
+      "references": [
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-591ae89f-895a-4d60-8408-b43311d440ec.png",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3410.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3413.jpeg"
+      ],
+      "source": "/workspace/scratch/69e2ac4f117a/generated_images/exec-e998b0d8-eea4-4560-b781-299a50649f8a.png",
+      "replaces": "/workspace/scratch/69e2ac4f117a/generated_images/exec-591ae89f-895a-4d60-8408-b43311d440ec.png",
+      "reason": "Correct lower narrow stripes from four to exactly three; front also restores unreadable lower tag text.",
+      "stage": "discarded stripe revision",
+      "status": "rejected",
+      "note": "Do not publish. This revision was based on an incorrect reading of the source. Both originals show four fine coral stripes with three pale gaps."
+    },
+    {
+      "view": "back",
+      "prompt": "Use case: precise-object-edit. Correct only the lower narrow stripe group in the FIRST image (the edit target), using the original photographed tank in images 2 and 3 as the factual reference. The first draft incorrectly has FOUR narrow coral stripes on the lower light-gray area. The real garment has exactly THREE. Replace that entire narrow-stripe group with precisely THREE separate parallel thin coral-red stripes, with two light-gray gaps between them. Remove the fourth line completely by filling it with the matching light-gray mottled fabric. Keep the group near the same lower-body height and preserve its clean wrapping alignment. There must be exactly three red narrow lines, count them individually: top line, middle line, bottom line. Preserve the broad mid-body coral band and broad light-gray bands unchanged. Keep the existing back angle, garment silhouette, color, texture, seams, white background, lighting and scale unchanged. No added text, inset or caption. No other edits.",
+      "references": [
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-fb6b7791-433b-4356-9235-8ca17243435b.png",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3410.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3413.jpeg"
+      ],
+      "source": "/workspace/scratch/69e2ac4f117a/generated_images/exec-065579c6-2010-42ee-80b1-08eb36fb3063.png",
+      "replaces": "/workspace/scratch/69e2ac4f117a/generated_images/exec-fb6b7791-433b-4356-9235-8ca17243435b.png",
+      "reason": "Correct lower narrow stripes from four to exactly three; front also restores unreadable lower tag text.",
+      "stage": "discarded stripe revision",
+      "status": "rejected",
+      "note": "Do not publish. This revision was based on an incorrect reading of the source. Both originals show four fine coral stripes with three pale gaps."
+    },
+    {
+      "view": "side",
+      "prompt": "Use case: precise-object-edit. Correct only the lower narrow stripe group in the FIRST image (the edit target), using the original photographed tank in images 2 and 3 as the factual reference. The first draft incorrectly has FOUR narrow coral stripes on the lower light-gray area. The real garment has exactly THREE. Replace that entire narrow-stripe group with precisely THREE separate parallel thin coral-red stripes, with two light-gray gaps between them. Remove the fourth line completely by filling it with the matching light-gray mottled fabric. Keep the group near the same lower-body height and preserve its clean wrapping alignment. There must be exactly three red narrow lines, count them individually: top line, middle line, bottom line. Preserve the broad mid-body coral band and broad light-gray bands unchanged. Keep the existing side angle, garment silhouette, color, texture, seams, white background, lighting and scale unchanged. No added text, inset or caption. No other edits.",
+      "references": [
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-f81ac23e-b159-4b78-9d1d-1278ad52f11c.png",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3410.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3413.jpeg"
+      ],
+      "source": "/workspace/scratch/69e2ac4f117a/generated_images/exec-edf950f4-e8bd-46ef-a276-ab1687e628c5.png",
+      "replaces": "/workspace/scratch/69e2ac4f117a/generated_images/exec-f81ac23e-b159-4b78-9d1d-1278ad52f11c.png",
+      "reason": "Correct lower narrow stripes from four to exactly three; front also restores unreadable lower tag text.",
+      "stage": "discarded stripe revision",
+      "status": "rejected",
+      "note": "Do not publish. This revision was based on an incorrect reading of the source. Both originals show four fine coral stripes with three pale gaps."
+    },
+    {
+      "view": "collage",
+      "prompt": "Use case: precise-object-edit. The FIRST image is the collage to correct. Source originals are images 2 and 3. The real tank has exactly FOUR thin coral stripes with THREE pale gaps in the lower light-gray panel. The main FRONT and SIDE in the first image already correctly show four. Keep them unchanged. Correct the small BACK view at the upper right, which shows only three, by adding the missing fourth equally thin coral line so the back also has FOUR evenly spaced parallel coral stripes. No change to the broad horizontal color bands or stripe location. Keep all three views, sizes, shapes, texture, genuine cream AMERICAN EAGLE OUTFITTERS brand-label heading, brand-label inset, SIZE S badge, all callouts, typography, border, white background and layout exactly as they are. No other edits. The lower detail icon may remain a simple stripe symbol; the actual garments must each have four narrow lines.",
+      "references": [
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-2c33c443-2b24-453b-813e-7a124ebf1636.png",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3410.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3413.jpeg"
+      ],
+      "source": "/workspace/scratch/69e2ac4f117a/generated_images/exec-c2adb704-74e6-4194-bfc4-46feec32c843.png",
+      "replaces": "/workspace/scratch/69e2ac4f117a/generated_images/exec-2c33c443-2b24-453b-813e-7a124ebf1636.png",
+      "stage": "final source-faithful edit",
+      "status": "selected",
+      "note": "Preserves the verified four narrow coral stripes; collage mini-back matches the other views, front tag text is softened rather than treated as label evidence."
+    },
+    {
+      "view": "front",
+      "prompt": "Use case: precise-object-edit. The FIRST image is the edit target; images 2 and 3 are source originals. Change only the small lower size tag hanging below the cream AMERICAN EAGLE OUTFITTERS inner brand label: remove the artificially crisp S and leave its tiny print naturally indistinct as in the source. Keep the cream brand label and its real wordmark intact. The owner separately confirmed S, but do not invent newly readable label text. Keep the WHOLE REST of this exact front photograph unchanged: same scoop/racerback construction, relaxed shape, white backdrop, lighting, mottled coral/light-gray fabric, broad bands, and precisely FOUR narrow coral lines near the lower body with THREE pale gaps. Do not remove any stripe. No other edits, no captions, no inset, no frame.",
+      "references": [
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-591ae89f-895a-4d60-8408-b43311d440ec.png",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3410.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3413.jpeg"
+      ],
+      "source": "/workspace/scratch/69e2ac4f117a/generated_images/exec-d20d0a72-8ecb-42aa-8589-8114996a1d0d.png",
+      "replaces": "/workspace/scratch/69e2ac4f117a/generated_images/exec-591ae89f-895a-4d60-8408-b43311d440ec.png",
+      "stage": "final source-faithful edit",
+      "status": "selected",
+      "note": "Preserves the verified four narrow coral stripes; collage mini-back matches the other views, front tag text is softened rather than treated as label evidence."
+    }
+  ],
+  "outputs": {
+    "collage": {
+      "source": "/workspace/scratch/69e2ac4f117a/generated_images/exec-c2adb704-74e6-4194-bfc4-46feec32c843.png",
+      "output": "assets/products/clothes/american_eagle_striped_racerback_coral_gray_S_collage.png",
+      "review": "Approved: four fine coral stripes, correct broad bands, racerback/scoop construction, natural ghost-mannequin shape.",
+      "bytes": 2086735,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "13d2b909143bb3ee50b71dd5165b61b0e1d3211ffbee2a440f4fc506ebbdcf55",
+      "gitBlobSha": "3eec3bd1a4f9fad0d5b77ccdc609974cedb21aeb"
+    },
+    "front": {
+      "source": "/workspace/scratch/69e2ac4f117a/generated_images/exec-d20d0a72-8ecb-42aa-8589-8114996a1d0d.png",
+      "output": "assets/products/clothes/american_eagle_striped_racerback_coral_gray_S_front.png",
+      "review": "Approved: four fine coral stripes, correct broad bands, racerback/scoop construction, natural ghost-mannequin shape.",
+      "bytes": 2121065,
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "sha256": "e110d96a420ed639cb5b072d25f2d85dd2fcb48a16d28f2044bae39cc69afbd6",
+      "gitBlobSha": "d564e49444867127f5249d35a12cdf17a13ee820"
+    },
+    "back": {
+      "source": "/workspace/scratch/69e2ac4f117a/generated_images/exec-fb6b7791-433b-4356-9235-8ca17243435b.png",
+      "output": "assets/products/clothes/american_eagle_striped_racerback_coral_gray_S_back.png",
+      "review": "Approved: four fine coral stripes, correct broad bands, racerback/scoop construction, natural ghost-mannequin shape.",
+      "bytes": 2086650,
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "sha256": "f4a1c4428dc965d6de20bd6eee9303b312881c55ae5c50381d00b84ad69b07a6",
+      "gitBlobSha": "60277e27d5c5dd7fb8cd33179834755f71a65d30"
+    },
+    "side": {
+      "source": "/workspace/scratch/69e2ac4f117a/generated_images/exec-f81ac23e-b159-4b78-9d1d-1278ad52f11c.png",
+      "output": "assets/products/clothes/american_eagle_striped_racerback_coral_gray_S_side.png",
+      "review": "Approved: four fine coral stripes, correct broad bands, racerback/scoop construction, natural ghost-mannequin shape.",
+      "bytes": 1689489,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "sha256": "c19914888ff91d58a6bf50c80a9cebce10b5cf628621b09efaa986ed881afd2d",
+      "gitBlobSha": "c992cb28224f8e83d0e7b6d6f74ac9d3211d8581"
+    }
+  }
+}

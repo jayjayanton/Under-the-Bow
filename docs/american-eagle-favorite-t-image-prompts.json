@@ -1,0 +1,111 @@
+{
+  "product": "American Eagle Favorite T long-sleeve graphic top, light heather gray/off-white, size S",
+  "tool_mode": "built-in image_gen",
+  "source_mapping": {
+    "front": "/workspace/scratch/69e2ac4f117a/upload/IMG_3414.jpeg",
+    "printed_inner_neck_label": "/workspace/scratch/69e2ac4f117a/upload/IMG_3415.jpeg",
+    "back": "/workspace/scratch/69e2ac4f117a/upload/IMG_3416.jpeg",
+    "approved_style_reference": "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/bebe_skirt_snakeskin_S_collage.png"
+  },
+  "verified_facts": [
+    "Printed size S/P/CH",
+    "Original eagle/FAVORITE T/EST.1977/AMERICAN EAGLE OUTFITTERS inner-neck print",
+    "Made in China per photographed printed label",
+    "Light heather gray/off-white body",
+    "Long raglan sleeves",
+    "Gray ribbed neckline and cuffs",
+    "Front outline lettering on three lines: AMER / ICAN / EAGLE",
+    "Plain exterior back; faint front graphic visible through fabric is not back printing",
+    "No verified fabric composition"
+  ],
+  "history": [
+    {
+      "key": "collage",
+      "prompt": "Use case: product-mockup / reference-based retail product reconstruction.\nCreate ONE finished portrait 4:5 PNG product collage for the EXACT American Eagle Favorite T long-sleeve top in references 1–3, adult women's size S. This is one physical garment shown from multiple angles. Clean professional photographic ecommerce presentation.\n\nINPUT ROLES:\n1 = actual front, orientation is sideways in the photograph; mentally orient garment upright. Governs body, sleeves, neckline/cuffs and exact printed graphic.\n2 = actual printed inner-neck label, governing original brand mark, label construction and size.\n3 = actual plain back, also sideways; governs back and full sleeve shape.\n4 = approved collage layout/detail style ONLY. Do not copy its skirt, pink 2b logo, label, S-country facts or garment construction.\n\nGARMENT FIDELITY:\nVery pale heather gray/off-white soft thin jersey-looking knit, with subtle real marled texture. No declared fiber composition. Natural relaxed size-small adult female invisible mannequin presentation, gently three-dimensional with believable fabric drape, not tightly stretched or padded. Wide rounded gray ribbed neckline, long raglan sleeves with diagonal raglan seams, dark heather-gray ribbed cuffs on both wrists, plain sewn hem. All sleeves and cuffs completely visible with comfortable margins. No pocket, zipper, hood, extra ribbed waistband or new embroidery. Preserve photographed proportions, relatively straight casual body, naturally soft fabric.\nThe LARGE front collegiate OUTLINE lettering is EXACTLY THREE stacked rows:\nAMER\nICAN\nEAGLE\nThis unusual split must remain: first row A M E R, second I C A N, third E A G L E. Never change it to two rows or place full AMERICAN on one row. Letters have open pale fabric interiors and thick pink/coral outlines, matching actual source placement/scale and gentle shift from pink at upper row toward coral at bottom. The front graphic is the original garment's graphic, not a new label.\nThe BACK is completely PLAIN light heather fabric, with gray neckline/cuffs and raglan seams. Faint lettering visible THROUGH the flat-laid back source is front-ink show-through, NOT a rear graphic. Do not print letters or eagle on the exterior back.\nSide is a conservative approximately 65-degree inferred view consistent with front/back; front print may be partially visible only on its real front surface.\n\nCOLLAGE DESIGN:\nFollow reference4's useful hierarchy, adapted to portrait4:5: thin muted coral-pink perimeter frame, clean white field, restrained pale coral accents and charcoal captions. At top use the ACTUAL original eagle silhouette and AMERICAN EAGLE OUTFITTERS lettering evidenced by printed label reference2, preserving that eagle's exact shape and the brand mark's actual lettering/proportions. Do not replace with a generic type-only heading, unrelated modern eagle, crest, monogram or invented logo. A faithful isolated reproduction of this original printed branding is wanted. Nearby neutral small product title: \"FAVORITE T\".\nLarge complete FRONT view on the left, smaller complete BACK view upper right, smaller complete SIDE view lower right. Relax sleeves slightly downward/outward so all cuffs are visible and never cropped or tangled. Keep consistent color and lighting. Clear separate labels: \"FRONT\", \"BACK\", \"SIDE · ILLUSTRATIVE\".\nAdd one legible inset of this item's actual inner-neck PRINTED label on its heather fabric, matching ref2. It is ink on fabric, never a sewn rectangle, paper hangtag or fake embroidered patch. Keep eagle, FAVORITE, T, EST.1977, MADE IN CHINA, S/P/CH and AMERICAN EAGLE OUTFITTERS as actually evidenced; do not invent additional label information or clean up text by guessing. The original label inset should show the neck ribbing/fabric context.\nClear size badge \"SIZE\" over large \"S\"; do not use L or M.\nBottom strip with three concise verified captions: \"LONG RAGLAN SLEEVES\" / \"CONTRAST RIB TRIM\" / \"OUTLINED GRAPHIC\". Simple restrained line icons permitted. No fiber claim, price, stock, discount, invented dimensions, age category or unverified condition claim.\n\nPHOTOGRAPHY:\nPure white background, soft studio light, soft grounded fabric shadows. Natural hollow ghost-mannequin neckline, no visible person, skin, torso, mannequin, hanger, stand, hands or body. No room/table/background clutter from originals. Complete uncropped garments, readable original front lettering, crisp textile detail. This collage contains ONLY this light heather American Eagle long-sleeve graphic top. Return ONE final image.",
+      "refs": [
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3414.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3415.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3416.jpeg",
+        "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/bebe_skirt_snakeskin_S_collage.png"
+      ],
+      "intended_repo_path": "assets/products/clothes/american_eagle_favorite_t_gray_S_collage.png",
+      "intended_absolute_path": "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/american_eagle_favorite_t_gray_S_collage.png",
+      "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-db4f6da5-ce75-431c-ba50-aa4039015d21.png",
+      "blob_sha": "99b9ea9033107fe0c36322bfe47a00cdd3105cc4",
+      "status": "visually-approved-copied-to-repo-blob-staged-not-published",
+      "output_hint": "Generated images are saved to /workspace/scratch/69e2ac4f117a/generated_images as /workspace/scratch/69e2ac4f117a/generated_images/exec-db4f6da5-ce75-431c-ba50-aa4039015d21.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "visual_notes": "Visually reviewed: exact AMER / ICAN / EAGLE outline print, gray neck/cuff ribbing, long raglan sleeves fully visible, plain rear, source-derived eagle/American Eagle branding and own printed-label inset S/P/CH. No fiber or price claim.",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1900923,
+      "sha256": "b5444e5e668ce7f0f20e5a63b69bac0113123e34b1c22ff2452b63a0e4b572ee",
+      "git_blob_verified": true
+    },
+    {
+      "key": "front",
+      "prompt": "Use case: product-mockup, reference-based retail product reconstruction.\nCreate ONE finished product-only portrait 4:5 PNG of the exact American Eagle Favorite T long-sleeve top in the references. This is one garment, adult women's size S. Reference1 is the approved collage and defines final visual appearance/fit/color. Reference2 is actual front. Reference3 is actual plain back. Reference4 is the authentic inner-neck PRINTED label. Only use evidence from this item.\n\nPreserve very pale heather gray/off-white thin soft knit texture, darker medium-gray ribbed round neckline and both wrist cuffs, long raglan sleeves with diagonal raglan seams, plain lightly curved/near-straight sewn bottom hem. Natural size-small adult female invisible-mannequin fit with relaxed, softly draped torso and full-length sleeves. Gentle dimensional shape, not a flat lay, exaggerated bust, tightly stretched garment or sweater. No guessed fiber, hood, buttons, zipper, pocket, hardware, exterior branding patch, thick ribbed waistband or new seams.\n\nFront graphic, whenever actual FRONT surface is visible, must remain exactly THREE stacked rows of giant open-interior collegiate outlined letters:\nAMER\nICAN\nEAGLE\nFirst A M E R, second I C A N, third E A G L E. Preserve unusual word division, real scale and original placement. Thick pink outline on upper row blends toward coral on bottom; letter interiors show pale fabric. Do not add words/graphics or turn all AMERICAN into one row. The exterior BACK is PLAIN, without any graphic, eagle, lettering, labels or patches. Faint print visible through the source back in flatlay is the FRONT design showing through and is not an exterior rear graphic. Any source label shown INSIDE neckline is printed ink directly on fabric, never a sewn tag.\n\nPure white background with natural soft studio lighting and restrained grounding shadow. Entire garment and both sleeves/cuffs must fit in frame with comfortable uncut margins. No visible person, skin, mannequin, torso insert, stand or hanger. No collage layout, inset, badge, caption, heading, external logo or watermark. Product only. Keep composition, material color and fit consistent with approved collage.\n\nVIEW: Straight-on FRONT. Center the complete top, with sleeves gently angled downward and outward so the full wrists/cuffs and body hem are visible. Front clearly displays the correct AMER / ICAN / EAGLE three-line print. The neck hole is naturally hollow; its actual small inner-neck printed label may be visible inside, matching source4. Do not enlarge label or add any label outside. Preserve relaxed body length and true sleeve proportions.",
+      "refs": [
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-db4f6da5-ce75-431c-ba50-aa4039015d21.png",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3414.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3416.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3415.jpeg"
+      ],
+      "intended_repo_path": "assets/products/clothes/american_eagle_favorite_t_gray_S_front.png",
+      "intended_absolute_path": "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/american_eagle_favorite_t_gray_S_front.png",
+      "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-07f70c4e-eb8c-4b21-93ba-31cfbc562b07.png",
+      "blob_sha": "987cc80f99614586eb953912f1133cf2ff0ef4d5",
+      "status": "visually-approved-copied-to-repo-blob-staged-not-published",
+      "output_hint": "Generated images are saved to /workspace/scratch/69e2ac4f117a/generated_images as /workspace/scratch/69e2ac4f117a/generated_images/exec-07f70c4e-eb8c-4b21-93ba-31cfbc562b07.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "visual_notes": "Visually approved: exact AMER / ICAN / EAGLE outlined lettering and pink-to-coral colors, pale heather body, gray ribbed neck/cuffs, complete long raglan sleeves, natural small relaxed fit. Own inner-neck print remains printed directly on fabric.",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1920767,
+      "sha256": "e88d774697cf0f345fd276b60b296c882f6831576a309fced7af66c022508417",
+      "git_blob_verified": true
+    },
+    {
+      "key": "back",
+      "prompt": "Use case: product-mockup, reference-based retail product reconstruction.\nCreate ONE finished product-only portrait 4:5 PNG of the exact American Eagle Favorite T long-sleeve top in the references. This is one garment, adult women's size S. Reference1 is the approved collage and defines final visual appearance/fit/color. Reference2 is actual front. Reference3 is actual plain back. Reference4 is the authentic inner-neck PRINTED label. Only use evidence from this item.\n\nPreserve very pale heather gray/off-white thin soft knit texture, darker medium-gray ribbed round neckline and both wrist cuffs, long raglan sleeves with diagonal raglan seams, plain lightly curved/near-straight sewn bottom hem. Natural size-small adult female invisible-mannequin fit with relaxed, softly draped torso and full-length sleeves. Gentle dimensional shape, not a flat lay, exaggerated bust, tightly stretched garment or sweater. No guessed fiber, hood, buttons, zipper, pocket, hardware, exterior branding patch, thick ribbed waistband or new seams.\n\nFront graphic, whenever actual FRONT surface is visible, must remain exactly THREE stacked rows of giant open-interior collegiate outlined letters:\nAMER\nICAN\nEAGLE\nFirst A M E R, second I C A N, third E A G L E. Preserve unusual word division, real scale and original placement. Thick pink outline on upper row blends toward coral on bottom; letter interiors show pale fabric. Do not add words/graphics or turn all AMERICAN into one row. The exterior BACK is PLAIN, without any graphic, eagle, lettering, labels or patches. Faint print visible through the source back in flatlay is the FRONT design showing through and is not an exterior rear graphic. Any source label shown INSIDE neckline is printed ink directly on fabric, never a sewn tag.\n\nPure white background with natural soft studio lighting and restrained grounding shadow. Entire garment and both sleeves/cuffs must fit in frame with comfortable uncut margins. No visible person, skin, mannequin, torso insert, stand or hanger. No collage layout, inset, badge, caption, heading, external logo or watermark. Product only. Keep composition, material color and fit consistent with approved collage.\n\nVIEW: Straight-on BACK. Center complete top, with both raglan sleeves gently angled downward and outward, all cuffs and hem visible. Exterior back completely PLAIN heather fabric, no front lettering painted on back, no ghost text, no eagle and no external tag. Preserve back raglan seams, gray neckline and gray ribbed cuffs. The inner-neck printed label belongs inside and should not be visible as an exterior badge. Keep identical fit and soft fabric to approved collage.",
+      "refs": [
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-db4f6da5-ce75-431c-ba50-aa4039015d21.png",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3414.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3416.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3415.jpeg"
+      ],
+      "intended_repo_path": "assets/products/clothes/american_eagle_favorite_t_gray_S_back.png",
+      "intended_absolute_path": "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/american_eagle_favorite_t_gray_S_back.png",
+      "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-daec35bb-2ec9-4d0a-a4aa-ecd86c781876.png",
+      "blob_sha": "fcd1bc684548b10276a393859ca19c106ebbe5b6",
+      "status": "visually-approved-copied-to-repo-blob-staged-not-published",
+      "output_hint": "Generated images are saved to /workspace/scratch/69e2ac4f117a/generated_images as /workspace/scratch/69e2ac4f117a/generated_images/exec-daec35bb-2ec9-4d0a-a4aa-ecd86c781876.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "visual_notes": "Visually approved: plain exterior heather back with no ink, ghost text, eagle or exterior tag; actual raglan seams and gray neckline/cuffs preserved. Complete long sleeves and bottom hem.",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1811870,
+      "sha256": "d15ab313fcd52616ca73c1a940a1b8b61a4c0afa8c200da18349be92abb36423",
+      "git_blob_verified": true
+    },
+    {
+      "key": "side",
+      "prompt": "Use case: product-mockup, reference-based retail product reconstruction.\nCreate ONE finished product-only portrait 4:5 PNG of the exact American Eagle Favorite T long-sleeve top in the references. This is one garment, adult women's size S. Reference1 is the approved collage and defines final visual appearance/fit/color. Reference2 is actual front. Reference3 is actual plain back. Reference4 is the authentic inner-neck PRINTED label. Only use evidence from this item.\n\nPreserve very pale heather gray/off-white thin soft knit texture, darker medium-gray ribbed round neckline and both wrist cuffs, long raglan sleeves with diagonal raglan seams, plain lightly curved/near-straight sewn bottom hem. Natural size-small adult female invisible-mannequin fit with relaxed, softly draped torso and full-length sleeves. Gentle dimensional shape, not a flat lay, exaggerated bust, tightly stretched garment or sweater. No guessed fiber, hood, buttons, zipper, pocket, hardware, exterior branding patch, thick ribbed waistband or new seams.\n\nFront graphic, whenever actual FRONT surface is visible, must remain exactly THREE stacked rows of giant open-interior collegiate outlined letters:\nAMER\nICAN\nEAGLE\nFirst A M E R, second I C A N, third E A G L E. Preserve unusual word division, real scale and original placement. Thick pink outline on upper row blends toward coral on bottom; letter interiors show pale fabric. Do not add words/graphics or turn all AMERICAN into one row. The exterior BACK is PLAIN, without any graphic, eagle, lettering, labels or patches. Faint print visible through the source back in flatlay is the FRONT design showing through and is not an exterior rear graphic. Any source label shown INSIDE neckline is printed ink directly on fabric, never a sewn tag.\n\nPure white background with natural soft studio lighting and restrained grounding shadow. Entire garment and both sleeves/cuffs must fit in frame with comfortable uncut margins. No visible person, skin, mannequin, torso insert, stand or hanger. No collage layout, inset, badge, caption, heading, external logo or watermark. Product only. Keep composition, material color and fit consistent with approved collage.\n\nVIEW: Conservative SIDE/THREE-QUARTER profile, about 65–70 degrees, front facing LEFT. The front neckline and actual front graphic may be partly visible on left/front surface only, wrapping naturally with fabric. The back surface is plain. One near sleeve hangs naturally; the far sleeve remains reasonably visible without duplication or clipping. Full garment and all visible cuffs within frame. Relaxed gently three-dimensional casual drape, not hourglass sculpting. This is an inferred side based on actual front/back and approved collage, so do not invent details.",
+      "refs": [
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-db4f6da5-ce75-431c-ba50-aa4039015d21.png",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3414.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3416.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3415.jpeg"
+      ],
+      "intended_repo_path": "assets/products/clothes/american_eagle_favorite_t_gray_S_side.png",
+      "intended_absolute_path": "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/american_eagle_favorite_t_gray_S_side.png",
+      "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-46c96ecc-5717-436a-a1c9-7b5a5a2aa4e4.png",
+      "blob_sha": "5fffb660896642898a03cf88975113fb2c76f67b",
+      "status": "visually-approved-copied-to-repo-blob-staged-not-published",
+      "output_hint": "Generated images are saved to /workspace/scratch/69e2ac4f117a/generated_images as /workspace/scratch/69e2ac4f117a/generated_images/exec-46c96ecc-5717-436a-a1c9-7b5a5a2aa4e4.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "visual_notes": "Visually approved as illustrative: conservative left-facing side/three-quarter angle, actual front graphic stays on front surface, plain back, full visible sleeves/cuffs, relaxed small fit. No added pocket or seams.",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1651770,
+      "sha256": "39b499574e08421364715410a3c71b51a969308a8a63cd506628ef22e0e259c6",
+      "git_blob_verified": true
+    }
+  ]
+}

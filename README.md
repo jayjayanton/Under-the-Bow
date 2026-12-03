@@ -250,3 +250,31 @@ Each garment has four separate PNGs: **collage, front, back, side**. The collage
 Append `_collage.png`, `_front.png`, `_back.png` or `_side.png`. All three use `studioClothingImages` and the existing Tops filter. Latest shared page asset version: `20261203-knit-arrivals-1`. Catalog total after this addition: **27 products, including 18 women’s products**.
 
 The [pricing record](docs/slashed-and-knit-arrivals-pricing.md) separates exact garment facts from approximate market comparisons. Full built-in image-generation prompts and ordered source references are recorded in [the red top record](docs/red-slashed-top-image-prompts.json), [the white top record](docs/white-slashed-top-image-prompts.json), and [the American Eagle record](docs/american-eagle-knit-image-prompts.json).
+
+## American Eagle graphic tops and Southpole arrival — 3 December 2026
+
+Three more separate garments, each new with one available unit under the standing clothing convention:
+
+| Product ID | Garment | Verified size | Asking price | Original source photos: front / label / back |
+| --- | --- | --- | ---: | --- |
+| `american-eagle-favorite-t-long-sleeve` | American Eagle Favorite T, light heather gray with a pink/coral outlined graphic | S/P/CH (Small) | US$30 | `IMG_3414.jpeg` / `IMG_3415.jpeg` / `IMG_3416.jpeg` |
+| `american-eagle-striped-racerback-tank` | American Eagle coral/light-gray striped racerback tank | S, confirmed by the owner | US$25 | `IMG_3410.jpeg` / `IMG_3411(1).jpeg` / `IMG_3413.jpeg` |
+| `southpole-red-lace-up-top` | Southpole red sleeveless long top with gold graphics and front lacing | L | US$30 | `IMG_3406.jpeg` / `IMG_3407.jpeg` / `IMG_3409.jpeg` |
+
+The Favorite T has long raglan sleeves, darker gray ribbed neckline/cuffs and three front graphic lines exactly **AMER / ICAN / EAGLE**. Keep the unusual word split. Its back is plain; faint lettering visible through the original flat-laid fabric is not a rear print. Its own label is printed inside the neckline and identifies Favorite T, American Eagle Outfitters, S/P/CH and made in China. Do not turn that printed label into a sewn tag.
+
+The racerback has a scoop front, a narrow racerback bridge, a center-back seam, mottled coral/light-gray fabric, broad color bands and **four narrow coral stripes** across the lower body, separated by three pale gaps. Its original brand label is a narrow cream sewn strip. The lower size-tag photograph is blurred; the owner separately confirmed **S** in this conversation. Use S for the catalog and size badge, but do not fabricate sharply readable text on the original lower label. Its label inset may show the readable brand strip only. Do not infer fiber composition or origin.
+
+The owner confirms **Southpole** for the red long top. Its own cream label has the gold script logo, size L and made in China. Preserve the deep front V with red lacing through **three pairs of gold-tone eyelets**, the gold brand script, animal-print accents, dark-red ornamental motifs and lower-side ruching. The back is plain with a center seam. RN 82628 is a registration number on the source label, not an exact style identifier.
+
+Every garment has four separate PNGs in **collage, front, back, side** order. Collages use each garment's original branding at the top, its own label detail, a verified size badge and supported feature callouts. Individual views use a white background and invisible adult female mannequin with natural proportions. The existing photo note discloses AI editing, illustrative side views and displayed fit.
+
+| Garment | Asset prefix under `assets/products/clothes/` |
+| --- | --- |
+| Favorite T | `american_eagle_favorite_t_gray_S` |
+| Striped racerback | `american_eagle_striped_racerback_coral_gray_S` |
+| Southpole top | `southpole_lace_up_top_red_L` |
+
+Append `_collage.png`, `_front.png`, `_back.png` or `_side.png`. Favorite T appears under T-shirts; the racerback and Southpole garments appear under Tops. Current shared page asset version: `20261203-graphic-arrivals-1`. Catalog total after this batch: **30 products, including 21 women's products**. Each new garment's cart quantity is capped at one.
+
+The [pricing record](docs/graphic-top-arrivals-pricing.md) documents the selected upper-end Ecuador asking prices, category comparisons and limitations; no original MSRP or exact-SKU sold value is claimed. Exact built-in image-generation prompts, ordered references, corrections and final selected assets are recorded for [Favorite T](docs/american-eagle-favorite-t-image-prompts.json), [the racerback](docs/american-eagle-racerback-image-prompts.json) and [Southpole](docs/southpole-lace-up-image-prompts.json). Original uploaded photographs remain unchanged.

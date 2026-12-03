@@ -1,0 +1,237 @@
+{
+  "product": "Southpole red lace-up sleeveless long top",
+  "brand": "Southpole — explicitly confirmed by owner",
+  "size": "L",
+  "verified_label": {
+    "brand": "Own gold script Southpole on cream sewn label",
+    "size": "L",
+    "rn": "82628",
+    "made_in": "China"
+  },
+  "mode": "Built-in image_gen studio reconstruction/edit using supplied local photographs only",
+  "repository": "jayjayanton/Under-the-Bow",
+  "asset_prefix": "assets/products/clothes/southpole_lace_up_top_red_L",
+  "gallery_order": [
+    "collage",
+    "front",
+    "back",
+    "side"
+  ],
+  "original_sources": [
+    {
+      "role": "front",
+      "path": "/workspace/scratch/69e2ac4f117a/upload/IMG_3406.jpeg"
+    },
+    {
+      "role": "own sewn label",
+      "path": "/workspace/scratch/69e2ac4f117a/upload/IMG_3407.jpeg"
+    },
+    {
+      "role": "plain back with center seam",
+      "path": "/workspace/scratch/69e2ac4f117a/upload/IMG_3409.jpeg"
+    }
+  ],
+  "presentation_reference": "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/bebe_skirt_snakeskin_S_collage.png",
+  "verified_construction": {
+    "front": "Deep lace-up red-bound V, red cords threaded through three pairs of gold-tone eyelets, gold script/animal pattern/scroll ornament on upper front",
+    "eyelet_pairs": 3,
+    "total_eyelets": 6,
+    "lower_body": "Long fitted plain red body with lower-side hip ruching",
+    "back": "Plain red with center seam, no graphics or zipper"
+  },
+  "limitations": "No verified fiber composition, original retail price or exact dimensions. Invisible-mannequin fit and side visualization are illustrative.",
+  "production_history": "Front/back generated from originals. Initial front added a tiny extra eyelet pair; a narrow correction removed it so the selected front has exactly six eyelets. Side uses the corrected front, matching plain back and originals. Final collage uses the three selected views, own label and approved presentation reference.",
+  "publication_status": "Four selected PNGs copied into the repository and matching immutable GitHub blobs staged. No catalog, README, build, commit, ref update or publication changes performed by this agent.",
+  "images": [
+    {
+      "view": "collage",
+      "destination": "assets/products/clothes/southpole_lace_up_top_red_L_collage.png",
+      "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-22ac37b4-84fa-417d-82bc-efd68f091e64.png",
+      "selected_path": "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/southpole_lace_up_top_red_L_collage.png",
+      "blob_sha": "6d1ed711c52e15a82bbd161a59b7532853a6ad4e",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1939729,
+      "transparent_background": false,
+      "prompt": "Create ONE premium portrait 4:5 product-information collage for ONLY the red Southpole sleeveless long lace-up top, size L. Opaque clean white background, thin restrained warm-gold/champagne frame, elegant dark type and subtle cream/gold accent panels. References 1, 2 and 3 are its selected finished FRONT, BACK and SIDE images; preserve them as the same actual garment. Reference 4 is its OWN cream sewn label. Reference 5 is presentation hierarchy inspiration only: authentic brand heading, complete product views, original-label inset, size badge and concise verified features. Do not copy the skirt, 2b/bebe logo, snakeskin, size S, country or other details from that example.\n\nACTUAL BRAND HEADING: At the very top use this garment's OWN GOLD SCRIPT Southpole logo from the cream sewn label in reference 4, faithfully retaining the distinctive intertwining script letterforms, capital flourishes, proportions and gold coloring. It may sit on a small clean cream field matching its true label. Reproduce the actual mark as a source-derived emblem, NOT a new generic cursive-font rendering or invented logo. The owner explicitly confirms Southpole. Do not substitute another brand or copy the 2b/bebe heading. Add the understated title \"LACE-UP TOP\" below it.\n\nPRODUCT VIEWS: A large complete FRONT view at left, a smaller complete BACK upper-right, and a smaller complete SIDE lower-right, with clear captions \"FRONT\", \"BACK\", \"SIDE\". Preserve all shoulder/neck edges and full hems, no cropping. Use the selected images' same true vivid red color, natural gently fitted adult-female size-L ghost-mannequin proportions, long body length and lower-hip ruching. No visible body, skin, person or mannequin shell. Keep source-specific scale relationships, white space and soft lighting.\n\nDo not redesign or regenerate construction: the FRONT in reference 1 has EXACTLY THREE PAIRS of gold-tone eyelets, SIX total, with red lacing through them at the deep red-edged V. Keep all six and do NOT invent a tiny extra fourth pair. Preserve the original neck band, large gold Southpole printed script, gold/olive/cream animal print over upper chest/shoulders, and dark-red scroll ornament, all in their actual positions. The lower front stays mostly plain red with side ruching. The BACK stays entirely plain red with its real center seam and lower-side gathers: no rear graphics, lacing, zipper or outside label patch. The SIDE preserves the existing conservative silhouette and front-only artwork. No new seams, pockets, sleeves, hardware, shorter length or different fabric.\n\nOWN ORIGINAL LABEL INSET: Add a readable photographic crop from reference 4 of the actual cream sewn label with its real gold script Southpole mark and attached size/origin tag. Keep original textile texture and attachment, not a paper hangtag. The true photographed tag reads \"L\", \"rn 82628\", and \"made in china\"; preserve those exact facts and the actual visible print, without invented care text, fiber content or new numbers. Do not replace it with another product's label. Exclude the tablecloth/cable from the crop. Add a separate clear \"SIZE L\" badge in a restrained champagne-gold tone.\n\nBOTTOM CALLOUT STRIP: Exactly three short verified callouts: \"LACE-UP FRONT\" | \"ANIMAL PRINT\" | \"RUCHED SIDES\". Make them clear and balanced with fine separators. No price, stock count, new/unused condition claim, composition, measurements, MSRP or unsupported text. Only this one Southpole top appears in the collage. Output ONE finished portrait 4:5 collage.",
+      "referenced_image_paths": [
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-ae15b079-e471-4100-8c35-2cb2dc6d59a7.png",
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-00357387-0c8f-4981-8eec-d7354d9313c5.png",
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-eed693d4-4390-4824-a2c2-59d95066379c.png",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3407.jpeg",
+        "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/bebe_skirt_snakeskin_S_collage.png"
+      ],
+      "generation_history": [
+        {
+          "prompt": "Create ONE premium portrait 4:5 product-information collage for ONLY the red Southpole sleeveless long lace-up top, size L. Opaque clean white background, thin restrained warm-gold/champagne frame, elegant dark type and subtle cream/gold accent panels. References 1, 2 and 3 are its selected finished FRONT, BACK and SIDE images; preserve them as the same actual garment. Reference 4 is its OWN cream sewn label. Reference 5 is presentation hierarchy inspiration only: authentic brand heading, complete product views, original-label inset, size badge and concise verified features. Do not copy the skirt, 2b/bebe logo, snakeskin, size S, country or other details from that example.\n\nACTUAL BRAND HEADING: At the very top use this garment's OWN GOLD SCRIPT Southpole logo from the cream sewn label in reference 4, faithfully retaining the distinctive intertwining script letterforms, capital flourishes, proportions and gold coloring. It may sit on a small clean cream field matching its true label. Reproduce the actual mark as a source-derived emblem, NOT a new generic cursive-font rendering or invented logo. The owner explicitly confirms Southpole. Do not substitute another brand or copy the 2b/bebe heading. Add the understated title \"LACE-UP TOP\" below it.\n\nPRODUCT VIEWS: A large complete FRONT view at left, a smaller complete BACK upper-right, and a smaller complete SIDE lower-right, with clear captions \"FRONT\", \"BACK\", \"SIDE\". Preserve all shoulder/neck edges and full hems, no cropping. Use the selected images' same true vivid red color, natural gently fitted adult-female size-L ghost-mannequin proportions, long body length and lower-hip ruching. No visible body, skin, person or mannequin shell. Keep source-specific scale relationships, white space and soft lighting.\n\nDo not redesign or regenerate construction: the FRONT in reference 1 has EXACTLY THREE PAIRS of gold-tone eyelets, SIX total, with red lacing through them at the deep red-edged V. Keep all six and do NOT invent a tiny extra fourth pair. Preserve the original neck band, large gold Southpole printed script, gold/olive/cream animal print over upper chest/shoulders, and dark-red scroll ornament, all in their actual positions. The lower front stays mostly plain red with side ruching. The BACK stays entirely plain red with its real center seam and lower-side gathers: no rear graphics, lacing, zipper or outside label patch. The SIDE preserves the existing conservative silhouette and front-only artwork. No new seams, pockets, sleeves, hardware, shorter length or different fabric.\n\nOWN ORIGINAL LABEL INSET: Add a readable photographic crop from reference 4 of the actual cream sewn label with its real gold script Southpole mark and attached size/origin tag. Keep original textile texture and attachment, not a paper hangtag. The true photographed tag reads \"L\", \"rn 82628\", and \"made in china\"; preserve those exact facts and the actual visible print, without invented care text, fiber content or new numbers. Do not replace it with another product's label. Exclude the tablecloth/cable from the crop. Add a separate clear \"SIZE L\" badge in a restrained champagne-gold tone.\n\nBOTTOM CALLOUT STRIP: Exactly three short verified callouts: \"LACE-UP FRONT\" | \"ANIMAL PRINT\" | \"RUCHED SIDES\". Make them clear and balanced with fine separators. No price, stock count, new/unused condition claim, composition, measurements, MSRP or unsupported text. Only this one Southpole top appears in the collage. Output ONE finished portrait 4:5 collage.",
+          "referenced_image_paths": [
+            "/workspace/scratch/69e2ac4f117a/generated_images/exec-ae15b079-e471-4100-8c35-2cb2dc6d59a7.png",
+            "/workspace/scratch/69e2ac4f117a/generated_images/exec-00357387-0c8f-4981-8eec-d7354d9313c5.png",
+            "/workspace/scratch/69e2ac4f117a/generated_images/exec-eed693d4-4390-4824-a2c2-59d95066379c.png",
+            "/workspace/scratch/69e2ac4f117a/upload/IMG_3407.jpeg",
+            "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/bebe_skirt_snakeskin_S_collage.png"
+          ],
+          "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-22ac37b4-84fa-417d-82bc-efd68f091e64.png",
+          "status": "selected collage using corrected six-eyelet front, matching back/side and own original label"
+        }
+      ],
+      "review": {
+        "status": "Visually inspected and approved by generating agent",
+        "garment": "Only the red Southpole sleeveless long fitted top, size L",
+        "framing": "Complete garment, full hem and shoulders, pure-white background",
+        "front_fidelity": "Deep red-bound V, exactly three pairs/six gold-tone eyelets with red lacing, source gold script, gold/olive/cream animal pattern and dark-red scroll ornament",
+        "back_fidelity": "Plain red rear, subtle center seam, no rear print or zipper and no exterior brand patch",
+        "fit": "Natural invisible adult female mannequin; moderate fitted proportions and localized lower-side/hip ruching; fit and inferred side structure illustrative",
+        "brand_heading": "Own cream/gold script logo derived from IMG_3407, not a generic font heading",
+        "own_label_inset": "Cream sewn label and attached L / rn 82628 / made in china tag",
+        "size_badge": "SIZE L",
+        "callouts": [
+          "LACE-UP FRONT",
+          "ANIMAL PRINT",
+          "RUCHED SIDES"
+        ],
+        "exclusions": "No invented fiber content, MSRP, measurements, price, stock count, added condition claim or other garment",
+        "local_copy_matches_generated_source": true,
+        "local_git_blob_hash_matches_staged_blob": true
+      }
+    },
+    {
+      "view": "front",
+      "destination": "assets/products/clothes/southpole_lace_up_top_red_L_front.png",
+      "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-ae15b079-e471-4100-8c35-2cb2dc6d59a7.png",
+      "selected_path": "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/southpole_lace_up_top_red_L_front.png",
+      "blob_sha": "59b6bbc311ed5eb91316c1a8f4a8007934c8438d",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1998751,
+      "transparent_background": false,
+      "prompt": "Make ONE narrowly scoped fidelity correction to reference 1, the studio FRONT of the red Southpole top. The generated lacing currently has FOUR pairs of gold eyelets because a small extra pair appears between the top and middle large rings. This is incorrect. The actual top in reference 2 has EXACTLY THREE PAIRS, SIX gold eyelets TOTAL.\n\nCorrect ONLY the red-edged front V/lacing area: retain the three intended large gold-ring pairs at TOP, MIDDLE and BOTTOM. Remove the tiny extra pair between the top and middle rows, restoring plain red fabric at those extra holes. Thread the same red cords naturally through only the six remaining gold eyelets, following the real photographed crossing arrangement in reference 2. All three pairs should be clearly countable. Do not hide extra eyelets behind a cord: remove them. Do not add a fourth pair, grommet-like cord tips, buttons, chains, metal hardware or zipper. Keep the broad red V edge band, depth and original neckline construction. Do not change the actual Southpole gold script, animal print or scrolling ornament around it.\n\nPreserve everything else in reference 1: true red color, long fitted size-L adult-female ghost-mannequin silhouette, natural bust/waist/hips, lower-side ruching, full hem, visible inside original cream label, all front printed artwork, pure-white background, framing, lighting and subtle shadow. No new graphic text or accessories. No skin or mannequin shell. Output the same complete portrait 4:5 studio front view with EXACTLY SIX gold eyelets arranged as THREE pairs.",
+      "referenced_image_paths": [
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-18fc2d70-83f0-4cdc-b5ac-308eee67371f.png",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3406.jpeg"
+      ],
+      "generation_history": [
+        {
+          "prompt": "Create ONE standalone product-only studio photograph of the EXACT RED SOUTHPOLE sleeveless long fitted top in the references. Reference 1 is the actual FRONT; reference 2 is this garment's own cream sewn label with gold script, size L, RN 82628, made in China; reference 3 is the actual plain BACK. The owner confirms the brand is Southpole. Faithfully preserve the red fabric color, fine fabric appearance, long body proportions, actual bound neck/armhole construction, lower-hip SIDE RUCHING and simple full hem. Preserve the source neckline band; do not invent a hood, pointed shirt collar, choker, halter, lapels or sleeves. No invented material composition, measurements or MSRP.\n\nFit naturally on a completely invisible ADULT FEMALE size-L mannequin, moderate bust/shoulder volume, a gently fitted waist and hips, with realistic lower-side gathering. Keep the top LONG as photographed, not cropped or shortened, with no exaggerated hourglass or visible body. The lower body remains predominantly plain red. Pure-white opaque portrait 4:5 canvas, neutral soft studio light and subtle shadow. One complete garment centered with all shoulder edges, full neckline and ENTIRE hem visible, unclipped, generous margins. No person, face, skin, arms, legs, mannequin shell, hanger, hands, tablecloth or background clutter. Empty neck/arm openings and subtle interior fabric shadows.\n\nNo collage, heading, graphic caption, size badge, border, watermark or detached label inset. Naturally visible original garment lettering is allowed and must be faithfully preserved; no additional logos or invented external patches. The sewn brand tag belongs inside the neckline, never on the outside back.\n\nVIEW: FRONT, straight-on, source-matched to reference 1. Preserve the DEEP FRONT V with its real broad red edge band and red cord LACING threaded in the photographed crossing path through EXACTLY THREE PAIRS of gold-tone eyelets, SIX eyelets total. Preserve their placement, scale and red cords/ties; do not add a fourth pair, zipper, buttons, chains, lace trim or other hardware. Keep the original neckline/lacing construction rather than redesigning it into a round scoop or new corset panel.\n\nFaithfully retain the front's ACTUAL decorative layout: gold/olive/cream animal-print patches over the shoulders and upper chest; the large metallic-gold SOUTHPOLE script across the upper chest, following the source's distinctive sweeping lettering and case/forms, interrupted naturally by the deep V; and the real dark-red scrolling ornamental motif extending below it at center front. Copy the source pattern, letterforms, positions, relative scale and colors; do not replace it with a generic font, new animal motif, invented wording or different brand. Keep the print on the front only, with the photographed lower area plain red and natural ruching at BOTH lower sides near the hips. No new front seams or decorative panels. Preserve the original fabric drape and show one complete long front garment view.",
+          "referenced_image_paths": [
+            "/workspace/scratch/69e2ac4f117a/upload/IMG_3406.jpeg",
+            "/workspace/scratch/69e2ac4f117a/upload/IMG_3407.jpeg",
+            "/workspace/scratch/69e2ac4f117a/upload/IMG_3409.jpeg"
+          ],
+          "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-18fc2d70-83f0-4cdc-b5ac-308eee67371f.png",
+          "status": "superseded: generator added an extra tiny eyelet pair"
+        },
+        {
+          "prompt": "Make ONE narrowly scoped fidelity correction to reference 1, the studio FRONT of the red Southpole top. The generated lacing currently has FOUR pairs of gold eyelets because a small extra pair appears between the top and middle large rings. This is incorrect. The actual top in reference 2 has EXACTLY THREE PAIRS, SIX gold eyelets TOTAL.\n\nCorrect ONLY the red-edged front V/lacing area: retain the three intended large gold-ring pairs at TOP, MIDDLE and BOTTOM. Remove the tiny extra pair between the top and middle rows, restoring plain red fabric at those extra holes. Thread the same red cords naturally through only the six remaining gold eyelets, following the real photographed crossing arrangement in reference 2. All three pairs should be clearly countable. Do not hide extra eyelets behind a cord: remove them. Do not add a fourth pair, grommet-like cord tips, buttons, chains, metal hardware or zipper. Keep the broad red V edge band, depth and original neckline construction. Do not change the actual Southpole gold script, animal print or scrolling ornament around it.\n\nPreserve everything else in reference 1: true red color, long fitted size-L adult-female ghost-mannequin silhouette, natural bust/waist/hips, lower-side ruching, full hem, visible inside original cream label, all front printed artwork, pure-white background, framing, lighting and subtle shadow. No new graphic text or accessories. No skin or mannequin shell. Output the same complete portrait 4:5 studio front view with EXACTLY SIX gold eyelets arranged as THREE pairs.",
+          "referenced_image_paths": [
+            "/workspace/scratch/69e2ac4f117a/generated_images/exec-18fc2d70-83f0-4cdc-b5ac-308eee67371f.png",
+            "/workspace/scratch/69e2ac4f117a/upload/IMG_3406.jpeg"
+          ],
+          "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-ae15b079-e471-4100-8c35-2cb2dc6d59a7.png",
+          "status": "selected front after correction to exactly three eyelet pairs"
+        }
+      ],
+      "review": {
+        "status": "Visually inspected and approved by generating agent",
+        "garment": "Only the red Southpole sleeveless long fitted top, size L",
+        "framing": "Complete garment, full hem and shoulders, pure-white background",
+        "front_fidelity": "Deep red-bound V, exactly three pairs/six gold-tone eyelets with red lacing, source gold script, gold/olive/cream animal pattern and dark-red scroll ornament",
+        "back_fidelity": "Plain red rear, subtle center seam, no rear print or zipper and no exterior brand patch",
+        "fit": "Natural invisible adult female mannequin; moderate fitted proportions and localized lower-side/hip ruching; fit and inferred side structure illustrative",
+        "product_only": true,
+        "no_added_graphic_text": true,
+        "exclusions": "No invented fiber content, MSRP, measurements, price, stock count, added condition claim or other garment",
+        "local_copy_matches_generated_source": true,
+        "local_git_blob_hash_matches_staged_blob": true
+      }
+    },
+    {
+      "view": "back",
+      "destination": "assets/products/clothes/southpole_lace_up_top_red_L_back.png",
+      "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-00357387-0c8f-4981-8eec-d7354d9313c5.png",
+      "selected_path": "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/southpole_lace_up_top_red_L_back.png",
+      "blob_sha": "c3b322e71672a02987d55288bcf12b93ac2705a8",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1487375,
+      "transparent_background": false,
+      "prompt": "Create ONE standalone product-only studio photograph of the EXACT RED SOUTHPOLE sleeveless long fitted top in the references. Reference 1 is the actual FRONT; reference 2 is this garment's own cream sewn label with gold script, size L, RN 82628, made in China; reference 3 is the actual plain BACK. The owner confirms the brand is Southpole. Faithfully preserve the red fabric color, fine fabric appearance, long body proportions, actual bound neck/armhole construction, lower-hip SIDE RUCHING and simple full hem. Preserve the source neckline band; do not invent a hood, pointed shirt collar, choker, halter, lapels or sleeves. No invented material composition, measurements or MSRP.\n\nFit naturally on a completely invisible ADULT FEMALE size-L mannequin, moderate bust/shoulder volume, a gently fitted waist and hips, with realistic lower-side gathering. Keep the top LONG as photographed, not cropped or shortened, with no exaggerated hourglass or visible body. The lower body remains predominantly plain red. Pure-white opaque portrait 4:5 canvas, neutral soft studio light and subtle shadow. One complete garment centered with all shoulder edges, full neckline and ENTIRE hem visible, unclipped, generous margins. No person, face, skin, arms, legs, mannequin shell, hanger, hands, tablecloth or background clutter. Empty neck/arm openings and subtle interior fabric shadows.\n\nNo collage, heading, graphic caption, size badge, border, watermark or detached label inset. Naturally visible original garment lettering is allowed and must be faithfully preserved; no additional logos or invented external patches. The sewn brand tag belongs inside the neckline, never on the outside back.\n\nVIEW: BACK, straight-on, driven by reference 3. The entire back is PLAIN RED, with the actual subtle VERTICAL CENTER-BACK SEAM, natural lower-side ruching/gathering at the hips and the source's simple high rounded rear neck band. Preserve the back seam and long fitted shape. There are NO rear gold letters, animal print, scroll ornament, eyelets, lacing, cutouts, zipper or pockets. Do not transfer the front decoration to the rear. Do not create an exterior cream label/brand patch; the sewn label is inside the neckline and not visible on the outer back. Keep the upper rear smooth with natural drape, and localized lower-side gathers and wrinkles faithful to the source. Same vivid red color and realistic adult-female size-L mannequin proportions as the source front, with no excessive waist pinching. Produce one complete plain back product photograph.",
+      "referenced_image_paths": [
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3406.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3407.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3409.jpeg"
+      ],
+      "generation_history": [
+        {
+          "prompt": "Create ONE standalone product-only studio photograph of the EXACT RED SOUTHPOLE sleeveless long fitted top in the references. Reference 1 is the actual FRONT; reference 2 is this garment's own cream sewn label with gold script, size L, RN 82628, made in China; reference 3 is the actual plain BACK. The owner confirms the brand is Southpole. Faithfully preserve the red fabric color, fine fabric appearance, long body proportions, actual bound neck/armhole construction, lower-hip SIDE RUCHING and simple full hem. Preserve the source neckline band; do not invent a hood, pointed shirt collar, choker, halter, lapels or sleeves. No invented material composition, measurements or MSRP.\n\nFit naturally on a completely invisible ADULT FEMALE size-L mannequin, moderate bust/shoulder volume, a gently fitted waist and hips, with realistic lower-side gathering. Keep the top LONG as photographed, not cropped or shortened, with no exaggerated hourglass or visible body. The lower body remains predominantly plain red. Pure-white opaque portrait 4:5 canvas, neutral soft studio light and subtle shadow. One complete garment centered with all shoulder edges, full neckline and ENTIRE hem visible, unclipped, generous margins. No person, face, skin, arms, legs, mannequin shell, hanger, hands, tablecloth or background clutter. Empty neck/arm openings and subtle interior fabric shadows.\n\nNo collage, heading, graphic caption, size badge, border, watermark or detached label inset. Naturally visible original garment lettering is allowed and must be faithfully preserved; no additional logos or invented external patches. The sewn brand tag belongs inside the neckline, never on the outside back.\n\nVIEW: BACK, straight-on, driven by reference 3. The entire back is PLAIN RED, with the actual subtle VERTICAL CENTER-BACK SEAM, natural lower-side ruching/gathering at the hips and the source's simple high rounded rear neck band. Preserve the back seam and long fitted shape. There are NO rear gold letters, animal print, scroll ornament, eyelets, lacing, cutouts, zipper or pockets. Do not transfer the front decoration to the rear. Do not create an exterior cream label/brand patch; the sewn label is inside the neckline and not visible on the outer back. Keep the upper rear smooth with natural drape, and localized lower-side gathers and wrinkles faithful to the source. Same vivid red color and realistic adult-female size-L mannequin proportions as the source front, with no excessive waist pinching. Produce one complete plain back product photograph.",
+          "referenced_image_paths": [
+            "/workspace/scratch/69e2ac4f117a/upload/IMG_3406.jpeg",
+            "/workspace/scratch/69e2ac4f117a/upload/IMG_3407.jpeg",
+            "/workspace/scratch/69e2ac4f117a/upload/IMG_3409.jpeg"
+          ],
+          "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-00357387-0c8f-4981-8eec-d7354d9313c5.png",
+          "status": "initial selected back image from original photographs"
+        }
+      ],
+      "review": {
+        "status": "Visually inspected and approved by generating agent",
+        "garment": "Only the red Southpole sleeveless long fitted top, size L",
+        "framing": "Complete garment, full hem and shoulders, pure-white background",
+        "front_fidelity": "Deep red-bound V, exactly three pairs/six gold-tone eyelets with red lacing, source gold script, gold/olive/cream animal pattern and dark-red scroll ornament",
+        "back_fidelity": "Plain red rear, subtle center seam, no rear print or zipper and no exterior brand patch",
+        "fit": "Natural invisible adult female mannequin; moderate fitted proportions and localized lower-side/hip ruching; fit and inferred side structure illustrative",
+        "product_only": true,
+        "no_added_graphic_text": true,
+        "exclusions": "No invented fiber content, MSRP, measurements, price, stock count, added condition claim or other garment",
+        "local_copy_matches_generated_source": true,
+        "local_git_blob_hash_matches_staged_blob": true
+      }
+    },
+    {
+      "view": "side",
+      "destination": "assets/products/clothes/southpole_lace_up_top_red_L_side.png",
+      "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-eed693d4-4390-4824-a2c2-59d95066379c.png",
+      "selected_path": "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/southpole_lace_up_top_red_L_side.png",
+      "blob_sha": "7585d7f16cd0dd4f4178452a0cb2724d5b4048f6",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1379019,
+      "transparent_background": false,
+      "prompt": "Create ONE separate product-only studio SIDE view of the exact RED SOUTHPOLE sleeveless LONG fitted top. Reference 1 is the selected corrected FRONT with exactly THREE PAIRS of gold-tone eyelets, six total; reference 2 is the selected PLAIN BACK with center seam. References 3 and 4 are the real original front and back. Reference 5 is the item's own cream/gold sewn label, size L. Derive a conservative side visualization from them while preserving the same garment identity, red color, fabric appearance, length and construction.\n\nShow it at approximately 70 degrees from the front, facing left. Reveal the natural armhole, fitted side silhouette and localized lower-hip side ruching, with part of the real front graphic and laced V visible on the leading left plane and the plain red back toward the trailing right. Preserve the exact printed gold Southpole script, gold/olive/cream animal print and dark-red scrolling ornament from the selected front, projected naturally into perspective rather than redrawn as new lettering or a different pattern. These graphics stay on the front, not across the plain rear. The V and neck band are the source's original shape, not a new collar, hood or halter. Red cords pass through ONLY THREE pairs of gold-tone eyelets in the actual garment, with only the appropriate part visible at this angle; do not add a fourth pair or extra hardware. The back remains plain red with the existing center seam, no rear print or zipper. Keep source bindings, the long simple hem and lower-side gathers; no invented seams, pockets, fiber percentages or measurements.\n\nUse a completely invisible ADULT FEMALE size-L mannequin with natural moderate proportions, gentle fitted bust/waist/hip shape, and realistic drape at the ruched lower sides. Do not exaggerate the bust/waist, shorten into a crop top or reinterpret it as a different garment. No person, skin, body, mannequin shell, face, limbs, hanger or hands. Empty openings with natural interior shadows. No exterior brand tag; the actual sewn label belongs inside the neck.\n\nPure-white opaque portrait 4:5 canvas, soft neutral studio lighting, subtle grounding shadow, matching the completed front/back image look and scale. One complete garment centered and unclipped from neck/shoulders to the ENTIRE hem with comfortable margins. No collage, caption, title, logo heading, badge, border, watermark or detached label panel. Output ONE full side-view PNG.",
+      "referenced_image_paths": [
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-ae15b079-e471-4100-8c35-2cb2dc6d59a7.png",
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-00357387-0c8f-4981-8eec-d7354d9313c5.png",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3406.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3409.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3407.jpeg"
+      ],
+      "generation_history": [
+        {
+          "prompt": "Create ONE separate product-only studio SIDE view of the exact RED SOUTHPOLE sleeveless LONG fitted top. Reference 1 is the selected corrected FRONT with exactly THREE PAIRS of gold-tone eyelets, six total; reference 2 is the selected PLAIN BACK with center seam. References 3 and 4 are the real original front and back. Reference 5 is the item's own cream/gold sewn label, size L. Derive a conservative side visualization from them while preserving the same garment identity, red color, fabric appearance, length and construction.\n\nShow it at approximately 70 degrees from the front, facing left. Reveal the natural armhole, fitted side silhouette and localized lower-hip side ruching, with part of the real front graphic and laced V visible on the leading left plane and the plain red back toward the trailing right. Preserve the exact printed gold Southpole script, gold/olive/cream animal print and dark-red scrolling ornament from the selected front, projected naturally into perspective rather than redrawn as new lettering or a different pattern. These graphics stay on the front, not across the plain rear. The V and neck band are the source's original shape, not a new collar, hood or halter. Red cords pass through ONLY THREE pairs of gold-tone eyelets in the actual garment, with only the appropriate part visible at this angle; do not add a fourth pair or extra hardware. The back remains plain red with the existing center seam, no rear print or zipper. Keep source bindings, the long simple hem and lower-side gathers; no invented seams, pockets, fiber percentages or measurements.\n\nUse a completely invisible ADULT FEMALE size-L mannequin with natural moderate proportions, gentle fitted bust/waist/hip shape, and realistic drape at the ruched lower sides. Do not exaggerate the bust/waist, shorten into a crop top or reinterpret it as a different garment. No person, skin, body, mannequin shell, face, limbs, hanger or hands. Empty openings with natural interior shadows. No exterior brand tag; the actual sewn label belongs inside the neck.\n\nPure-white opaque portrait 4:5 canvas, soft neutral studio lighting, subtle grounding shadow, matching the completed front/back image look and scale. One complete garment centered and unclipped from neck/shoulders to the ENTIRE hem with comfortable margins. No collage, caption, title, logo heading, badge, border, watermark or detached label panel. Output ONE full side-view PNG.",
+          "referenced_image_paths": [
+            "/workspace/scratch/69e2ac4f117a/generated_images/exec-ae15b079-e471-4100-8c35-2cb2dc6d59a7.png",
+            "/workspace/scratch/69e2ac4f117a/generated_images/exec-00357387-0c8f-4981-8eec-d7354d9313c5.png",
+            "/workspace/scratch/69e2ac4f117a/upload/IMG_3406.jpeg",
+            "/workspace/scratch/69e2ac4f117a/upload/IMG_3409.jpeg",
+            "/workspace/scratch/69e2ac4f117a/upload/IMG_3407.jpeg"
+          ],
+          "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-eed693d4-4390-4824-a2c2-59d95066379c.png",
+          "status": "selected conservative side visualization from corrected front, plain back and originals"
+        }
+      ],
+      "review": {
+        "status": "Visually inspected and approved by generating agent",
+        "garment": "Only the red Southpole sleeveless long fitted top, size L",
+        "framing": "Complete garment, full hem and shoulders, pure-white background",
+        "front_fidelity": "Deep red-bound V, exactly three pairs/six gold-tone eyelets with red lacing, source gold script, gold/olive/cream animal pattern and dark-red scroll ornament",
+        "back_fidelity": "Plain red rear, subtle center seam, no rear print or zipper and no exterior brand patch",
+        "fit": "Natural invisible adult female mannequin; moderate fitted proportions and localized lower-side/hip ruching; fit and inferred side structure illustrative",
+        "product_only": true,
+        "no_added_graphic_text": true,
+        "exclusions": "No invented fiber content, MSRP, measurements, price, stock count, added condition claim or other garment",
+        "local_copy_matches_generated_source": true,
+        "local_git_blob_hash_matches_staged_blob": true
+      }
+    }
+  ]
+}

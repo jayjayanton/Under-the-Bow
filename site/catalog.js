@@ -94,6 +94,66 @@
 
   window.BOW_CATALOG = [
     {
+      id: 'american-eagle-favorite-t-long-sleeve',
+      department: 'women',
+      category: 'tshirts',
+      brand: 'American Eagle Outfitters',
+      name: {es: 'Camiseta Favorite T de manga larga con gráfico', en: 'Favorite T Graphic Long-Sleeve Top'},
+      price: 30,
+      priceUnit: noUnit,
+      size: 'S/P/CH',
+      color: {es: 'Gris claro jaspeado con rosa coral', en: 'Light heather gray with coral pink'},
+      quantity: 1,
+      stock: {es: 'Nueva · 1 disponible', en: 'New · 1 available'},
+      description: {
+        es: 'Camiseta American Eagle Favorite T de manga larga raglán, con cuerpo gris claro jaspeado y cuello y puños en gris más oscuro. Gráfico frontal de letras delineadas en rosa coral, distribuido en tres líneas: AMER / ICAN / EAGLE. Espalda lisa y silueta relajada. Etiqueta interior estampada S/P/CH (talla S); hecha en China. Se vende por separado.',
+        en: 'American Eagle Favorite T with long raglan sleeves, a light heather-gray body, and darker gray neckline and cuffs. Coral-pink outlined front lettering is arranged in three lines: AMER / ICAN / EAGLE. Plain back and a relaxed silhouette. Printed inner-neck label S/P/CH (Small); made in China. Sold separately.'
+      },
+      photoNote: mensPhotoNote,
+      confirmShelfLife: false,
+      images: studioClothingImages('american_eagle_favorite_t_gray_S')
+    },
+    {
+      id: 'american-eagle-striped-racerback-tank',
+      department: 'women',
+      category: 'tops',
+      brand: 'American Eagle Outfitters',
+      name: {es: 'Top de tirantes coral y gris con espalda deportiva', en: 'Coral & Gray Striped Racerback Tank'},
+      price: 25,
+      priceUnit: noUnit,
+      size: 'S',
+      color: {es: 'Coral y gris claro', en: 'Coral and light gray'},
+      quantity: 1,
+      stock: {es: 'Nuevo · 1 disponible', en: 'New · 1 available'},
+      description: {
+        es: 'Top American Eagle Outfitters de tirantes con escote redondo y espalda deportiva. Tejido ligero de aspecto jaspeado en coral y gris claro, franjas anchas y cuatro líneas finas coral en la parte inferior. Silueta relajada, bajo curvo y costura central en la espalda. Talla S. Se vende por separado.',
+        en: 'American Eagle Outfitters tank with a scoop neckline and racerback. Lightweight mottled fabric in coral and light gray, with broad bands and four thin coral stripes across the lower body. Relaxed shape, curved hem, and a center-back seam. Size S. Sold separately.'
+      },
+      photoNote: mensPhotoNote,
+      confirmShelfLife: false,
+      images: studioClothingImages('american_eagle_striped_racerback_coral_gray_S')
+    },
+    {
+      id: 'southpole-red-lace-up-top',
+      department: 'women',
+      category: 'tops',
+      brand: 'Southpole',
+      name: {es: 'Top rojo y dorado con escote acordonado', en: 'Red & Gold Lace-Up Top'},
+      price: 30,
+      priceUnit: noUnit,
+      size: 'L',
+      color: {es: 'Rojo con detalles dorados', en: 'Red with gold details'},
+      quantity: 1,
+      stock: {es: 'Nuevo · 1 disponible', en: 'New · 1 available'},
+      description: {
+        es: 'Top largo sin mangas Southpole en rojo, con escote en V acordonado y ojales dorados. El frente combina el nombre de la marca en letras doradas con motivos ornamentales y detalles de estampado animal. Silueta entallada, fruncidos en los laterales inferiores y espalda lisa con costura central. Talla L; hecho en China según la etiqueta. Se vende por separado.',
+        en: 'Long red sleeveless Southpole top with a lace-up V-neck and gold-tone eyelets. Gold brand lettering, ornamental scrolls, and animal-print accents decorate the front. Fitted silhouette, ruching at the lower sides, and a plain back with a center seam. Size L; made in China according to the label. Sold separately.'
+      },
+      photoNote: mensPhotoNote,
+      confirmShelfLife: false,
+      images: studioClothingImages('southpole_lace_up_top_red_L')
+    },
+    {
       id: 'bebe-red-slashed-back-top',
       department: 'women',
       category: 'tops',
