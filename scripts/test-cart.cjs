@@ -206,8 +206,8 @@ test('underwear and lipstick discounts accumulate without miscounting or mislabe
   const message = model.message(lines, {language: 'en', baseURL});
   assert.match(message, /Lancôme lipstick trio/);
   assert.match(message, /Underwear discount/);
-  assert.match(message, /Product subtotal: US\\$95/);
-  assert.match(message, /3 shades for US\\$60/);
+  assert.match(message, /Product subtotal: US\$95/);
+  assert.match(message, /3 shades for US\$60/);
   assert.doesNotMatch(message, /L'Oréal lipsticks/i);
 });
 
@@ -237,10 +237,10 @@ test('new skirts have $40 asking prices without an automatic markdown', () => {
   assert.equal(total.discount, 0);
 });
 
-test('new inventory uses original photos, honest unknown prices and the side-zip correction', () => {
+test('refreshed covers lead galleries with verified sizes, original photos and the side zipper', () => {
   const pieces = [
-    ['bebe-leopard-side-zip-skirt', 'S', 4],
-    ['bebe-abstract-print-skirt-m', 'M', 4],
+    ['bebe-leopard-side-zip-skirt', 'S', 7],
+    ['bebe-abstract-print-skirt-m', 'M', 7],
     ['victorias-secret-new-york-heart-cardholder', '', 3]
   ];
   for (const [id, size, imageCount] of pieces) {
@@ -250,13 +250,19 @@ test('new inventory uses original photos, honest unknown prices and the side-zip
     assert.equal(p.price, id === 'victorias-secret-new-york-heart-cardholder' ? null : 40);
     assert.equal(p.quantity, 1);
     assert.equal(p.images.length, imageCount);
+    assert.equal(p.images[0].label.en, 'Collage');
+    if (p.category === 'skirts') {
+      const suffixes = p.images.map(image => path.basename(image.src.split('?')[0], '.webp').split('_').at(-1));
+      assert.deepEqual(suffixes, ['collage', 'front', 'back', 'side', 'view1', 'view2', 'label']);
+      assert.match(p.photoNote.en, /AI illustrations/);
+    }
     for (const picture of p.images) {
       assert.ok(picture.src.startsWith('assets/products/'), picture.src);
-      assert.ok(fs.existsSync(path.join(__dirname, '..', picture.src)), picture.src);
+      assert.ok(fs.existsSync(path.join(__dirname, '..', picture.src.split('?')[0])), picture.src);
     }
   }
   const leopard = catalog.find(product => product.id === 'bebe-leopard-side-zip-skirt');
-  assert.match(leopard.description.en, /SIDE of the skirt—not at the front or back/);
+  assert.match(leopard.description.en, /zipper in the side seam/i);
 });
 
 test('the two new skirts are US$40 and the exact fixed-price exceptions are preserved', () => {

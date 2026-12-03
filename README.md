@@ -147,7 +147,9 @@ For every product with a collage, put the collage first in `site/catalog.js`. Us
 
 ## Collage photography and brand standard
 
-Apply this standing rule to **all product collages and group covers, including every beauty, makeup and accessory cover as well as clothing**. Use `assets/products/clothes/bebe_skirt_snakeskin_S_collage.png` as the approved reference for the level of branding, detail and presentation: the actual brand mark, complete product views, an original label or product-detail inset, and concise verified feature callouts on a clean white background. Adapt the view types and information badges to the product category.
+Use the [white 2b bebe pinstripe trousers collage](assets/products/clothes/2b_bebe_pinstripe_trousers_white_M_collage.png) as the layout reference for future listings and older covers being updated. Before publishing, compare the first gallery image with the reference at both shop-card and full size. On a white field, place the item's authentic mark at the top, followed by the product title, complete labeled views, a photographed label or detail inset, and a bottom strip with two or three verified features. Clothing covers show front, back and side on an invisible mannequin and a prominent confirmed size. Match the mark and lettering to each item’s own brand and era. The [2b bebe snakeskin skirt](assets/products/clothes/bebe_skirt_snakeskin_S_collage.png) shows how this works for a skirt.
+
+Apply the same branding and detail hierarchy to accessory, beauty and group covers. Choose views that show what a buyer needs to see, such as a cardholder’s front and reverse or a bottle’s front and shade. Keep the established sock, underwear and beauty gallery conventions below.
 
 - Place the **original brand logo or wordmark from the item's actual label or packaging** at the top. Preserve its distinctive letterforms, proportions, spacing and colors; a generic-font rendering of the brand name does not satisfy this requirement. Do not invent an insignia, monogram or decorative brand element.
 - Brand lettering and photographed labels must remain exact source artwork. Place a verified brand asset or a direct photographic crop as a graphic layer; do not ask image generation to redraw those elements. Record the source. When a verified current brand wordmark is used for the heading, keep the garment's own historical label visible separately and do not claim the two logo variants are identical.
@@ -157,7 +159,18 @@ Apply this standing rule to **all product collages and group covers, including e
 - Include **two or three short, verified feature callouts** supported by the original photographs, readable label or the owner's explicit corrections. Highlight real details such as trim, closure, pattern, compartments, shades or verified composition; do not add unverified product claims.
 - Apply the same logo-heading and verified-detail standard to **beauty, makeup and group covers**, while retaining their category-specific photography requirements. Keep the established photography requirements for socks as well. These categories do not need apparel views or irrelevant apparel badges. Retain any required disclosure that unseen views or fit are illustrative.
 
-The current refresh covers **16 collages: 11 apparel covers and 5 beauty/makeup covers**. The apparel group contains the six Victoria's Secret underwear styles, the Planet Gold top and the four men's garments; their collage URLs retain `?v=20261203-brand-collages-1`. The five beauty covers use PNGs with `?v=20261203-beauty-brand-1`. Every separate product view remains unchanged. The five earlier approved women's collage designs remain unchanged as established references. Prices, stock and collage-first display order are unaffected. The owner's separate corrections to beauty descriptions are documented below. The exact apparel production records are in [the collage brand refresh prompts](docs/collage-brand-refresh-prompts.md); beauty records are in [the beauty collage brand refresh prompts](docs/beauty-collage-brand-refresh-prompts.md).
+The earlier brand refresh covered **16 collages: 11 apparel covers and 5 beauty/makeup covers**. The apparel group contains the six Victoria's Secret underwear styles, the Planet Gold top and the four men's garments; their collage URLs retain `?v=20261203-brand-collages-1`. The five beauty covers use PNGs with `?v=20261203-beauty-brand-1`. Every separate product view remains unchanged. Prices, stock and collage-first display order are unaffected. The owner's separate corrections to beauty descriptions are documented below. The exact apparel production records are in [the collage brand refresh prompts](docs/collage-brand-refresh-prompts.md); beauty records are in [the beauty collage brand refresh prompts](docs/beauty-collage-brand-refresh-prompts.md).
+
+### Covers updated to the white-trousers layout
+
+| Listing | Photographic sources and details |
+| --- | --- |
+| 2b bebe leopard skirt, S | The owner's `IMG_3402`, `IMG_3403` and `IMG_3405` show both faces, the embroidered mark, size label and side zipper. |
+| 2b bebe multicolor skirt, M | `IMG_3398`, `IMG_3399` and `IMG_3400` show the print, rear gathered waistband, embroidered mark and size label. |
+| PINK Nation V-neck tee, L | The heading and label inset come from the woven tag in `IMG_3113`. The print inset comes from `IMG_3127`. The cover uses the three existing studio views. |
+| Victoria’s Secret New York cardholder | `IMG_3396` and `IMG_3397` supply the front and reverse, printed wordmark, paper hangtag and close-ups of the clasp, slots and studs. |
+
+Each skirt gallery opens with the collage, followed by three individually selectable AI-assisted garment views and the original item and label photographs. The side view, fit and drape are illustrative.
 
 ## First men's collection
 

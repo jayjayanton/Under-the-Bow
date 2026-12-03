@@ -5,6 +5,7 @@
   'use strict';
 
   const clothingFolder = 'assets/products/clothes/';
+  const referenceCoverVersion = '20261203-reference-covers-1';
   const brandCollageVersion = '20261203-brand-collages-1';
   const authenticBrandingVersion = '20261203-authentic-branding-1';
   const decreeLogoVersion = '20261203-decree-original-logo-1';
@@ -35,12 +36,32 @@
   const noUnit = {es: '', en: ''};
   const noColor = {es: '', en: ''};
 
-  function clothingImages(prefix, correctedFront) {
+  const skirtPhotoNote = {
+    es: 'Las vistas sobre maniquí invisible son ilustraciones con IA basadas en fotos de esta falda. El ajuste y la caída son aproximados. Las tres últimas imágenes muestran la prenda y su etiqueta en las fotos originales.',
+    en: 'The ghost-mannequin views are AI illustrations based on photos of this skirt. Fit and drape are approximate. The final three images show the actual garment and its label in the original photos.'
+  };
+
+  function skirtImages(prefix, originalViews) {
+    const views = [
+      ['collage', 'Collage', 'Collage'],
+      ['front', 'Frente ilustrativo', 'Illustrative front'],
+      ['back', 'Espalda ilustrativa', 'Illustrative back'],
+      ['side', 'Lado ilustrativo', 'Illustrative side'],
+      ...originalViews
+    ];
+    return views.map(([view, es, en]) => {
+      const path = clothingFolder + prefix + '_' + view + '.webp' + (view === 'collage' ? '?v=' + referenceCoverVersion : '');
+      return {src: path, full: path, label: {es, en}};
+    });
+  }
+
+  function clothingImages(prefix, correctedFront, collageVersion) {
+    const cover = clothingFolder + prefix + '_collage.png' + (collageVersion ? '?v=' + collageVersion : '');
     const front = clothingFolder + prefix + '_front';
     return [
       {
-        src: clothingFolder + prefix + '_collage.png',
-        full: clothingFolder + prefix + '_collage.png',
+        src: cover,
+        full: cover,
         label: {es: 'Collage', en: 'Collage'}
       },
       {
@@ -201,48 +222,16 @@
         "en": "1 available"
       },
       "description": {
-        "es": "Falda 2b bebe con estampado de leopardo en tonos café, gris y negro. Talla S según la etiqueta original. El cierre de cremallera está en uno de los costados de la falda, NO en el frente ni en la espalda. La prenda está fotografiada doblada para mostrar ambas caras y su etiqueta; no se infiere un corte o largo exacto a partir de estas imágenes. Precio negociable.",
-        "en": "2b bebe leopard-print skirt in shades of brown, gray and black. Size S as shown on its original label. The zipper closes at the SIDE of the skirt—not at the front or back. Photographed folded to show both fabric faces and the original label; the precise silhouette and length cannot be confirmed from these photos. Price negotiable."
+        "es": "Falda 2b bebe con estampado de leopardo en café, gris y negro. La cremallera se encuentra en la costura lateral. Talla S según la etiqueta original. Precio negociable.",
+        "en": "2b bebe leopard-print skirt in brown, gray and black, with a zipper in the side seam. The original label shows size S. Price negotiable."
       },
-      "photoNote": {
-        "es": "Fotografías originales del artículo real, sin reconstruir logotipos ni detalles de la prenda. Las piezas se fotografiaron dobladas; revisa las fotos y la etiqueta.",
-        "en": "Original photographs of the actual item; no reconstructed logos or garment details. The items were photographed folded; please review the photos and label."
-      },
+      "photoNote": skirtPhotoNote,
       "confirmShelfLife": false,
-      "images": [
-        {
-          "src": "assets/products/clothes/bebe_leopard_side_zip_skirt_S_collage.webp",
-          "full": "assets/products/clothes/bebe_leopard_side_zip_skirt_S_collage.webp",
-          "label": {
-            "es": "Collage",
-            "en": "Collage"
-          }
-        },
-        {
-          "src": "assets/products/clothes/bebe_leopard_side_zip_skirt_S_view1.webp",
-          "full": "assets/products/clothes/bebe_leopard_side_zip_skirt_S_view1.webp",
-          "label": {
-            "es": "Vista del tejido",
-            "en": "Fabric view"
-          }
-        },
-        {
-          "src": "assets/products/clothes/bebe_leopard_side_zip_skirt_S_view2.webp",
-          "full": "assets/products/clothes/bebe_leopard_side_zip_skirt_S_view2.webp",
-          "label": {
-            "es": "Otra vista",
-            "en": "Alternate view"
-          }
-        },
-        {
-          "src": "assets/products/clothes/bebe_leopard_side_zip_skirt_S_label.webp",
-          "full": "assets/products/clothes/bebe_leopard_side_zip_skirt_S_label.webp",
-          "label": {
-            "es": "Etiqueta y cierre lateral",
-            "en": "Label and side zipper"
-          }
-        }
-      ]
+      "images": skirtImages('bebe_leopard_side_zip_skirt_S', [
+        ['view1', 'Foto original de la falda', 'Original skirt photo'],
+        ['view2', 'Otra foto original', 'Alternate original photo'],
+        ['label', 'Etiqueta y cierre lateral', 'Label and side zipper']
+      ])
     },
     {
       "id": "bebe-abstract-print-skirt-m",
@@ -269,48 +258,16 @@
         "en": "1 available"
       },
       "description": {
-        "es": "Falda 2b bebe con estampado gráfico floral en coral, amarillo, negro y crema. Cintura con sección fruncida o elástica, visible en las fotografías. Talla M según la etiqueta original. La prenda está fotografiada doblada; no se afirma una longitud exacta ni una posición de cremallera no mostrada. Precio negociable.",
-        "en": "2b bebe skirt with a graphic floral print in coral, yellow, black and cream. A gathered or elasticized section of the waistband is visible. Size M, confirmed by the original label. Photographed folded; no exact length or undocumented zipper position is claimed. Price negotiable."
+        "es": "Falda 2b bebe con estampado gráfico floral en coral, amarillo, negro y crema. La parte posterior de la pretina es fruncida. Talla M según la etiqueta original. Precio negociable.",
+        "en": "2b bebe skirt with a graphic floral print in coral, yellow, black and cream. The back waistband is gathered. The original label shows size M. Price negotiable."
       },
-      "photoNote": {
-        "es": "Fotografías originales del artículo real, sin reconstruir logotipos ni detalles de la prenda. Las piezas se fotografiaron dobladas; revisa las fotos y la etiqueta.",
-        "en": "Original photographs of the actual item; no reconstructed logos or garment details. The items were photographed folded; please review the photos and label."
-      },
+      "photoNote": skirtPhotoNote,
       "confirmShelfLife": false,
-      "images": [
-        {
-          "src": "assets/products/clothes/bebe_abstract_print_skirt_M_collage.webp",
-          "full": "assets/products/clothes/bebe_abstract_print_skirt_M_collage.webp",
-          "label": {
-            "es": "Collage",
-            "en": "Collage"
-          }
-        },
-        {
-          "src": "assets/products/clothes/bebe_abstract_print_skirt_M_view1.webp",
-          "full": "assets/products/clothes/bebe_abstract_print_skirt_M_view1.webp",
-          "label": {
-            "es": "Estampado",
-            "en": "Print detail"
-          }
-        },
-        {
-          "src": "assets/products/clothes/bebe_abstract_print_skirt_M_view2.webp",
-          "full": "assets/products/clothes/bebe_abstract_print_skirt_M_view2.webp",
-          "label": {
-            "es": "Otra vista",
-            "en": "Alternate view"
-          }
-        },
-        {
-          "src": "assets/products/clothes/bebe_abstract_print_skirt_M_label.webp",
-          "full": "assets/products/clothes/bebe_abstract_print_skirt_M_label.webp",
-          "label": {
-            "es": "Etiqueta original · M",
-            "en": "Original label · M"
-          }
-        }
-      ]
+      "images": skirtImages('bebe_abstract_print_skirt_M', [
+        ['view1', 'Foto original de la falda', 'Original skirt photo'],
+        ['view2', 'Otra foto original', 'Alternate original photo'],
+        ['label', 'Etiqueta original · M', 'Original label · M']
+      ])
     },
     {
       "id": "victorias-secret-new-york-heart-cardholder",
@@ -341,14 +298,14 @@
         "en": "Small Victoria’s Secret cardholder with a black front, pink and cream stripes, metallic accents, and the original 'Victoria’s Secret New York' lettering visible in the photo. Includes a chain and gold-tone heart-shaped clasp. The photographed retail tag shows an original price, not Under the Bow's selling price."
       },
       "photoNote": {
-        "es": "Fotografías originales del tarjetero, rotadas para facilitar su lectura; no se alteró el logotipo ni se fabricaron etiquetas.",
-        "en": "Original cardholder photographs rotated for easier viewing; the logo and tags were not altered or recreated."
+        "es": "Fotografías del tarjetero real. El collage muestra el frente, el reverso y detalles de la pieza y de su etiqueta original.",
+        "en": "Photographs of the actual cardholder. The collage shows the front, back and close-ups of the piece and its original tag."
       },
       "confirmShelfLife": false,
       "images": [
         {
-          "src": "assets/products/accessories/vs_pink_cardholder_collage.webp",
-          "full": "assets/products/accessories/vs_pink_cardholder_collage.webp",
+          "src": 'assets/products/accessories/vs_pink_cardholder_collage.webp?v=' + referenceCoverVersion,
+          "full": 'assets/products/accessories/vs_pink_cardholder_collage.webp?v=' + referenceCoverVersion,
           "label": {
             "es": "Collage",
             "en": "Collage"
@@ -629,7 +586,7 @@
       },
       photoNote: clothingNote,
       confirmShelfLife: false,
-      images: clothingImages('victorias_secret_pink_tshirt_white_L', false)
+      images: clothingImages('victorias_secret_pink_tshirt_white_L', false, referenceCoverVersion)
     },
     {
       id: 'bebe-snakeskin-skirt',
