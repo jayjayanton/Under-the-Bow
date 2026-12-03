@@ -1,6 +1,6 @@
 // Shared catalogue for the homepage and department pages.
 // Product facts and prices are carried over from the existing storefront.
-// A null price means the shop must confirm it; no men's inventory is published yet.
+// A null price means the shop must confirm it. Stock is tracked per garment/style.
 (function () {
   'use strict';
 
@@ -10,6 +10,11 @@
     en: 'Catalog photos edited with AI from photographs of the garments.'
   };
   const clothingStock = {es: 'Nueva · 1 disponible', en: 'New · 1 available'};
+  const mensStock = {es: 'Nuevo · 1 disponible', en: 'New · 1 available'};
+  const mensPhotoNote = {
+    es: 'Imágenes de catálogo editadas con IA a partir de las fotos originales, sobre maniquí invisible. La vista lateral y el ajuste son ilustrativos.',
+    en: 'Ghost-mannequin catalog images edited with AI from the original photographs. The side view and displayed fit are illustrative.'
+  };
   const underwearNote = {
     es: 'Visualización de catálogo sobre maniquí invisible, creada con IA a partir de las fotos originales. La forma y el ajuste mostrados son ilustrativos.',
     en: 'Ghost-mannequin catalog visualization created with AI from the original photographs. The displayed shape and fit are illustrative.'
@@ -47,6 +52,18 @@
     return views.map(function (view) {
       const path = 'assets/products/beauty/' + folder + '/' + view[0];
       return {src: path, full: path, label: {es: view[1], en: view[2]}};
+    });
+  }
+
+  function mensImages(prefix) {
+    return [
+      ['collage', 'Collage', 'Collage'],
+      ['front', 'Frente', 'Front'],
+      ['back', 'Espalda', 'Back'],
+      ['side', 'Lado', 'Side']
+    ].map(([view, es, en]) => {
+      const path = clothingFolder + prefix + '_' + view + '.png';
+      return {src: path, full: path, label: {es, en}};
     });
   }
 
@@ -335,6 +352,92 @@
           label: {es: 'Lado', en: 'Side'}
         }
       ]
+    },
+    {
+      id: 'merona-striped-polo',
+      department: 'men',
+      category: 'polos',
+      brand: 'Merona',
+      name: {es: 'Polo de rayas de manga corta', en: 'Short-Sleeve Striped Polo'},
+      price: 25,
+      priceUnit: noUnit,
+      size: 'L',
+      color: {es: 'Azul marino y blanco marfil', en: 'Navy and ivory white'},
+      quantity: 1,
+      stock: mensStock,
+      description: {
+        es: 'Polo Merona de manga corta con rayas horizontales, cuello azul marino liso y bolsillo en el pecho. Talla L. La etiqueta indica 60% algodón y 40% poliéster.',
+        en: 'Merona short-sleeve polo with horizontal stripes, a solid navy collar, and a chest pocket. Size L. The label lists 60% cotton and 40% polyester.'
+      },
+      photoNote: mensPhotoNote,
+      confirmShelfLife: false,
+      images: mensImages('merona_striped_polo_navy_L')
+    },
+    {
+      id: 'kirkland-gingham-dress-shirt',
+      department: 'men',
+      category: 'dressshirts',
+      brand: 'Kirkland Signature',
+      name: {es: 'Camisa de vestir gingham Non-Iron', en: 'Non-Iron Gingham Dress Shirt'},
+      price: 35,
+      priceUnit: noUnit,
+      size: '16½″ · 34″',
+      color: {es: 'Azul marino y blanco', en: 'Navy and white'},
+      quantity: 1,
+      stock: mensStock,
+      description: {
+        es: 'Camisa de vestir Kirkland Signature de manga larga, con cuadros gingham pequeños y cuello abotonado. Etiqueta Non-Iron: 100% algodón de fibra extralarga. Cuello de 16½ pulgadas y manga de 34 pulgadas, tal como figura en la etiqueta.',
+        en: 'Kirkland Signature long-sleeve dress shirt with small gingham checks and a button-down collar. Labeled Non-Iron and 100% extra-long-staple cotton. Neck 16½ inches and sleeve 34 inches, exactly as shown on the label.'
+      },
+      photoNote: mensPhotoNote,
+      confirmShelfLife: false,
+      images: mensImages('kirkland_signature_gingham_shirt_navy_white_16_5_34')
+    },
+    {
+      id: 'club-room-plaid-dress-shirt',
+      department: 'men',
+      category: 'dressshirts',
+      brand: 'Club Room',
+      name: {es: 'Camisa de vestir tartán Easy Care', en: 'Easy Care Tartan Dress Shirt'},
+      price: 35,
+      priceUnit: noUnit,
+      size: '16½″ · 32/33″',
+      color: {es: 'Verde y azul marino con líneas claras', en: 'Green and navy with pale lines'},
+      quantity: 1,
+      stock: {es: 'Nuevo en empaque original · 1 disponible', en: 'New in original packaging · 1 available'},
+      description: {
+        es: 'Camisa de vestir de manga larga Club Room, línea The Estate Dress Shirt / Easy Care, en tartán verde y azul marino con cuello abotonado. El empaque identifica el estampado como Irish Tartan. Cuello de 16½ pulgadas y manga de 32/33 pulgadas.',
+        en: 'Club Room long-sleeve shirt from The Estate Dress Shirt / Easy Care line, in green and navy tartan with a button-down collar. The packaging names the pattern Irish Tartan. Neck 16½ inches and sleeve 32/33 inches.'
+      },
+      photoNote: {
+        es: 'Visualización de catálogo creada con IA a partir de las fotos de la camisa en su empaque original. Las vistas extendidas, los detalles no visibles y el ajuste son ilustrativos.',
+        en: 'AI catalog visualization based on photographs of the shirt in its original packaging. Unfolded views, unseen construction details, and displayed fit are illustrative.'
+      },
+      confirmShelfLife: false,
+      images: mensImages('club_room_estate_plaid_shirt_green_16_5_32_33')
+    },
+    {
+      id: 'van-heusen-windowpane-dress-shirt',
+      department: 'men',
+      category: 'dressshirts',
+      brand: 'Van Heusen',
+      name: {es: 'Camisa de vestir de cuadros ventana', en: 'Windowpane Dress Shirt'},
+      price: 35,
+      priceUnit: noUnit,
+      size: 'M (15–15½″)',
+      color: {es: 'Azul con líneas claras', en: 'Blue with pale lines'},
+      quantity: 1,
+      stock: mensStock,
+      description: {
+        es: 'Camisa de vestir Van Heusen de manga larga, azul con finas líneas claras que forman cuadros ventana, cuello de puntas lisas y botones claros. Talla M; la etiqueta indica cuello de 15 a 15½ pulgadas.',
+        en: 'Van Heusen long-sleeve dress shirt in blue with fine pale windowpane checks, a plain pointed collar, and light buttons. Size M; the label shows a 15–15½-inch neck.'
+      },
+      photoNote: {
+        es: 'Visualización de catálogo creada con IA a partir de la foto original de la camisa doblada. Las vistas extendidas, los detalles no visibles y el ajuste son ilustrativos.',
+        en: 'AI catalog visualization based on the original folded-shirt photograph. Unfolded views, unseen construction details, and displayed fit are illustrative.'
+      },
+      confirmShelfLife: false,
+      images: mensImages('van_heusen_windowpane_shirt_blue_M')
     },
     {
       id: 'lancome-estuche',

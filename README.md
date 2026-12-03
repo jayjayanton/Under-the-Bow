@@ -9,7 +9,7 @@ A bilingual fashion, beauty, and gift catalog in Quito, Ecuador. The public stor
 | `index.html` | Seasonal homepage and department links |
 | `women.html` | Women's clothing with category filters |
 | `underwear.html` | Six individually browsable underwear styles, with style filters and stock counts |
-| `men.html` | Men's department; coming soon until real inventory is added |
+| `men.html` | Men's dress shirts and polos, with separate category filters |
 | `beauty.html` | Beauty products and accessories |
 | `shop.html` | All products, search, and price/name sorting |
 | `product.html?id=…` | Individual product details, galleries, and purchase inquiries |
@@ -17,7 +17,7 @@ A bilingual fashion, beauty, and gift catalog in Quito, Ecuador. The public stor
 
 Women, Men, and Beauty are separate documents, with ordinary links that work on direct visits and refreshes under the repository's GitHub Pages path. Old department and beauty-product hash links redirect to their new destinations.
 
-- `site/catalog.js` is the shared source of product facts, bilingual descriptions, prices, quantities, image views, and contact configuration. A `null` price stays unconfirmed. No men's products are currently published.
+- `site/catalog.js` is the shared source of product facts, bilingual descriptions, prices, quantities, image views, and contact configuration. A `null` price stays unconfirmed. The men's department includes four individually browsable garments.
 - `site/storefront.js` handles search, filters, sorting, Spanish/English preference, galleries, and copyable purchase requests. It requires no backend or GitHub API calls.
 - `site/storefront.css` defines the shared responsive design.
 - `scripts/build-pages.mjs` contains page templates and shared header/footer markup. After changing templates, run `node scripts/build-pages.mjs` and commit the generated root HTML files. Catalog and stylesheet edits do not require generation.
@@ -103,6 +103,43 @@ Keep the two black styles separate. The plain black logo-waistband style is corr
 ## Default product image
 
 For every product with a collage, put the collage first in `site/catalog.js`. Use that same first image for collection cards, homepage featured products, related products, and the initial product gallery view. Clothing galleries follow **collage, front, back, side** order. Beauty sets lead with their collage or group view, followed by the existing individual views. Products without a collage keep their existing first image.
+
+## First men's collection
+
+The first men's batch contains **four distinct products: one short-sleeve polo and three long-sleeve dress shirts**. Each has one unit under the shop's existing new, unique-garment inventory convention. Multiple source photographs do not add units. Men remains a separate page at `men.html`; its filters are All, Dress shirts and Polos. Shop All also offers a Men filter.
+
+| Product ID | Garment | Exact label size | Asking price | Original photographs |
+| --- | --- | --- | ---: | --- |
+| `merona-striped-polo` | Merona navy/ivory striped short-sleeve polo | L | US$25 | `IMG_3451.jpeg` front, `IMG_3452.jpeg` label, `IMG_3453.jpeg` back |
+| `kirkland-gingham-dress-shirt` | Kirkland Signature Non-Iron navy/white gingham shirt | Neck 16½ in; sleeve 34 in | US$35 | `IMG_3454.jpeg` label, `IMG_3455.jpeg` front, `IMG_3456.jpeg` back |
+| `club-room-plaid-dress-shirt` | Club Room Estate Easy Care Irish Tartan shirt | Neck 16½ in; sleeve 32/33 in | US$35 | `IMG_3457.jpeg` packaged front, `IMG_3458.jpeg` brand label, `IMG_3459.jpeg` packaged reverse and size |
+| `van-heusen-windowpane-dress-shirt` | Van Heusen blue windowpane shirt | M; neck 15–15½ in | US$35 | `IMG_3460.jpeg` folded front and inner label |
+
+### Verified garment details
+
+Merona: 60% cotton / 40% polyester, made in Indonesia, horizontal pale stripes on very dark navy, a solid navy polo collar, short placket, and a stripe-matched wearer-left chest pocket. Kirkland: label reads Non-Iron and 100% extra-long-staple cotton, made in China; small gingham checks and a button-down collar. Keep its sleeve length at **34**, not 34/35. Club Room: the packaging confirms Easy Care, The Estate Dress Shirt, Irish Tartan, the stated size, and an original US$45 MSRP; this old ticket is not the current selling price. Van Heusen: plain pointed collar and light buttons; no collar-tip buttons are evidenced. Do not assign unverified material compositions to Club Room or Van Heusen, or claim a pocket for the three dress shirts based on these photographs.
+
+### Photography and separate outputs
+
+Each garment has **four separate PNGs** under `assets/products/clothes/`, in **collage, front, back, side** order. Every collage contains only views and label detail of that same garment. Use a clean white background and an invisible adult male mannequin with natural, comfortable proportions. Preserve the actual pattern scale, colors, collars, sleeves, buttons, and evidenced construction. The men's homepage department tile uses the separate Merona front view; product cards and galleries use their collages first.
+
+| Garment | Asset prefix |
+| --- | --- |
+| Merona | `merona_striped_polo_navy_L` |
+| Kirkland | `kirkland_signature_gingham_shirt_navy_white_16_5_34` |
+| Club Room | `club_room_estate_plaid_shirt_green_16_5_32_33` |
+| Van Heusen | `van_heusen_windowpane_shirt_blue_M` |
+
+Append `_collage.png`, `_front.png`, `_back.png`, or `_side.png` to each prefix. Merona and Kirkland have original full front/back references; their side views and displayed fit are illustrative. Club Room and Van Heusen are photographed folded or packaged, so all unfolded views and hidden construction are conservative visualizations. The catalog discloses those limits. The Club Room removable Estate retail label must not become a permanent exterior badge. The complete generation prompts are recorded in `docs/mens-shirt-image-prompts.md`.
+
+### Pricing basis — 3 December 2026
+
+The prices are upper-end **asking-price recommendations for locally available new stock in Ecuador**, not verified exact-SKU sale values. No exact current SKU or completed Ecuador sale was verified. Practical asking ranges are Merona US$20–25, Kirkland US$30–35, Club Room US$28–35, and Van Heusen US$28–35.
+
+- [De Prati men's polos](https://www.deprati.com.ec/polos/c/0224): indexed H&O polos at US$29.99 and Stefano striped polos at US$33.99–36.98. These are Ecuador category comparators, with different brands/designs. The price-bearing index was about four weeks old; direct retrieval did not expose checkout prices.
+- [De Prati long-sleeve shirts](https://www.deprati.com.ec/camisas-manga-larga/c/02150101): indexed Expressions shirts at US$31.99 sale / US$39.99 previous, and Springfield shirts at US$40 sale / US$49.99 previous. The index was five days old. These support local category positioning for Kirkland; they are not an exact brand, fabric or model match.
+- [Macy's Club Room regular-fit plaid dress shirt](https://www.macys.com/shop/product/club-room-mens-regular-fit-plaid-pattern-dress-shirt?ID=27281969): retrieved at US$24.99 promotional / US$60 regular. A newer easy-care stretch-cotton design, not this Estate shirt. The owner's photographed US$45 ticket is an original MSRP, not current market evidence.
+- [Tiendamia Ecuador Van Heusen regular-fit checked shirt](https://tiendamia.com.ec/p/amz/b07dphnbl8/van-heusen-camisa-de-vestir-para-hombre-ajuste-regular-cuello): retrieved at US$37.21 promotional / US$41.46 previous. This is a different new Flex Collar model/size imported from the US. A final delivered checkout total was not verified.
 
 ## Accessory and beauty product photography
 
