@@ -17,6 +17,7 @@ A bilingual fashion, beauty, and gift catalog in Quito, Ecuador. The public stor
 
 Women, Men, and Beauty are separate documents, with ordinary links that work on direct visits and refreshes under the repository's GitHub Pages path. Old department and beauty-product hash links redirect to their new destinations.
 
+- Use the [collage photography and brand standard](#collage-photography-and-brand-standard) for every catalog upload. It covers Spanish artwork, verified brand headings, optional original-label insets and category-specific views.
 - `site/catalog.js` is the shared source of product facts, bilingual descriptions, prices, quantities, image views, and contact configuration. A `null` price stays unconfirmed. The men's department includes four individually browsable garments.
 - `site/storefront.js` handles search, filters, sorting, Spanish/English preference, galleries, the shopping cart, and prepared WhatsApp purchase inquiries. It requires no backend or GitHub API calls.
 - `site/cart-model.js` contains the cart's quantity and variant rules and the shared underwear bundle calculation. It loads before `site/storefront.js`.
@@ -26,16 +27,26 @@ Women, Men, and Beauty are separate documents, with ordinary links that work on 
 
 The Pages workflow continues to deploy static files from `main`. Product cards lead to full product pages; gallery controls support buttons, thumbnails, keyboard arrows, and horizontal touch gestures. Photographs edited with AI are disclosed in the catalog and individual product details. Product condition descriptions follow the owner’s latest clarifications.
 
+### C9 athletic pants, Levi’s jeans and Ann Taylor top
+
+| Listing | Label size | Identifying details | Asking price |
+| --- | --- | --- | ---: |
+| C9 by Champion athletic pants | M | Wide heather-purple waistband, longitudinal seams and slightly flared hems. Made in Jordan. | US$30 |
+| Levi’s Demi Curve jeans | 8/29 | Classic Rise, Straight, light-wash denim, arcuate stitching on the back pockets and attached paper hangtag. | US$60 |
+| Ann Taylor plum sleeveless top | M | Wide neckline, seamed front panels, plain back and attached paper hangtag. Made in Indonesia. | US$30 |
+
+These are suggested negotiable asking prices set for the upload. Inventory assumes one garment per listing. Each gallery opens with its Spanish collage, followed by the individual front, back and side views. The photographed garments and labels establish the details above. The side profiles and modeled fit are illustrative. See the [collage artwork sources](docs/collage-spanish-sources.md).
+
 ### Knit socks, Princess graphic tee and Circo skirt
 
 The sock listing opens with both designs on invisible foot-and-calf forms. Each selectable style has its own side view, price per pair and stock limit. The charcoal striped pair comes from `IMG_3518(1).jpeg` and the heathered mauve pair from `IMG_3523(1).jpeg`. These original photographs establish the designs and supply the knit detail insets. The owner confirmed shoe sizes 6–12 for both designs. Fiber and brand are unconfirmed.
 
-The orange tee uses the original neckline mark and chest graphic from `IMG_3519.jpeg`–`IMG_3522.jpeg`. Its care label confirms M and 100% cotton. The Circo skirt uses `IMG_3524.jpeg`–`IMG_3526.jpeg`. Its original label confirms L, 80% cotton and 20% polyester.
+The orange tee uses a descriptive heading and preserves the original chest graphic from `IMG_3519.jpeg`–`IMG_3522.jpeg`. Its care label confirms M and 100% cotton. The Circo skirt uses `IMG_3524.jpeg`–`IMG_3526.jpeg`. Its original label confirms L, 80% cotton and 20% polyester.
 
 ### PINK sheet masks, Maidenform bra and Jenni lounge pants
 
-- PINK masks are sold individually at US$5. Each design has two packets available. `IMG_3506.jpeg` and `IMG_3507.jpeg` supply the front photographs and the PINK artwork. Each Unicorn Glow packet contains one 27 g mask and each Rose Water Biocellulose packet contains one 12 g mask. The group gallery opens with both packages. Selecting a mask displays its own photograph and tracks its quantity separately in the cart.
-- Maidenform style 7199 has a printed size of 38C / 85C. The original references are `IMG_3510(1).jpeg` through `IMG_3513(1).jpeg`. The Jenni by Jennifer Moore pants are size M and 100% polyester per the sewn label in `IMG_3516(1).jpeg`, with `IMG_3515(1).jpeg` and `IMG_3517(1).jpeg` showing front and back. Each garment gallery includes the collage, individual front/back/profile views and the original label. Each garment is one inventory unit.
+- PINK masks are sold individually at US$5. Each design has two packets available. `IMG_3506.jpeg` and `IMG_3507.jpeg` supply the two front photographs. The collage uses an independently sourced PINK wordmark. Each Unicorn Glow packet contains one 27 g mask and each Rose Water Biocellulose packet contains one 12 g mask. The group gallery opens with both packages. Selecting a mask displays its own photograph and tracks its quantity separately in the cart.
+- Maidenform style 7199 has a printed size of 38C / 85C. The original references are `IMG_3510(1).jpeg` through `IMG_3513(1).jpeg`. The Jenni by Jennifer Moore pants are size M and 100% polyester per the sewn label in `IMG_3516(1).jpeg`, with `IMG_3515(1).jpeg` and `IMG_3517(1).jpeg` showing front and back. Both galleries open with a collage followed by the front, back and side views. The Maidenform gallery also includes its photographed label. The Jenni gallery ends with the side view. Each garment is one inventory unit.
 
 ### Swimwear arrivals — 3 December 2026
 
@@ -158,21 +169,18 @@ For every product with a collage, put the collage first in `site/catalog.js`. Us
 
 ## Collage photography and brand standard
 
-Use the [white 2b bebe pinstripe trousers collage](assets/products/clothes/2b_bebe_pinstripe_trousers_white_M_collage.png) as the layout reference for future listings and older covers being updated. Before publishing, compare the first gallery image with the reference at both shop-card and full size. On a white field, place the item's authentic mark at the top, followed by the product title, complete labeled views, a photographed label or detail inset, and a bottom strip with two or three verified features. For garments other than socks, show front, back and side on an invisible mannequin alongside the confirmed size. Use the sock format below for socks. Match the mark and lettering to each item’s own brand and era. The [2b bebe snakeskin skirt](assets/products/clothes/bebe_skirt_snakeskin_S_collage.png) shows how this works for a skirt.
+Apply this standard to new uploads and to older covers being refreshed. Use the [white 2b bebe pinstripe trousers collage](assets/products/clothes/2b_bebe_pinstripe_trousers_white_M_collage.webp) for layout and the [2b bebe snakeskin skirt collage](assets/products/clothes/bebe_skirt_snakeskin_S_collage.webp) for a skirt example. The dated production records below describe prior releases. The active cover and gallery order for each listing are in `site/catalog.js`.
 
-Apply the same branding and detail hierarchy to accessory, beauty and group covers. Choose views that show what a buyer needs to see, such as a cardholder’s front and reverse or a bottle’s front and shade. Keep the established sock, underwear and beauty gallery conventions below.
+- **Brand heading.** For a branded item, find the authentic standalone logo or wordmark and verify it against the photographed item. Prefer artwork from the brand, its retailer, its trademark filing or an identifiable archive. Match the correct brand, sub-brand and era where possible. Place that source artwork at the top, preserving its lettering, proportions, spacing and colors. If a faithful standalone mark cannot be sourced, use the verified brand name in plain text. For an unidentified brand, lead with the Spanish product title. Keep sewn labels, paper tags and packaging photos out of the heading.
+- **Language.** Write all text added to the image in Spanish, including the title, view captions, size badge, inset captions and feature callouts. Keep the original language and lettering on logos, packaging, garment graphics and labels. The catalog descriptions and controls remain bilingual.
+- **Layout.** Use a white background, a centered heading and product title, complete views with clear captions, and a bottom strip with two or three brief details verified from the owner’s photographs, readable label or explicit corrections. Give the garment a prominent size badge using the exact confirmed size, including neck/sleeve measurements where supplied. Use a verified weight, piece count or shade for beauty products when relevant.
+- **Label and details.** Include a small inset of this item’s original tag or label when it helps the buyer see the size, origin or another useful detail. Place the inset to the side or below the views and keep it clear of the garment. On the BCX trousers, keep the original size-3 label and closure photo in the right column. The Jenni by Jennifer Moore gallery has exactly four images, with the small label detail inside the collage. A genuine close-up of a closure, knit, trim or other distinguishing feature may take its place. Source label and brand artwork directly, and composite these exact elements over the finished photography. Record the artwork source. [Current artwork sources](docs/collage-spanish-sources.md)
+- **Garments, swimwear and underwear.** Create front, back and side views of the same item on an invisible mannequin with natural three-dimensional shape. Match its color, cut, closures, seams, print and silhouette to the originals. Use the same views in the first-image collage and as separate gallery photos. State which views or elements of fit are illustrative. Original photographs already offered as additional gallery views can follow.
+- **Socks.** Use one sock per design on an invisible foot and lower leg, in side profile with an open rounded cuff, shaped ankle, heel and toes. Keep the shaft length, colors, knit and pattern placement faithful to the original pair. For several designs, lead with a group cover and give each style one individually selectable side view. Use the original photographs for knit insets, state that fit is illustrative and display the price per pair.
+- **Accessories and beauty.** Use the views appropriate to the actual item, such as the front and reverse of a cardholder or the opened interior of a case. For a single bottle use its front photo. For multiple bottle, shade or mask variants, lead with a group cover and include a separate front photo of each variant. Keep the product’s original printed language and visible details.
+- **Check the published image paths.** Compare the cover with the white-trousers reference at card size and full size. Check that the heading, size, captions and margins are readable, the garments are visible from waist or neckline to hem, and the first gallery entry uses the same finished cover for both `src` and `full`. Refresh the image version when replacing a cover.
 
-**Sock uploads.** For each design, use its original photograph to show one sock in side profile on an invisible foot and lower leg. Give the cuff an open, rounded shape and show the knit following the ankle, heel and toes as it would when worn. Match the original shaft length, stitching, colors and pattern placement. For multiple designs, open with a collage of these same shaped views and follow it with one individually selectable view per design. Use the flat photographs as references and for authentic detail close-ups. State in the gallery that the shape and fit are illustrative, and display the price per pair.
-
-- Place the **original brand logo or wordmark from the item's actual label or packaging** at the top. Preserve its distinctive letterforms, proportions, spacing and colors; a generic-font rendering of the brand name does not satisfy this requirement. Do not invent an insignia, monogram or decorative brand element.
-- Brand lettering and photographed labels must remain exact source artwork. Place a verified brand asset or a direct photographic crop as a graphic layer; do not ask image generation to redraw those elements. Record the source. When a verified current brand wordmark is used for the heading, keep the garment's own historical label visible separately and do not claim the two logo variants are identical.
-- For clothing, add a clear size badge using the photographed label or the owner's confirmed size. Preserve exact neck/sleeve designations where provided; do not substitute a guessed size or measurement. Beauty and makeup covers may use a verified volume, piece count or shade detail when relevant; an apparel size badge is not required.
-- Show complete, unclipped views of the same item with consistent scale, lighting and margins. Keep each category’s individual views available in the gallery; the collage does not replace those files or change their order.
-- Include a readable close-up of the item's **original label** where the supplied references show it. Preserve whether it is a paper hangtag, printed label or sewn label. If its own label is absent or unreadable, use a genuine waistband, trim or other product-detail inset instead. A clear logo on another item may establish the shared brand mark, but must not be presented as this item's label. Do not fabricate an absent label, unreadable text, care instructions, materials or manufacturing details.
-- Include **two or three short, verified feature callouts** supported by the original photographs, readable label or the owner's explicit corrections. Highlight real details such as trim, closure, pattern, compartments, shades or verified composition; do not add unverified product claims.
-- Apply the same logo-heading and verified-detail standard to **beauty, makeup and group covers**, while retaining their category-specific photography requirements. Keep the established photography requirements for socks as well. These categories do not need apparel views or irrelevant apparel badges. Retain any required disclosure that unseen views or fit are illustrative.
-
-The earlier brand refresh covered **16 collages: 11 apparel covers and 5 beauty/makeup covers**. The apparel group contains the six Victoria's Secret underwear styles, the Planet Gold top and the four men's garments; their collage URLs retain `?v=20261203-brand-collages-1`. The five beauty covers use PNGs with `?v=20261203-beauty-brand-1`. Every separate product view remains unchanged. Prices, stock and collage-first display order are unaffected. The owner's separate corrections to beauty descriptions are documented below. The exact apparel production records are in [the collage brand refresh prompts](docs/collage-brand-refresh-prompts.md); beauty records are in [the beauty collage brand refresh prompts](docs/beauty-collage-brand-refresh-prompts.md).
+The earlier brand refresh covered the six Victoria’s Secret underwear styles, the Planet Gold top, the four men’s garments and five beauty covers. Its original production records are available for [apparel](docs/collage-brand-refresh-prompts.md) and [beauty](docs/beauty-collage-brand-refresh-prompts.md).
 
 ### Covers updated to the white-trousers layout
 
@@ -180,7 +188,7 @@ The earlier brand refresh covered **16 collages: 11 apparel covers and 5 beauty/
 | --- | --- |
 | 2b bebe leopard skirt, S | The owner's `IMG_3402`, `IMG_3403` and `IMG_3405` show both faces, the embroidered mark, size label and side zipper. |
 | 2b bebe multicolor skirt, M | `IMG_3398`, `IMG_3399` and `IMG_3400` show the print, rear gathered waistband, embroidered mark and size label. |
-| PINK Nation V-neck tee, L | The heading and label inset come from the woven tag in `IMG_3113`. The print inset comes from `IMG_3127`. The cover uses the three existing studio views. |
+| PINK Nation V-neck tee, L | The header uses standalone PINK artwork. The original woven tag inset comes from `IMG_3113` and the print inset from `IMG_3127`. The cover uses the three existing studio views. |
 | Victoria’s Secret New York cardholder | `IMG_3396` and `IMG_3397` supply the front and reverse, printed wordmark, paper hangtag and close-ups of the clasp, slots and studs. |
 
 Each skirt gallery opens with the collage, followed by three individually selectable AI-assisted garment views and the original item and label photographs. The side view, fit and drape are illustrative.
@@ -224,7 +232,7 @@ The prices are upper-end **asking-price recommendations for locally available ne
 
 ## Accessory and beauty product photography
 
-Lead accessory and beauty product galleries with a detailed collage or group cover headed by the actual brand logo, following the shared brand standard above. For branded items, include a readable close-up of the product’s own label or packaging where available. After the collage, provide individually selectable photos appropriate to the item in this order:
+Use the shared collage standard above for accessory and beauty group covers. A small close-up of the item’s own label or packaging may illustrate a verified detail. After the cover, include individually selectable photographs for the available angles that help the buyer inspect the item.
 
 1. Front view of the complete item.
 2. Top view.

@@ -5,15 +5,11 @@
   'use strict';
 
   const clothingFolder = 'assets/products/clothes/';
-  const referenceCoverVersion = '20261203-reference-covers-1';
-  const brandCollageVersion = '20261203-brand-collages-1';
+  const collageVersion = '20261203-es-collages-1';
   const authenticBrandingVersion = '20261203-authentic-branding-1';
-  const decreeLogoVersion = '20261203-decree-original-logo-1';
   const authenticBrandingViews = {
-    american_eagle_favorite_t_gray_S: ['collage'],
-    american_eagle_striped_racerback_coral_gray_S: ['collage', 'front'],
-    american_eagle_marled_knit_top_black_ivory_S: ['collage'],
-    southpole_lace_up_top_red_L: ['collage', 'front', 'side']
+    american_eagle_striped_racerback_coral_gray_S: ['front'],
+    southpole_lace_up_top_red_L: ['front', 'side']
   };
   const clothingNote = {
     es: 'Fotografías de catálogo editadas con IA a partir de las prendas originales.',
@@ -50,13 +46,13 @@
       ...originalViews
     ];
     return views.map(([view, es, en]) => {
-      const path = clothingFolder + prefix + '_' + view + '.webp' + (view === 'collage' ? '?v=' + referenceCoverVersion : '');
+      const path = clothingFolder + prefix + '_' + view + '.webp' + (view === 'collage' ? '?v=' + collageVersion : '');
       return {src: path, full: path, label: {es, en}};
     });
   }
 
-  function clothingImages(prefix, correctedFront, collageVersion) {
-    const cover = clothingFolder + prefix + '_collage.png' + (collageVersion ? '?v=' + collageVersion : '');
+  function clothingImages(prefix, correctedFront) {
+    const cover = clothingFolder + prefix + '_collage.webp?v=' + collageVersion;
     const front = clothingFolder + prefix + '_front';
     return [
       {
@@ -89,14 +85,15 @@
     });
   }
 
-  function garmentGallery(folder) {
-    return productImages('clothes/' + folder, [
-      ['collage.webp', 'Collage', 'Collage'],
+  function garmentGallery(folder, includeLabel = true) {
+    const views = [
+      ['collage.webp?v=' + collageVersion, 'Collage', 'Collage'],
       ['front.webp', 'Frente', 'Front'],
       ['back.webp', 'Espalda', 'Back'],
-      ['side.webp', 'Perfil ilustrativo', 'Illustrative side view'],
-      ['label.webp', 'Etiqueta original', 'Original label']
-    ]);
+      ['side.webp', 'Perfil ilustrativo', 'Illustrative side view']
+    ];
+    if (includeLabel) views.push(['label.webp', 'Etiqueta original', 'Original label']);
+    return productImages('clothes/' + folder, views);
   }
 
   function studioClothingImages(prefix) {
@@ -106,10 +103,8 @@
       ['back', 'Espalda', 'Back'],
       ['side', 'Lado', 'Side']
     ].map(([view, es, en]) => {
-      const revision = prefix === 'decree_floral_bikini_red_brown_S' && view === 'collage'
-        ? '?v=' + decreeLogoVersion
-        : authenticBrandingViews[prefix]?.includes(view) ? '?v=' + authenticBrandingVersion : '';
-      const path = clothingFolder + prefix + '_' + view + '.png' + revision;
+      const revision = authenticBrandingViews[prefix]?.includes(view) ? '?v=' + authenticBrandingVersion : '';
+      const path = clothingFolder + prefix + '_' + view + (view === 'collage' ? '.webp?v=' + collageVersion : '.png' + revision);
       return {src: path, full: path, label: {es, en}};
     });
   }
@@ -121,7 +116,7 @@
       ['back', 'Espalda', 'Back'],
       ['side', 'Lado', 'Side']
     ].map(([view, es, en]) => {
-      const path = clothingFolder + prefix + '_' + view + '.png' + (view === 'collage' ? '?v=' + brandCollageVersion : '');
+      const path = clothingFolder + prefix + '_' + view + (view === 'collage' ? '.webp?v=' + collageVersion : '.png');
       return {src: path, full: path, label: {es, en}};
     });
   }
@@ -133,12 +128,69 @@
       ['back', 'Espalda', 'Back'],
       ['side', 'Lado', 'Side']
     ].map(([view, es, en]) => {
-      const path = clothingFolder + prefix + '_' + view + '.png' + (view === 'collage' ? '?v=' + brandCollageVersion : '');
+      const path = clothingFolder + prefix + '_' + view + (view === 'collage' ? '.webp?v=' + collageVersion : '.png');
       return {src: path, full: path, label: {es, en}};
     });
   }
 
   window.BOW_CATALOG = [
+    {
+      id: 'c9-purple-waist-pants',
+      department: 'women',
+      category: 'trousers',
+      brand: 'C9 by Champion',
+      name: {es: 'Pantalón deportivo negro con pretina violeta', en: 'Black Athletic Pants with Purple Waistband'},
+      price: 30,
+      priceUnit: noUnit,
+      size: 'M',
+      color: {es: 'Negro y violeta jaspeado', en: 'Black and heather purple'},
+      quantity: 1,
+      stock: {es: '1 disponible', en: '1 available'},
+      description: {
+        es: 'Pantalón deportivo negro con pretina ancha de color violeta jaspeado. La pretina forma una V suave al frente. Las costuras recorren la pierna y el bajo es ligeramente más ancho. La etiqueta indica talla M y confección en Jordania.',
+        en: 'Black athletic pants with a wide heather-purple waistband that dips into a shallow V in front. Seams run down the legs to slightly flared hems. The label reads M, made in Jordan.'
+      },
+      photoNote: mensPhotoNote,
+      images: garmentGallery('c9-purple-waist-pants', false)
+    },
+    {
+      id: 'levis-demi-curve-jeans',
+      department: 'women',
+      category: 'trousers',
+      brand: 'Levi’s',
+      name: {es: 'Jean recto Demi Curve de tiro clásico', en: 'Demi Curve Classic Rise Straight Jeans'},
+      price: 60,
+      priceUnit: noUnit,
+      size: '8/29',
+      color: {es: 'Azul claro lavado', en: 'Light blue wash'},
+      quantity: 1,
+      stock: {es: '1 disponible', en: '1 available'},
+      description: {
+        es: 'Jean de mezclilla azul clara con zonas desgastadas en el lavado, trabillas y botón en la cintura. Los bolsillos traseros llevan el pespunte en arco de Levi’s. La etiqueta interior indica Demi Curve, Classic Rise, Straight y talla 8/29. Conserva la etiqueta de cartón.',
+        en: 'Light-wash blue jeans with faded areas, belt loops and a button waist. The back pockets have Levi’s arcuate stitching. The inside label reads Demi Curve, Classic Rise, Straight, size 8/29. The paper hangtag is attached.'
+      },
+      photoNote: mensPhotoNote,
+      images: garmentGallery('levis-demi-curve-jeans', false)
+    },
+    {
+      id: 'ann-taylor-plum-top',
+      department: 'women',
+      category: 'tops',
+      brand: 'Ann Taylor',
+      name: {es: 'Blusa ciruela sin mangas', en: 'Plum Sleeveless Top'},
+      price: 30,
+      priceUnit: noUnit,
+      size: 'M',
+      color: {es: 'Ciruela', en: 'Plum'},
+      quantity: 1,
+      stock: {es: '1 disponible', en: '1 available'},
+      description: {
+        es: 'Blusa sin mangas de color ciruela con escote ancho, hombros amplios y paneles delineados por costuras en el frente. La espalda es lisa. La etiqueta indica talla M y confección en Indonesia. Conserva la etiqueta de cartón de Ann Taylor.',
+        en: 'Plum sleeveless top with a wide neckline, broad shoulder straps and seamed front panels. The back is plain. The label reads M, made in Indonesia. The Ann Taylor paper hangtag is attached.'
+      },
+      photoNote: mensPhotoNote,
+      images: garmentGallery('ann-taylor-plum-top', false)
+    },
     {
       id: 'winter-knit-socks',
       department: 'women',
@@ -232,7 +284,7 @@
         en: 'The photos show the fronts of the original packets with their printed names and weights.'
       },
       images: productImages('beauty/pink-sheet-masks', [
-        ['collage.webp', 'Ambas mascarillas', 'Both masks'],
+        ['collage.webp?v=' + collageVersion, 'Ambas mascarillas', 'Both masks'],
         ['unicorn-glow.webp', 'Unicorn Glow · 27 g', 'Unicorn Glow · 27 g'],
         ['rose-water.webp', 'Rose Water Biocellulose · 12 g', 'Rose Water Biocellulose · 12 g']
       ])
@@ -273,7 +325,7 @@
         en: 'Straight-leg lounge pants with a large black, gray and white check, a black waistband and a light drawstring at the front. The sewn label reads size M, 100% polyester, made in Cambodia.'
       },
       photoNote: mensPhotoNote,
-      images: garmentGallery('jenni-check-lounge')
+      images: garmentGallery('jenni-check-lounge', false)
     },
     {
       "id": "bcx-black-pinstripe-flared-trousers-size-3",
@@ -304,14 +356,14 @@
         "en": "BCX black dress trousers with very subtle vertical pinstripes and flared legs. Features a wide waistband with an overlapping front tab secured by three metal hooks and a concealed zipper fly, as confirmed by the original close-up photos. Two button details are visible at the back. Size 3 confirmed by the original label. Fit, waist, and inseam have not been measured; please inquire before purchasing. Price in US dollars."
       },
       "photoNote": {
-        "es": "Fotografías de catálogo editadas con IA en estilo maniquí invisible, a partir de las fotos originales. Las vistas frontal, posterior y lateral presentan el volumen y la caída de la prenda de forma ilustrativa; los detalles no fotografiados y el ajuste son aproximados. El collage sigue la composición de los pantalones blancos 2b bebe: marca BCX extraída de la etiqueta de esta prenda, tres vistas sobre maniquí invisible, foto auténtica de talla 3, detalle fotográfico del cierre y características del pantalón. No se inventó ningún logotipo ni se transcribió la etiqueta con IA.",
-        "en": "AI-edited invisible-mannequin catalog visualizations based on the original garment photos. The front, back, and side views illustrate garment volume and drape; unseen details and fit are approximations. The collage follows the white 2b bebe trousers reference: the authentic BCX lettering derived from the actual garment tag, three ghost-mannequin views, a genuine size-3 tag photo, the original hook-and-zip closure detail, and accurate garment features. No brand logo was fabricated or label text generated."
+        "es": "Las vistas de frente, espalda y perfil se editaron con IA a partir de fotos de este pantalón. El ajuste y la caída son ilustrativos. En la columna derecha se ven la etiqueta original BCX de talla 3 y una foto de los tres ganchos y la cremallera oculta.",
+        "en": "The front, back and side views were edited with AI from photos of these trousers. The fit and drape are illustrative. The right-hand column shows the original BCX size 3 label and a photo of the three hooks and concealed zipper."
       },
       "confirmShelfLife": false,
       "images": [
         {
-          "src": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_collage.webp?v=20261203-bcx-reference-1",
-          "full": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_collage.webp?v=20261203-bcx-reference-1",
+          "src": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_collage.webp?v=20261203-es-collages-1",
+          "full": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_collage.webp?v=20261203-es-collages-1",
           "label": {
             "es": "Collage",
             "en": "Collage"
@@ -450,8 +502,8 @@
       "confirmShelfLife": false,
       "images": [
         {
-          "src": 'assets/products/accessories/vs_pink_cardholder_collage.webp?v=' + referenceCoverVersion,
-          "full": 'assets/products/accessories/vs_pink_cardholder_collage.webp?v=' + referenceCoverVersion,
+          "src": 'assets/products/accessories/vs_pink_cardholder_collage.webp?v=' + collageVersion,
+          "full": 'assets/products/accessories/vs_pink_cardholder_collage.webp?v=' + collageVersion,
           "label": {
             "es": "Collage",
             "en": "Collage"
@@ -732,7 +784,7 @@
       },
       photoNote: clothingNote,
       confirmShelfLife: false,
-      images: clothingImages('victorias_secret_pink_tshirt_white_L', false, referenceCoverVersion)
+      images: clothingImages('victorias_secret_pink_tshirt_white_L', false)
     },
     {
       id: 'bebe-snakeskin-skirt',
@@ -838,7 +890,7 @@
         ['back', 'Espalda', 'Back'],
         ['side', 'Lado', 'Side']
       ].map(([view, es, en]) => {
-        const path = clothingFolder + 'planet_gold_couture_strapless_top_black_S_' + view + '.png?v=' + (view === 'collage' ? brandCollageVersion : '20261203-shape-zip-1');
+        const path = clothingFolder + 'planet_gold_couture_strapless_top_black_S_' + view + (view === 'collage' ? '.webp?v=' + collageVersion : '.png?v=20261203-shape-zip-1');
         return {src: path, full: path, label: {es, en}};
       })
     },
@@ -968,8 +1020,8 @@
       confirmShelfLife: false,
       images: [
         {
-          src: clothingFolder + 'victorias_secret_logo_waistband_underwear_black_M_collage.png?v=' + brandCollageVersion,
-          full: clothingFolder + 'victorias_secret_logo_waistband_underwear_black_M_collage.png?v=' + brandCollageVersion,
+          src: clothingFolder + 'victorias_secret_logo_waistband_underwear_black_M_collage.webp?v=' + collageVersion,
+          full: clothingFolder + 'victorias_secret_logo_waistband_underwear_black_M_collage.webp?v=' + collageVersion,
           label: {es: 'Collage', en: 'Collage'}
         },
         {
@@ -1097,7 +1149,7 @@
       },
       confirmShelfLife: false,
       images: productImages('beauty/lancome-case', [
-        ['collage.png?v=20261203-beauty-brand-1', 'Collage', 'Collage'],
+        ['collage.webp?v=' + collageVersion, 'Collage', 'Collage'],
         ['front.webp', 'Frente', 'Front'],
         ['top.webp', 'Desde arriba', 'From above'],
         ['interior.webp', 'Interior y etiqueta', 'Interior and label']
@@ -1125,7 +1177,7 @@
       },
       confirmShelfLife: false,
       images: productImages('beauty/lancome-red-trim', [
-        ['collage.png?v=20261203-beauty-brand-1', 'Collage', 'Collage'],
+        ['collage.webp?v=' + collageVersion, 'Collage', 'Collage'],
         ['front.webp?v=2', 'Frente', 'Front'],
         ['top.webp', 'Desde arriba', 'From above'],
         ['interior.webp', 'Interior y etiqueta', 'Interior and label'],
@@ -1154,7 +1206,7 @@
       },
       confirmShelfLife: false,
       images: productImages('beauty/lancome-makeup-set', [
-        ['collage.png?v=20261203-beauty-brand-1', 'Set abierto', 'Open set'],
+        ['collage.webp?v=' + collageVersion, 'Set abierto', 'Open set'],
         ['front.webp', 'Estuches cerrados', 'Closed cases'],
         ['angle.webp', 'Vista en ángulo', 'Angled view'],
         ['original.webp', 'Detalle original', 'Original close-up']
@@ -1181,7 +1233,7 @@
       },
       confirmShelfLife: false,
       images: productImages('beauty/lancome-juicy-tubes', [
-        ['collage.png?v=20261203-beauty-brand-1', 'Ambos tonos', 'Both shades'],
+        ['collage.webp?v=' + collageVersion, 'Ambos tonos', 'Both shades'],
         ['bolole.webp', 'Bolole', 'Bolole'],
         ['hallucination.webp', 'Hallucination', 'Hallucination'],
         ['bolole-label.webp', 'Etiqueta Bolole', 'Bolole label'],
@@ -1214,7 +1266,7 @@
       },
       confirmShelfLife: false,
       images: productImages('beauty/lancome-color-design', [
-        ['trio.png?v=20261203-beauty-brand-1', 'Los tres tonos', 'All three shades'],
+        ['trio.webp?v=' + collageVersion, 'Los tres tonos', 'All three shades'],
         ['debut-label.webp', 'Debut', 'Debut'],
         ['sugared-maple-label.webp', 'Sugared Maple', 'Sugared Maple'],
         ['visionary-label.webp', 'Visionary', 'Visionary']

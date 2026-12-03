@@ -19,12 +19,14 @@ BCX black, fine-pinstriped flared dress trousers, size **3** as verified from th
 
 **Required visual standard:** Studio-white **invisible-mannequin / ghost-mannequin** views, with realistic garment volume, a hollow waistband and flared trouser legs. Four separate images, in exactly this order: **collage → front → back → side**. The three mannequin renderings are AI-edited visualizations based on the supplied garment photos, so 3D form, drape, and any unphotographed details are illustrative. The side is not a verified original photograph.
 
-The collage includes a cropped **original photographed BCX label**, not a generated transcription, maintaining genuine branding and size provenance. The source photographs are preserved as `bcx_black_pinstripe_flared_trousers_3_front.jpeg`, `..._back.jpeg` and `..._label.jpeg` in `assets/products/clothes/` and remain available for comparison. The four website WebP assets have a cache-busting query `?v=20261203-ghost-mannequin-1` so browsers load the revised images.
+The original front, back and label photographs are preserved as `bcx_black_pinstripe_flared_trousers_3_front.jpeg`, `..._back.jpeg` and `..._label.jpeg` in `assets/products/clothes/`. The separate studio views retain the version `20261203-ghost-mannequin-1`.
 
 
 ### Updated BCX collage — matched to the white 2b bebe trousers
 
-The BCX product collage now follows the established pink-border, authentic-brand-at-top, three-dimensional ghost-mannequin **front/back/side** template used by `2b_bebe_pinstripe_trousers_white_M_collage.png`, with an original-label inset, size-3 tile and a three-feature footer. The top BCX lettering was extracted from the owner's own sewn label, not from another business with the same acronym or an invented logo. The close-up provided by the owner confirms a fold-over waist tab with **three metal hooks and a concealed zipper fly**; these are tailored dress trousers, **not pull-on leggings**. The original closure photo is included in the collage. The side view and modeled fit are illustrative; the brand, size and closure details are documented by the owner's photos. Listing remains at **US$45**. New collage cache-buster: `20261203-bcx-reference-1`.
+The Spanish cover follows the white 2b bebe trousers layout. The standalone BCX wordmark sits above three full, labeled garment views. Its lettering was extracted in monochrome from the [BCX clothing site’s artwork](https://bcxdress.com/images/bcx-clothing-logo.webp) and matched against the original sewn label. [Byer California’s BCX apparel registration](https://trademarks.justia.com/786/70/bcx-78670052.html) identifies the brand.
+
+A separate column on the right displays the owner’s original BCX size 3 label from `IMG_3498.jpeg` and the waistband closure from `IMG_50DA7FC2-E9A0-4ED6-B055-E9FEDD71684C.jpeg`. The photo shows the overlapping tab, three metal hooks and a concealed zipper fly. The bottom strip identifies the fine pinstripes, two back buttons and flared legs. The cover uses the version `20261203-es-collages-1`.
 
 ## Selling prices
 
