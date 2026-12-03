@@ -69,7 +69,7 @@ WhatsApp opens with a **prepared message** containing the selected products and 
 
 - Cart quantities are capped at the catalog's available stock. Unique garments allow one unit; products with multiple verified units use their own recorded limits.
 - Lip products with different shades require a shade selection. Each shade is a separate cart line with its own stock limit, so a group photograph does not imply several units of the same shade.
-- The existing Victoria's Secret size-M offer is applied automatically across eligible styles: **US$13 per pair or any 3 for US$36**. Complete groups of three use the bundle price and remaining pairs use the individual price. Stock is still tracked per style.
+- The existing Victoria's Secret size-M offer is applied automatically across eligible styles: **US$13 per pair or any 3 for US$35**. Complete groups of three use the bundle price and remaining pairs use the individual price. Stock is still tracked per style.
 - The seller confirms availability, the final price, payment and delivery before a purchase.
 
 ### Approved contact configuration
@@ -118,9 +118,9 @@ Present underwear fitted and gently stretched on an **invisible adult mannequin*
 
 ### Current underwear inventory
 
-The owner's latest counts supersede the earlier plain-black count. All six styles below are **size M**, available at **US$13 each or any 3 pairs for US$36**, for **18 pairs total**. The three-pair offer works out to **US$12 per pair**, saving **US$3** compared with three individual pairs. Customers may mix styles and colors, subject to each style's available stock. Front/back photographs are views of the same style and do not increase stock.
+The owner's latest counts supersede the earlier plain-black count. All six styles below are **size M**, available at **US$13 each or any 3 pairs for US$35**, for **18 pairs total**. The three-pair offer works out to approximately **US$11.67 per pair**, saving **US$4** compared with three individual pairs. Customers may mix styles and colors, subject to each style's available stock. Front/back photographs are views of the same style and do not increase stock.
 
-`window.BOW_UNDERWEAR_OFFER` in `site/catalog.js` holds the shared offer configuration: `{quantity: 3, total: 36, unitPrice: 13, size: 'M'}`. The offer applies to catalog products in the `underwear` category with size `M` and an individual price of `13`. Stock remains tracked per style; the offer does not create separate inventory or reserve pairs.
+`window.BOW_UNDERWEAR_OFFER` in `site/catalog.js` holds the shared offer configuration: `{quantity: 3, total: 35, unitPrice: 13, size: 'M'}`. The offer applies to catalog products in the `underwear` category with size `M` and an individual price of `13`. Stock remains tracked per style; the offer does not create separate inventory or reserve pairs.
 
 | Style | Units | Original front | Original back |
 | --- | ---: | --- | --- |

@@ -20,7 +20,7 @@ No shop asking prices were supplied for these three new items, so each listing u
 
 The existing lipsticks are **Lancôme Color Design**, not standalone L'Oréal-branded items. The public catalog has exactly three shades: Debut, Sugared Maple and Visionary, each US$25 and one per shade.
 
-Promotion: **the complete distinct trio is US$60**, instead of US$75, for a US$15 discount. It applies only when all three distinct shades are present in the cart, and is computed separately from the underwear 3-for-US$36 offer. The WhatsApp inquiry shows both the regular subtotal and each applicable discount. If a shade is removed, the discount disappears automatically. Shop availability and product freshness should be confirmed prior to payment.
+Promotion: **the complete distinct trio is US$60**, instead of US$75, for a US$15 discount. It applies only when all three distinct shades are present in the cart, and is computed separately from the underwear 3-for-US$35 offer. The WhatsApp inquiry shows both the regular subtotal and each applicable discount. If a shade is removed, the discount disappears automatically. Shop availability and product freshness should be confirmed prior to payment.
 
 ## Photos
 

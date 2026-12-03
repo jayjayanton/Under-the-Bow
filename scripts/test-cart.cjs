@@ -93,17 +93,17 @@ test('the actual underwear offer combines quantities across styles with remainde
   const four = model.summarize([selection(white, 2), selection(hearts, 2)]);
   const seven = model.summarize([selection(white, 4), selection(hearts, 3)]);
   assert.equal(one.subtotal, 13);
-  assert.equal(three.subtotal, 36);
-  assert.equal(three.discount, 3);
-  assert.equal(four.subtotal, 49);
-  assert.equal(seven.subtotal, 85);
+  assert.equal(three.subtotal, 35);
+  assert.equal(three.discount, 4);
+  assert.equal(four.subtotal, 48);
+  assert.equal(seven.subtotal, 83);
   assert.equal(seven.offerBundles, 2);
-  assert.equal(seven.discount, 6);
+  assert.equal(seven.discount, 8);
 });
 
 test('the underwear discount does not discount clothing, beauty, other sizes, or invalid offers', () => {
   const lines = [selection('victorias-secret-white-lace-underwear', 3), selection('unique'), selection('red-case', 2)];
-  assert.equal(model.summarize(lines).subtotal, 102);
+  assert.equal(model.summarize(lines).subtotal, 101);
   const other = create([{id: 'wrong-size', category: 'underwear', size: 'S', price: 13, quantity: 3}], offer);
   assert.equal(other.summarize([selection('wrong-size', 3)]).subtotal, 39);
   const invalidOffer = create(catalog, {...offer, total: 100});
@@ -138,8 +138,8 @@ test('English inquiries carry offer savings and omit cosmetics language for garm
   const message = model.message([selection('victorias-secret-navy-logo-underwear'), selection('victorias-secret-white-lace-underwear', 2)], {language: 'en', baseURL});
   assert.match(message, /Victoria's Secret/);
   assert.match(message, /Size: M/);
-  assert.match(message, /Underwear discount \(1 × 3 pairs for US\$36\): −US\$3/);
-  assert.match(message, /Product subtotal: US\$36/);
+  assert.match(message, /Underwear discount \(1 × 3 pairs for US\$35\): −US\$4/);
+  assert.match(message, /Product subtotal: US\$35/);
   assert.match(message, /payment, and delivery/);
   assert.doesNotMatch(message, /shelf life/);
   assert.equal(model.message([], {language: 'en', baseURL}), '');
@@ -200,13 +200,13 @@ test('underwear and lipstick discounts accumulate without miscounting or mislabe
   const summary = model.summarize(lines);
   assert.equal(summary.regularSubtotal, 114);
   assert.equal(summary.lipstickDiscount, 15);
-  assert.equal(summary.underwearDiscount, 3);
-  assert.equal(summary.discount, 18);
-  assert.equal(summary.subtotal, 96);
+  assert.equal(summary.underwearDiscount, 4);
+  assert.equal(summary.discount, 19);
+  assert.equal(summary.subtotal, 95);
   const message = model.message(lines, {language: 'en', baseURL});
   assert.match(message, /Lancôme lipstick trio/);
   assert.match(message, /Underwear discount/);
-  assert.match(message, /Product subtotal: US\\$96/);
+  assert.match(message, /Product subtotal: US\\$95/);
   assert.match(message, /3 shades for US\\$60/);
   assert.doesNotMatch(message, /L'Oréal lipsticks/i);
 });

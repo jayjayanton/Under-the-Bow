@@ -1049,7 +1049,7 @@
     }
   ];
 
-  window.BOW_UNDERWEAR_OFFER = {quantity: 3, total: 36, unitPrice: 13, size: 'M'};
+  window.BOW_UNDERWEAR_OFFER = {quantity: 3, total: 35, unitPrice: 13, size: 'M'};
   // Three different Lancôme Color Design shades, one of each: US$60 instead of US$75.
   window.BOW_LIPSTICK_OFFER = {productId: 'lancome-color-design', variantIds: ['debut', 'sugared-maple', 'visionary'], quantity: 3, total: 60, unitPrice: 25};
 
