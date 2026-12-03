@@ -102,7 +102,7 @@
 
   function productCard(product) {
     const name = local(product.name);
-    const previewImage = product.category === 'underwear'
+    const previewImage = product.department === 'women'
       ? product.images.find(image => image.label.en === 'Front') || product.images[0]
       : product.images[0];
     const metadata = [product.size ? t('size') + ' ' + product.size : '', local(product.color)].filter(Boolean).join(' · ');

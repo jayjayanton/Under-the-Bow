@@ -159,6 +159,37 @@
       images: clothingImages('xoxo_animal_print_top_red_black_M', false)
     },
     {
+      id: 'planet-gold-strapless-top',
+      department: 'women',
+      category: 'tops',
+      brand: 'Planet Gold Couture',
+      name: {es: 'Top negro sin tirantes', en: 'Black Strapless Top'},
+      price: 25,
+      priceUnit: noUnit,
+      size: 'S',
+      color: {es: 'Negro', en: 'Black'},
+      quantity: 1,
+      stock: {es: 'Nuevo con etiqueta original · 1 disponible', en: 'New with original tag · 1 available'},
+      description: {
+        es: 'Top negro liso sin tirantes de Planet Gold Couture, talla S. Escote contorneado con un pequeño corte en el centro del frente. Se ajusta al busto y la cintura, con una leve amplitud hacia el bajo. Nuevo con etiqueta original. Composición según la etiqueta: 70% poliéster, 25% rayón y 5% spandex. Hecho en Camboya.',
+        en: 'Plain black strapless top by Planet Gold Couture, size S. Contoured neckline with a small center-front notch. Fitted through the bust and waist, with slight widening toward the hem. New with its original tag. Label composition: 70% polyester, 25% rayon, and 5% spandex. Made in Cambodia.'
+      },
+      photoNote: {
+        es: 'Imágenes reconstruidas con IA a partir de las fotografías originales. El frente se reconstruyó desde una foto borrosa y la vista lateral es estimada. La forma y el ajuste son ilustrativos. La etiqueta original sirve como referencia para los datos de la prenda.',
+        en: 'Images reconstructed with AI from the original photographs. The front was reconstructed from a blurred photo and the side view is estimated. Shape and fit are illustrative. The original label is the reference for the garment details.'
+      },
+      confirmShelfLife: false,
+      images: [
+        ['collage', 'Collage', 'Collage'],
+        ['front', 'Frente', 'Front'],
+        ['back', 'Espalda', 'Back'],
+        ['side', 'Lado', 'Side']
+      ].map(([view, es, en]) => {
+        const path = clothingFolder + 'planet_gold_couture_strapless_top_black_S_' + view + '.png';
+        return {src: path, full: path, label: {es, en}};
+      })
+    },
+    {
       id: 'victorias-secret-navy-logo-underwear',
       department: 'women',
       category: 'underwear',
