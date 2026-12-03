@@ -1580,6 +1580,42 @@
         ['morado.webp', 'Morado jaspeado', 'Heather purple'],
         ['etiqueta-original.webp', 'Etiqueta original negra', 'Original black label']
       ])
+    },
+    {
+      id: 'aeropostale-canvas-tote-colors',
+      department: 'beauty', category: 'accessories', brand: 'Aéropostale',
+      name: {es: 'Bolso de tela Aéropostale Aero · tres colores', en: 'Aéropostale Aero Canvas Tote · Three Colors'},
+      price: null,
+      priceUnit: {es: 'por bolso', en: 'per tote'},
+      size: '',
+      color: {es: 'Verde salvia, amarillo y gris pizarra', en: 'Sage green, yellow and slate gray'},
+      variantKind: 'style',
+      variants: [
+        {id: 'verde', name: {es: 'Verde salvia · bordado azul marino', en: 'Sage green · navy embroidery'}, quantity: 1, imageIndex: 1},
+        {id: 'amarillo', name: {es: 'Amarillo · bordado rosado', en: 'Yellow · pink embroidery'}, quantity: 1, imageIndex: 4},
+        {id: 'gris', name: {es: 'Gris pizarra · bordado turquesa', en: 'Slate gray · turquoise embroidery'}, quantity: 1, imageIndex: 7}
+      ],
+      stock: {es: '3 bolsos disponibles · 1 por color', en: '3 totes available · 1 per color'},
+      description: {
+        es: 'Bolso de tela Aéropostale con asas de cinta color crema, costuras reforzadas, base redondeada, estampado frontal desgastado con «Est. 1987» y bordado «Aero». Tres unidades distintas: verde salvia con bordado azul marino, amarillo con bordado rosado y gris pizarra con bordado turquesa. El reverso es liso. El interior muestra forro floral y etiqueta original Aéropostale; las etiquetas legibles en los bolsos amarillo y gris indican 100 % algodón. Precio por bolso pendiente de confirmación.',
+        en: 'Aéropostale canvas-style tote with cream webbing handles, reinforced stitching, rounded bottom, distressed «Est. 1987» front graphic and embroidered «Aero» script. Three distinct pieces: sage green with navy embroidery, yellow with pink embroidery, and slate gray with turquoise embroidery. Plain reverse. Floral lining and original Aéropostale labels are visible; the readable yellow and gray labels indicate 100% cotton. Price per tote to be confirmed.'
+      },
+      photoNote: {
+        es: 'La portada grupal es una recreación ilustrativa con IA; la tipografía, proporciones y caída de los bolsos pueden diferir del producto real. Todas las demás imágenes son composiciones de las fotos originales de cada bolso, incluyendo el reverso y la etiqueta o el forro. Consulta estas fotos para verificar el estampado auténtico y el estado de la tela.',
+        en: 'The group cover is an illustrative AI reconstruction; lettering, proportions and drape may differ from the real products. All remaining images are layouts of original photographs of each tote, including its back and label or lining. Refer to these photos for authentic artwork and fabric condition.'
+      },
+      images: productImages('accessories/aeropostale-canvas-totes', [
+        ['collage.webp?v=20261203-totes-1', 'Collage · tres colores', 'Collage · three colors'],
+        ['verde-front.webp', 'Verde · frente original', 'Green · original front'],
+        ['verde-back.webp', 'Verde · reverso original', 'Green · original back'],
+        ['verde-detail.webp', 'Verde · forro y etiqueta', 'Green · lining and label'],
+        ['amarillo-front.webp', 'Amarillo · frente original', 'Yellow · original front'],
+        ['amarillo-back.webp', 'Amarillo · reverso original', 'Yellow · original back'],
+        ['amarillo-detail.webp', 'Amarillo · etiqueta original', 'Yellow · original label'],
+        ['gris-front.webp', 'Gris · frente original', 'Gray · original front'],
+        ['gris-back.webp', 'Gris · reverso original', 'Gray · original back'],
+        ['gris-detail.webp', 'Gris · etiqueta original', 'Gray · original label']
+      ])
     }
   ];
 
