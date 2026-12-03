@@ -137,38 +137,38 @@
         "en": "BCX black dress trousers with very subtle vertical pinstripes and flared legs. Features a wide waistband with a V-shaped front seam and two button details at the back. Size 3 confirmed by the original label. Fit, waist, and inseam have not been measured; please inquire before purchasing. Price in US dollars."
       },
       "photoNote": {
-        "es": "Cuatro imágenes del catálogo en el orden collage, frente, espalda y lado ilustrativo. Las vistas sobre fondo blanco se prepararon a partir de las fotografías originales; el lado es una proyección ilustrativa, no una foto de costado. El collage incluye la etiqueta BCX auténtica, fotografiada, con talla 3. No se reconstruyeron letras ni logos ni se inventaron costuras, medidas o estado de conservación.",
-        "en": "Four catalog images in collage, front, back, and illustrative-side order. The white-background views were prepared from original photographs; the side is an illustrative projection, not a photographed side view. The collage includes the genuine photographed BCX size-3 label. No letters or logos were reconstructed and no unseen seams, measurements, or condition were invented."
+        "es": "Fotografías de catálogo editadas con IA en estilo maniquí invisible, a partir de las fotos originales. Las vistas frontal, posterior y lateral presentan el volumen y la caída de la prenda de forma ilustrativa; los detalles no fotografiados y el ajuste son aproximados. El collage conserva una fotografía auténtica de la etiqueta BCX y talla 3 sin reconstruir su texto.",
+        "en": "AI-edited invisible-mannequin catalog visualizations based on the original garment photos. The front, back, and side views illustrate garment volume and drape; unseen details and fit are approximations. The collage preserves a genuine photo of the BCX size-3 label without re-creating its lettering."
       },
       "confirmShelfLife": false,
       "images": [
         {
-          "src": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_collage.webp",
-          "full": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_collage.webp",
+          "src": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_collage.webp?v=20261203-ghost-mannequin-1",
+          "full": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_collage.webp?v=20261203-ghost-mannequin-1",
           "label": {
             "es": "Collage",
             "en": "Collage"
           }
         },
         {
-          "src": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_front.webp",
-          "full": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_front.webp",
+          "src": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_front.webp?v=20261203-ghost-mannequin-1",
+          "full": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_front.webp?v=20261203-ghost-mannequin-1",
           "label": {
             "es": "Frente",
             "en": "Front"
           }
         },
         {
-          "src": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_back.webp",
-          "full": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_back.webp",
+          "src": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_back.webp?v=20261203-ghost-mannequin-1",
+          "full": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_back.webp?v=20261203-ghost-mannequin-1",
           "label": {
             "es": "Espalda",
             "en": "Back"
           }
         },
         {
-          "src": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_side.webp",
-          "full": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_side.webp",
+          "src": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_side.webp?v=20261203-ghost-mannequin-1",
+          "full": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_side.webp?v=20261203-ghost-mannequin-1",
           "label": {
             "es": "Lado ilustrativo",
             "en": "Illustrative side view"

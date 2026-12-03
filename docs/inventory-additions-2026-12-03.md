@@ -1,6 +1,6 @@
 # Under the Bow · December 3, 2026 inventory additions
 
-Four newly photographed, single-unit items were added using the owner's original images. For the three earlier arrivals, the photo processing consists of resized WebP copies, rotation of the cardholder photographs and editorial collages assembled from original photographs. The BCX addition has four separate photo-derived studio-white product images, including a marked illustrative side perspective. No brand logo or woven-label lettering was generated or replaced.
+Four newly photographed, single-unit items were added using the owner's original images. For the three earlier arrivals, the photo processing consists of resized WebP copies, rotation of the cardholder photographs and editorial collages assembled from original photographs. The BCX addition uses four studio-white ghost-mannequin visuals (including a collage). Mannequin views are AI-edited and illustrative; the real photographed brand and size label is preserved in the collage.
 
 | Item | Confirmed size | Original source photographs | Public product ID |
 | --- | --- | --- | --- |
@@ -15,7 +15,11 @@ Four newly photographed, single-unit items were added using the owner's original
 
 ## BCX trouser listing
 
-The black BCX flared dress trousers are listed for **US$45**, one unit, size **3** according to the original tag. Fine dark pinstripes, a V-seamed front waistband and two button details on the rear are visible. The source photos show some wrinkles and lint. We have not inferred fabric composition, condition as new, or precise measurements. The three unedited source JPEGs remain archived in `assets/products/clothes/` for authenticity. The actual public gallery now uses exactly **four separate white-background WebP images** under the same folder, ordered **collage → front → back → illustrative side**. The collage has the **photographed BCX wordmark and size-3 label** (no regenerated logo); the side is a geometric, illustrative perspective inferred from the supplied front photograph, not evidence of unseen side construction. The garment cutouts are photo-derived, without invented condition, pocket placement or sizing measurements.
+BCX black, fine-pinstriped flared dress trousers, size **3** as verified from the authentic label, listed at **US$45**, one unit. The original front photograph shows a wide V-shaped waistband; the original rear photograph shows two button details. No precise waist or inseam measurement or new/like-new condition is asserted.
+
+**Required visual standard:** Studio-white **invisible-mannequin / ghost-mannequin** views, with realistic garment volume, a hollow waistband and flared trouser legs. Four separate images, in exactly this order: **collage → front → back → side**. The three mannequin renderings are AI-edited visualizations based on the supplied garment photos, so 3D form, drape, and any unphotographed details are illustrative. The side is not a verified original photograph.
+
+The collage includes a cropped **original photographed BCX label**, not a generated transcription, maintaining genuine branding and size provenance. The source photographs are preserved as `bcx_black_pinstripe_flared_trousers_3_front.jpeg`, `..._back.jpeg` and `..._label.jpeg` in `assets/products/clothes/` and remain available for comparison. The four website WebP assets have a cache-busting query `?v=20261203-ghost-mannequin-1` so browsers load the revised images.
 
 ## Selling prices
 
