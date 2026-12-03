@@ -1713,6 +1713,36 @@
       description: {"es":"Chaleco polar masculino TUNNEL homme talla XL, sin mangas, con cuello alto, cierre frontal completo, dos bolsillos delanteros verticales y cordón de ajuste en la parte inferior. Conserva etiqueta colgante; espalda lisa.","en":"Men's TUNNEL homme size XL sleeveless fleece vest, with stand collar, full-length zip, two vertical front pockets and adjustable drawcord at hem. Original hang tag attached; plain back."},
       photoNote: {es: 'Collage y fotografías originales del artículo. La vista sobre maniquí invisible todavía no está disponible; no se han inventado detalles de construcción.', en:'Collage and actual item photographs. A ghost-mannequin visualization is not yet available; no unseen details were invented.'},
       images: productImages('mens-dec03/tunnel-homme-fleece-vest-xl', [['collage.webp?v=20261203-men-knit-1', "Collage", "Collage"], ['original-1.webp', "Frente original", "Frente original"], ['original-3.webp', "Espalda original", "Espalda original"], ['original-2.webp', "Etiqueta original", "Etiqueta original"]])
+    },
+    {
+      id: 'vs-navy-boyshort-small', department: 'women', category: 'underwear', underwearStyle: 'plain',
+      brand: "Victoria’s Secret", name: {"es":"Panty tipo bóxer azul marino con bordado","en":"Navy Logo-Waistband Boyshort Underwear"},
+      price: 13, priceUnit: {es:'c/u',en:'each'}, size: 'S/P',
+      color: {"es":"Azul marino oscuro","en":"Dark navy"}, quantity: 1,
+      stock: {es:'1 disponible · talla S/P',en:'1 available · size S/P'},
+      description: {"es":"Panty tipo bóxer Victoria’s Secret de color azul marino oscuro, con pretina ancha y bordado cursivo azul turquesa «Victoria’s Secret». Etiqueta original talla S/P con etiqueta de cartón. Una unidad; precio individual US$13.","en":"Dark-navy Victoria’s Secret boyshort-cut underwear, with wide waistband and teal embroidered cursive Victoria’s Secret lettering. Original size S/P label and paper hangtag. One piece, individual price US$13."},
+      photoNote: {es:'Vistas aisladas y collage editados a partir de las fotografías reales del artículo; se conserva el diseño, las costuras y el estampado. La vista de etiqueta es una fotografía original. No se han inventado ángulos no documentados.', en:'Background-isolated photos and collage edited from actual product photographs; print, cut and seams follow the real item. Label image is an original photograph. Unphotographed views are not invented.'},
+      images: productImages('clothes/underwear-new-small/vs-navy-small', [['collage.webp?v=20261203-small-underwear-1', 'Collage', 'Collage'], ['front.webp', 'Frente', 'Front'], ['label.webp', 'Etiqueta original', 'Original label']])
+    },
+    {
+      id: 'vs-purple-floral-lace-small', department: 'women', category: 'underwear', underwearStyle: 'lace',
+      brand: "Victoria’s Secret", name: {"es":"Panty morado con banda de encaje floral","en":"Purple Floral-Lace Waistband Underwear"},
+      price: 13, priceUnit: {es:'c/u',en:'each'}, size: 'S/P',
+      color: {"es":"Morado lavanda","en":"Lavender purple"}, quantity: 1,
+      stock: {es:'1 disponible · talla S/P',en:'1 available · size S/P'},
+      description: {"es":"Panty Victoria’s Secret de color morado con banda ancha de encaje floral y borde festoneado, panel inferior de punto liso y costuras visibles. Etiqueta talla S/P con etiqueta de cartón. Una unidad a US$13.","en":"Purple Victoria’s Secret underwear with a broad scalloped floral-lace waistband, smooth-knit lower panel and visible stitching. Size S/P with paper tag. One piece at US$13."},
+      photoNote: {es:'Vistas aisladas y collage editados a partir de las fotografías reales del artículo; se conserva el diseño, las costuras y el estampado. La vista de etiqueta es una fotografía original. No se han inventado ángulos no documentados.', en:'Background-isolated photos and collage edited from actual product photographs; print, cut and seams follow the real item. Label image is an original photograph. Unphotographed views are not invented.'},
+      images: productImages('clothes/underwear-new-small/vs-purple-lace-small', [['collage.webp?v=20261203-small-underwear-1', 'Collage', 'Collage'], ['front.webp', 'Frente', 'Front'], ['back.webp', 'Espalda', 'Back'], ['label.webp', 'Etiqueta original', 'Original label']])
+    },
+    {
+      id: 'pink-lilac-selfie-love-small', department: 'women', category: 'underwear', underwearStyle: 'print',
+      brand: "Victoria’s Secret PINK", name: {"es":"Panty lila PINK «selfie love» de borde ondulado","en":"PINK Pale-Lilac Selfie Love Scalloped Underwear"},
+      price: 13, priceUnit: {es:'c/u',en:'each'}, size: 'S/P/CH',
+      color: {"es":"Lila claro","en":"Pale lilac"}, quantity: 1,
+      stock: {es:'1 disponible · talla S/P/CH',en:'1 available · size S/P/CH'},
+      description: {"es":"Panty PINK de Victoria’s Secret en lila claro con estampado blanco «selfie love» y corazón atravesado por una flecha. Borde inferior ondulado, costura posterior central y etiqueta interior talla S/P/CH (170/68A). Una unidad a US$13.","en":"Pale-lilac Victoria’s Secret PINK underwear with white «selfie love» text and arrow-through-heart graphic, scalloped lower edge, center-back seam and interior size S/P/CH (170/68A) marking. One piece at US$13."},
+      photoNote: {es:'Vistas aisladas y collage editados a partir de las fotografías reales del artículo; se conserva el diseño, las costuras y el estampado. La vista de etiqueta es una fotografía original. No se han inventado ángulos no documentados.', en:'Background-isolated photos and collage edited from actual product photographs; print, cut and seams follow the real item. Label image is an original photograph. Unphotographed views are not invented.'},
+      images: productImages('clothes/underwear-new-small/pink-selfie-love-small', [['collage.webp?v=20261203-small-underwear-1', 'Collage', 'Collage'], ['front.webp', 'Frente', 'Front'], ['back.webp', 'Espalda', 'Back'], ['label.webp', 'Etiqueta original', 'Original label']])
     }
   ];
 
