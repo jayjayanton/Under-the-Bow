@@ -4,7 +4,7 @@ import {dirname, resolve} from 'node:path';
 
 // The generated HTML documents are published directly by GitHub Pages.
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const version = '20261203-ann-trio-1';
+const version = '20261203-baby-stock-1';
 const icon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>';
 const bag = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 7h14l1 14H4L5 7Z"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/></svg>';
 const gift = '<svg viewBox="0 0 160 160" fill="none" stroke="currentColor" aria-hidden="true"><path stroke-width="2" d="M29 72h102v60H29zM22 55h116v19H22zM71 55h18v77"/><path stroke-width="2.4" d="M80 55C34 56 35 20 53 24c16 4 27 31 27 31Zm0 0c46 1 45-35 27-31-16 4-27 31-27 31Z"/><path stroke-width="1.4" d="m74 54-15 25m27-25 15 25"/></svg>';
@@ -13,6 +13,7 @@ const nav = page => [
   ['women', 'women.html', 'women', 'Mujer'],
   ['underwear', 'underwear.html', 'underwear', 'Ropa interior'],
   ['men', 'men.html', 'men', 'Hombre'],
+  ['kids', 'kids.html', 'kids', 'Niños'],
   ['beauty', 'beauty.html', 'beauty', 'Belleza'],
   ['shop', 'shop.html', 'shopAll', 'Ver todo']
 ].map(([key, href, label, text]) => `<a href="${href}" data-nav="${key}" data-i18n="${label}"${page === key ? ' aria-current="page"' : ''}>${text}</a>`).join('');
@@ -32,7 +33,7 @@ function header(page) {
 function footer() {
   return `<footer class="site-footer"><div class="wrap footer-main">
     <div class="footer-brand"><a href="./">Under the Bow<span>The Holiday Gift Shop</span></a><p data-i18n="footerIntro">Moda, belleza y detalles para regalar. Una pequeña selección, elegida con intención.</p></div>
-    <div><h2 data-i18n="explore">Explora</h2><a href="women.html" data-i18n="women">Mujer</a><a href="underwear.html" data-i18n="underwear">Ropa interior</a><a href="men.html" data-i18n="men">Hombre</a><a href="beauty.html" data-i18n="beauty">Belleza</a><a href="shop.html" data-i18n="shopAll">Ver todo</a></div>
+    <div><h2 data-i18n="explore">Explora</h2><a href="women.html" data-i18n="women">Mujer</a><a href="underwear.html" data-i18n="underwear">Ropa interior</a><a href="men.html" data-i18n="men">Hombre</a><a href="kids.html" data-i18n="kids">Niños</a><a href="beauty.html" data-i18n="beauty">Belleza</a><a href="shop.html" data-i18n="shopAll">Ver todo</a></div>
     <div><h2 data-i18n="yourPurchase">Tu compra</h2><a href="how-to-buy.html" data-i18n="how">Cómo comprar</a><p data-i18n="footerHelp">Consulta por uno o varios artículos en WhatsApp. Confirmamos disponibilidad, precio y entrega antes del pago.</p></div>
   </div><div class="wrap footer-bottom"><span>© <span id="year">2026</span> Under the Bow</span><span data-i18n="locationCurrency">Quito, Ecuador · Precios en USD</span><span data-i18n="limitedSelection">Selección en cantidades limitadas</span></div></footer>`;
 }
@@ -69,6 +70,7 @@ const pages = [
   ['women.html', 'women', 'Ropa de mujer', 'Explora tops, camisetas, faldas, pantalones y ropa interior de Under the Bow. Consulta fotografías, tallas y disponibilidad.', collection('women', 'Mujer', 'Piezas para vestir a tu manera. Tops, camisetas, faldas, pantalones y ropa interior en una selección de cantidades limitadas.')],
   ['underwear.html', 'underwear', 'Ropa interior', 'Victoria’s Secret, talla M: US$13 por par o combina 3 por US$35. Consulta fotos y disponibilidad por estilo.', collection('underwear', 'Ropa interior', 'Victoria’s Secret, talla M. Elige entre lisos, encaje y corazones; descubre cada estilo desde todos sus ángulos.')],
   ['men.html', 'men', 'Ropa de hombre', 'Explora las camisas de vestir y polos de Under the Bow. Consulta fotografías, tallas y disponibilidad.', collection('men', 'Hombre', 'Camisas de vestir y polos para el día a día y ocasiones especiales. Explora los detalles, las tallas y la disponibilidad de cada prenda.')],
+  ['kids.html', 'kids', 'Ropa de bebés y niños', 'Explora bodys, pijamas enterizas y prendas para bebé. Consulta tallas, fotografías y disponibilidad.', collection('kids', 'Niños', 'Bodys, pijamas enterizas y prendas para los más pequeños. Consulta tallas y disponibilidad de cada artículo.')],
   ['beauty.html', 'beauty', 'Belleza y accesorios', 'Explora mascarillas PINK, estuches Lancôme, maquillaje y labiales. Revisa el estado, las fotos y la disponibilidad de cada artículo.', collection('beauty', 'Belleza y accesorios', 'Un toque de color, un detalle especial. Descubre mascarillas, maquillaje, labiales y estuches.')],
   ['shop.html', 'shop', 'La colección', 'Toda la colección de ropa de mujer y hombre, belleza y accesorios de Under the Bow. Busca por marca, producto o talla.', collection('shop', 'La colección', 'Todos nuestros favoritos en un solo lugar. Encuentra el detalle que estabas buscando.')],
   ['product.html', 'product', 'Detalle del producto', 'Fotografías, características y disponibilidad de cada pieza de Under the Bow.', product],

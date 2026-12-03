@@ -1485,6 +1485,71 @@
         ['sugared-maple-label.webp', 'Sugared Maple', 'Sugared Maple'],
         ['visionary-label.webp', 'Visionary', 'Visionary']
       ])
+    },
+    {
+      id: 'jones-collection-burgundy-satin-knit-top',
+      department: 'women', category: 'tops', brand: 'Jones New York Collection',
+      name: {es: 'Top rojo sin mangas de satén y punto', en: 'Burgundy Satin-and-Knit Sleeveless Top'},
+      price: 45, priceUnit: noUnit, size: 'M',
+      color: {es: 'Rojo cereza oscuro', en: 'Deep cherry red'},
+      quantity: 1,
+      stock: {es: 'Con etiqueta original · 1 disponible', en: 'Original tag attached · 1 available'},
+      description: {
+        es: 'Top sin mangas Jones New York Collection, talla M. Delantero de tejido liso y lustroso, espalda de punto, escote redondo y bordes y pretina acanalados. Conserva su etiqueta de cartón; fabricado en China según la etiqueta interior.',
+        en: 'Jones New York Collection sleeveless top in size M. Smooth, lustrous front, knit back, round neckline, and ribbed collar, armhole trims, and hem. Original paper tag attached; made in China according to its sewn label.'
+      },
+      photoNote: {
+        es: 'Las vistas de maniquí invisible se crearon con IA a partir de fotos originales del frente y la espalda. El ajuste y el perfil son ilustrativos. La etiqueta reproducida es una fotografía original de esta misma prenda.',
+        en: 'Ghost-mannequin views were AI-assisted using original front and back photographs. Fit and side view are illustrative. The label image is an original photo of this item.'
+      },
+      images: garmentGallery('jones-collection-burgundy-satin-knit-top')
+    },
+    {
+      id: 'carters-whale-2way-zip-sleeper-9m',
+      department: 'kids', category: 'sleepers', brand: 'Carter’s',
+      name: {es: 'Pijama enteriza con ballenas y cierre doble', en: 'Whale-Print Two-Way-Zip Footed Sleeper'},
+      price: 20, priceUnit: noUnit, size: '9 M',
+      color: {es: 'Gris claro y azul grisáceo', en: 'Light gray and slate blue'},
+      quantity: 1,
+      stock: {es: 'Con etiquetas originales · 1 disponible', en: 'Original tags attached · 1 available'},
+      description: {
+        es: 'Pijama enteriza Carter’s de 9 meses, manga larga y pies cubiertos. Estampado de ballenas azules sobre fondo gris con pequeños detalles anaranjados. Cierre frontal de dos vías y solapa protectora en el cuello. Conserva etiquetas originales.',
+        en: 'Carter’s footed one-piece sleeper, size 9 months, with long sleeves. Blue whale print on light gray with small orange accents, a front two-way zipper, and a protective neckline tab. Original tags attached.'
+      },
+      photoNote: {
+        es: 'El collage y las imágenes adicionales muestran la prenda fotografiada por su parte delantera, junto a detalles reales del cierre y la etiqueta de talla. No se dispone de una fotografía de la espalda; no se ha inventado una vista posterior.',
+        en: 'The collage and other gallery images show the actual photographed front, zipper details, and size marking. No original back photograph was supplied, so a back view has not been invented.'
+      },
+      images: productImages('kids/carters-whale-2way-zip-sleeper-9m', [
+        ['collage.webp?v=20261203-baby-1', 'Collage', 'Collage'],
+        ['front.webp', 'Frente', 'Front'],
+        ['zip-detail.webp', 'Cierre de dos vías · detalle original', 'Two-way zipper · original detail'],
+        ['label.webp', 'Etiqueta original · 9 meses', 'Original label · 9 months']
+      ])
+    },
+    {
+      id: 'gerber-white-bodysuit-3-6m',
+      department: 'kids', category: 'bodysuits', brand: 'Gerber',
+      name: {es: 'Body blanco liso de manga corta', en: 'Plain White Short-Sleeve Onesie'},
+      price: 9, priceUnit: {es: 'c/u', en: 'each'}, size: '3–6 M',
+      color: {es: 'Blanco', en: 'White'},
+      quantity: 6,
+      stock: {es: '6 unidades disponibles · precio por unidad', en: '6 available · price per piece'},
+      description: {
+        es: 'Body blanco Gerber Onesies®, talla 3 a 6 meses, manga corta, hombros cruzados y cierre inferior con tres broches a presión. Seis unidades del mismo modelo; se puede consultar por una o varias, hasta agotar existencias. La etiqueta indica fabricación en Etiopía.',
+        en: 'White Gerber Onesies® bodysuit in size 3–6 months, with short sleeves, overlapping shoulder openings, and three bottom snaps. Six units of this same style are available individually or together. The label indicates made in Ethiopia.'
+      },
+      photoNote: {
+        es: 'La foto original muestra una unidad representativa de las seis y su etiqueta. Frente, espalda y perfil de catálogo son recreaciones con IA; la espalda, el perfil y el ajuste son ilustrativos. El recorte de la etiqueta procede de la foto original. No se ha confirmado la composición textil.',
+        en: 'The original photo shows one representative of six pieces and its label. The catalog front, back and side were recreated with AI; the back, side and fit are illustrative. The label crop is from the original photo. Fabric composition is unconfirmed.'
+      },
+      images: productImages('kids/gerber-white-onesie-3-6m', [
+        ['collage.webp?v=20261203-baby-1', 'Collage · 6 disponibles', 'Collage · 6 available'],
+        ['front.webp', 'Frente', 'Front'],
+        ['back.webp', 'Espalda ilustrativa', 'Illustrative back'],
+        ['side.webp', 'Perfil ilustrativo', 'Illustrative side'],
+        ['label.webp', 'Etiqueta original · talla 3–6 M', 'Original size label · 3–6 M']
+      ])
     }
   ];
 
