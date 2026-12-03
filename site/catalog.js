@@ -1608,12 +1608,12 @@
       id: 'pink-love-leopard-tote',
       department: 'beauty', category: 'accessories', brand: 'Victoria’s Secret PINK',
       name: {es: 'Bolso rosa LOVE PINK con estampado animal', en: 'LOVE PINK Leopard-Print Pink Tote'},
-      price: null, priceUnit: noUnit, size: '',
+      price: 26, priceUnit: noUnit, size: '',
       color: {es: 'Rosa fucsia animal print', en: 'Hot pink leopard print'},
       quantity: 1, stock: {es: '1 bolso disponible', en: '1 tote available'},
       description: {
-        es: 'Bolso grande PINK con estampado animal en dos tonos de rosa, letras negras LOVE PINK en el frente, base de tela rosa intenso, asas estampadas y distintivo PINK cosido en el reverso. Una pieza disponible. Precio por confirmar.',
-        en: 'PINK tote with two-tone pink animal print, black LOVE PINK front lettering, solid hot-pink fabric base, printed handles and sewn PINK badge on the reverse. One available; price to be confirmed.'
+        es: 'Bolso grande PINK con estampado animal en dos tonos de rosa, letras negras LOVE PINK en el frente, base de tela rosa intenso, asas estampadas y distintivo PINK cosido en el reverso. Una pieza disponible. Precio US$26, negociable.',
+        en: 'PINK tote with two-tone pink animal print, black LOVE PINK front lettering, solid hot-pink fabric base, printed handles and sewn PINK badge on the reverse. One available; asking price US$26, negotiable.'
       },
       photoNote: {es:'Imagen de estudio ilustrativa, reconstruida con IA a partir de fotografías del bolso original. Se presenta erguido, con volumen natural, sobre fondo blanco. Las proporciones y el calce pueden variar respecto al producto físico. No se muestran fotografías con el fondo de una habitación.', en:'Illustrative AI-assisted studio image based on photographs of the actual bag. Shown upright with natural volume on white; proportions and shape may differ from the physical item. No room-background photographs are shown.'},
       images: productImages('bags/studio-v2', [['pink-love.webp?v=20261203-studio-bags-1', 'Frente · foto de estudio', 'Front · studio view']])
@@ -1651,9 +1651,9 @@
     },
     {
       id: 'pink-holographic-tote', department: 'beauty', category: 'accessories', brand: "Victoria’s Secret PINK",
-      name: {"es":"Bolso PINK holográfico iridiscente","en":"PINK Iridescent Holographic Tote"}, price: null, priceUnit: noUnit, size: "",
+      name: {"es":"Bolso PINK holográfico iridiscente","en":"PINK Iridescent Holographic Tote"}, price: 22, priceUnit: noUnit, size: "",
       color: {"es":"Plateado holográfico multicolor","en":"Iridescent silver rainbow"}, quantity: 1,
-      stock: {es:'1 disponible · precio por confirmar', en:'1 available · price to be confirmed'},
+      stock: {es:'1 disponible · precio negociable', en:'1 available · negotiable price'},
       description: {"es":"Bolso tote de superficie reflectante multicolor con letras grandes PINK plateadas, asas negras y base de esquinas recortadas. Se muestran el frente y reverso originales; no se ha confirmado el material de fabricación.","en":"Reflective multicolor tote with large silver PINK letters, black handles and chamfered lower corners. Actual front and reverse photographs shown; fabric composition unverified."},
       photoNote: {es:'Imagen de estudio ilustrativa, reconstruida con IA a partir de fotografías del bolso original. Se presenta erguido, con volumen natural, sobre fondo blanco. Las proporciones y el calce pueden variar respecto al producto físico. No se muestran fotografías con el fondo de una habitación.', en:'Illustrative AI-assisted studio image based on photographs of the actual bag. Shown upright with natural volume on white; proportions and shape may differ from the physical item. No room-background photographs are shown.'},
       images: productImages('bags/studio-v2', [['pink-holographic.webp?v=20261203-studio-bags-1', 'Frente · foto de estudio', 'Front · studio view']])
