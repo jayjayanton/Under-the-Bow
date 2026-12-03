@@ -1683,6 +1683,42 @@
         ['back.webp', 'Reverso', 'Reverse'],
         ['detail.webp', 'Etiqueta con precio original', 'Original price tag']
       ])
+    },
+    {
+      id: 'pink-holographic-tote', department: 'beauty', category: 'accessories', brand: "Victoria’s Secret PINK",
+      name: {"es":"Bolso PINK holográfico iridiscente","en":"PINK Iridescent Holographic Tote"}, price: null, priceUnit: noUnit, size: "",
+      color: {"es":"Plateado holográfico multicolor","en":"Iridescent silver rainbow"}, quantity: 1,
+      stock: {es:'1 disponible · precio por confirmar', en:'1 available · price to be confirmed'},
+      description: {"es":"Bolso tote de superficie reflectante multicolor con letras grandes PINK plateadas, asas negras y base de esquinas recortadas. Se muestran el frente y reverso originales; no se ha confirmado el material de fabricación.","en":"Reflective multicolor tote with large silver PINK letters, black handles and chamfered lower corners. Actual front and reverse photographs shown; fabric composition unverified."},
+      photoNote: {es:'Collage de fotografías originales de la prenda real. No se han inventado vistas no fotografiadas.', en:'Collage of actual item photographs. Unphotographed angles have not been invented.'},
+      images: productImages('accessories-batch/pink-holographic-tote', [['collage.webp?v=20261203-batch-2', "Collage", "Collage"], ['original-1.webp', "Frente original", "Frente original"], ['original-2.webp', "Reverso original", "Reverso original"]])
+    },
+    {
+      id: 'aeropostale-aero87-navy-tote', department: 'beauty', category: 'accessories', brand: "Aéropostale",
+      name: {"es":"Bolso azul marino AÉRO 87 POSTALE","en":"Navy AÉRO 87 POSTALE Tote"}, price: null, priceUnit: noUnit, size: "",
+      color: {"es":"Azul marino, crema y violeta","en":"Navy, cream and purple"}, quantity: 1,
+      stock: {es:'1 disponible · precio por confirmar', en:'1 available · price to be confirmed'},
+      description: {"es":"Bolso tote azul marino Aéropostale con letras crema AÉRO POSTALE y números 87 morados aplicados al frente. Fotografía delantera original disponible; no se dispone de foto del reverso ni etiqueta interna.","en":"Navy Aéropostale tote with cream AÉRO POSTALE lettering and raised purple 87 numerals. Original front photo supplied; back and internal label not photographed."},
+      photoNote: {es:'Collage de fotografías originales de la prenda real. No se han inventado vistas no fotografiadas.', en:'Collage of actual item photographs. Unphotographed angles have not been invented.'},
+      images: productImages('accessories-batch/aeropostale-aero87-navy-tote', [['collage.webp?v=20261203-batch-2', "Collage", "Collage"], ['original-1.webp', "Frente original", "Frente original"]])
+    },
+    {
+      id: 'croft-barrow-classic-fit-grey-trousers-36x32', department: 'men', category: 'trousers', brand: "Croft & Barrow",
+      name: {"es":"Pantalón de vestir gris Classic Fit","en":"Gray Classic Fit Dress Trousers"}, price: null, priceUnit: noUnit, size: "36×32",
+      color: {"es":"Gris","en":"Gray"}, quantity: 1,
+      stock: {es:'1 disponible · precio por confirmar', en:'1 available · price to be confirmed'},
+      description: {"es":"Pantalón de vestir masculino Croft & Barrow Classic Fit talla 36×32, con pliegues frontales, trabillas, cierre delantero y bajos doblados. Conserva etiqueta colgante original. Fotografías del frente y las etiquetas; la espalda no fue documentada.","en":"Men's Croft & Barrow Classic Fit gray dress trousers, size 36×32, with front pleats, belt loops, front closure and turned-up hems. Original hang tag remains. Front and label photographs supplied; back was not documented."},
+      photoNote: {es:'Collage de fotografías originales de la prenda real. No se han inventado vistas no fotografiadas.', en:'Collage of actual item photographs. Unphotographed angles have not been invented.'},
+      images: productImages('accessories-batch/croft-barrow-classic-fit-grey-trousers-36x32', [['collage.webp?v=20261203-batch-2', "Collage", "Collage"], ['original-1.webp', "Frente original", "Frente original"], ['original-2.webp', "Etiqueta de marca", "Etiqueta de marca"], ['original-3.webp', "Talla original", "Talla original"]])
+    },
+    {
+      id: 'covington-beige-ribbed-halfzip-sweater-m', department: 'men', category: 'sweaters', brand: "Covington",
+      name: {"es":"Suéter beige acanalado con cierre medio","en":"Beige Ribbed Half-Zip Sweater"}, price: null, priceUnit: noUnit, size: "M",
+      color: {"es":"Beige tostado","en":"Tan beige"}, quantity: 1,
+      stock: {es:'1 disponible · precio por confirmar', en:'1 available · price to be confirmed'},
+      description: {"es":"Suéter masculino Covington talla M, de punto acanalado con franjas horizontales en relieve, cuello alto con cierre medio y puños y bajo tejidos. Etiqueta interior indica fabricación en Bangladesh. Se incluyen fotos del frente, etiqueta y espalda.","en":"Men's Covington size M tan ribbed sweater with horizontal raised knit bands, stand collar with half zipper, ribbed cuffs and hem. Interior label states made in Bangladesh. Front, tag and back photos included."},
+      photoNote: {es:'Collage de fotografías originales de la prenda real. No se han inventado vistas no fotografiadas.', en:'Collage of actual item photographs. Unphotographed angles have not been invented.'},
+      images: productImages('accessories-batch/covington-beige-ribbed-halfzip-sweater-m', [['collage.webp?v=20261203-batch-2', "Collage", "Collage"], ['original-1.webp', "Frente original", "Frente original"], ['original-2.webp', "Etiqueta original", "Etiqueta original"], ['original-3.webp', "Espalda original", "Espalda original"]])
     }
   ];
 

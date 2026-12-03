@@ -508,7 +508,7 @@
   let category = params.get('category') || 'all';
   let sort = ['featured', 'price-asc', 'price-desc', 'name'].includes(params.get('sort')) ? params.get('sort') : 'featured';
   let query = params.get('q') || '';
-  const categoryKeys = page === 'underwear' ? ['all', 'plain', 'lace', 'print'] : page === 'women' ? ['all', 'tshirts', 'tops', 'sweaters', 'skirts', 'trousers', 'swimwear', 'bras', 'underwear', 'socks'] : page === 'men' ? ['all', 'dressshirts', 'polos'] : page === 'kids' ? ['all', 'bodysuits', 'sleepers', 'skirts'] : page === 'beauty' ? ['all', 'cases', 'accessories', 'makeup', 'lips', 'skincare'] : ['all', 'women', 'men', 'kids', 'beauty'];
+  const categoryKeys = page === 'underwear' ? ['all', 'plain', 'lace', 'print'] : page === 'women' ? ['all', 'tshirts', 'tops', 'sweaters', 'skirts', 'trousers', 'swimwear', 'bras', 'underwear', 'socks'] : page === 'men' ? ['all', 'dressshirts', 'polos', 'trousers', 'sweaters'] : page === 'kids' ? ['all', 'bodysuits', 'sleepers', 'skirts'] : page === 'beauty' ? ['all', 'cases', 'accessories', 'makeup', 'lips', 'skincare'] : ['all', 'women', 'men', 'kids', 'beauty'];
   if (!categoryKeys.includes(category)) category = 'all';
 
   function syncListingURL() {
