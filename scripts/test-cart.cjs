@@ -10,6 +10,7 @@ const catalogContext = {window: {}};
 vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../site/catalog.js'), 'utf8'), catalogContext);
 const catalog = JSON.parse(JSON.stringify(catalogContext.window.BOW_CATALOG));
 const offer = JSON.parse(JSON.stringify(catalogContext.window.BOW_UNDERWEAR_OFFER));
+const lipstickOffer = JSON.parse(JSON.stringify(catalogContext.window.BOW_LIPSTICK_OFFER));
 
 // Fixtures only add states the public catalog does not currently contain.
 const fixture = [
@@ -29,7 +30,7 @@ const fixture = [
   {id: 'cents-item', name: {es: 'Decimales', en: 'Decimals'}, price: 0.1, quantity: 3},
   {id: 'odd&id', name: {es: 'Tono ámbar & rosa', en: 'Amber & pink'}, price: 2, variants: [{id: 'a&b ?', name: {es: 'A & B', en: 'A & B'}, quantity: 1}]}
 ];
-const model = create([...catalog, ...fixture], offer);
+const model = create([...catalog, ...fixture], offer, lipstickOffer);
 let passed = 0;
 function test(label, run) { run(); passed += 1; console.log('PASS ' + label); }
 const selection = (productId, quantity = 1, variantId = '') => ({productId, variantId, quantity});
@@ -172,6 +173,75 @@ test('the browser export and CommonJS entry expose the same public API', () => {
   assert.equal(typeof context.window.BowCartModel.whatsappURL, 'function');
   const cart = context.window.BowCartModel.create(fixture);
   assert.equal(cart.summarize([selection('red-case', 2)]).subtotal, 56);
+});
+
+
+test('Lancôme discount requires all three distinct shades and prices the trio at US$60', () => {
+  const shade = id => selection('lancome-color-design', 1, id);
+  const one = model.summarize([shade('debut')]);
+  const two = model.summarize([shade('debut'), shade('visionary')]);
+  const three = model.summarize([shade('debut'), shade('sugared-maple'), shade('visionary')]);
+  assert.equal(one.subtotal, 25);
+  assert.equal(two.subtotal, 50);
+  assert.equal(two.lipstickDiscount, 0);
+  assert.equal(three.regularSubtotal, 75);
+  assert.equal(three.lipstickDiscount, 15);
+  assert.equal(three.lipstickBundles, 1);
+  assert.equal(three.subtotal, 60);
+  assert.equal(model.summarize([shade('debut'), shade('debut'), shade('sugared-maple')]).discount, 0);
+  assert.equal(model.summarize(model.remove(three.lines, model.key('lancome-color-design', 'debut'))).lipstickDiscount, 0);
+});
+
+test('underwear and lipstick discounts accumulate without miscounting or mislabeling', () => {
+  const lines = [selection('lancome-color-design', 1, 'debut'),
+    selection('lancome-color-design', 1, 'sugared-maple'),
+    selection('lancome-color-design', 1, 'visionary'),
+    selection('victorias-secret-white-lace-underwear', 3)];
+  const summary = model.summarize(lines);
+  assert.equal(summary.regularSubtotal, 114);
+  assert.equal(summary.lipstickDiscount, 15);
+  assert.equal(summary.underwearDiscount, 3);
+  assert.equal(summary.discount, 18);
+  assert.equal(summary.subtotal, 96);
+  const message = model.message(lines, {language: 'en', baseURL});
+  assert.match(message, /Lancôme lipstick trio/);
+  assert.match(message, /Underwear discount/);
+  assert.match(message, /Product subtotal: US\\$96/);
+  assert.match(message, /3 shades for US\\$60/);
+  assert.doesNotMatch(message, /L'Oréal lipsticks/i);
+});
+
+test('invalid lipstick bundle does not produce a discount', () => {
+  const lines = ['debut', 'sugared-maple', 'visionary'].map(id => selection('lancome-color-design', 1, id));
+  for (const invalid of [
+    {...lipstickOffer, total: 90},
+    {...lipstickOffer, variantIds: ['debut', 'debut', 'visionary']},
+    {...lipstickOffer, variantIds: ['debut', 'sugared-maple', 'missing']},
+    {...lipstickOffer, unitPrice: 5}
+  ]) assert.equal(create(catalog, offer, invalid).summarize(lines).discount, 0);
+  assert.equal(create(catalog, offer).summarize(lines).subtotal, 75);
+});
+
+test('new inventory uses original photos, honest unknown prices and the side-zip correction', () => {
+  const pieces = [
+    ['bebe-leopard-side-zip-skirt', 'S', 4],
+    ['bebe-abstract-print-skirt-m', 'M', 4],
+    ['victorias-secret-new-york-heart-cardholder', '', 3]
+  ];
+  for (const [id, size, imageCount] of pieces) {
+    const p = catalog.find(product => product.id === id);
+    assert.ok(p, id);
+    assert.equal(p.size, size);
+    assert.equal(p.price, null);
+    assert.equal(p.quantity, 1);
+    assert.equal(p.images.length, imageCount);
+    for (const picture of p.images) {
+      assert.ok(picture.src.startsWith('assets/products/'), picture.src);
+      assert.ok(fs.existsSync(path.join(__dirname, '..', picture.src)), picture.src);
+    }
+  }
+  const leopard = catalog.find(product => product.id === 'bebe-leopard-side-zip-skirt');
+  assert.match(leopard.description.en, /SIDE of the skirt—not at the front or back/);
 });
 
 console.log('\n' + passed + ' cart checks passed.');

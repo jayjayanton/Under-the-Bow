@@ -4,6 +4,7 @@
   const catalog = window.BOW_CATALOG || [];
   const purchaseConfig = window.BOW_PURCHASE_CONFIG || {};
   const underwearOffer = window.BOW_UNDERWEAR_OFFER;
+  const lipstickOffer = window.BOW_LIPSTICK_OFFER;
   const page = document.body.dataset.page;
   const params = new URLSearchParams(window.location.search);
   const $ = selector => document.querySelector(selector);
@@ -19,11 +20,11 @@
       holidayEdit: 'La selección de Navidad', heroLineOne: 'Pequeños detalles.', heroLineTwo: 'Grandes sonrisas.', heroIntro: 'Moda y belleza para sorprender a alguien especial. O para darte ese gusto.', forHer: 'Para ella', forHim: 'Para él', heroFootnote: 'Piezas seleccionadas · Cantidades limitadas', editorialAlt: 'Top rojo de lentejuelas junto a un estuche negro sobre una superficie de piedra',
       findSomething: 'Encuentra algo especial', shopByDepartment: 'A cada quien, su detalle.', viewCollection: 'Ver la colección', womenTileAlt: 'Top peplum Papaya rojo coral', beautyTileAlt: 'Estuche Lancôme negro con ribete rojo', menTileAlt: 'Polo Merona azul marino de rayas y manga corta', womenTileLine: 'Para salir, celebrar y disfrutar', shopWomen: 'Explorar mujer', beautyTileLine: 'Favoritos para regalar', beautyAndMore: 'Belleza y accesorios', shopBeauty: 'Explorar belleza', menTileLine: 'Camisas y polos para cada ocasión', exploreMen: 'Explorar hombre',
       selectedForYou: 'Elegidos para ti', featuredTitle: 'Detalles que hacen ilusión.', viewAll: 'Ver todos', aPersonalTouch: 'Una compra más personal', shoppingNoteTitle: '¿Encontraste tu favorito?', shoppingNoteText: 'Explora los detalles y las fotos, prepara tu solicitud y confirma tu compra con la tienda.',
-      breadcrumbs: 'Ruta de navegación', collectionEyebrow: 'La colección Under the Bow', womenTitle: 'Mujer', womenIntro: 'Piezas para vestir a tu manera. Tops, camisetas, faldas, pantalones, trajes de baño y ropa interior en una selección de cantidades limitadas.', beautyTitle: 'Belleza y accesorios', beautyIntro: 'Un toque de color, un detalle especial. Descubre maquillaje, labiales y estuches Lancôme.', shopTitle: 'La colección', shopIntro: 'Todos nuestros favoritos en un solo lugar. Encuentra el detalle que estabas buscando.',
-      catalog: 'Catálogo', filterProducts: 'Filtrar productos', sortBy: 'Ordenar', sortFeatured: 'Selección de la tienda', sortLow: 'Precio: menor a mayor', sortHigh: 'Precio: mayor a menor', sortName: 'Nombre: A–Z', noResults: 'No encontramos esa combinación.', noResultsHelp: 'Prueba con otra marca, producto o talla.', clearFilters: 'Restablecer búsqueda', catalogNote: 'Fotografías editadas con IA a partir de los artículos originales. Revisa las vistas y los detalles en cada producto.', crossWomen: 'Completa el detalle con una pieza de nuestra colección de mujer.', crossBeauty: 'Encuentra más ideas en belleza y accesorios.',
+      breadcrumbs: 'Ruta de navegación', collectionEyebrow: 'La colección Under the Bow', womenTitle: 'Mujer', womenIntro: 'Piezas para vestir a tu manera. Tops, camisetas, faldas, pantalones, trajes de baño y ropa interior en una selección de cantidades limitadas.', beautyTitle: 'Belleza y accesorios', beautyIntro: 'Un toque de color, un detalle especial. Descubre maquillaje, labiales, estuches y accesorios.', shopTitle: 'La colección', shopIntro: 'Todos nuestros favoritos en un solo lugar. Encuentra el detalle que estabas buscando.',
+      catalog: 'Catálogo', filterProducts: 'Filtrar productos', sortBy: 'Ordenar', sortFeatured: 'Selección de la tienda', sortLow: 'Precio: menor a mayor', sortHigh: 'Precio: mayor a menor', sortName: 'Nombre: A–Z', noResults: 'No encontramos esa combinación.', noResultsHelp: 'Prueba con otra marca, producto o talla.', clearFilters: 'Restablecer búsqueda', catalogNote: 'Fotografías originales y algunas vistas de catálogo editadas con IA a partir de los artículos. Revisa las vistas y los detalles en cada producto.', crossWomen: 'Completa el detalle con una pieza de nuestra colección de mujer.', crossBeauty: 'Encuentra más ideas en belleza y accesorios.',
       menTitle: 'Hombre', menIntro: 'Camisas de vestir y polos para el día a día y ocasiones especiales. Explora los detalles, las tallas y la disponibilidad de cada prenda.', allMen: 'Todos', dressshirts: 'Camisas de vestir', polos: 'Polos',
       loadingProduct: 'Cargando producto…', relatedTitle: 'También te puede gustar', helpIntro: 'Una pequeña selección de piezas, con atención a cada detalle.', stepChooseTitle: 'Encuentra tu pieza', stepChooseText: 'Explora las colecciones, revisa las fotografías y consulta la talla, el estado y el precio de cada artículo.', stepRequestTitle: 'Prepara tu solicitud', stepRequestText: 'En la página del producto, elige «Solicitar compra» o «Consultar disponibilidad». Puedes copiar el mensaje para compartirlo con la persona de la tienda que te dio este catálogo.', stepConfirmTitle: 'Confirma con la tienda', stepConfirmText: 'Confirma disponibilidad, precio final y entrega antes de pagar. La tienda coordina contigo el enlace de pago de PayPhone.', beforeYouBuy: 'Antes de comprar', helpNote: 'Preparar o copiar una solicitud no envía un pedido ni reserva una pieza. La mayoría de los artículos tienen una sola unidad; revisa la cantidad indicada en cada producto. Esta web no procesa pagos.',
-      all: 'Todas', tshirts: 'Camisetas', tops: 'Tops', skirts: 'Faldas', trousers: 'Pantalones', swimwear: 'Trajes de baño', underwear: 'Ropa interior', cases: 'Estuches', makeup: 'Maquillaje', lips: 'Labiales y brillos', size: 'Talla', color: 'Color', pricePending: 'Precio por confirmar', photos: 'fotos', result: 'producto', results: 'productos', resultsFor: 'Resultados para', clearSearch: 'Quitar búsqueda',
+      all: 'Todas', tshirts: 'Camisetas', tops: 'Tops', skirts: 'Faldas', trousers: 'Pantalones', swimwear: 'Trajes de baño', underwear: 'Ropa interior', cases: 'Estuches', accessories: 'Accesorios', makeup: 'Maquillaje', lips: 'Labiales y brillos', size: 'Talla', color: 'Color', pricePending: 'Precio por confirmar', photos: 'fotos', result: 'producto', results: 'productos', resultsFor: 'Resultados para', clearSearch: 'Quitar búsqueda',
       request: 'Solicitar compra', availability: 'Consultar disponibilidad', requestNote: 'Confirma precio, disponibilidad y entrega con la tienda. La solicitud no reserva el artículo.', photoDetails: 'Acerca de estas fotografías', previous: 'Foto anterior', next: 'Foto siguiente', enlarge: 'Ampliar foto', gallery: 'Galería del producto', viewPhoto: 'Ver foto', notFound: 'No encontramos esta pieza.', notFoundHelp: 'Puedes seguir explorando la colección disponible.',
       close: 'Cerrar', requestMessage: 'Tu mensaje', copyRequest: 'Copiar solicitud', copied: 'Solicitud copiada. Compártela con la tienda para continuar.', copyFallback: 'Selecciona y copia el mensaje para compartirlo con la tienda.', dialogNote: 'Copia el mensaje y compártelo con la persona de la tienda que te dio este catálogo. Preparar esta solicitud no envía un pedido ni realiza un pago.', whatsapp: 'Enviar por WhatsApp', email: 'Enviar por correo',
       titleHome: 'Moda, belleza y regalos', titleWomen: 'Ropa de mujer', titleMen: 'Ropa de hombre', titleBeauty: 'Belleza y accesorios', titleShop: 'La colección', titleHelp: 'Cómo comprar', titleProduct: 'Detalle del producto',
@@ -36,11 +37,11 @@
       holidayEdit: 'The holiday edit', heroLineOne: 'Little details.', heroLineTwo: 'Lovely surprises.', heroIntro: 'Fashion and beauty for someone special. Including you.', forHer: 'For her', forHim: 'For him', heroFootnote: 'Carefully selected · Limited quantities', editorialAlt: 'Red sequin top beside a black makeup case on a stone surface',
       findSomething: 'Find something special', shopByDepartment: 'A little something for everyone.', viewCollection: 'Shop the collection', womenTileAlt: 'Coral-red Papaya peplum top', beautyTileAlt: 'Black Lancôme makeup case with red trim', menTileAlt: 'Navy striped short-sleeve Merona polo', womenTileLine: 'For going out and celebrating', shopWomen: 'Shop women', beautyTileLine: 'Favorites worth giving', beautyAndMore: 'Beauty & accessories', shopBeauty: 'Shop beauty', menTileLine: 'Shirts and polos for every occasion', exploreMen: 'Shop men',
       selectedForYou: 'Selected for you', featuredTitle: 'Small things. Big smiles.', viewAll: 'View all', aPersonalTouch: 'A more personal purchase', shoppingNoteTitle: 'Found your favorite?', shoppingNoteText: 'Explore the details and photographs, prepare your inquiry, and confirm your purchase with the shop.',
-      breadcrumbs: 'Breadcrumb', collectionEyebrow: 'The Under the Bow collection', womenTitle: 'Women', womenIntro: 'Pieces to make your own. Discover tops, T-shirts, skirts, trousers, swimwear, and underwear in a limited selection.', beautyTitle: 'Beauty & accessories', beautyIntro: 'A little color. A thoughtful detail. Explore Lancôme makeup, lip color, and cases.', shopTitle: 'The collection', shopIntro: 'All our favorites in one place. Find the little detail you have been looking for.',
-      catalog: 'Catalog', filterProducts: 'Filter products', sortBy: 'Sort by', sortFeatured: 'Our selection', sortLow: 'Price: low to high', sortHigh: 'Price: high to low', sortName: 'Name: A–Z', noResults: 'No pieces match this combination.', noResultsHelp: 'Try another brand, product, or size.', clearFilters: 'Reset search', catalogNote: 'Catalog photographs are edited with AI from the original items. Explore every view and detail on the product pages.', crossWomen: 'Complete your gift with a piece from our women’s collection.', crossBeauty: 'Find more gift ideas in beauty and accessories.',
+      breadcrumbs: 'Breadcrumb', collectionEyebrow: 'The Under the Bow collection', womenTitle: 'Women', womenIntro: 'Pieces to make your own. Discover tops, T-shirts, skirts, trousers, swimwear, and underwear in a limited selection.', beautyTitle: 'Beauty & accessories', beautyIntro: 'A little color. A thoughtful detail. Explore makeup, lip color, cases, and accessories.', shopTitle: 'The collection', shopIntro: 'All our favorites in one place. Find the little detail you have been looking for.',
+      catalog: 'Catalog', filterProducts: 'Filter products', sortBy: 'Sort by', sortFeatured: 'Our selection', sortLow: 'Price: low to high', sortHigh: 'Price: high to low', sortName: 'Name: A–Z', noResults: 'No pieces match this combination.', noResultsHelp: 'Try another brand, product, or size.', clearFilters: 'Reset search', catalogNote: 'Original photos and some AI-edited catalog views are based on the actual items. Explore every view and detail on the product pages.', crossWomen: 'Complete your gift with a piece from our women’s collection.', crossBeauty: 'Find more gift ideas in beauty and accessories.',
       menTitle: 'Men', menIntro: 'Dress shirts and polos for everyday plans and special occasions. Explore the details, sizes, and availability of each piece.', allMen: 'All', dressshirts: 'Dress shirts', polos: 'Polos',
       loadingProduct: 'Loading product…', relatedTitle: 'You may also like', helpIntro: 'A small selection of pieces, with attention to every detail.', stepChooseTitle: 'Find your piece', stepChooseText: 'Explore the collections, browse the photographs, and check the size, condition, and price of each item.', stepRequestTitle: 'Prepare your inquiry', stepRequestText: 'On the product page, choose “Request to buy” or “Ask about availability.” Copy the message to share it with the person at the shop who gave you this catalog.', stepConfirmTitle: 'Confirm with the shop', stepConfirmText: 'Confirm availability, the final price, and delivery before paying. The shop arranges a PayPhone payment link with you.', beforeYouBuy: 'Before you buy', helpNote: 'Preparing or copying an inquiry does not send an order or reserve a piece. Most items have a single unit; check the quantity shown on each product. This website does not process payments.',
-      all: 'All', tshirts: 'T-shirts', tops: 'Tops', skirts: 'Skirts', trousers: 'Trousers', swimwear: 'Swimwear', underwear: 'Underwear', cases: 'Cases', makeup: 'Makeup', lips: 'Lip color & gloss', size: 'Size', color: 'Color', pricePending: 'Price to be confirmed', photos: 'photos', result: 'product', results: 'products', resultsFor: 'Results for', clearSearch: 'Clear search',
+      all: 'All', tshirts: 'T-shirts', tops: 'Tops', skirts: 'Skirts', trousers: 'Trousers', swimwear: 'Swimwear', underwear: 'Underwear', cases: 'Cases', accessories: 'Accessories', makeup: 'Makeup', lips: 'Lip color & gloss', size: 'Size', color: 'Color', pricePending: 'Price to be confirmed', photos: 'photos', result: 'product', results: 'products', resultsFor: 'Results for', clearSearch: 'Clear search',
       request: 'Request to buy', availability: 'Ask about availability', requestNote: 'Confirm price, availability, and delivery with the shop. An inquiry does not reserve the item.', photoDetails: 'About these photographs', previous: 'Previous photo', next: 'Next photo', enlarge: 'Enlarge photo', gallery: 'Product gallery', viewPhoto: 'View photo', notFound: 'We could not find this piece.', notFoundHelp: 'You can keep exploring the available collection.',
       close: 'Close', requestMessage: 'Your message', copyRequest: 'Copy inquiry', copied: 'Inquiry copied. Share it with the shop to continue.', copyFallback: 'Select and copy the message to share it with the shop.', dialogNote: 'Copy the message and share it with the person at the shop who gave you this catalog. Preparing this inquiry does not send an order or make a payment.', whatsapp: 'Send via WhatsApp', email: 'Send by email',
       titleHome: 'Fashion, beauty & gifts', titleWomen: 'Women’s clothing', titleMen: 'Men’s clothing', titleBeauty: 'Beauty & accessories', titleShop: 'The collection', titleHelp: 'How to buy', titleProduct: 'Product details',
@@ -50,6 +51,7 @@
   };
   // Keep purchase instructions and all cart interactions bilingual.
   Object.assign(copy.es, {
+    lipstickBundleDiscount: 'Oferta labiales Lancôme · 3 por US$60',
     cart: 'Carrito', openCart: 'Abrir carrito', viewCart: 'Ver carrito', cartTitle: 'Tu carrito',
     addCart: 'Añadir al carrito', inCart: 'En el carrito', chooseShade: 'Elegir tono', shade: 'Tono',
     chooseShadeHelp: 'Elige un tono para añadirlo al carrito o consultar su disponibilidad.',
@@ -75,6 +77,7 @@
     footerHelp: 'Consulta por uno o varios artículos en WhatsApp. Confirmamos disponibilidad, precio y entrega antes del pago.'
   });
   Object.assign(copy.en, {
+    lipstickBundleDiscount: 'Lancôme lipstick trio · 3 for US$60',
     cart: 'Cart', openCart: 'Open cart', viewCart: 'View cart', cartTitle: 'Your cart',
     addCart: 'Add to cart', inCart: 'In your cart', chooseShade: 'Choose a shade', shade: 'Shade',
     chooseShadeHelp: 'Choose a shade to add it to your cart or ask about availability.',
@@ -108,7 +111,7 @@
   const bagIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 7h14l1 14H4L5 7Z"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/></svg>';
   const whatsappIcon = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.87 11.87 0 0 0 12.04 0C5.47 0 .12 5.35.12 11.92c0 2.1.55 4.15 1.59 5.96L.02 24l6.26-1.64a11.9 11.9 0 0 0 5.76 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.45-8.43ZM12.04 21.82a9.9 9.9 0 0 1-5.04-1.38l-.36-.22-3.71.97.99-3.61-.24-.37a9.87 9.87 0 0 1-1.52-5.29c0-5.46 4.44-9.9 9.9-9.9a9.83 9.83 0 0 1 7 2.9 9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.9-9.92 9.9Zm5.44-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.18-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.28.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.08c.15.2 2.09 3.19 5.07 4.47.71.31 1.27.49 1.71.62.72.23 1.38.2 1.9.12.58-.09 1.76-.72 2.01-1.42.25-.69.25-1.29.18-1.41-.08-.12-.28-.2-.57-.34Z"/></svg>';
 
-  const cartModel = window.BowCartModel.create(catalog, underwearOffer);
+  const cartModel = window.BowCartModel.create(catalog, underwearOffer, lipstickOffer);
   const cartStorageKey = 'under-the-bow-cart-v1';
   let cart = [];
   let cartStorageAvailable = true;
@@ -135,6 +138,26 @@
   const offerDescription = () => language === 'es'
     ? `Combina estilos y colores en talla ${underwearOffer.size}. ${money(underwearOffer.total / underwearOffer.quantity)} por par; ahorras ${money(offerSaving())}.`
     : `Mix styles and colors in size ${underwearOffer.size}. ${money(underwearOffer.total / underwearOffer.quantity)} per pair; save ${money(offerSaving())}.`;
+  const lipstickTarget = lipstickOffer && catalog.find(product => product.id === lipstickOffer.productId);
+  const lipstickAvailable = () => Boolean(lipstickTarget && lipstickOffer?.variantIds?.length === 3 &&
+    lipstickOffer.variantIds.every(id => cartModel.resolve({productId: lipstickTarget.id, variantId: id})?.available >= 1));
+  const lipstickTitle = () => language === 'es' ? '3 labiales Lancôme por ' + money(lipstickOffer.total) : '3 Lancôme lipsticks for ' + money(lipstickOffer.total);
+  const lipstickDescription = () => language === 'es'
+    ? 'Lleva Debut, Sugared Maple y Visionary juntos. Precio individual: US$25. Ahorras US$15 al elegir los tres tonos diferentes.'
+    : 'Get Debut, Sugared Maple and Visionary together. Regularly US$25 each; save US$15 when you select all three different shades.';
+  const lipstickPanelMarkup = id => `<div class="offer-copy"><p class="eyebrow">${language === 'es' ? 'Promoción especial' : 'Special offer'}</p><h2 id="${id}">${escape(lipstickTitle())}</h2><p>${escape(lipstickDescription())}</p></div><button class="button button-outline" type="button" data-add-lipstick-trio>${language === 'es' ? 'Añadir los tres al carrito' : 'Add all three to cart'}</button>`;
+  function renderLipstickOffer() {
+    if (page !== 'beauty') return;
+    let panel = $('#lipstick-offer');
+    if (!lipstickAvailable()) {panel?.remove();return;}
+    if (!panel) {
+      panel = document.createElement('section'); panel.id = 'lipstick-offer';
+      panel.className = 'underwear-offer'; panel.setAttribute('aria-labelledby', 'lipstick-offer-title');
+      $('.collection-intro')?.insertAdjacentElement('afterend', panel);
+    }
+    panel.innerHTML = lipstickPanelMarkup('lipstick-offer-title');
+    panel.querySelector('[data-add-lipstick-trio]').addEventListener('click', addLipstickTrioToCart);
+  }
   const offerPanelMarkup = id => `<div class="offer-copy"><p class="eyebrow">${t('comboEyebrow')}</p><h2 id="${id}">${escape(offerTitle())}</h2><p>${escape(offerDescription())}</p></div><button class="button button-outline" type="button" data-choose-combo>${escape(offerAction())}</button>`;
 
   function renderUnderwearOffer() {
@@ -230,6 +253,17 @@
     setCart(next, added ? `${t('addedCart')} · ${added}` : t('maxQuantity'));
   }
 
+  function addLipstickTrioToCart() {
+    if (!lipstickAvailable()) return;
+    const before = cartModel.summarize(cart).quantity;
+    let next = cart;
+    lipstickOffer.variantIds.forEach(variantId => {next = cartModel.add(next, lipstickOffer.productId, variantId, 1);});
+    const after = cartModel.summarize(next);
+    if (after.lipstickBundles !== 1) return;
+    setCart(next, after.quantity > before ? t('addedCart') + ' · ' + (after.quantity - before) : t('inCart'));
+    openCart();
+  }
+
   function setActiveInquiry(lines, kind = 'single', message = '') {
     activeInquiry = {kind, lines: cartModel.sanitize(lines), message};
     updateFloatingWhatsApp();
@@ -249,7 +283,7 @@
     // Keep action links, buttons and quantity inputs mounted while an input blurs.
     // Replacing the dialog here would detach a pending click's original target.
     if (!dialog.querySelector('.cart-header')) {
-      dialog.innerHTML = `<div class="cart-header"><div><p class="eyebrow">Under the Bow</p><h2 id="cart-title"></h2></div><button type="button" class="dialog-close">${closeIcon}</button></div><div class="cart-content"><ul class="cart-items"></ul><details class="cart-message"><summary></summary><label class="sr-only" for="cart-message-text"></label><textarea id="cart-message-text" rows="7" readonly></textarea></details><div class="cart-empty">${bagIcon}<h3></h3><p></p><a class="button button-primary" href="shop.html"></a></div></div><div class="cart-footer"><div class="cart-totals"><div class="cart-total-row" data-cart-regular><span></span><span></span></div><div class="cart-total-row cart-discount"><span></span><span></span></div><div class="cart-total-row cart-subtotal"><span></span><strong></strong></div></div><p class="cart-fine-print" data-cart-pending></p><p class="cart-fine-print" data-cart-note></p><a id="cart-whatsapp" class="button button-whatsapp" target="_blank" rel="noopener noreferrer">${whatsappIcon}<span></span></a><button type="button" id="cart-copy-message" class="button button-primary"></button><button type="button" class="cart-continue"></button></div>`;
+      dialog.innerHTML = `<div class="cart-header"><div><p class="eyebrow">Under the Bow</p><h2 id="cart-title"></h2></div><button type="button" class="dialog-close">${closeIcon}</button></div><div class="cart-content"><ul class="cart-items"></ul><details class="cart-message"><summary></summary><label class="sr-only" for="cart-message-text"></label><textarea id="cart-message-text" rows="7" readonly></textarea></details><div class="cart-empty">${bagIcon}<h3></h3><p></p><a class="button button-primary" href="shop.html"></a></div></div><div class="cart-footer"><div class="cart-totals"><div class="cart-total-row" data-cart-regular><span></span><span></span></div><div class="cart-total-row cart-discount"><span></span><span></span></div><div class="cart-total-row cart-lipstick-discount"><span></span><span></span></div><div class="cart-total-row cart-subtotal"><span></span><strong></strong></div></div><p class="cart-fine-print" data-cart-pending></p><p class="cart-fine-print" data-cart-note></p><a id="cart-whatsapp" class="button button-whatsapp" target="_blank" rel="noopener noreferrer">${whatsappIcon}<span></span></a><button type="button" id="cart-copy-message" class="button button-primary"></button><button type="button" class="cart-continue"></button></div>`;
       dialog.addEventListener('click', async event => {
         const button = event.target.closest('button');
         if (!button || !dialog.contains(button) || button.disabled) return;
@@ -349,11 +383,14 @@
     setText('.cart-empty a', t('viewCollection'));
     dialog.querySelector('.cart-totals').hidden = !summary.quantity;
     dialog.querySelector('[data-cart-regular]').hidden = !summary.discount;
-    dialog.querySelector('.cart-discount').hidden = !summary.discount;
+    dialog.querySelector('.cart-discount').hidden = !summary.underwearDiscount;
+    dialog.querySelector('.cart-lipstick-discount').hidden = !summary.lipstickDiscount;
     setText('[data-cart-regular] > :first-child', t('beforeDiscount'));
     setText('[data-cart-regular] > :last-child', money(summary.regularSubtotal));
     setText('.cart-discount > :first-child', t('bundleDiscount'));
-    setText('.cart-discount > :last-child', '−' + money(summary.discount));
+    setText('.cart-discount > :last-child', '−' + money(summary.underwearDiscount));
+    setText('.cart-lipstick-discount > :first-child', t('lipstickBundleDiscount'));
+    setText('.cart-lipstick-discount > :last-child', '−' + money(summary.lipstickDiscount));
     setText('.cart-subtotal > span', t('subtotal'));
     setText('.cart-subtotal > strong', summary.lines.length && summary.unknownPriceCount === summary.lines.length ? t('pricePending') : money(summary.subtotal));
     dialog.querySelector('[data-cart-pending]').hidden = !summary.unknownPriceCount;
@@ -425,13 +462,13 @@
     const cartAction = product.variants?.length
       ? `<a class="button button-outline cart-add" href="${productURL(product)}">${t('chooseShade')}</a>`
       : `<button class="button button-outline cart-add" type="button" data-add-to-cart="${escape(product.id)}">${t('addCart')}</button>`;
-    return `<article class="product-card" data-product-id="${escape(product.id)}"><a class="product-image" href="${productURL(product)}" aria-label="${escape(name)}"><img src="${escape(previewImage.src)}" alt="${escape(name)}" loading="lazy" decoding="async" width="640" height="800"><span class="image-count" aria-label="${product.images.length} ${t('photos')}">${photoIcon}${product.images.length}</span></a><div class="product-info"><p class="product-brand">${escape(product.brand)}</p><h3><a href="${productURL(product)}">${escape(name)}</a></h3>${metadata ? `<p class="product-meta">${escape(metadata)}</p>` : ''}<p class="product-price${product.price == null ? ' is-pending' : ''}">${priceMarkup(product)}</p>${offerEligible(product) && offerAvailable() ? `<a class="product-offer" href="underwear.html">${language === 'es' ? 'O ' : 'Or '}${escape(offerTitle())}</a>` : ''}<p class="product-stock">${escape(local(product.stock))}</p><div class="product-card-actions">${cartAction}</div></div></article>`;
+    return `<article class="product-card" data-product-id="${escape(product.id)}"><a class="product-image" href="${productURL(product)}" aria-label="${escape(name)}"><img src="${escape(previewImage.src)}" alt="${escape(name)}" loading="lazy" decoding="async" width="640" height="800"><span class="image-count" aria-label="${product.images.length} ${t('photos')}">${photoIcon}${product.images.length}</span></a><div class="product-info"><p class="product-brand">${escape(product.brand)}</p><h3><a href="${productURL(product)}">${escape(name)}</a></h3>${metadata ? `<p class="product-meta">${escape(metadata)}</p>` : ''}<p class="product-price${product.price == null ? ' is-pending' : ''}">${priceMarkup(product)}</p>${offerEligible(product) && offerAvailable() ? `<a class="product-offer" href="underwear.html">${language === 'es' ? 'O ' : 'Or '}${escape(offerTitle())}</a>` : ''}${product.id === lipstickOffer?.productId && lipstickAvailable() ? `<a class="product-offer" href="${productURL(product)}">${escape(lipstickTitle())} · ${language === 'es' ? 'Ahorra US$15' : 'Save US$15'}</a>` : ''}<p class="product-stock">${escape(local(product.stock))}</p><div class="product-card-actions">${cartAction}</div></div></article>`;
   }
 
   let category = params.get('category') || 'all';
   let sort = ['featured', 'price-asc', 'price-desc', 'name'].includes(params.get('sort')) ? params.get('sort') : 'featured';
   let query = params.get('q') || '';
-  const categoryKeys = page === 'underwear' ? ['all', 'plain', 'lace', 'print'] : page === 'women' ? ['all', 'tshirts', 'tops', 'skirts', 'trousers', 'swimwear', 'underwear'] : page === 'men' ? ['all', 'dressshirts', 'polos'] : page === 'beauty' ? ['all', 'cases', 'makeup', 'lips'] : ['all', 'women', 'men', 'beauty'];
+  const categoryKeys = page === 'underwear' ? ['all', 'plain', 'lace', 'print'] : page === 'women' ? ['all', 'tshirts', 'tops', 'skirts', 'trousers', 'swimwear', 'underwear'] : page === 'men' ? ['all', 'dressshirts', 'polos'] : page === 'beauty' ? ['all', 'cases', 'accessories', 'makeup', 'lips'] : ['all', 'women', 'men', 'beauty'];
   if (!categoryKeys.includes(category)) category = 'all';
 
   function syncListingURL() {
@@ -587,6 +624,14 @@
       panel.innerHTML = offerPanelMarkup('detail-offer-title');
       container.querySelector('.detail-request-note').insertAdjacentElement('afterend', panel);
       panel.querySelector('[data-choose-combo]').addEventListener('click', () => openComboRequest(product));
+    }
+    if (product.id === lipstickOffer?.productId && lipstickAvailable()) {
+      const panel = document.createElement('section');
+      panel.className = 'underwear-offer detail-offer';
+      panel.setAttribute('aria-labelledby', 'detail-lipstick-offer-title');
+      panel.innerHTML = lipstickPanelMarkup('detail-lipstick-offer-title');
+      container.querySelector('.detail-request-note').insertAdjacentElement('afterend', panel);
+      panel.querySelector('[data-add-lipstick-trio]').addEventListener('click', addLipstickTrioToCart);
     }
     updateImage();
     const related = catalog.filter(item => item.id !== product.id && item.department === product.department)
@@ -772,6 +817,7 @@
     }
     renderListing();
     renderUnderwearOffer();
+    renderLipstickOffer();
     renderProduct();
     syncCartControls();
     if ($('#cart-dialog')?.open) renderCartDialog();

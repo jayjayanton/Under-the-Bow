@@ -87,7 +87,7 @@ body.has-whatsapp .site-footer { padding-bottom: calc(84px + env(safe-area-inset
 .cart-totals { display: grid; gap: 6px; margin-bottom: 12px; }
 .cart-total-row { display: flex; justify-content: space-between; gap: 20px; align-items: baseline; font-size: .875rem; }
 .cart-total-row > :last-child { white-space: nowrap; font-variant-numeric: tabular-nums; }
-.cart-discount { color: var(--whatsapp); }
+.cart-discount, .cart-lipstick-discount { color: var(--whatsapp); }
 .cart-subtotal { padding-top: 5px; font-size: 1.125rem; font-weight: 600; }
 .cart-fine-print { font-size: .875rem; color: var(--muted); line-height: 1.6; margin-bottom: 15px; }
 .cart-footer .button-whatsapp { width: 100%; font-size: 1rem; }

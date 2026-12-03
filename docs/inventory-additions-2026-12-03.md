@@ -1,0 +1,27 @@
+# Under the Bow · December 3, 2026 inventory additions
+
+Three newly photographed, single-unit items were added using the owner's original images. The image processing consists of resized WebP copies, rotation of the two cardholder photographs for legibility, and editorial collages assembled from those unchanged photos. No brand logo or woven-label lettering was generated or replaced.
+
+| Item | Confirmed size | Original source photographs | Public product ID |
+| --- | --- | --- | --- |
+| 2b bebe leopard-print skirt | S | IMG_3402.jpeg, IMG_3403.jpeg, IMG_3405.jpeg | `bebe-leopard-side-zip-skirt` |
+| 2b bebe multicolor graphic-print skirt | M | IMG_3398.jpeg, IMG_3400.jpeg, IMG_3399.jpeg | `bebe-abstract-print-skirt-m` |
+| Victoria's Secret cardholder with heart clasp | One size | IMG_3396.jpeg, IMG_3397.jpeg | `victorias-secret-new-york-heart-cardholder` |
+
+## Confirmed garment detail
+
+**The leopard-print skirt's zipper is on a SIDE seam.** The owner explicitly corrected its location. Never describe or depict this skirt with a front or center-back zipper. Neither skirt was photographed unfolded on a model; do not imply the images prove an exact skirt silhouette, length, or back construction. Original images are presented without fictitious labels or regenerated logos.
+
+## Selling prices
+
+No shop asking prices were supplied for these three new items, so each listing uses `price: null` (price to be confirmed). The US$14.00 printed on the cardholder's original retail hangtag is not an Under the Bow sales price. The confirmed sizes and quantity are retained: S / M / one cardholder, one of each.
+
+## Lipstick trio offer
+
+The existing lipsticks are **Lancôme Color Design**, not standalone L'Oréal-branded items. The public catalog has exactly three shades: Debut, Sugared Maple and Visionary, each US$25 and one per shade.
+
+Promotion: **the complete distinct trio is US$60**, instead of US$75, for a US$15 discount. It applies only when all three distinct shades are present in the cart, and is computed separately from the underwear 3-for-US$36 offer. The WhatsApp inquiry shows both the regular subtotal and each applicable discount. If a shade is removed, the discount disappears automatically. Shop availability and product freshness should be confirmed prior to payment.
+
+## Photos
+
+The 11 optimized .webp images are committed under `assets/products/clothes/` and `assets/products/accessories/`. Their gallery order is collage, original principal view, original alternate view, and original label where available. The PINK logo was not reconstructed: the cardholder's original photographed mark reads Victoria's Secret New York.

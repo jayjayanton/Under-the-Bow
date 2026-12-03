@@ -24,10 +24,21 @@
     return 'https://wa.me/' + digits + '?text=' + encodeURIComponent(message.trim());
   }
 
-  function create(catalog, offer) {
+  function create(catalog, offer, lipstickOffer) {
     const products = new Map((Array.isArray(catalog) ? catalog : []).filter(item => item && typeof item.id === 'string').map(item => [item.id, item]));
     const validOffer = Boolean(offer && positiveInteger(offer.quantity) && offer.quantity > 1 && price(offer.total) !== null &&
       price(offer.unitPrice) !== null && offer.unitPrice > 0 && offer.total < offer.quantity * offer.unitPrice && typeof offer.size === 'string');
+    // The lipstick bundle requires one of EACH distinct shade, not three of one shade.
+    const lipstickProduct = lipstickOffer && products.get(lipstickOffer.productId);
+    const lipstickShades = Array.isArray(lipstickOffer?.variantIds) ? lipstickOffer.variantIds : [];
+    const validLipstickOffer = Boolean(lipstickProduct && lipstickProduct.category === 'lips' &&
+      Array.isArray(lipstickProduct.variants) && lipstickShades.length === 3 &&
+      new Set(lipstickShades).size === 3 && lipstickShades.every(id =>
+        typeof id === 'string' && lipstickProduct.variants.some(variant => variant.id === id && stock(variant) >= 1)) &&
+      positiveInteger(lipstickOffer.quantity) && lipstickOffer.quantity === lipstickShades.length &&
+      price(lipstickOffer.total) !== null && price(lipstickOffer.unitPrice) !== null &&
+      price(lipstickOffer.unitPrice) > 0 && lipstickOffer.total < lipstickOffer.quantity * lipstickOffer.unitPrice &&
+      price(lipstickProduct.price) === price(lipstickOffer.unitPrice));
     const key = (productId, variantId = '') => encodeURIComponent(productId) + '::' + encodeURIComponent(variantId || '');
 
     function resolve(selection) {
@@ -88,12 +99,20 @@
         line.product.category === 'underwear' && line.product.size === offer.size && line.unitPrice === price(offer.unitPrice) ? line.quantity : 0
       ), 0) : 0;
       const offerBundles = validOffer ? Math.floor(offerQuantity / offer.quantity) : 0;
-      const discountCents = offerBundles ? offerBundles * (cents(offer.unitPrice) * offer.quantity - cents(offer.total)) : 0;
+      const underwearDiscountCents = offerBundles ? offerBundles * (cents(offer.unitPrice) * offer.quantity - cents(offer.total)) : 0;
+      const lipstickBundles = validLipstickOffer && lipstickShades.every(shadeId => lines.some(line =>
+        line.productId === lipstickOffer.productId && line.variantId === shadeId &&
+        line.quantity >= 1 && line.unitPrice === price(lipstickOffer.unitPrice))) ? 1 : 0;
+      const lipstickDiscountCents = lipstickBundles ? cents(lipstickOffer.unitPrice) * lipstickShades.length - cents(lipstickOffer.total) : 0;
+      const discountCents = underwearDiscountCents + lipstickDiscountCents;
       return {
         lines,
         quantity: lines.reduce((total, line) => total + line.quantity, 0),
         regularSubtotal: regularCents / 100,
         discount: discountCents / 100,
+        underwearDiscount: underwearDiscountCents / 100,
+        lipstickDiscount: lipstickDiscountCents / 100,
+        lipstickBundles,
         subtotal: (regularCents - discountCents) / 100,
         unknownPriceCount: lines.filter(line => line.unitPrice === null).length,
         offerBundles
@@ -138,7 +157,8 @@
       });
       if (summary.discount > 0) {
         messages.push('', (spanish ? 'Subtotal antes de la oferta: ' : 'Subtotal before offer: ') + money(summary.regularSubtotal));
-        messages.push((spanish ? 'Descuento ropa interior' : 'Underwear discount') + ' (' + summary.offerBundles + ' × ' + offer.quantity + (spanish ? ' pares por ' : ' pairs for ') + money(price(offer.total)) + '): −' + money(summary.discount));
+        if (summary.underwearDiscount) messages.push((spanish ? 'Descuento ropa interior' : 'Underwear discount') + ' (' + summary.offerBundles + ' × ' + offer.quantity + (spanish ? ' pares por ' : ' pairs for ') + money(price(offer.total)) + '): −' + money(summary.underwearDiscount));
+        if (summary.lipstickDiscount) messages.push((spanish ? 'Combo labiales Lancôme · Debut, Sugared Maple y Visionary' : 'Lancôme lipstick trio · Debut, Sugared Maple and Visionary') + ' (3 ' + (spanish ? 'tonos por ' : 'shades for ') + money(price(lipstickOffer.total)) + '): −' + money(summary.lipstickDiscount));
       }
       if (summary.unknownPriceCount === summary.lines.length) {
         messages.push('', spanish ? 'Subtotal de productos: por confirmar.' : 'Product subtotal: to be confirmed.');

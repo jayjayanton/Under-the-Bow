@@ -109,6 +109,202 @@
 
   window.BOW_CATALOG = [
     {
+      "id": "bebe-leopard-side-zip-skirt",
+      "department": "women",
+      "category": "skirts",
+      "brand": "2b bebe",
+      "name": {
+        "es": "Falda de leopardo con cierre lateral",
+        "en": "Leopard-Print Skirt with Side Zipper"
+      },
+      "price": null,
+      "priceUnit": {
+        "es": "",
+        "en": ""
+      },
+      "size": "S",
+      "color": {
+        "es": "Café, gris y negro · leopardo",
+        "en": "Brown, gray and black · leopard print"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible · precio por confirmar",
+        "en": "1 available · price to be confirmed"
+      },
+      "description": {
+        "es": "Falda 2b bebe con estampado de leopardo en tonos café, gris y negro. Talla S según la etiqueta original. El cierre de cremallera está en uno de los costados de la falda, NO en el frente ni en la espalda. La prenda está fotografiada doblada para mostrar ambas caras y su etiqueta; no se infiere un corte o largo exacto a partir de estas imágenes.",
+        "en": "2b bebe leopard-print skirt in shades of brown, gray and black. Size S as shown on its original label. The zipper closes at the SIDE of the skirt—not at the front or back. Photographed folded to show both fabric faces and the original label; the precise silhouette and length cannot be confirmed from these photos."
+      },
+      "photoNote": {
+        "es": "Fotografías originales del artículo real, sin reconstruir logotipos ni detalles de la prenda. Las piezas se fotografiaron dobladas; revisa las fotos y la etiqueta.",
+        "en": "Original photographs of the actual item; no reconstructed logos or garment details. The items were photographed folded; please review the photos and label."
+      },
+      "confirmShelfLife": false,
+      "images": [
+        {
+          "src": "assets/products/clothes/bebe_leopard_side_zip_skirt_S_collage.webp",
+          "full": "assets/products/clothes/bebe_leopard_side_zip_skirt_S_collage.webp",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/clothes/bebe_leopard_side_zip_skirt_S_view1.webp",
+          "full": "assets/products/clothes/bebe_leopard_side_zip_skirt_S_view1.webp",
+          "label": {
+            "es": "Vista del tejido",
+            "en": "Fabric view"
+          }
+        },
+        {
+          "src": "assets/products/clothes/bebe_leopard_side_zip_skirt_S_view2.webp",
+          "full": "assets/products/clothes/bebe_leopard_side_zip_skirt_S_view2.webp",
+          "label": {
+            "es": "Otra vista",
+            "en": "Alternate view"
+          }
+        },
+        {
+          "src": "assets/products/clothes/bebe_leopard_side_zip_skirt_S_label.webp",
+          "full": "assets/products/clothes/bebe_leopard_side_zip_skirt_S_label.webp",
+          "label": {
+            "es": "Etiqueta y cierre lateral",
+            "en": "Label and side zipper"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bebe-abstract-print-skirt-m",
+      "department": "women",
+      "category": "skirts",
+      "brand": "2b bebe",
+      "name": {
+        "es": "Falda de estampado gráfico multicolor",
+        "en": "Multicolor Graphic-Print Skirt"
+      },
+      "price": null,
+      "priceUnit": {
+        "es": "",
+        "en": ""
+      },
+      "size": "M",
+      "color": {
+        "es": "Coral, amarillo, negro y crema",
+        "en": "Coral, yellow, black and cream"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible · precio por confirmar",
+        "en": "1 available · price to be confirmed"
+      },
+      "description": {
+        "es": "Falda 2b bebe con estampado gráfico floral en coral, amarillo, negro y crema. Cintura con sección fruncida o elástica, visible en las fotografías. Talla M según la etiqueta original. La prenda está fotografiada doblada; no se afirma una longitud exacta ni una posición de cremallera no mostrada.",
+        "en": "2b bebe skirt with a graphic floral print in coral, yellow, black and cream. A gathered or elasticized section of the waistband is visible. Size M, confirmed by the original label. Photographed folded; no exact length or undocumented zipper position is claimed."
+      },
+      "photoNote": {
+        "es": "Fotografías originales del artículo real, sin reconstruir logotipos ni detalles de la prenda. Las piezas se fotografiaron dobladas; revisa las fotos y la etiqueta.",
+        "en": "Original photographs of the actual item; no reconstructed logos or garment details. The items were photographed folded; please review the photos and label."
+      },
+      "confirmShelfLife": false,
+      "images": [
+        {
+          "src": "assets/products/clothes/bebe_abstract_print_skirt_M_collage.webp",
+          "full": "assets/products/clothes/bebe_abstract_print_skirt_M_collage.webp",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/clothes/bebe_abstract_print_skirt_M_view1.webp",
+          "full": "assets/products/clothes/bebe_abstract_print_skirt_M_view1.webp",
+          "label": {
+            "es": "Estampado",
+            "en": "Print detail"
+          }
+        },
+        {
+          "src": "assets/products/clothes/bebe_abstract_print_skirt_M_view2.webp",
+          "full": "assets/products/clothes/bebe_abstract_print_skirt_M_view2.webp",
+          "label": {
+            "es": "Otra vista",
+            "en": "Alternate view"
+          }
+        },
+        {
+          "src": "assets/products/clothes/bebe_abstract_print_skirt_M_label.webp",
+          "full": "assets/products/clothes/bebe_abstract_print_skirt_M_label.webp",
+          "label": {
+            "es": "Etiqueta original · M",
+            "en": "Original label · M"
+          }
+        }
+      ]
+    },
+    {
+      "id": "victorias-secret-new-york-heart-cardholder",
+      "department": "beauty",
+      "category": "accessories",
+      "brand": "Victoria’s Secret",
+      "name": {
+        "es": "Tarjetero negro y rosa con llavero corazón",
+        "en": "Black & Pink Cardholder with Heart Key Ring"
+      },
+      "price": null,
+      "priceUnit": {
+        "es": "",
+        "en": ""
+      },
+      "size": "",
+      "color": {
+        "es": "Negro, rosa y crema · herrajes dorados",
+        "en": "Black, pink and cream · gold-tone hardware"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "Con etiquetas · 1 disponible · precio por confirmar",
+        "en": "With tags · 1 available · price to be confirmed"
+      },
+      "description": {
+        "es": "Tarjetero pequeño de Victoria’s Secret con frente negro, franjas rosa y crema, detalles metálicos y letras «Victoria’s Secret New York» visibles en la fotografía original. Incluye cadena y mosquetón dorado en forma de corazón. La foto también muestra una etiqueta comercial con precio original, que no equivale al precio de venta de Under the Bow.",
+        "en": "Small Victoria’s Secret cardholder with a black front, pink and cream stripes, metallic accents, and the original 'Victoria’s Secret New York' lettering visible in the photo. Includes a chain and gold-tone heart-shaped clasp. The photographed retail tag shows an original price, not Under the Bow's selling price."
+      },
+      "photoNote": {
+        "es": "Fotografías originales del tarjetero, rotadas para facilitar su lectura; no se alteró el logotipo ni se fabricaron etiquetas.",
+        "en": "Original cardholder photographs rotated for easier viewing; the logo and tags were not altered or recreated."
+      },
+      "confirmShelfLife": false,
+      "images": [
+        {
+          "src": "assets/products/accessories/vs_pink_cardholder_collage.webp",
+          "full": "assets/products/accessories/vs_pink_cardholder_collage.webp",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/accessories/vs_pink_cardholder_front.webp",
+          "full": "assets/products/accessories/vs_pink_cardholder_front.webp",
+          "label": {
+            "es": "Frente y marca original",
+            "en": "Front and original mark"
+          }
+        },
+        {
+          "src": "assets/products/accessories/vs_pink_cardholder_back.webp",
+          "full": "assets/products/accessories/vs_pink_cardholder_back.webp",
+          "label": {
+            "es": "Reverso y mosquetón",
+            "en": "Reverse and heart clasp"
+          }
+        }
+      ]
+    },
+    {
       id: 'old-navy-magenta-floral-bikini-set',
       department: 'women',
       category: 'swimwear',
@@ -836,8 +1032,8 @@
       color: noColor,
       stock: {es: 'Nuevos, sin uso · 1 por tono', en: 'New, unused · 1 per shade'},
       description: {
-        es: 'Labiales nuevos, sin uso; han permanecido guardados durante un tiempo. Debut, Sugared Maple y Visionary, todos con acabado Sheen. Los estuches presentan leve desgaste en las etiquetas de la base.',
-        en: 'New, unused lipsticks; stored for some time. Debut, Sugared Maple, and Visionary, all with a Sheen finish. The labels on the bottom show slight wear.'
+        es: 'Labiales nuevos, sin uso; han permanecido guardados durante un tiempo. Debut, Sugared Maple y Visionary, todos con acabado Sheen. Los estuches presentan leve desgaste en las etiquetas de la base. Oferta: lleva los tres tonos diferentes por US$60.',
+        en: 'New, unused lipsticks; stored for some time. Debut, Sugared Maple, and Visionary, all with a Sheen finish. The labels on the bottom show slight wear. Offer: get all three different shades for US$60.'
       },
       photoNote: {
         es: 'Foto grupal editada con IA. Las etiquetas se muestran en fotos originales recortadas.',
@@ -854,6 +1050,8 @@
   ];
 
   window.BOW_UNDERWEAR_OFFER = {quantity: 3, total: 36, unitPrice: 13, size: 'M'};
+  // Three different Lancôme Color Design shades, one of each: US$60 instead of US$75.
+  window.BOW_LIPSTICK_OFFER = {productId: 'lancome-color-design', variantIds: ['debut', 'sugared-maple', 'visionary'], quantity: 3, total: 60, unitPrice: 25};
 
   // Public customer-inquiry number supplied by the shop owner.
   window.BOW_PURCHASE_CONFIG = {sellerWhatsApp: '15404069434', sellerEmail: ''};
