@@ -1585,37 +1585,24 @@
       id: 'aeropostale-canvas-tote-colors',
       department: 'beauty', category: 'accessories', brand: 'Aéropostale',
       name: {es: 'Bolso de tela Aéropostale Aero · tres colores', en: 'Aéropostale Aero Canvas Tote · Three Colors'},
-      price: null,
+      price: 25,
       priceUnit: {es: 'por bolso', en: 'per tote'},
       size: '',
       color: {es: 'Verde salvia, amarillo y gris pizarra', en: 'Sage green, yellow and slate gray'},
       variantKind: 'style',
       variants: [
-        {id: 'verde', name: {es: 'Verde salvia · bordado azul marino', en: 'Sage green · navy embroidery'}, quantity: 1, imageIndex: 1},
-        {id: 'amarillo', name: {es: 'Amarillo · bordado rosado', en: 'Yellow · pink embroidery'}, quantity: 1, imageIndex: 4},
-        {id: 'gris', name: {es: 'Gris pizarra · bordado turquesa', en: 'Slate gray · turquoise embroidery'}, quantity: 1, imageIndex: 7}
+        {id: 'verde', name: {es: 'Verde salvia · bordado azul marino', en: 'Sage green · navy embroidery'}, quantity: 1, imageIndex: 0},
+        {id: 'amarillo', name: {es: 'Amarillo · bordado rosado', en: 'Yellow · pink embroidery'}, quantity: 1, imageIndex: 1},
+        {id: 'gris', name: {es: 'Gris pizarra · bordado turquesa', en: 'Slate gray · turquoise embroidery'}, quantity: 1, imageIndex: 2}
       ],
       stock: {es: '3 bolsos disponibles · 1 por color', en: '3 totes available · 1 per color'},
       description: {
-        es: 'Bolso de tela Aéropostale con asas de cinta color crema, costuras reforzadas, base redondeada, estampado frontal desgastado con «Est. 1987» y bordado «Aero». Tres unidades distintas: verde salvia con bordado azul marino, amarillo con bordado rosado y gris pizarra con bordado turquesa. El reverso es liso. El interior muestra forro floral y etiqueta original Aéropostale; las etiquetas legibles en los bolsos amarillo y gris indican 100 % algodón. Precio por bolso pendiente de confirmación.',
-        en: 'Aéropostale canvas-style tote with cream webbing handles, reinforced stitching, rounded bottom, distressed «Est. 1987» front graphic and embroidered «Aero» script. Three distinct pieces: sage green with navy embroidery, yellow with pink embroidery, and slate gray with turquoise embroidery. Plain reverse. Floral lining and original Aéropostale labels are visible; the readable yellow and gray labels indicate 100% cotton. Price per tote to be confirmed.'
+        es: 'Bolso de tela Aéropostale con asas de cinta color crema, costuras reforzadas, base redondeada, estampado frontal desgastado con «Est. 1987» y bordado «Aero». Tres unidades distintas: verde salvia con bordado azul marino, amarillo con bordado rosado y gris pizarra con bordado turquesa. El reverso es liso. El interior muestra forro floral y etiqueta original Aéropostale; las etiquetas legibles en los bolsos amarillo y gris indican 100 % algodón. Precio por bolso: US$25.',
+        en: 'Aéropostale canvas-style tote with cream webbing handles, reinforced stitching, rounded bottom, distressed «Est. 1987» front graphic and embroidered «Aero» script. Three distinct pieces: sage green with navy embroidery, yellow with pink embroidery, and slate gray with turquoise embroidery. Plain reverse. Floral lining and original Aéropostale labels are visible; the readable yellow and gray labels indicate 100% cotton. Price per tote: US$25.'
       },
-      photoNote: {
-        es: 'La portada grupal es una recreación ilustrativa con IA; la tipografía, proporciones y caída de los bolsos pueden diferir del producto real. Todas las demás imágenes son composiciones de las fotos originales de cada bolso, incluyendo el reverso y la etiqueta o el forro. Consulta estas fotos para verificar el estampado auténtico y el estado de la tela.',
-        en: 'The group cover is an illustrative AI reconstruction; lettering, proportions and drape may differ from the real products. All remaining images are layouts of original photographs of each tote, including its back and label or lining. Refer to these photos for authentic artwork and fabric condition.'
-      },
-      images: productImages('accessories/aeropostale-canvas-totes', [
-        ['collage.webp?v=20261203-totes-1', 'Collage · tres colores', 'Collage · three colors'],
-        ['verde-front.webp', 'Verde · frente original', 'Green · original front'],
-        ['verde-back.webp', 'Verde · reverso original', 'Green · original back'],
-        ['verde-detail.webp', 'Verde · forro y etiqueta', 'Green · lining and label'],
-        ['amarillo-front.webp', 'Amarillo · frente original', 'Yellow · original front'],
-        ['amarillo-back.webp', 'Amarillo · reverso original', 'Yellow · original back'],
-        ['amarillo-detail.webp', 'Amarillo · etiqueta original', 'Yellow · original label'],
-        ['gris-front.webp', 'Gris · frente original', 'Gray · original front'],
-        ['gris-back.webp', 'Gris · reverso original', 'Gray · original back'],
-        ['gris-detail.webp', 'Gris · etiqueta original', 'Gray · original label']
-      ])
+      photoNote: {es:'Imagen de estudio ilustrativa, reconstruida con IA a partir de fotografías del bolso original. Se presenta erguido, con volumen natural, sobre fondo blanco. Las proporciones y el calce pueden variar respecto al producto físico. No se muestran fotografías con el fondo de una habitación.', en:'Illustrative AI-assisted studio image based on photographs of the actual bag. Shown upright with natural volume on white; proportions and shape may differ from the physical item. No room-background photographs are shown.'},
+      images: productImages('bags/studio-v2', [['aero-verde.webp?v=20261203-studio-bags-1', 'Verde salvia · foto de estudio', 'Sage green · studio view'], ['aero-amarillo.webp?v=20261203-studio-bags-1', 'Amarillo · foto de estudio', 'Yellow · studio view'], ['aero-gris.webp?v=20261203-studio-bags-1', 'Gris pizarra · foto de estudio', 'Slate gray · studio view']])
+     
     },
     {
       id: 'pink-love-leopard-tote',
@@ -1628,39 +1615,24 @@
         es: 'Bolso grande PINK con estampado animal en dos tonos de rosa, letras negras LOVE PINK en el frente, base de tela rosa intenso, asas estampadas y distintivo PINK cosido en el reverso. Una pieza disponible. Precio por confirmar.',
         en: 'PINK tote with two-tone pink animal print, black LOVE PINK front lettering, solid hot-pink fabric base, printed handles and sewn PINK badge on the reverse. One available; price to be confirmed.'
       },
-      photoNote: {
-        es: 'Collage compuesto con las fotos originales del bolso real. Las imágenes muestran frente, reverso y distintivo PINK; no son vistas inventadas de un modelo similar.',
-        en: 'Collage assembled from the actual bag photographs, showing front, reverse and sewn PINK badge rather than fabricated views of a similar bag.'
-      },
-      images: productImages('accessories/pink-leopard', [
-        ['collage.webp?v=20261203-new-bags-1', 'Collage · foto real', 'Collage · actual photos'],
-        ['front.webp', 'Frente original', 'Original front'],
-        ['back.webp', 'Reverso original', 'Original reverse'],
-        ['detail.webp', 'Distintivo PINK', 'PINK sewn badge']
-      ])
+      photoNote: {es:'Imagen de estudio ilustrativa, reconstruida con IA a partir de fotografías del bolso original. Se presenta erguido, con volumen natural, sobre fondo blanco. Las proporciones y el calce pueden variar respecto al producto físico. No se muestran fotografías con el fondo de una habitación.', en:'Illustrative AI-assisted studio image based on photographs of the actual bag. Shown upright with natural volume on white; proportions and shape may differ from the physical item. No room-background photographs are shown.'},
+      images: productImages('bags/studio-v2', [['pink-love.webp?v=20261203-studio-bags-1', 'Frente · foto de estudio', 'Front · studio view']])
+     
     },
     {
       id: 'aeropostale-athletic-cream-brown-tote',
       department: 'beauty', category: 'accessories', brand: 'Aéropostale',
       name: {es: 'Bolso crema Athletic Dept. con asas marrones', en: 'Cream Athletic Dept. Tote with Brown Straps'},
-      price: null, priceUnit: noUnit, size: '',
+      price: 25, priceUnit: noUnit, size: '',
       color: {es: 'Crema, turquesa y marrón', en: 'Cream, turquoise and brown'},
       quantity: 1, stock: {es: '1 bolso disponible', en: '1 tote available'},
       description: {
-        es: 'Bolso de tela color crema con bordado AÉROPOSTALE Athletic Dept. 87 N.Y. CITY en turquesa y azul oscuro. Tiene asas largas marrones de símil cuero, sujetas con remaches y ojales metálicos, parte trasera lisa, costuras visibles y forro azul marino de lunares blancos. La etiqueta original indica «Imitation Leather» y fabricación en China. Una pieza disponible; precio por confirmar.',
-        en: 'Cream fabric tote with AÉROPOSTALE Athletic Dept. 87 N.Y. CITY turquoise and navy embroidery. Long brown imitation-leather straps attached with metal studs and grommets, plain reverse, visible seams and navy lining with white polka dots. Original label states «Imitation Leather» and made in China. One available; price to be confirmed.'
+        es: 'Bolso de tela color crema con bordado AÉROPOSTALE Athletic Dept. 87 N.Y. CITY en turquesa y azul oscuro. Tiene asas largas marrones de símil cuero, sujetas con remaches y ojales metálicos, parte trasera lisa, costuras visibles y forro azul marino de lunares blancos. La etiqueta original indica «Imitation Leather» y fabricación en China. Una pieza disponible; precio: US$25.',
+        en: 'Cream fabric tote with AÉROPOSTALE Athletic Dept. 87 N.Y. CITY turquoise and navy embroidery. Long brown imitation-leather straps attached with metal studs and grommets, plain reverse, visible seams and navy lining with white polka dots. Original label states «Imitation Leather» and made in China. One available; price: US$25.'
       },
-      photoNote: {
-        es: 'Collage construido con las fotos originales del frente, reverso, interior y etiqueta; las asas y el diseño bordado se reproducen directamente de las fotografías del producto.',
-        en: 'Collage built from the original front, reverse, interior and label photographs; straps and embroidered artwork are shown from the actual item.'
-      },
-      images: productImages('accessories/aero-athletic', [
-        ['collage.webp?v=20261203-new-bags-1', 'Collage · fotos originales', 'Original photo collage'],
-        ['front.webp', 'Frente', 'Front'],
-        ['back.webp', 'Reverso', 'Reverse'],
-        ['detail.webp', 'Interior y etiqueta', 'Interior and label'],
-        ['label.webp', 'Detalle de etiqueta', 'Label detail']
-      ])
+      photoNote: {es:'Imagen de estudio ilustrativa, reconstruida con IA a partir de fotografías del bolso original. Se presenta erguido, con volumen natural, sobre fondo blanco. Las proporciones y el calce pueden variar respecto al producto físico. No se muestran fotografías con el fondo de una habitación.', en:'Illustrative AI-assisted studio image based on photographs of the actual bag. Shown upright with natural volume on white; proportions and shape may differ from the physical item. No room-background photographs are shown.'},
+      images: productImages('bags/studio-v2', [['aero-athletic.webp?v=20261203-studio-bags-1', 'Frente · foto de estudio', 'Front · studio view']])
+     
     },
     {
       id: 'pink-eat-sleep-beach-tote',
@@ -1673,16 +1645,9 @@
         es: 'Bolso tote fucsia de PINK con letras negras EAT SLEEP BEACH REPEAT y #PINKSPRINGBREAK en el frente, reverso de tela rosa liso, asas a juego y base con costuras marcadas. Conserva etiqueta PINK con precio manuscrito de US$25. Una unidad disponible.',
         en: 'Hot-pink PINK tote with black EAT SLEEP BEACH REPEAT and #PINKSPRINGBREAK lettering on the front, solid pink reverse, matching handles and stitched bottom panel. Attached PINK tag has handwritten US$25 price. One available.'
       },
-      photoNote: {
-        es: 'Collage de las fotografías originales de esta bolsa, incluyendo el texto frontal, reverso y etiqueta con precio manuscrito. El precio de US$25 se tomó directamente de la etiqueta fotografiada.',
-        en: 'Collage of original photographs of this exact bag, including front lettering, reverse and handwritten price tag. US$25 is taken directly from the photographed tag.'
-      },
-      images: productImages('accessories/pink-beach', [
-        ['collage.webp?v=20261203-new-bags-1', 'Collage · fotos reales', 'Original-photo collage'],
-        ['front.webp', 'Frente y estampado', 'Front and print'],
-        ['back.webp', 'Reverso', 'Reverse'],
-        ['detail.webp', 'Etiqueta con precio original', 'Original price tag']
-      ])
+      photoNote: {es:'Imagen de estudio ilustrativa, reconstruida con IA a partir de fotografías del bolso original. Se presenta erguido, con volumen natural, sobre fondo blanco. Las proporciones y el calce pueden variar respecto al producto físico. No se muestran fotografías con el fondo de una habitación.', en:'Illustrative AI-assisted studio image based on photographs of the actual bag. Shown upright with natural volume on white; proportions and shape may differ from the physical item. No room-background photographs are shown.'},
+      images: productImages('bags/studio-v2', [['pink-beach.webp?v=20261203-studio-bags-1', 'Frente · foto de estudio', 'Front · studio view']])
+     
     },
     {
       id: 'pink-holographic-tote', department: 'beauty', category: 'accessories', brand: "Victoria’s Secret PINK",
@@ -1690,17 +1655,19 @@
       color: {"es":"Plateado holográfico multicolor","en":"Iridescent silver rainbow"}, quantity: 1,
       stock: {es:'1 disponible · precio por confirmar', en:'1 available · price to be confirmed'},
       description: {"es":"Bolso tote de superficie reflectante multicolor con letras grandes PINK plateadas, asas negras y base de esquinas recortadas. Se muestran el frente y reverso originales; no se ha confirmado el material de fabricación.","en":"Reflective multicolor tote with large silver PINK letters, black handles and chamfered lower corners. Actual front and reverse photographs shown; fabric composition unverified."},
-      photoNote: {es:'Collage de fotografías originales de la prenda real. No se han inventado vistas no fotografiadas.', en:'Collage of actual item photographs. Unphotographed angles have not been invented.'},
-      images: productImages('accessories-batch/pink-holographic-tote', [['collage.webp?v=20261203-batch-2', "Collage", "Collage"], ['original-1.webp', "Frente original", "Frente original"], ['original-2.webp', "Reverso original", "Reverso original"]])
+      photoNote: {es:'Imagen de estudio ilustrativa, reconstruida con IA a partir de fotografías del bolso original. Se presenta erguido, con volumen natural, sobre fondo blanco. Las proporciones y el calce pueden variar respecto al producto físico. No se muestran fotografías con el fondo de una habitación.', en:'Illustrative AI-assisted studio image based on photographs of the actual bag. Shown upright with natural volume on white; proportions and shape may differ from the physical item. No room-background photographs are shown.'},
+      images: productImages('bags/studio-v2', [['pink-holographic.webp?v=20261203-studio-bags-1', 'Frente · foto de estudio', 'Front · studio view']])
+     
     },
     {
       id: 'aeropostale-aero87-navy-tote', department: 'beauty', category: 'accessories', brand: "Aéropostale",
-      name: {"es":"Bolso azul marino AÉRO 87 POSTALE","en":"Navy AÉRO 87 POSTALE Tote"}, price: null, priceUnit: noUnit, size: "",
+      name: {"es":"Bolso azul marino AÉRO 87 POSTALE","en":"Navy AÉRO 87 POSTALE Tote"}, price: 25, priceUnit: noUnit, size: "",
       color: {"es":"Azul marino, crema y violeta","en":"Navy, cream and purple"}, quantity: 1,
-      stock: {es:'1 disponible · precio por confirmar', en:'1 available · price to be confirmed'},
+      stock: {es:'1 disponible · precio: US$25', en:'1 available · price: US$25'},
       description: {"es":"Bolso tote azul marino Aéropostale con letras crema AÉRO POSTALE y números 87 morados aplicados al frente. Fotografía delantera original disponible; no se dispone de foto del reverso ni etiqueta interna.","en":"Navy Aéropostale tote with cream AÉRO POSTALE lettering and raised purple 87 numerals. Original front photo supplied; back and internal label not photographed."},
-      photoNote: {es:'Collage de fotografías originales de la prenda real. No se han inventado vistas no fotografiadas.', en:'Collage of actual item photographs. Unphotographed angles have not been invented.'},
-      images: productImages('accessories-batch/aeropostale-aero87-navy-tote', [['collage.webp?v=20261203-batch-2', "Collage", "Collage"], ['original-1.webp', "Frente original", "Frente original"]])
+      photoNote: {es:'Imagen de estudio ilustrativa, reconstruida con IA a partir de fotografías del bolso original. Se presenta erguido, con volumen natural, sobre fondo blanco. Las proporciones y el calce pueden variar respecto al producto físico. No se muestran fotografías con el fondo de una habitación.', en:'Illustrative AI-assisted studio image based on photographs of the actual bag. Shown upright with natural volume on white; proportions and shape may differ from the physical item. No room-background photographs are shown.'},
+      images: productImages('bags/studio-v2', [['aero-navy.webp?v=20261203-studio-bags-1', 'Frente · foto de estudio', 'Front · studio view']])
+     
     },
     {
       id: 'croft-barrow-classic-fit-grey-trousers-36x32', department: 'men', category: 'trousers', brand: "Croft & Barrow",
