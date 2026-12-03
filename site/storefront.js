@@ -15,7 +15,7 @@
 
   const copy = {
     es: {
-      skip: 'Ir al contenido', announcement: 'Pequeños detalles, grandes regalos.', searchLabel: 'Buscar productos', searchPlaceholder: 'Busca tu próximo favorito', search: 'Buscar', departments: 'Departamentos', home: 'Inicio', women: 'Mujer', men: 'Hombre', beauty: 'Belleza', shopAll: 'Ver todo', how: 'Cómo comprar',
+      skip: 'Ir al contenido', announcement: 'Pequeños detalles, grandes regalos.', searchLabel: 'Buscar productos', searchPlaceholder: 'Busca tu próximo favorito', search: 'Buscar', departments: 'Departamentos', home: 'Inicio', women: 'Mujer', men: 'Hombre', kids: 'Niños', socks: 'Medias', beauty: 'Belleza', shopAll: 'Ver todo', how: 'Cómo comprar',
       footerIntro: 'Moda, belleza y detalles para regalar. Una pequeña selección, elegida con intención.', explore: 'Explora', yourPurchase: 'Tu compra', footerHelp: 'Consulta por la pieza que te gusta. Confirmamos precio y disponibilidad antes del pago.', locationCurrency: 'Quito, Ecuador · Precios en USD', limitedSelection: 'Selección en cantidades limitadas',
       holidayEdit: 'La selección de Navidad', heroLineOne: 'Pequeños detalles.', heroLineTwo: 'Grandes sonrisas.', heroIntro: 'Moda y belleza para sorprender a alguien especial. O para darte ese gusto.', forHer: 'Para ella', forHim: 'Para él', heroFootnote: 'Piezas seleccionadas · Cantidades limitadas', editorialAlt: 'Top rojo de lentejuelas junto a un estuche negro sobre una superficie de piedra',
       findSomething: 'Encuentra algo especial', shopByDepartment: 'A cada quien, su detalle.', viewCollection: 'Ver la colección', womenTileAlt: 'Top peplum Papaya rojo coral', beautyTileAlt: 'Estuche Lancôme negro con ribete rojo', menTileAlt: 'Polo Merona azul marino de rayas y manga corta', womenTileLine: 'Para salir, celebrar y disfrutar', shopWomen: 'Explorar mujer', beautyTileLine: 'Favoritos para regalar', beautyAndMore: 'Belleza y accesorios', shopBeauty: 'Explorar belleza', menTileLine: 'Camisas y polos para cada ocasión', exploreMen: 'Explorar hombre',
@@ -32,7 +32,7 @@
       comboEyebrow: 'Combina tus favoritos', comboRequest: 'Tu combo de ropa interior', comboPair: 'Par', comboStyle: 'Elige un estilo', comboSelectionHelp: 'Puedes repetir un estilo hasta su cantidad disponible.', comboAvailability: 'Disponibilidad y entrega por confirmar. La solicitud no reserva las prendas.'
     },
     en: {
-      skip: 'Skip to content', announcement: 'Little details. Lovely gifts.', searchLabel: 'Search products', searchPlaceholder: 'Find your next favorite', search: 'Search', departments: 'Departments', home: 'Home', women: 'Women', men: 'Men', beauty: 'Beauty', shopAll: 'Shop all', how: 'How to buy',
+      skip: 'Skip to content', announcement: 'Little details. Lovely gifts.', searchLabel: 'Search products', searchPlaceholder: 'Find your next favorite', search: 'Search', departments: 'Departments', home: 'Home', women: 'Women', men: 'Men', kids: 'Kids', socks: 'Socks', beauty: 'Beauty', shopAll: 'Shop all', how: 'How to buy',
       footerIntro: 'Fashion, beauty, and thoughtful gifts. A small selection, chosen with care.', explore: 'Explore', yourPurchase: 'Your purchase', footerHelp: 'Ask about the piece you love. We confirm price and availability before payment.', locationCurrency: 'Quito, Ecuador · Prices in USD', limitedSelection: 'A selection in limited quantities',
       holidayEdit: 'The holiday edit', heroLineOne: 'Little details.', heroLineTwo: 'Lovely surprises.', heroIntro: 'Fashion and beauty for someone special. Including you.', forHer: 'For her', forHim: 'For him', heroFootnote: 'Carefully selected · Limited quantities', editorialAlt: 'Red sequin top beside a black makeup case on a stone surface',
       findSomething: 'Find something special', shopByDepartment: 'A little something for everyone.', viewCollection: 'Shop the collection', womenTileAlt: 'Coral-red Papaya peplum top', beautyTileAlt: 'Black Lancôme makeup case with red trim', menTileAlt: 'Navy striped short-sleeve Merona polo', womenTileLine: 'For going out and celebrating', shopWomen: 'Shop women', beautyTileLine: 'Favorites worth giving', beautyAndMore: 'Beauty & accessories', shopBeauty: 'Shop beauty', menTileLine: 'Shirts and polos for every occasion', exploreMen: 'Shop men',
@@ -57,6 +57,7 @@
     pricingPolicy: 'Se aceptan ofertas en nuestros artículos. Solo tienen precio fijo la falda 2b bebe de lentejuelas (US$45) y la camisa Club Room (US$50).',
     cart: 'Carrito', openCart: 'Abrir carrito', viewCart: 'Ver carrito', cartTitle: 'Tu carrito',
     addCart: 'Añadir al carrito', inCart: 'En el carrito', chooseShade: 'Elegir tono', shade: 'Tono', chooseMask: 'Elegir mascarilla', maskType: 'Tipo de mascarilla',
+    styleLabel: 'Estilo', chooseStyle: 'Elegir estilo', chooseStyleHelp: 'Elige un estilo para añadirlo al carrito o consultar su disponibilidad.',
     chooseMaskHelp: 'Elige una mascarilla para añadirla al carrito o consultar su disponibilidad.',
     chooseShadeHelp: 'Elige un tono para añadirlo al carrito o consultar su disponibilidad.',
     quantity: 'Cantidad', remove: 'Quitar', increase: 'Aumentar cantidad', decrease: 'Reducir cantidad',
@@ -87,6 +88,7 @@
     pricingPolicy: 'We welcome offers on our items. Only the 2b bebe sequin skirt (US$45) and the Club Room dress shirt (US$50) have fixed prices.',
     cart: 'Cart', openCart: 'Open cart', viewCart: 'View cart', cartTitle: 'Your cart',
     addCart: 'Add to cart', inCart: 'In your cart', chooseShade: 'Choose a shade', shade: 'Shade', chooseMask: 'Choose a mask', maskType: 'Mask type',
+    styleLabel: 'Style', chooseStyle: 'Choose a style', chooseStyleHelp: 'Choose a style to add it to your cart or ask about availability.',
     chooseMaskHelp: 'Choose a mask to add it to your cart or ask about availability.',
     chooseShadeHelp: 'Choose a shade to add it to your cart or ask about availability.',
     quantity: 'Quantity', remove: 'Remove', increase: 'Increase quantity', decrease: 'Decrease quantity',
@@ -112,9 +114,15 @@
   });
   const t = key => copy[language][key] || key;
   const local = value => typeof value === 'object' ? (value?.[language] || value?.es || '') : (value || '');
-  const variantLabels = product => product.variantKind === 'mask'
-    ? {name: 'maskType', choose: 'chooseMask', help: 'chooseMaskHelp'}
-    : {name: 'shade', choose: 'chooseShade', help: 'chooseShadeHelp'};
+  const variantText = {
+    mask: {name: 'maskType', choose: 'chooseMask', help: 'chooseMaskHelp'},
+    style: {name: 'styleLabel', choose: 'chooseStyle', help: 'chooseStyleHelp'},
+    shade: {name: 'shade', choose: 'chooseShade', help: 'chooseShadeHelp'}
+  };
+  const variantLabels = product => variantText[product.variantKind] || variantText.shade;
+  const productBrandMarkup = product => product.brand?.trim()
+    ? `<p class="product-brand">${escape(product.brand)}</p>`
+    : '';
 
   function variantImageIndex(product, variant) {
     const index = variant?.imageIndex;
@@ -494,13 +502,13 @@
     const cartAction = product.variants?.length
       ? `<a class="button button-outline cart-add" href="${productURL(product)}">${t(variantLabels(product).choose)}</a>`
       : `<button class="button button-outline cart-add" type="button" data-add-to-cart="${escape(product.id)}">${t('addCart')}</button>`;
-    return `<article class="product-card" data-product-id="${escape(product.id)}"><a class="product-image" href="${productURL(product)}" aria-label="${escape(name)}"><img src="${escape(previewImage.src)}" alt="${escape(name)}" loading="lazy" decoding="async" width="640" height="800"><span class="image-count" aria-label="${product.images.length} ${t('photos')}">${photoIcon}${product.images.length}</span></a><div class="product-info"><p class="product-brand">${escape(product.brand)}</p><h3><a href="${productURL(product)}">${escape(name)}</a></h3>${metadata ? `<p class="product-meta">${escape(metadata)}</p>` : ''}<p class="product-price${product.price == null ? ' is-pending' : ''}">${priceMarkup(product)}</p>${pricePolicyMarkup(product)}${offerEligible(product) && offerAvailable() ? `<a class="product-offer" href="underwear.html">${language === 'es' ? 'O ' : 'Or '}${escape(offerTitle())}</a>` : ''}${product.id === lipstickOffer?.productId && lipstickAvailable() ? `<a class="product-offer" href="${productURL(product)}">${escape(lipstickTitle())} · ${language === 'es' ? 'Ahorra US$15' : 'Save US$15'}</a>` : ''}<p class="product-stock">${escape(local(product.stock))}</p><div class="product-card-actions">${cartAction}</div></div></article>`;
+    return `<article class="product-card" data-product-id="${escape(product.id)}"><a class="product-image" href="${productURL(product)}" aria-label="${escape(name)}"><img src="${escape(previewImage.src)}" alt="${escape(name)}" loading="lazy" decoding="async" width="640" height="800"><span class="image-count" aria-label="${product.images.length} ${t('photos')}">${photoIcon}${product.images.length}</span></a><div class="product-info">${productBrandMarkup(product)}<h3><a href="${productURL(product)}">${escape(name)}</a></h3>${metadata ? `<p class="product-meta">${escape(metadata)}</p>` : ''}<p class="product-price${product.price == null ? ' is-pending' : ''}">${priceMarkup(product)}</p>${pricePolicyMarkup(product)}${offerEligible(product) && offerAvailable() ? `<a class="product-offer" href="underwear.html">${language === 'es' ? 'O ' : 'Or '}${escape(offerTitle())}</a>` : ''}${product.id === lipstickOffer?.productId && lipstickAvailable() ? `<a class="product-offer" href="${productURL(product)}">${escape(lipstickTitle())} · ${language === 'es' ? 'Ahorra US$15' : 'Save US$15'}</a>` : ''}<p class="product-stock">${escape(local(product.stock))}</p><div class="product-card-actions">${cartAction}</div></div></article>`;
   }
 
   let category = params.get('category') || 'all';
   let sort = ['featured', 'price-asc', 'price-desc', 'name'].includes(params.get('sort')) ? params.get('sort') : 'featured';
   let query = params.get('q') || '';
-  const categoryKeys = page === 'underwear' ? ['all', 'plain', 'lace', 'print'] : page === 'women' ? ['all', 'tshirts', 'tops', 'skirts', 'trousers', 'swimwear', 'bras', 'underwear'] : page === 'men' ? ['all', 'dressshirts', 'polos'] : page === 'beauty' ? ['all', 'cases', 'accessories', 'makeup', 'lips', 'skincare'] : ['all', 'women', 'men', 'beauty'];
+  const categoryKeys = page === 'underwear' ? ['all', 'plain', 'lace', 'print'] : page === 'women' ? ['all', 'tshirts', 'tops', 'skirts', 'trousers', 'swimwear', 'bras', 'underwear', 'socks'] : page === 'men' ? ['all', 'dressshirts', 'polos'] : page === 'beauty' ? ['all', 'cases', 'accessories', 'makeup', 'lips', 'skincare'] : ['all', 'women', 'men', 'kids', 'beauty'];
   if (!categoryKeys.includes(category)) category = 'all';
 
   function syncListingURL() {
@@ -604,12 +612,14 @@
     const product = selectedProduct;
     const name = local(product.name);
     const department = product.department;
+    const departmentURL = department === 'kids' ? 'shop.html?category=kids' : department + '.html';
+    const navKey = department === 'kids' ? 'shop' : product.category === 'underwear' ? 'underwear' : department;
     document.title = name + ' | Under the Bow';
     $('meta[name="description"]').content = local(product.description);
-    $(`[data-nav="${product.category === 'underwear' ? 'underwear' : department}"]`)?.setAttribute('aria-current', 'page');
-    container.innerHTML = `<nav class="breadcrumbs" aria-label="${t('breadcrumbs')}"><a href="./">${t('home')}</a><span aria-hidden="true">/</span><a href="${department}.html">${t(department)}</a><span aria-hidden="true">/</span>${product.category === 'underwear' ? `<a href="underwear.html">${t('underwear')}</a><span aria-hidden="true">/</span>` : ''}<span aria-current="page">${escape(name)}</span></nav>
+    $(`[data-nav="${navKey}"]`)?.setAttribute('aria-current', 'page');
+    container.innerHTML = `<nav class="breadcrumbs" aria-label="${t('breadcrumbs')}"><a href="./">${t('home')}</a><span aria-hidden="true">/</span><a href="${departmentURL}">${t(department)}</a><span aria-hidden="true">/</span>${product.category === 'underwear' ? `<a href="underwear.html">${t('underwear')}</a><span aria-hidden="true">/</span>` : ''}<span aria-current="page">${escape(name)}</span></nav>
       <div class="product-detail"><section class="product-gallery" aria-label="${t('gallery')}"><div class="gallery-stage" id="gallery-stage" tabindex="0" aria-label="${t('gallery')}"><img id="gallery-main-image" class="gallery-main-image" src="${escape(product.images[imageIndex].src)}" alt="${escape(name)}" width="800" height="850"><button type="button" class="gallery-button prev" id="gallery-prev" aria-label="${t('previous')}">${chevron(-1)}</button><button type="button" class="gallery-button next" id="gallery-next" aria-label="${t('next')}">${chevron(1)}</button><span id="gallery-counter" class="gallery-counter" role="status" aria-live="polite"></span></div><div class="gallery-thumbnails" role="group" aria-label="${t('photos')}">${product.images.map((image, index) => `<button type="button" class="gallery-thumbnail" data-image-index="${index}" aria-pressed="${index === imageIndex}" aria-label="${escape(t('viewPhoto') + ': ' + local(image.label))}"><img src="${escape(image.src)}" alt="" loading="lazy" width="72" height="78"></button>`).join('')}</div><div class="gallery-caption"><span id="gallery-label"></span><a id="gallery-full-image" href="${escape(product.images[imageIndex].full)}" target="_blank" rel="noopener noreferrer">${t('enlarge')}</a></div></section>
-      <section class="detail-info" aria-labelledby="product-name"><p class="product-brand">${escape(product.brand)}</p><h1 id="product-name">${escape(name)}</h1><p class="detail-price${product.price == null ? ' is-pending' : ''}">${priceMarkup(product)}</p>${pricePolicyMarkup(product)}<p class="detail-stock">${escape(local(product.stock))}</p>${product.size || local(product.color) ? `<dl class="detail-meta">${product.size ? `<div><dt>${t('size')}</dt><dd><span class="size-tag">${escape(product.size)}</span></dd></div>` : ''}${local(product.color) ? `<div><dt>${t('color')}</dt><dd>${escape(local(product.color))}</dd></div>` : ''}</dl>` : ''}<p class="detail-description">${escape(local(product.description))}</p>${productSelectionMarkup(product)}<div class="detail-actions"><button class="button button-primary" id="detail-add-cart" type="button">${t('addCart')}</button><button class="button button-outline detail-inquiry" id="request-purchase" type="button">${t('availability')}</button></div><p class="detail-request-note">${t('requestNote')}</p><details class="detail-disclosure"><summary>${t('photoDetails')}</summary><p>${escape(local(product.photoNote))}</p></details><a class="detail-help" href="how-to-buy.html">${t('how')}</a></section></div>`;
+      <section class="detail-info" aria-labelledby="product-name">${productBrandMarkup(product)}<h1 id="product-name">${escape(name)}</h1><p class="detail-price${product.price == null ? ' is-pending' : ''}">${priceMarkup(product)}</p>${pricePolicyMarkup(product)}<p class="detail-stock">${escape(local(product.stock))}</p>${product.size || local(product.color) ? `<dl class="detail-meta">${product.size ? `<div><dt>${t('size')}</dt><dd><span class="size-tag">${escape(product.size)}</span></dd></div>` : ''}${local(product.color) ? `<div><dt>${t('color')}</dt><dd>${escape(local(product.color))}</dd></div>` : ''}</dl>` : ''}<p class="detail-description">${escape(local(product.description))}</p>${productSelectionMarkup(product)}<div class="detail-actions"><button class="button button-primary" id="detail-add-cart" type="button">${t('addCart')}</button><button class="button button-outline detail-inquiry" id="request-purchase" type="button">${t('availability')}</button></div><p class="detail-request-note">${t('requestNote')}</p><details class="detail-disclosure"><summary>${t('photoDetails')}</summary><p>${escape(local(product.photoNote))}</p></details><a class="detail-help" href="how-to-buy.html">${t('how')}</a></section></div>`;
     const stage = $('#gallery-stage');
     function updateImage() {
       const image = product.images[imageIndex];

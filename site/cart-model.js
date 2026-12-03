@@ -14,6 +14,11 @@
   const blocked = item => item.available === false || ['sold', 'reserved', 'held', 'unavailable', 'out-of-stock'].includes(String(item.status || '').trim().toLowerCase());
   const stock = item => blocked(item) ? 0 : !own(item, 'quantity') ? 1 : positiveInteger(item.quantity) ? item.quantity : 0;
   const localized = (value, language) => value && typeof value === 'object' ? String(value[language] || value.es || value.en || '') : String(value || '');
+  const variantLabels = {
+    mask: {es: 'Tipo de mascarilla', en: 'Mask type'},
+    style: {es: 'Estilo', en: 'Style'},
+    shade: {es: 'Tono', en: 'Shade'}
+  };
   const money = value => 'US$' + value.toLocaleString('en-US', {minimumFractionDigits: 0, maximumFractionDigits: 2});
 
   function whatsappURL(number, message) {
@@ -148,9 +153,7 @@
         const color = localized(product.color, language);
         if (color) details.push((spanish ? 'Color: ' : 'Color: ') + color);
         if (line.variant) {
-          const label = product.variantKind === 'mask'
-            ? {es: 'Tipo de mascarilla', en: 'Mask type'}
-            : {es: 'Tono', en: 'Shade'};
+          const label = variantLabels[product.variantKind] || variantLabels.shade;
           details.push(label[language] + ': ' + localized(line.variant.name, language));
         }
         messages.push('', (index + 1) + '. ' + details.join(' · '));

@@ -140,6 +140,74 @@
 
   window.BOW_CATALOG = [
     {
+      id: 'winter-knit-socks',
+      department: 'women',
+      category: 'socks',
+      brand: '',
+      name: {es: 'Medias de punto para días fríos', en: 'Knit Socks for Cool Days'},
+      price: 5,
+      priceUnit: {es: 'por par', en: 'per pair'},
+      size: '6–12',
+      color: noColor,
+      variantKind: 'style',
+      variants: [
+        {id: 'charcoal-stripes', name: {es: 'Gris carbón a rayas', en: 'Charcoal stripe'}, quantity: 1, imageIndex: 1},
+        {id: 'mauve-heather', name: {es: 'Malva jaspeado', en: 'Heathered mauve'}, quantity: 1, imageIndex: 2}
+      ],
+      stock: {es: '1 par de cada diseño', en: '1 pair of each design'},
+      description: {
+        es: 'Dos diseños de medias de punto con puño acanalado. El par gris carbón lleva rayas fucsias, rosadas y azul grisáceo. El par malva combina tonos de rosa y gris en un tejido jaspeado. Ambos diseños son para tallas de calzado de la 6 a la 12.',
+        en: 'Two knit sock designs with ribbed cuffs. The charcoal pair has fuchsia, pink and slate-blue stripes. The mauve pair has a heathered pink-and-gray knit. Both styles fit shoe sizes 6–12.'
+      },
+      photoNote: {
+        es: 'El collage reúne los dos pares. Cada foto individual muestra el par correspondiente a partir de la fotografía original.',
+        en: 'The collage shows both pairs. Each individual view shows the corresponding pair from its original photograph.'
+      },
+      images: productImages('clothes/winter-knit-socks', [
+        ['collage.webp', 'Ambos diseños', 'Both designs'],
+        ['charcoal-stripes.webp', 'Gris carbón a rayas', 'Charcoal stripe'],
+        ['mauve-heather.webp', 'Malva jaspeado', 'Heathered mauve']
+      ])
+    },
+    {
+      id: 'princess-graphic-tee',
+      department: 'women',
+      category: 'tshirts',
+      brand: '',
+      name: {es: 'Camiseta naranja «Princess»', en: 'Orange “Princess” Graphic Tee'},
+      price: 12,
+      priceUnit: noUnit,
+      size: 'M',
+      color: {es: 'Naranja', en: 'Orange'},
+      quantity: 1,
+      stock: {es: '1 disponible', en: '1 available'},
+      description: {
+        es: 'Camiseta de manga corta y cuello redondo. El estampado «Princess» combina camuflaje, contorno dorado y un corazón sobre la i. Debajo se lee «Gander Mountain». La espalda es lisa. La etiqueta indica talla M, 100 % algodón y confección en Guatemala.',
+        en: 'Short-sleeve crewneck tee with a plain back. Camouflage lettering spells “Princess” in a gold outline, with a heart over the i and “Gander Mountain” in script below. The label reads Medium, 100% cotton, made in Guatemala.'
+      },
+      photoNote: mensPhotoNote,
+      images: garmentGallery('princess-tee')
+    },
+    {
+      id: 'circo-red-skirt',
+      department: 'kids',
+      category: 'skirts',
+      brand: 'Circo',
+      name: {es: 'Falda roja con cinta en el bajo', en: 'Red Ribbon-Trim Skirt'},
+      price: 15,
+      priceUnit: noUnit,
+      size: 'L',
+      color: {es: 'Rojo', en: 'Red'},
+      quantity: 1,
+      stock: {es: '1 disponible', en: '1 available'},
+      description: {
+        es: 'Falda Circo con cintas en la cintura delantera, pretina fruncida atrás y una cinta roja cerca del bajo. La etiqueta indica talla L, 80 % algodón y 20 % poliéster. Hecha en Turquía.',
+        en: 'Circo skirt with front waist ties, a gathered back waistband and narrow red ribbon trim near the hem. The label reads size L, 80% cotton and 20% polyester, made in Turkey.'
+      },
+      photoNote: mensPhotoNote,
+      images: garmentGallery('circo-red-skirt')
+    },
+    {
       id: 'pink-sheet-masks',
       department: 'beauty',
       category: 'skincare',

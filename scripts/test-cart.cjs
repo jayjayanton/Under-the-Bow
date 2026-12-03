@@ -265,6 +265,28 @@ test('refreshed covers lead galleries with verified sizes, original photos and t
   assert.match(leopard.description.en, /zipper in the side seam/i);
 });
 
+test('knit socks are selected and priced by the pair with one unit per design', () => {
+  const id = 'winter-knit-socks';
+  const product = catalog.find(p => p.id === id);
+  assert.equal(product.size, '6–12');
+  assert.equal(model.resolve(selection(id)), null);
+  let lines = [];
+  for (const variant of product.variants) {
+    assert.ok(product.images[variant.imageIndex].src.endsWith('/' + variant.id + '.webp'));
+    lines = model.add(lines, id, variant.id, 2);
+    assert.equal(lines.at(-1).quantity, 1);
+  }
+  assert.equal(lines.length, 2);
+  assert.equal(model.summarize(lines).subtotal, 10);
+  assert.equal(model.summarize(lines).discount, 0);
+  for (const [language, label] of [['es', 'Estilo'], ['en', 'Style']]) {
+    const message = model.message(lines, {language, baseURL});
+    for (const variant of product.variants) {
+      assert.ok(message.includes(label + ': ' + variant.name[language]));
+    }
+  }
+});
+
 test('each PINK mask has two units at US$5 with separate photos and inquiry lines', () => {
   const id = 'pink-sheet-masks';
   const masks = catalog.find(p => p.id === id);

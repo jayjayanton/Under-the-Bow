@@ -26,6 +26,12 @@ Women, Men, and Beauty are separate documents, with ordinary links that work on 
 
 The Pages workflow continues to deploy static files from `main`. Product cards lead to full product pages; gallery controls support buttons, thumbnails, keyboard arrows, and horizontal touch gestures. Photographs edited with AI are disclosed in the catalog and individual product details. Product condition descriptions follow the owner’s latest clarifications.
 
+### Knit socks, Princess graphic tee and Circo skirt
+
+The sock listing opens with a collage of both pairs. Each selectable style has its own photograph, price per pair and stock limit. The charcoal striped pair comes from `IMG_3518(1).jpeg` and the heathered mauve pair from `IMG_3523(1).jpeg`. The photographs establish the designs. The owner confirmed shoe sizes 6–12 for both designs. Fiber and brand are unconfirmed.
+
+The orange tee uses the original neckline mark and chest graphic from `IMG_3519.jpeg`–`IMG_3522.jpeg`. Its care label confirms M and 100% cotton. The Circo skirt uses `IMG_3524.jpeg`–`IMG_3526.jpeg`. Its original label confirms L, 80% cotton and 20% polyester.
+
 ### PINK sheet masks, Maidenform bra and Jenni lounge pants
 
 - PINK masks are sold individually at US$5. Each design has two packets available. `IMG_3506.jpeg` and `IMG_3507.jpeg` supply the front photographs and the PINK artwork. Each Unicorn Glow packet contains one 27 g mask and each Rose Water Biocellulose packet contains one 12 g mask. The group gallery opens with both packages. Selecting a mask displays its own photograph and tracks its quantity separately in the cart.
