@@ -4,7 +4,9 @@ Created with the built-in image-generation tool. No fallback CLI or external ima
 
 ## Final assets
 
-These four PNGs make up the product gallery. The collection card uses the front; the detail gallery order is collage, front, back, side. All four website image URLs use `?v=20261203-shape-zip-1` to load the corrected versions.
+These four PNGs make up the product gallery. The collection card and initial detail view use the collage; gallery order is collage, front, back, side. The collage URL uses `?v=20261203-brand-collages-1`; the separate front, back and side URLs retain `?v=20261203-shape-zip-1`.
+
+The current collage's logo and detail treatment supersedes the historical collage prompt below. Its final prompt and original-label references are recorded in [the collage brand refresh](collage-brand-refresh-prompts.md). The corrected neckline, fitted shape and rear zipper remain required in every view.
 
 - `assets/products/clothes/planet_gold_couture_strapless_top_black_S_collage.png`
 - `assets/products/clothes/planet_gold_couture_strapless_top_black_S_front.png`
@@ -33,6 +35,6 @@ Use case: precise-object-edit. Revise the SIDE VIEW of this exact black Planet G
 
 ### Collage
 
-undefined
+Use the complete current Planet Gold collage prompt in [the collage brand refresh](collage-brand-refresh-prompts.md). It combines the three approved garment views, original brand label and snakeskin-skirt layout reference, retaining the corrected neckline, rear zipper and illustrative side view.
 
 

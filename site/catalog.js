@@ -5,6 +5,7 @@
   'use strict';
 
   const clothingFolder = 'assets/products/clothes/';
+  const brandCollageVersion = '20261203-brand-collages-1';
   const clothingNote = {
     es: 'Fotografías de catálogo editadas con IA a partir de las prendas originales.',
     en: 'Catalog photos edited with AI from photographs of the garments.'
@@ -62,7 +63,7 @@
       ['back', 'Espalda', 'Back'],
       ['side', 'Lado', 'Side']
     ].map(([view, es, en]) => {
-      const path = clothingFolder + prefix + '_' + view + '.png';
+      const path = clothingFolder + prefix + '_' + view + '.png' + (view === 'collage' ? '?v=' + brandCollageVersion : '');
       return {src: path, full: path, label: {es, en}};
     });
   }
@@ -74,7 +75,7 @@
       ['back', 'Espalda', 'Back'],
       ['side', 'Lado', 'Side']
     ].map(([view, es, en]) => {
-      const path = clothingFolder + prefix + '_' + view + '.png';
+      const path = clothingFolder + prefix + '_' + view + '.png' + (view === 'collage' ? '?v=' + brandCollageVersion : '');
       return {src: path, full: path, label: {es, en}};
     });
   }
@@ -202,7 +203,7 @@
         ['back', 'Espalda', 'Back'],
         ['side', 'Lado', 'Side']
       ].map(([view, es, en]) => {
-        const path = clothingFolder + 'planet_gold_couture_strapless_top_black_S_' + view + '.png?v=20261203-shape-zip-1';
+        const path = clothingFolder + 'planet_gold_couture_strapless_top_black_S_' + view + '.png?v=' + (view === 'collage' ? brandCollageVersion : '20261203-shape-zip-1');
         return {src: path, full: path, label: {es, en}};
       })
     },
@@ -332,8 +333,8 @@
       confirmShelfLife: false,
       images: [
         {
-          src: clothingFolder + 'victorias_secret_logo_waistband_underwear_black_M_collage.png',
-          full: clothingFolder + 'victorias_secret_logo_waistband_underwear_black_M_collage.png',
+          src: clothingFolder + 'victorias_secret_logo_waistband_underwear_black_M_collage.png?v=' + brandCollageVersion,
+          full: clothingFolder + 'victorias_secret_logo_waistband_underwear_black_M_collage.png?v=' + brandCollageVersion,
           label: {es: 'Collage', en: 'Collage'}
         },
         {

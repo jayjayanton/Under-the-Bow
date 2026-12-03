@@ -69,7 +69,7 @@ The original label identifies **Planet Gold Couture**, **70% polyester / 25% ray
 | `IMG_3437.jpeg` | Original tag and verified garment information |
 | `IMG_3438.jpeg` / `IMG_3438(1).jpeg` | Rear/inside reference; the owner confirms that the visible center neckline notch belongs to the front |
 
-The four catalog images use `assets/products/clothes/planet_gold_couture_strapless_top_black_S_{collage,front,back,side}.png`, in **collage, front, back, side** gallery order. Their `src` and `full` URLs include `?v=20261203-shape-zip-1` so corrected photographs replace cached versions without changing the base filenames. Include the original-label reference within the collage; it is not a fifth gallery image. Disclose the AI reconstruction from original photographs and owner clarifications, the estimated side view, and the illustrative shape and fit.
+The four catalog images use `assets/products/clothes/planet_gold_couture_strapless_top_black_S_{collage,front,back,side}.png`, in **collage, front, back, side** gallery order. The collage's `src` and `full` URLs use `?v=20261203-brand-collages-1`; the separate front, back and side URLs retain `?v=20261203-shape-zip-1`. These query versions refresh corrected photographs without changing their base filenames. Include the original-label reference within the collage; it is not a fifth gallery image. Disclose the AI reconstruction from original photographs and owner clarifications, the estimated side view, and the illustrative shape and fit.
 
 The suggested asking price is **US$25**, at the upper end of the intended local positioning for this piece. The [Mango Ecuador textured strapless top at US$27.99](https://shop.mango.com/ec/es/p/teen/chica/tops/top-palabra-de-honor-textura/37067929/99/00) is a local retail comparator only. It is not the same garment or SKU, and an exact online match for the Planet Gold Couture style has not been verified. The comparison does not establish this item's original retail price.
 
@@ -103,6 +103,19 @@ Keep the two black styles separate. The plain black logo-waistband style is corr
 ## Default product image
 
 For every product with a collage, put the collage first in `site/catalog.js`. Use that same first image for collection cards, homepage featured products, related products, and the initial product gallery view. Clothing galleries follow **collage, front, back, side** order. Beauty sets lead with their collage or group view, followed by the existing individual views. Products without a collage keep their existing first image.
+
+## Collage photography and brand standard
+
+Apply this standing rule to **all new product collages**. Use `assets/products/clothes/bebe_skirt_snakeskin_S_collage.png` as the approved reference for the level of detail and presentation: the actual brand mark, a clear size badge, complete garment views, the original label, and concise feature callouts on a clean white background.
+
+- Place the **original brand logo or wordmark from the item's actual label** at the top. Preserve its distinctive letterforms, proportions, spacing and colors; a generic-font rendering of the brand name does not satisfy this requirement. Do not invent an insignia, monogram or decorative brand element.
+- Add a clear size badge using the photographed label or the owner's confirmed size. Preserve exact neck/sleeve designations where provided; do not substitute a guessed size or measurement.
+- Show complete, unclipped views of the same item with consistent scale, lighting and margins. Keep the separate front, back and side images available in the gallery; the collage does not replace those files or change their order.
+- Include a readable close-up of the item's **original label** where the supplied references show it. Preserve whether it is a paper hangtag, printed label or sewn label. If its own label is absent or unreadable, use a genuine waistband, trim or other product-detail inset instead. A clear logo on another item may establish the shared brand mark, but must not be presented as this item's label. Do not fabricate an absent label, unreadable text, care instructions, materials or manufacturing details.
+- Include **two or three short, verified feature callouts** supported by the original photographs, readable label or the owner's explicit corrections. Highlight real details such as trim, closure, pattern or verified fabric composition; do not add unverified garment features.
+- Keep the existing category-specific photography requirements for **beauty products and socks**. This branding and detail rule does not impose apparel views on those categories. Retain any required disclosure that unseen views or fit are illustrative.
+
+The current refresh covers eleven collages: the six Victoria's Secret underwear styles, the Planet Gold top, and the four men's garments. Only their collage URLs use `?v=20261203-brand-collages-1`; every separate front, back and side URL stays unchanged. The five earlier approved women's collage designs remain unchanged as established references. Product facts, prices, stock and collage-first display order are unaffected by a collage refresh.
 
 ## First men's collection
 

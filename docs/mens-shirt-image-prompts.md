@@ -2,6 +2,8 @@
 
 Prepared on 3 December 2026 with the built-in image-generation tool. Sixteen initial images and one targeted Merona label-panel correction produced 16 final separate PNGs. No fallback image CLI or external image API was used.
 
+The four collage graphics were subsequently refreshed to use the original label logos, clear size badges and verified feature callouts. Their final prompts and source references are recorded in [the collage brand refresh](collage-brand-refresh-prompts.md), which supersedes the historical collage-heading instructions below. The twelve separate front, back and side assets are unchanged.
+
 ## Final output structure
 
 Four products, four separate images per product, 16 files total. Each gallery and product card leads with its own collage, followed by front, back and side. Every collage includes only that garment's views and source label detail. All assets are in `assets/products/clothes/`.
