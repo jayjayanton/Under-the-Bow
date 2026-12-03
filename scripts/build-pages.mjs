@@ -4,7 +4,7 @@ import {dirname, resolve} from 'node:path';
 
 // The generated HTML documents are published directly by GitHub Pages.
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const version = '20261202-prices';
+const version = '20261202-underwear';
 const icon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>';
 const gift = '<svg viewBox="0 0 160 160" fill="none" stroke="currentColor" aria-hidden="true"><path stroke-width="2" d="M29 72h102v60H29zM22 55h116v19H22zM71 55h18v77"/><path stroke-width="2.4" d="M80 55C34 56 35 20 53 24c16 4 27 31 27 31Zm0 0c46 1 45-35 27-31-16 4-27 31-27 31Z"/><path stroke-width="1.4" d="m74 54-15 25m27-25 15 25"/></svg>';
 
@@ -58,7 +58,7 @@ function collection(page, title, description) {
   </main>`;
 }
 
-const men = `<main id="main" class="wrap men-main" tabindex="-1">${breadcrumbs('Hombre', 'men')}<section class="men-feature"><div class="men-art" aria-hidden="true">${gift}<span>UNDER THE BOW</span></div><div class="men-copy"><p class="eyebrow" data-i18n="comingSoon">Próximamente</p><h1 data-i18n="menTitle">Algo especial<br>para él.</h1><p data-i18n="menIntro">Estamos preparando nuestra primera selección de ropa de hombre. Vuelve pronto para descubrirla.</p><p class="men-availability" data-i18n="menAvailability">Todavía no hay productos publicados en esta colección.</p><a class="button button-primary" href="shop.html" data-i18n="browseAvailable">Explorar la colección disponible</a></div></section><section class="men-more"><h2 data-i18n="meanwhile">Mientras tanto, descubre…</h2><div><a href="women.html"><span data-i18n="women">Mujer</span><span data-i18n="womenShort">Tops, camisetas y faldas</span></a><a href="beauty.html"><span data-i18n="beautyAndMore">Belleza y accesorios</span><span data-i18n="beautyShort">Maquillaje, labiales y estuches</span></a></div></section></main>`;
+const men = `<main id="main" class="wrap men-main" tabindex="-1">${breadcrumbs('Hombre', 'men')}<section class="men-feature"><div class="men-art" aria-hidden="true">${gift}<span>UNDER THE BOW</span></div><div class="men-copy"><p class="eyebrow" data-i18n="comingSoon">Próximamente</p><h1 data-i18n="menTitle">Algo especial<br>para él.</h1><p data-i18n="menIntro">Estamos preparando nuestra primera selección de ropa de hombre. Vuelve pronto para descubrirla.</p><p class="men-availability" data-i18n="menAvailability">Todavía no hay productos publicados en esta colección.</p><a class="button button-primary" href="shop.html" data-i18n="browseAvailable">Explorar la colección disponible</a></div></section><section class="men-more"><h2 data-i18n="meanwhile">Mientras tanto, descubre…</h2><div><a href="women.html"><span data-i18n="women">Mujer</span><span data-i18n="womenShort">Ropa y detalles para ella</span></a><a href="beauty.html"><span data-i18n="beautyAndMore">Belleza y accesorios</span><span data-i18n="beautyShort">Maquillaje, labiales y estuches</span></a></div></section></main>`;
 
 const product = `<main id="main" class="wrap product-main" tabindex="-1"><div id="product-content"><h1 data-i18n="loadingProduct">Cargando producto…</h1></div><section class="related-section" id="related-section" hidden><div class="section-heading"><h2 data-i18n="relatedTitle">También te puede gustar</h2><a class="text-link" href="shop.html" data-i18n="viewAll">Ver todos</a></div><div id="related-products" class="product-grid"></div></section></main>`;
 
@@ -66,7 +66,7 @@ const help = `<main id="main" class="wrap help-main" tabindex="-1">${breadcrumbs
 
 const pages = [
   ['index.html', 'home', 'Moda, belleza y regalos', 'Descubre la selección de moda, belleza y accesorios de Under the Bow en Quito. Piezas en cantidades limitadas para regalar.', home],
-  ['women.html', 'women', 'Ropa de mujer', 'Explora tops, camisetas y faldas de Under the Bow. Consulta fotografías, tallas y disponibilidad.', collection('women', 'Mujer', 'Piezas para vestir a tu manera. Tops, camisetas y faldas en una selección de cantidades limitadas.')],
+  ['women.html', 'women', 'Ropa de mujer', 'Explora tops, camisetas, faldas y ropa interior de Under the Bow. Consulta fotografías, tallas y disponibilidad.', collection('women', 'Mujer', 'Piezas para vestir a tu manera. Tops, camisetas, faldas y ropa interior en una selección de cantidades limitadas.')],
   ['men.html', 'men', 'Ropa de hombre · Próximamente', 'La primera selección de ropa de hombre de Under the Bow está en preparación.', men],
   ['beauty.html', 'beauty', 'Belleza y accesorios', 'Explora estuches Lancôme, maquillaje y labiales. Revisa el estado, las fotos y la disponibilidad de cada artículo.', collection('beauty', 'Belleza y accesorios', 'Un toque de color, un detalle especial. Descubre maquillaje, labiales y estuches Lancôme.')],
   ['shop.html', 'shop', 'La colección', 'Toda la colección de ropa de mujer, belleza y accesorios de Under the Bow. Busca por marca, producto o talla.', collection('shop', 'La colección', 'Todos nuestros favoritos en un solo lugar. Encuentra el detalle que estabas buscando.')],

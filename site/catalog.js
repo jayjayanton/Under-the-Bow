@@ -143,6 +143,31 @@
       images: clothingImages('xoxo_animal_print_top_red_black_M', false)
     },
     {
+      id: 'victorias-secret-black-lace-underwear',
+      department: 'women',
+      category: 'underwear',
+      brand: "Victoria's Secret",
+      name: {es: 'Panty negro con ribete de encaje', en: 'Black Lace-Trim Underwear'},
+      price: 15,
+      priceUnit: {es: 'c/u', en: 'each'},
+      size: 'M',
+      color: {es: 'Negro', en: 'Black'},
+      stock: {es: 'Nuevo · 4 disponibles', en: 'New · 4 available'},
+      description: {
+        es: "Panty negro Victoria's Secret con ribete de encaje en la cintura y las aberturas de las piernas. Talla M. Disponible por unidad; hay 4 unidades en total.",
+        en: "Black Victoria's Secret underwear with lace trim at the waist and leg openings. Size M. Sold individually; 4 units available in total."
+      },
+      photoNote: clothingNote,
+      confirmShelfLife: false,
+      images: [
+        {
+          src: clothingFolder + 'victorias_secret_lace_trim_underwear_black_M_front.png',
+          full: clothingFolder + 'victorias_secret_lace_trim_underwear_black_M_front.png',
+          label: {es: 'Vista principal', en: 'Main view'}
+        }
+      ]
+    },
+    {
       id: 'lancome-estuche',
       department: 'beauty',
       category: 'cases',
