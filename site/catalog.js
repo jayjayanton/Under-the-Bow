@@ -56,6 +56,18 @@
     });
   }
 
+  function studioClothingImages(prefix) {
+    return [
+      ['collage', 'Collage', 'Collage'],
+      ['front', 'Frente', 'Front'],
+      ['back', 'Espalda', 'Back'],
+      ['side', 'Lado', 'Side']
+    ].map(([view, es, en]) => {
+      const path = clothingFolder + prefix + '_' + view + '.png';
+      return {src: path, full: path, label: {es, en}};
+    });
+  }
+
   function mensImages(prefix) {
     return [
       ['collage', 'Collage', 'Collage'],
@@ -81,6 +93,66 @@
   }
 
   window.BOW_CATALOG = [
+    {
+      id: 'bebe-white-pinstripe-trousers',
+      department: 'women',
+      category: 'trousers',
+      brand: '2b bebe',
+      name: {es: 'Pantalón blanco de rayas sutiles', en: 'White Pinstripe Trousers'},
+      price: 45,
+      priceUnit: noUnit,
+      size: 'M',
+      color: {es: 'Blanco', en: 'White'},
+      quantity: 1,
+      stock: {es: 'Nuevo · 1 disponible', en: 'New · 1 available'},
+      description: {
+        es: 'Pantalón blanco 2b bebe de largo completo con rayas verticales sutiles. Pretina ancha con trabillas, bolsillos delanteros de vivo y bolsillos posteriores con botón. Pierna recta con ligera amplitud hacia el bajo. Talla M; hecho en Vietnam según la etiqueta.',
+        en: 'Full-length white 2b bebe trousers with subtle vertical pinstripes. A broad waistband with belt loops, front welt pockets, and buttoned back pockets. Straight legs with a slight widening toward the hem. Size M; made in Vietnam according to the label.'
+      },
+      photoNote: mensPhotoNote,
+      confirmShelfLife: false,
+      images: studioClothingImages('2b_bebe_pinstripe_trousers_white_M')
+    },
+    {
+      id: 'bebe-white-studded-cutout-top',
+      department: 'women',
+      category: 'tops',
+      brand: '2b bebe',
+      name: {es: 'Top blanco con tachuelas y abertura frontal', en: 'White Studded Cutout Top'},
+      price: 35,
+      priceUnit: noUnit,
+      size: 'S',
+      color: {es: 'Blanco', en: 'White'},
+      quantity: 1,
+      stock: {es: 'Nuevo · 1 disponible', en: 'New · 1 available'},
+      description: {
+        es: 'Top blanco sin mangas 2b bebe con tachuelas y pedrería plateadas en la parte superior. Abertura horizontal a la altura del pecho, silueta entallada y cremallera en el centro de la espalda. Talla S; hecho en Estados Unidos según la etiqueta. Se vende por separado.',
+        en: 'White sleeveless 2b bebe top with silver studs and faceted embellishments across the upper front. A horizontal chest cutout, fitted silhouette, and center-back zip closure. Size S; made in the USA according to the label. Sold separately.'
+      },
+      photoNote: mensPhotoNote,
+      confirmShelfLife: false,
+      images: studioClothingImages('2b_bebe_studded_cutout_top_white_S')
+    },
+    {
+      id: 'bebe-black-studded-cutout-top',
+      department: 'women',
+      category: 'tops',
+      brand: '2b bebe',
+      name: {es: 'Top negro con tachuelas y abertura frontal', en: 'Black Studded Cutout Top'},
+      price: 35,
+      priceUnit: noUnit,
+      size: 'M',
+      color: {es: 'Negro', en: 'Black'},
+      quantity: 1,
+      stock: {es: 'Nuevo · 1 disponible', en: 'New · 1 available'},
+      description: {
+        es: 'Top negro sin mangas 2b bebe con tachuelas plateadas y detalles facetados en la parte superior. Abertura horizontal a la altura del pecho, silueta entallada y cremallera en el centro de la espalda. Talla M; hecho en Estados Unidos según la etiqueta. Se vende por separado.',
+        en: 'Black sleeveless 2b bebe top with silver studs and faceted embellishments across the upper front. A horizontal chest cutout, fitted silhouette, and center-back zip closure. Size M; made in the USA according to the label. Sold separately.'
+      },
+      photoNote: mensPhotoNote,
+      confirmShelfLife: false,
+      images: studioClothingImages('2b_bebe_studded_cutout_top_black_M')
+    },
     {
       id: 'pink-vneck-tshirt',
       department: 'women',

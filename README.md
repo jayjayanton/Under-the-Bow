@@ -198,3 +198,28 @@ Preserve the catalog's existing prices and inventory quantities. The owner's lat
 The makeup set contains a four-shade eyeshadow palette and a separate cheek duo, and **no brush or applicator is included**. This omission applies only to the palette set; do not add a no-brush claim to lip products. Keep the set's empty applicator compartment visible. Earlier descriptions of scratches on the makeup-set cases, or statements implying that its price reflects damage or the missing brush, are superseded by the owner's correction.
 
 Do not describe these cosmetics as pieces from a promotional set or package. That unsupported provenance assertion is removed from customer copy; preserve genuine photographed label printing such as “NOT FOR INDIVIDUAL SALE” without turning it into an added marketing claim. Keep the verified shades, finishes and visible original-label details. Color Design remains one per shade, now described as new and unused; its price and quantity remain unchanged. The exact generation prompts and reference paths are recorded in [the beauty collage brand refresh prompts](docs/beauty-collage-brand-refresh-prompts.md).
+
+
+## Three separate 2b bebe arrivals — 3 December 2026
+
+These are three separate new garments, with **one unit per product** under the shop’s established inventory convention. Do not combine the two tops into a set or infer additional units from their front/back/label photographs.
+
+| Product ID | Garment | Label size | Asking price | Original source photographs: front / label / back |
+| --- | --- | --- | ---: | --- |
+| `bebe-white-pinstripe-trousers` | White trousers with subtle vertical pinstripes | M | US$45 | `IMG_3433(1).jpeg` / `IMG_3434(1).jpeg` / `IMG_3435(1).jpeg` |
+| `bebe-white-studded-cutout-top` | White sleeveless studded chest-cutout top | S | US$35 | `IMG_3430.jpeg` / `IMG_3431.jpeg` / `IMG_3432.jpeg` |
+| `bebe-black-studded-cutout-top` | Black sleeveless studded chest-cutout top | M | US$35 | `IMG_3426.jpeg` / `IMG_3427.jpeg` / `IMG_3428.jpeg` |
+
+The trousers’ sewn label confirms made in Vietnam; both tops’ sewn labels confirm made in USA. Preserve the trousers’ wide waistband and belt loops, short horizontal front welt openings, buttoned rear pockets, subtle pinstripes and full-length legs. The tops retain their broad horizontal chest cutouts, mixed silver studs/faceted embellishments, plain backs and exposed center-back zippers. Do not invent composition, measurements, retail MSRP, hanging tags or exact style numbers.
+
+Each product uses exactly **four separate PNGs**, ordered **collage, front, back, side**. The collage has the actual hot-pink brush 2B/bebe heading, its own sewn-label inset, verified size badge, and three supported detail callouts. Individual views use a clean white background and invisible adult female mannequin with natural fit. Side views and displayed fit are illustrative, disclosed in the catalog.
+
+| Garment | Asset prefix under `assets/products/clothes/` |
+| --- | --- |
+| White trousers M | `2b_bebe_pinstripe_trousers_white_M` |
+| White top S | `2b_bebe_studded_cutout_top_white_S` |
+| Black top M | `2b_bebe_studded_cutout_top_black_M` |
+
+Append `_collage.png`, `_front.png`, `_back.png`, or `_side.png`. The helper `studioClothingImages` supplies this four-PNG order, including each collage as the collection-card cover. The Women collection now includes **Pantalones / Trousers** as a separate filter. The shared page asset version is `20261203-bebe-arrivals-1`; product image filenames are new and do not need replacement-image cache keys.
+
+Prices use the upper end of researched Ecuador asking ranges for locally available new stock; no exact-current-SKU or completed-sale match was verified. See [the pricing record](docs/2b-bebe-new-arrivals-pricing.md) for comparators and [the complete image production prompts](docs/2b-bebe-new-arrivals-image-prompts.md) for exact prompts, ordered references, final filenames and selected image hashes. The original uploaded source photographs remain unchanged.
