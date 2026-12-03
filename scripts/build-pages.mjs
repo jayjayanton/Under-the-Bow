@@ -4,7 +4,7 @@ import {dirname, resolve} from 'node:path';
 
 // The generated HTML documents are published directly by GitHub Pages.
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const version = '20261202-underwear-collection-2';
+const version = '20261202-underwear-offer-1';
 const icon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>';
 const gift = '<svg viewBox="0 0 160 160" fill="none" stroke="currentColor" aria-hidden="true"><path stroke-width="2" d="M29 72h102v60H29zM22 55h116v19H22zM71 55h18v77"/><path stroke-width="2.4" d="M80 55C34 56 35 20 53 24c16 4 27 31 27 31Zm0 0c46 1 45-35 27-31-16 4-27 31-27 31Z"/><path stroke-width="1.4" d="m74 54-15 25m27-25 15 25"/></svg>';
 
@@ -68,7 +68,7 @@ const help = `<main id="main" class="wrap help-main" tabindex="-1">${breadcrumbs
 const pages = [
   ['index.html', 'home', 'Moda, belleza y regalos', 'Descubre la selección de moda, belleza y accesorios de Under the Bow en Quito. Piezas en cantidades limitadas para regalar.', home],
   ['women.html', 'women', 'Ropa de mujer', 'Explora tops, camisetas, faldas y ropa interior de Under the Bow. Consulta fotografías, tallas y disponibilidad.', collection('women', 'Mujer', 'Piezas para vestir a tu manera. Tops, camisetas, faldas y ropa interior en una selección de cantidades limitadas.')],
-  ['underwear.html', 'underwear', 'Ropa interior', 'Explora los seis estilos de ropa interior Victoria’s Secret, todos en talla M. Fotografías y disponibilidad por estilo.', collection('underwear', 'Ropa interior', 'Victoria’s Secret, talla M. Elige entre lisos, encaje y corazones; descubre cada estilo desde todos sus ángulos.')],
+  ['underwear.html', 'underwear', 'Ropa interior', 'Victoria’s Secret, talla M: US$13 por par o combina 3 por US$36. Consulta fotos y disponibilidad por estilo.', collection('underwear', 'Ropa interior', 'Victoria’s Secret, talla M. Elige entre lisos, encaje y corazones; descubre cada estilo desde todos sus ángulos.')],
   ['men.html', 'men', 'Ropa de hombre · Próximamente', 'La primera selección de ropa de hombre de Under the Bow está en preparación.', men],
   ['beauty.html', 'beauty', 'Belleza y accesorios', 'Explora estuches Lancôme, maquillaje y labiales. Revisa el estado, las fotos y la disponibilidad de cada artículo.', collection('beauty', 'Belleza y accesorios', 'Un toque de color, un detalle especial. Descubre maquillaje, labiales y estuches Lancôme.')],
   ['shop.html', 'shop', 'La colección', 'Toda la colección de ropa de mujer, belleza y accesorios de Under the Bow. Busca por marca, producto o talla.', collection('shop', 'La colección', 'Todos nuestros favoritos en un solo lugar. Encuentra el detalle que estabas buscando.')],

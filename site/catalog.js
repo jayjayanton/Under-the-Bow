@@ -165,15 +165,15 @@
       underwearStyle: 'plain',
       brand: "Victoria's Secret",
       name: {es: 'Panty azul marino con logo en la cintura', en: 'Navy Logo-Waistband Underwear'},
-      price: 15,
+      price: 13,
       priceUnit: {es: 'c/u', en: 'each'},
       size: 'M',
       color: {es: 'Azul marino', en: 'Navy blue'},
       quantity: 1,
       stock: {es: 'Nuevo · 1 disponible', en: 'New · 1 available'},
       description: {
-        es: "Panty azul marino Victoria's Secret con pretina elástica de la marca y bordes lisos. Talla M. Disponible por unidad; hay 1 unidad en total.",
-        en: "Navy blue Victoria's Secret underwear with a branded elastic waistband and plain trim. Size M. Sold individually; 1 unit available in total."
+        es: "Panty azul marino Victoria's Secret con pretina elástica de la marca y bordes lisos. Talla M. Disponible por unidad o en la oferta de 3 panties; combina estilos y colores según disponibilidad.",
+        en: "Navy blue Victoria's Secret underwear with a branded elastic waistband and plain trim. Size M. Buy individually or mix styles and colors in the 3-pair offer, subject to availability."
       },
       photoNote: underwearNote,
       confirmShelfLife: false,
@@ -186,15 +186,15 @@
       underwearStyle: 'lace',
       brand: "Victoria's Secret",
       name: {es: 'Panty blanco con ribete de encaje', en: 'White Lace-Trim Underwear'},
-      price: 15,
+      price: 13,
       priceUnit: {es: 'c/u', en: 'each'},
       size: 'M',
       color: {es: 'Blanco', en: 'White'},
       quantity: 6,
       stock: {es: 'Nuevo · 6 disponibles', en: 'New · 6 available'},
       description: {
-        es: "Panty blanco Victoria's Secret con ribete de encaje en la cintura y las aberturas de las piernas. Talla M. Disponible por unidad; hay 6 unidades en total.",
-        en: "White Victoria's Secret underwear with lace trim at the waist and leg openings. Size M. Sold individually; 6 units available in total."
+        es: "Panty blanco Victoria's Secret con ribete de encaje en la cintura y las aberturas de las piernas. Talla M. Disponible por unidad o en la oferta de 3 panties; combina estilos y colores según disponibilidad.",
+        en: "White Victoria's Secret underwear with lace trim at the waist and leg openings. Size M. Buy individually or mix styles and colors in the 3-pair offer, subject to availability."
       },
       photoNote: underwearNote,
       confirmShelfLife: false,
@@ -207,15 +207,15 @@
       underwearStyle: 'print',
       brand: "Victoria's Secret",
       name: {es: 'Panty con corazones y puntos', en: 'Hearts & Dots Print Underwear'},
-      price: 15,
+      price: 13,
       priceUnit: {es: 'c/u', en: 'each'},
       size: 'M',
       color: {es: 'Rosa pálido con negro', en: 'Pale blush with black'},
       quantity: 3,
       stock: {es: 'Nuevo · 3 disponibles', en: 'New · 3 available'},
       description: {
-        es: "Panty Victoria's Secret en rosa pálido con pequeños corazones y puntos negros, pretina de la marca y bordes lisos. Talla M. Se vende por unidad; hay 3 unidades en total.",
-        en: "Pale blush Victoria's Secret underwear with small black hearts and dots, a branded waistband, and plain trim. Size M. Sold individually; 3 units available in total."
+        es: "Panty Victoria's Secret en rosa pálido con pequeños corazones y puntos negros, pretina de la marca y bordes lisos. Talla M. Disponible por unidad o en la oferta de 3 panties; combina estilos y colores según disponibilidad.",
+        en: "Pale blush Victoria's Secret underwear with small black hearts and dots, a branded waistband, and plain trim. Size M. Buy individually or mix styles and colors in the 3-pair offer, subject to availability."
       },
       photoNote: underwearNote,
       confirmShelfLife: false,
@@ -228,15 +228,15 @@
       underwearStyle: 'plain',
       brand: "Victoria's Secret",
       name: {es: 'Panty rosa con logo en la cintura', en: 'Pink Logo-Waistband Underwear'},
-      price: 15,
+      price: 13,
       priceUnit: {es: 'c/u', en: 'each'},
       size: 'M',
       color: {es: 'Rosa pálido', en: 'Pale pink'},
       quantity: 2,
       stock: {es: 'Nuevo · 2 disponibles', en: 'New · 2 available'},
       description: {
-        es: "Panty rosa pálido Victoria's Secret con pretina elástica de la marca y bordes lisos. Talla M. Se vende por unidad; hay 2 unidades en total.",
-        en: "Pale pink Victoria's Secret underwear with a branded elastic waistband and plain trim. Size M. Sold individually; 2 units available in total."
+        es: "Panty rosa pálido Victoria's Secret con pretina elástica de la marca y bordes lisos. Talla M. Disponible por unidad o en la oferta de 3 panties; combina estilos y colores según disponibilidad.",
+        en: "Pale pink Victoria's Secret underwear with a branded elastic waistband and plain trim. Size M. Buy individually or mix styles and colors in the 3-pair offer, subject to availability."
       },
       photoNote: underwearNote,
       confirmShelfLife: false,
@@ -249,15 +249,15 @@
       underwearStyle: 'lace',
       brand: "Victoria's Secret",
       name: {es: 'Panty negro con ribete de encaje', en: 'Black Lace-Trim Underwear'},
-      price: 15,
+      price: 13,
       priceUnit: {es: 'c/u', en: 'each'},
       size: 'M',
       color: {es: 'Negro', en: 'Black'},
       quantity: 4,
       stock: {es: 'Nuevo · 4 disponibles', en: 'New · 4 available'},
       description: {
-        es: "Panty negro Victoria's Secret con ribete de encaje en la cintura y las aberturas de las piernas. Talla M. Disponible por unidad; hay 4 unidades en total.",
-        en: "Black Victoria's Secret underwear with lace trim at the waist and leg openings. Size M. Sold individually; 4 units available in total."
+        es: "Panty negro Victoria's Secret con ribete de encaje en la cintura y las aberturas de las piernas. Talla M. Disponible por unidad o en la oferta de 3 panties; combina estilos y colores según disponibilidad.",
+        en: "Black Victoria's Secret underwear with lace trim at the waist and leg openings. Size M. Buy individually or mix styles and colors in the 3-pair offer, subject to availability."
       },
       photoNote: underwearNote,
       confirmShelfLife: false,
@@ -270,15 +270,15 @@
       underwearStyle: 'plain',
       brand: "Victoria's Secret",
       name: {es: 'Panty negro con logo en la cintura', en: 'Black Logo-Waistband Underwear'},
-      price: 15,
+      price: 13,
       priceUnit: {es: 'c/u', en: 'each'},
       size: 'M',
       color: {es: 'Negro', en: 'Black'},
       quantity: 2,
       stock: {es: 'Nuevo · 2 disponibles', en: 'New · 2 available'},
       description: {
-        es: "Panty negro Victoria's Secret con pretina elástica de la marca y bordes lisos. Talla M. Se vende por unidad; hay 2 unidades en total.",
-        en: "Black Victoria's Secret underwear with a branded elastic waistband and plain trim. Size M. Sold individually; 2 units available in total."
+        es: "Panty negro Victoria's Secret con pretina elástica de la marca y bordes lisos. Talla M. Disponible por unidad o en la oferta de 3 panties; combina estilos y colores según disponibilidad.",
+        en: "Black Victoria's Secret underwear with a branded elastic waistband and plain trim. Size M. Buy individually or mix styles and colors in the 3-pair offer, subject to availability."
       },
       photoNote: underwearNote,
       confirmShelfLife: false,
@@ -444,6 +444,8 @@
       ])
     }
   ];
+
+  window.BOW_UNDERWEAR_OFFER = {quantity: 3, total: 36, unitPrice: 13, size: 'M'};
 
   // Preserve the shop's existing contact configuration until details are supplied.
   window.BOW_PURCHASE_CONFIG = {sellerWhatsApp: '', sellerEmail: ''};

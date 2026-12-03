@@ -69,7 +69,9 @@ Present underwear fitted and gently stretched on an **invisible adult mannequin*
 
 ### Current underwear inventory
 
-The owner's latest counts supersede the earlier plain-black count. All six styles below are **size M**, sold individually at **US$15 each**, for **18 pairs total**. Front/back photographs are views of the same style and do not increase stock.
+The owner's latest counts supersede the earlier plain-black count. All six styles below are **size M**, available at **US$13 each or any 3 pairs for US$36**, for **18 pairs total**. The three-pair offer works out to **US$12 per pair**, saving **US$3** compared with three individual pairs. Customers may mix styles and colors, subject to each style's available stock. Front/back photographs are views of the same style and do not increase stock.
+
+`window.BOW_UNDERWEAR_OFFER` in `site/catalog.js` holds the shared offer configuration: `{quantity: 3, total: 36, unitPrice: 13, size: 'M'}`. The offer applies to catalog products in the `underwear` category with size `M` and an individual price of `13`. Stock remains tracked per style; the offer does not create separate inventory or reserve pairs.
 
 | Style | Units | Original front | Original back |
 | --- | ---: | --- | --- |

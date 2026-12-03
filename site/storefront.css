@@ -156,6 +156,16 @@ h1, h2, h3, p { margin: 0; }
 .sort-control select { min-height: 44px; max-width: 240px; border: 1px solid var(--line); background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%23242221' stroke-width='1.5'/%3E%3C/svg%3E") right 12px center/10px 7px no-repeat; padding: 9px 33px 9px 12px; appearance: none; border-radius: 0; font-size: .875rem; }
 .product-count { margin: 20px 0; font-size: .8125rem; color: var(--muted); }
 .catalog-note { font-size: .8125rem; color: var(--muted); padding-top: 32px; max-width: 760px; }
+.product-offer { display: inline-block; margin-top: 4px; font-size: .875rem; line-height: 1.55; color: var(--wine); text-decoration: underline; text-underline-offset: 3px; }
+.product-offer:hover { color: var(--wine-dark); }
+.underwear-offer { display: flex; align-items: center; justify-content: space-between; gap: 28px; margin-bottom: 28px; padding: 24px 28px; background: var(--soft); border: 1px solid var(--line); }
+.offer-copy { min-width: 0; }
+.offer-copy h2 { font: 400 1.8rem/1.2 var(--serif); color: var(--wine); margin-top: 7px; }
+.offer-copy > p:last-child { font-size: 1rem; color: var(--muted); line-height: 1.65; margin-top: 9px; max-width: 720px; }
+.underwear-offer > .button { flex-shrink: 0; }
+.detail-offer { display: block; margin: 24px 0 0; padding: 22px; }
+.detail-offer h2 { font-size: 1.65rem; }
+.detail-offer > .button { margin-top: 18px; width: 100%; }
 .collection-crosslink { display: flex; align-items: center; justify-content: space-between; gap: 24px; border-top: 1px solid var(--line); margin-top: 48px; padding-top: 28px; }
 .collection-crosslink p { color: var(--muted); font-size: 1rem; }
 .search-summary { display: flex; align-items: center; gap: 18px; padding: 0 0 22px; flex-wrap: wrap; overflow-wrap: anywhere; }
@@ -247,6 +257,19 @@ h1, h2, h3, p { margin: 0; }
 .purchase-dialog label { font-size: .875rem; display: block; margin: 20px 0 8px; }
 .purchase-dialog textarea { resize: vertical; width: 100%; border: 1px solid #bdb4ad; min-height: 155px; padding: 12px; font-size: 1rem; line-height: 1.6; border-radius: 0; }
 .dialog-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.dialog-actions .button:disabled, .dialog-actions .button[aria-disabled='true'] { color: #706b66; background: #eeeae6; border-color: #e0dbd6; cursor: not-allowed; }
+.combo-dialog .dialog-item { margin: 14px 0 5px; color: var(--wine); }
+.combo-selections { display: grid; gap: 10px; border: 0; padding: 0; margin: 20px 0 10px; min-width: 0; }
+.combo-choice { display: grid; grid-template-columns: 3.2rem minmax(0,1fr); align-items: center; gap: 10px; }
+.combo-choice label { margin: 0; font-size: .875rem; }
+.combo-choice select { width: 100%; min-width: 0; min-height: 46px; border: 1px solid #bdb4ad; border-radius: 0; font-size: 1rem; padding: 10px 30px 10px 12px; appearance: none; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%23242221' stroke-width='1.5'/%3E%3C/svg%3E") right 12px center/10px 7px no-repeat; }
+.combo-choice select[aria-invalid='true'] { border-color: var(--wine); }
+.combo-help, .combo-availability { font-size: .875rem; line-height: 1.6; color: var(--muted); }
+.combo-selection-status { font-size: .875rem; min-height: 1.6em; line-height: 1.6; margin-top: 12px; color: var(--wine); }
+.combo-selection-status.is-error { font-weight: 600; }
+.combo-dialog textarea { min-height: 132px; background: #faf9f8; }
+.combo-dialog textarea::placeholder { color: var(--muted); opacity: 1; }
+.combo-availability { margin-top: 10px; }
 .copy-status { font-size: .875rem; min-height: 1.6em; margin-top: 12px; color: var(--wine); }
 .no-script { padding: 24px; background: var(--soft); }
 
@@ -370,6 +393,11 @@ h1, h2, h3, p { margin: 0; }
   .collection-intro > div { display: block; margin-top: 10px; }
   .collection-intro h1 { font-size: 2.7rem; }
   .collection-intro > div > p { margin-top: 15px; max-width: none; }
+  .underwear-offer { flex-direction: column; align-items: stretch; gap: 18px; padding: 21px; margin-bottom: 24px; }
+  .offer-copy h2 { font-size: 1.7rem; }
+  .underwear-offer > .button { width: 100%; }
+  .detail-offer { margin-bottom: 0; }
+  .detail-offer h2 { font-size: 1.6rem; }
   .catalog-toolbar { padding: 15px 0; gap: 15px; }
   .category-filters { gap: 6px; }
   .category-filters button { min-height: 44px; font-size: .875rem; padding: 8px 12px; }
@@ -420,6 +448,7 @@ h1, h2, h3, p { margin: 0; }
   .help-note { padding: 24px; margin: 10px 0 24px; }
   .help-main { padding-bottom: 40px; }
   .purchase-dialog { padding: 24px; }
+  .combo-choice { grid-template-columns: 2.6rem minmax(0,1fr); gap: 8px; }
   .dialog-header h2 { font-size: 1.6rem; }
   .dialog-actions { flex-direction: column; }
   .dialog-actions .button { width: 100%; }
