@@ -14,7 +14,7 @@ Three newly photographed, single-unit items were added using the owner's origina
 
 ## Selling prices
 
-No shop asking prices were supplied for these three new items, so each listing uses `price: null` (price to be confirmed). The US$14.00 printed on the cardholder's original retail hangtag is not an Under the Bow sales price. The confirmed sizes and quantity are retained: S / M / one cardholder, one of each.
+The leopard-print 2b bebe skirt (size S) and the multicolor 2b bebe skirt (size M) are now listed for **US$40 each**, with reasonable offers considered privately. The Victoria's Secret cardholder remains `price: null` (price to be confirmed). The US$14.00 printed on its original retail hangtag is not an Under the Bow selling price. Both skirt sizes and their one-unit stock counts are unchanged.
 
 ## Lipstick trio offer
 

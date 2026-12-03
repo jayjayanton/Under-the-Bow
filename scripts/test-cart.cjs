@@ -222,6 +222,21 @@ test('invalid lipstick bundle does not produce a discount', () => {
   assert.equal(create(catalog, offer).summarize(lines).subtotal, 75);
 });
 
+test('new skirts have $40 asking prices without an automatic markdown', () => {
+  const ids = ['bebe-leopard-side-zip-skirt', 'bebe-abstract-print-skirt-m'];
+  for (const id of ids) {
+    const product = catalog.find(p => p.id === id);
+    assert.equal(product.price, 40);
+    assert.equal(product.quantity, 1);
+    assert.match(product.description.es, /Precio negociable/);
+  }
+  assert.equal(catalog.find(p => p.id === 'bebe-snakeskin-skirt').price, 45);
+  assert.equal(catalog.find(p => p.id === 'victorias-secret-new-york-heart-cardholder').price, null);
+  const total = model.summarize(ids.map(productId => selection(productId)));
+  assert.equal(total.subtotal, 80);
+  assert.equal(total.discount, 0);
+});
+
 test('new inventory uses original photos, honest unknown prices and the side-zip correction', () => {
   const pieces = [
     ['bebe-leopard-side-zip-skirt', 'S', 4],
@@ -232,7 +247,7 @@ test('new inventory uses original photos, honest unknown prices and the side-zip
     const p = catalog.find(product => product.id === id);
     assert.ok(p, id);
     assert.equal(p.size, size);
-    assert.equal(p.price, null);
+    assert.equal(p.price, id === 'victorias-secret-new-york-heart-cardholder' ? null : 40);
     assert.equal(p.quantity, 1);
     assert.equal(p.images.length, imageCount);
     for (const picture of p.images) {

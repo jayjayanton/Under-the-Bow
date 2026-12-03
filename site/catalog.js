@@ -117,7 +117,7 @@
         "es": "Falda de leopardo con cierre lateral",
         "en": "Leopard-Print Skirt with Side Zipper"
       },
-      "price": null,
+      "price": 40,
       "priceUnit": {
         "es": "",
         "en": ""
@@ -129,12 +129,12 @@
       },
       "quantity": 1,
       "stock": {
-        "es": "1 disponible · precio por confirmar",
-        "en": "1 available · price to be confirmed"
+        "es": "1 disponible",
+        "en": "1 available"
       },
       "description": {
-        "es": "Falda 2b bebe con estampado de leopardo en tonos café, gris y negro. Talla S según la etiqueta original. El cierre de cremallera está en uno de los costados de la falda, NO en el frente ni en la espalda. La prenda está fotografiada doblada para mostrar ambas caras y su etiqueta; no se infiere un corte o largo exacto a partir de estas imágenes.",
-        "en": "2b bebe leopard-print skirt in shades of brown, gray and black. Size S as shown on its original label. The zipper closes at the SIDE of the skirt—not at the front or back. Photographed folded to show both fabric faces and the original label; the precise silhouette and length cannot be confirmed from these photos."
+        "es": "Falda 2b bebe con estampado de leopardo en tonos café, gris y negro. Talla S según la etiqueta original. El cierre de cremallera está en uno de los costados de la falda, NO en el frente ni en la espalda. La prenda está fotografiada doblada para mostrar ambas caras y su etiqueta; no se infiere un corte o largo exacto a partir de estas imágenes. Precio negociable.",
+        "en": "2b bebe leopard-print skirt in shades of brown, gray and black. Size S as shown on its original label. The zipper closes at the SIDE of the skirt—not at the front or back. Photographed folded to show both fabric faces and the original label; the precise silhouette and length cannot be confirmed from these photos. Price negotiable."
       },
       "photoNote": {
         "es": "Fotografías originales del artículo real, sin reconstruir logotipos ni detalles de la prenda. Las piezas se fotografiaron dobladas; revisa las fotos y la etiqueta.",
@@ -185,7 +185,7 @@
         "es": "Falda de estampado gráfico multicolor",
         "en": "Multicolor Graphic-Print Skirt"
       },
-      "price": null,
+      "price": 40,
       "priceUnit": {
         "es": "",
         "en": ""
@@ -197,12 +197,12 @@
       },
       "quantity": 1,
       "stock": {
-        "es": "1 disponible · precio por confirmar",
-        "en": "1 available · price to be confirmed"
+        "es": "1 disponible",
+        "en": "1 available"
       },
       "description": {
-        "es": "Falda 2b bebe con estampado gráfico floral en coral, amarillo, negro y crema. Cintura con sección fruncida o elástica, visible en las fotografías. Talla M según la etiqueta original. La prenda está fotografiada doblada; no se afirma una longitud exacta ni una posición de cremallera no mostrada.",
-        "en": "2b bebe skirt with a graphic floral print in coral, yellow, black and cream. A gathered or elasticized section of the waistband is visible. Size M, confirmed by the original label. Photographed folded; no exact length or undocumented zipper position is claimed."
+        "es": "Falda 2b bebe con estampado gráfico floral en coral, amarillo, negro y crema. Cintura con sección fruncida o elástica, visible en las fotografías. Talla M según la etiqueta original. La prenda está fotografiada doblada; no se afirma una longitud exacta ni una posición de cremallera no mostrada. Precio negociable.",
+        "en": "2b bebe skirt with a graphic floral print in coral, yellow, black and cream. A gathered or elasticized section of the waistband is visible. Size M, confirmed by the original label. Photographed folded; no exact length or undocumented zipper position is claimed. Price negotiable."
       },
       "photoNote": {
         "es": "Fotografías originales del artículo real, sin reconstruir logotipos ni detalles de la prenda. Las piezas se fotografiaron dobladas; revisa las fotos y la etiqueta.",
