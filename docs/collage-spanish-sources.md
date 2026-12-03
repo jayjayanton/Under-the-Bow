@@ -42,3 +42,5 @@ The Princess tee has a descriptive Spanish header. The visible “Princess” sl
 Each gallery opens with a Spanish collage and offers separate front, back and side views. The original photos establish the garment details. The modeled shape and side profile are illustrative.
 
 The Jones New York photographs end below the waist tie. The gallery shows only the photographed portion.
+
+The 7th Avenue Design Studio blouse uses the [New York & Company website wordmark](https://www.nyandcompany.com/cdn/shop/files/NYCO-logo-v2.webp?v=1763706873&width=600). IMG_3501 and IMG_3503 show front and back, IMG_3502 confirms size M and Vietnam, and IMG_3505 supplies the original knit cuff detail for the collage and gallery.

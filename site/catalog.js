@@ -136,6 +136,22 @@
 
   window.BOW_CATALOG = [
     {
+      id: 'nyco-knit-cuff-blouse',
+      department: 'women', category: 'tops', brand: 'New York & Company',
+      name: {es: 'Blusa blanca con puños de punto cruzado', en: 'White Blouse with Crisscross Knit Cuffs'},
+      price: 35, priceUnit: noUnit, size: 'M',
+      color: {es: 'Blanco y negro', en: 'White and black'}, quantity: 1,
+      stock: {es: '1 disponible', en: '1 available'},
+      description: {
+        es: 'Blusa 7th Avenue Design Studio con escote en V y espalda lisa. Los puños negros llevan un panel lateral con tiras de punto cruzadas. La etiqueta indica talla M y confección en Vietnam. Conserva la etiqueta de cartón.',
+        en: '7th Avenue Design Studio blouse with a V-neck and plain back. Black knit strips cross over a panel at the outer edge of each cuff. The sewn label reads M, made in Vietnam. The paper hangtag is attached.'
+      },
+      photoNote: mensPhotoNote,
+      images: garmentGallery('nyco-knit-cuff-blouse', false).concat(productImages('clothes/nyco-knit-cuff-blouse', [
+        ['cuff-detail.webp', 'Foto original del puño', 'Original cuff photograph']
+      ]))
+    },
+    {
       id: 'ann-taylor-abstract-top',
       department: 'women',
       category: 'tops',
