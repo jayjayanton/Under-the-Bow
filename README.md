@@ -59,17 +59,17 @@ A secure backend can track item statuses `available → held → sold`, hold exp
 
 ## Planet Gold Couture strapless top
 
-`planet-gold-strapless-top` is a plain black strapless **top**, size **S**, new with its original tag. Stock is **one unique garment**, following the clothing inventory convention. The owner's latest clarification confirms a **small center-front neckline notch**, a contoured neckline, and a **fitted bust and waist**, with slight widening toward the hem. Preserve this fitted shape in the generated views. Do not invent cup seams, boning, zippers, exact length, or other unverified construction details.
+`planet-gold-strapless-top` is a plain black strapless **top**, size **S**, new with its original tag. Stock is **one unique garment**, following the clothing inventory convention. The owner's latest clarification confirms a **small center-front neckline notch**, an **elongated, gently angular neckline with slightly pointed outer edges**, a **fitted bust and waist**, and a **center-back zipper**. The bust and upper neckline should appear longer and less circular, with slight widening toward the hem. Preserve this shape and the confirmed rear closure in the generated views. Do not invent cup seams, boning, precise zipper or garment lengths, or other unverified construction details.
 
 The original label identifies **Planet Gold Couture**, **70% polyester / 25% rayon / 5% spandex**, **made in Cambodia**, and style **8W138**. Source photographs are:
 
 | Photograph | Reference |
 | --- | --- |
-| `IMG_3436.jpeg` | Front; blurred, requiring a conservative reconstruction |
+| `IMG_3436.jpeg` | Blurred full-garment reference; use the owner's corrections for feature placement |
 | `IMG_3437.jpeg` | Original tag and verified garment information |
 | `IMG_3438.jpeg` / `IMG_3438(1).jpeg` | Rear/inside reference; the owner confirms that the visible center neckline notch belongs to the front |
 
-The four catalog images use `assets/products/clothes/planet_gold_couture_strapless_top_black_S_{collage,front,back,side}.png`, in **collage, front, back, side** gallery order. Include the original-label reference within the collage; it is not a fifth gallery image. Disclose the AI reconstruction, the blurred front source, the estimated side view, and the illustrative shape and fit. Women's clothing cards use the clean front view when one is available; this does not change their gallery order.
+The four catalog images use `assets/products/clothes/planet_gold_couture_strapless_top_black_S_{collage,front,back,side}.png`, in **collage, front, back, side** gallery order. Their `src` and `full` URLs include `?v=20261203-shape-zip-1` so corrected photographs replace cached versions without changing the base filenames. Include the original-label reference within the collage; it is not a fifth gallery image. Disclose the AI reconstruction from original photographs and owner clarifications, the estimated side view, and the illustrative shape and fit. Women's clothing cards use the clean front view when one is available; this does not change their gallery order.
 
 The suggested asking price is **US$25**, at the upper end of the intended local positioning for this piece. The [Mango Ecuador textured strapless top at US$27.99](https://shop.mango.com/ec/es/p/teen/chica/tops/top-palabra-de-honor-textura/37067929/99/00) is a local retail comparator only. It is not the same garment or SKU, and an exact online match for the Planet Gold Couture style has not been verified. The comparison does not establish this item's original retail price.
 
