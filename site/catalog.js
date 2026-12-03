@@ -109,6 +109,66 @@
 
   window.BOW_CATALOG = [
     {
+      "id": "bcx-black-pinstripe-flared-trousers-size-3",
+      "department": "women",
+      "category": "trousers",
+      "brand": "BCX",
+      "name": {
+        "es": "Pantalón negro de vestir con pierna acampanada",
+        "en": "Black Pinstripe Flared Dress Trousers"
+      },
+      "price": 45,
+      "priceUnit": {
+        "es": "",
+        "en": ""
+      },
+      "size": "3",
+      "color": {
+        "es": "Negro · rayas verticales sutiles",
+        "en": "Black · subtle vertical pinstripes"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible",
+        "en": "1 available"
+      },
+      "description": {
+        "es": "Pantalón de vestir BCX negro con rayas verticales muy sutiles y pierna acampanada. Tiene pretina ancha con costura en V en el frente y dos detalles de botón en la parte posterior. Talla 3 confirmada en la etiqueta original. El ajuste, la cintura y el largo interior no se han medido; consulta antes de comprar. Precio indicado en dólares estadounidenses.",
+        "en": "BCX black dress trousers with very subtle vertical pinstripes and flared legs. Features a wide waistband with a V-shaped front seam and two button details at the back. Size 3 confirmed by the original label. Fit, waist, and inseam have not been measured; please inquire before purchasing. Price in US dollars."
+      },
+      "photoNote": {
+        "es": "Fotos originales de la prenda real: frente, espalda y etiqueta BCX. No se ha generado ni reemplazado el logotipo ni se han inventado detalles de ajuste. Se ven algunas arrugas y pelusas propias de las fotos.",
+        "en": "Original photographs of the actual trousers: front, back, and BCX label. No brand mark or fit details were generated or replaced. Some creases and lint are visible in the source photos."
+      },
+      "confirmShelfLife": false,
+      "images": [
+        {
+          "src": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_front.jpeg",
+          "full": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_front.jpeg",
+          "label": {
+            "es": "Frente",
+            "en": "Front"
+          }
+        },
+        {
+          "src": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_back.jpeg",
+          "full": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_back.jpeg",
+          "label": {
+            "es": "Espalda",
+            "en": "Back"
+          }
+        },
+        {
+          "src": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_label.jpeg",
+          "full": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_label.jpeg",
+          "label": {
+            "es": "Etiqueta BCX · talla 3",
+            "en": "BCX label · size 3"
+          }
+        }
+      ]
+    },
+    {
       "id": "bebe-leopard-side-zip-skirt",
       "department": "women",
       "category": "skirts",

@@ -1,9 +1,10 @@
 # Under the Bow · December 3, 2026 inventory additions
 
-Three newly photographed, single-unit items were added using the owner's original images. The image processing consists of resized WebP copies, rotation of the two cardholder photographs for legibility, and editorial collages assembled from those unchanged photos. No brand logo or woven-label lettering was generated or replaced.
+Four newly photographed, single-unit items were added using the owner's original images. The image processing consists of resized WebP copies, rotation of the two cardholder photographs for legibility, and editorial collages assembled from those unchanged photos. No brand logo or woven-label lettering was generated or replaced.
 
 | Item | Confirmed size | Original source photographs | Public product ID |
 | --- | --- | --- | --- |
+| BCX black subtly pinstriped flared dress trousers | 3 | IMG_3496.jpeg (front), IMG_3499.jpeg (back), IMG_3498.jpeg (label) | `bcx-black-pinstripe-flared-trousers-size-3` |
 | 2b bebe leopard-print skirt | S | IMG_3402.jpeg, IMG_3403.jpeg, IMG_3405.jpeg | `bebe-leopard-side-zip-skirt` |
 | 2b bebe multicolor graphic-print skirt | M | IMG_3398.jpeg, IMG_3400.jpeg, IMG_3399.jpeg | `bebe-abstract-print-skirt-m` |
 | Victoria's Secret cardholder with heart clasp | One size | IMG_3396.jpeg, IMG_3397.jpeg | `victorias-secret-new-york-heart-cardholder` |
@@ -11,6 +12,10 @@ Three newly photographed, single-unit items were added using the owner's origina
 ## Confirmed garment detail
 
 **The leopard-print skirt's zipper is on a SIDE seam.** The owner explicitly corrected its location. Never describe or depict this skirt with a front or center-back zipper. Neither skirt was photographed unfolded on a model; do not imply the images prove an exact skirt silhouette, length, or back construction. Original images are presented without fictitious labels or regenerated logos.
+
+## BCX trouser listing
+
+The black BCX flared dress trousers are listed for **US$45**, one unit, size **3** according to the original tag. Fine dark pinstripes, a V-seamed front waistband and two button details on the rear are visible. The source photos show some wrinkles and lint. We have not inferred fabric composition, condition as new, or precise measurements. Product views are the owner's three unchanged original JPEG photographs committed as front, back, and label under `assets/products/clothes/`.
 
 ## Selling prices
 
