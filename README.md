@@ -1,4 +1,29 @@
-# Clothing & Beauty Store
+# Under the Bow
+
+A bilingual fashion, beauty, and gift catalog in Quito, Ecuador. The public storefront uses static HTML, CSS, and JavaScript and publishes to the existing [GitHub Pages website](https://jayjayanton.github.io/Under-the-Bow/).
+
+## Public storefront
+
+| Page | Purpose |
+| --- | --- |
+| `index.html` | Seasonal homepage and department links |
+| `women.html` | Women's clothing with category filters |
+| `men.html` | Men's department; coming soon until real inventory is added |
+| `beauty.html` | Beauty products and accessories |
+| `shop.html` | All products, search, and price/name sorting |
+| `product.html?id=…` | Individual product details, galleries, and purchase inquiries |
+| `how-to-buy.html` | The inquiry and purchase process |
+
+Women, Men, and Beauty are separate documents, with ordinary links that work on direct visits and refreshes under the repository's GitHub Pages path. Old department and beauty-product hash links redirect to their new destinations.
+
+- `site/catalog.js` is the shared source of product facts, bilingual descriptions, prices, quantities, image views, and contact configuration. A `null` price stays unconfirmed. No men's products are currently published.
+- `site/storefront.js` handles search, filters, sorting, Spanish/English preference, galleries, and copyable purchase requests. It requires no backend or GitHub API calls.
+- `site/storefront.css` defines the shared responsive design.
+- `scripts/build-pages.mjs` contains page templates and shared header/footer markup. After changing templates, run `node scripts/build-pages.mjs` and commit the generated root HTML files. Catalog and stylesheet edits do not require generation.
+
+The Pages workflow continues to deploy static files from `main`. Product cards lead to full product pages; gallery controls support buttons, thumbnails, keyboard arrows, and horizontal touch gestures. Photographs edited with AI are disclosed in the catalog and individual product details. Existing product condition and cosmetic shelf-life notes are retained.
+
+### Local backend prototype
 
 Clothing and beauty accessories storefront. Zero-subscription-cost MVP: FastAPI + SQLite locally (PostgreSQL-ready) + vanilla HTML/CSS/JS. Multiple images per clothing or beauty accessory product, inventory dashboard, storefront, and contact inquiries. No cart or online checkout. No AI APIs or paid services required.
 
@@ -10,7 +35,7 @@ Clothing and beauty accessories storefront. Zero-subscription-cost MVP: FastAPI 
 
 Data is stored in `store.db`; photos in `uploads/`. Both are ignored by git. Change `DATABASE_URL` to a PostgreSQL SQLAlchemy URL later (install psycopg). Do not expose this server publicly until authentication, authorization, file security and persistent hosting are configured. The admin dashboard is **local-development only**, with no authentication.
 
-Product images are original uploads only. There is no AI integration or external image-generation API.
+The local backend accepts uploaded product images. There is no runtime AI integration or external image-generation API. The public catalog uses the prepared photographs in `assets/`.
 
 ## Future
 Secure authentication, cloud image storage, PostgreSQL hosting, seller accounts, pagination and deployment.
@@ -19,7 +44,7 @@ Secure authentication, cloud image storage, PostgreSQL hosting, seller accounts,
 The public catalog now includes **Solicitar compra / Request to buy** on each garment. It opens a bilingual request containing the garment name, brand, size and color. Buyers can copy the request; no payment is collected, no card details are requested, and **clicking the button does not reserve inventory**.
 
 ### Enable contact delivery
-In `site/products.js`, set `purchaseConfig.sellerWhatsApp` to an approved business WhatsApp number in international format (Ecuador example: `5939XXXXXXXX`, no +) **or** set `purchaseConfig.sellerEmail` to the seller's public business email. Leave blank until the seller approves publishing contact information. The contact buttons appear only after configuration; until then customers can copy the request. Do not commit private contact details.
+In `site/catalog.js`, set `BOW_PURCHASE_CONFIG.sellerWhatsApp` to an approved business WhatsApp number in international format (Ecuador example: `5939XXXXXXXX`, no +) **or** set `BOW_PURCHASE_CONFIG.sellerEmail` to the seller's public business email. Leave blank until the seller approves publishing contact information. The contact buttons appear only after configuration; until then customers can copy the request. Do not commit private contact details.
 
 ### Manual order workflow
 1. Customer requests a garment, providing the item and size to the seller via configured contact channel.

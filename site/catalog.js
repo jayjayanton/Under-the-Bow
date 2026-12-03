@@ -1,0 +1,287 @@
+// Shared catalogue for the homepage and department pages.
+// Product facts and prices are carried over from the existing storefront.
+// A null price means the shop must confirm it; no men's inventory is published yet.
+(function () {
+  'use strict';
+
+  const clothingFolder = 'assets/products/clothes/';
+  const clothingNote = {
+    es: 'Fotografías de catálogo editadas con IA a partir de las prendas originales.',
+    en: 'Catalog photos edited with AI from photographs of the garments.'
+  };
+  const clothingStock = {es: 'Nueva · 1 disponible', en: 'New · 1 available'};
+  const noUnit = {es: '', en: ''};
+  const noColor = {es: '', en: ''};
+
+  function clothingImages(prefix, correctedFront) {
+    const front = clothingFolder + prefix + '_front';
+    return [
+      {
+        src: front + '.webp',
+        full: front + (correctedFront ? '_corrected' : '') + '.png',
+        label: {es: 'Frente', en: 'Front'}
+      },
+      {
+        src: clothingFolder + prefix + '_collage.png',
+        full: clothingFolder + prefix + '_collage.png',
+        label: {es: 'Collage', en: 'Collage'}
+      },
+      {
+        src: clothingFolder + prefix + '_back.png',
+        full: clothingFolder + prefix + '_back.png',
+        label: {es: 'Espalda', en: 'Back'}
+      },
+      {
+        src: clothingFolder + prefix + '_side.png',
+        full: clothingFolder + prefix + '_side.png',
+        label: {es: 'Lado', en: 'Side'}
+      }
+    ];
+  }
+
+  function beautyImages(folder, views) {
+    return views.map(function (view) {
+      const path = 'assets/products/beauty/' + folder + '/' + view[0];
+      return {src: path, full: path, label: {es: view[1], en: view[2]}};
+    });
+  }
+
+  window.BOW_CATALOG = [
+    {
+      id: 'pink-vneck-tshirt',
+      department: 'women',
+      category: 'tshirts',
+      brand: "Victoria's Secret PINK",
+      name: {es: 'Camiseta PINK Nation con cuello en V', en: 'PINK Nation V-neck T-shirt'},
+      price: 25,
+      priceUnit: noUnit,
+      size: 'L',
+      color: {es: 'Blanco', en: 'White'},
+      stock: clothingStock,
+      description: {
+        es: 'Camiseta blanca PINK Nation con cuello en V. Talla L.',
+        en: 'White PINK Nation V-neck T-shirt. Size L.'
+      },
+      photoNote: clothingNote,
+      confirmShelfLife: false,
+      images: clothingImages('victorias_secret_pink_tshirt_white_L', false)
+    },
+    {
+      id: 'bebe-snakeskin-skirt',
+      department: 'women',
+      category: 'skirts',
+      brand: '2b bebe',
+      name: {es: 'Minifalda de lentejuelas', en: 'Snakeskin Sequin Mini Skirt'},
+      price: null,
+      priceUnit: noUnit,
+      size: 'S',
+      color: {es: 'Gris', en: 'Gray'},
+      stock: clothingStock,
+      description: {
+        es: 'Minifalda gris de lentejuelas con estampado de serpiente. Talla S.',
+        en: 'Gray sequin mini skirt with a snakeskin pattern. Size S.'
+      },
+      photoNote: clothingNote,
+      confirmShelfLife: false,
+      images: clothingImages('bebe_skirt_snakeskin_S', false)
+    },
+    {
+      id: 'bebe-sequin-top',
+      department: 'women',
+      category: 'tops',
+      brand: '2b bebe',
+      name: {es: 'Top de lentejuelas sin tirantes', en: 'Strapless Sequin Tube Top'},
+      price: null,
+      priceUnit: noUnit,
+      size: 'S',
+      color: {es: 'Rojo', en: 'Red'},
+      stock: clothingStock,
+      description: {
+        es: 'Top rojo de lentejuelas, de corte tubo y sin tirantes. Talla S.',
+        en: 'Red strapless sequin tube top. Size S.'
+      },
+      photoNote: clothingNote,
+      confirmShelfLife: false,
+      images: clothingImages('2b_bebe_sequin_tube_top_red_S', false)
+    },
+    {
+      id: 'papaya-peplum-top',
+      department: 'women',
+      category: 'tops',
+      brand: 'Papaya',
+      name: {es: 'Top peplum con lunares metálicos', en: 'Metallic Polka Dot Peplum Top'},
+      price: null,
+      priceUnit: noUnit,
+      size: 'S',
+      color: {es: 'Rojo coral', en: 'Coral red'},
+      stock: clothingStock,
+      description: {
+        es: 'Top peplum rojo coral con lunares metálicos. Talla S.',
+        en: 'Coral-red peplum top with metallic polka dots. Size S.'
+      },
+      photoNote: clothingNote,
+      confirmShelfLife: false,
+      images: clothingImages('papaya_peplum_top_coral_red_S', true)
+    },
+    {
+      id: 'xoxo-animal-print-top',
+      department: 'women',
+      category: 'tops',
+      brand: 'XOXO',
+      name: {es: 'Top fruncido con estampado animal', en: 'Ruched Animal-Print Camisole'},
+      price: null,
+      priceUnit: noUnit,
+      size: 'M',
+      color: {es: 'Rojo y negro', en: 'Red and black'},
+      stock: clothingStock,
+      description: {
+        es: 'Top de tirantes fruncido con estampado animal en rojo y negro. Talla M.',
+        en: 'Ruched camisole top with a red and black animal print. Size M.'
+      },
+      photoNote: clothingNote,
+      confirmShelfLife: false,
+      images: clothingImages('xoxo_animal_print_top_red_black_M', false)
+    },
+    {
+      id: 'lancome-estuche',
+      department: 'beauty',
+      category: 'cases',
+      brand: 'Lancôme Paris',
+      name: {es: 'Estuche de maquillaje Lancôme', en: 'Lancôme Makeup Case'},
+      price: 26,
+      priceUnit: noUnit,
+      size: '',
+      color: noColor,
+      stock: {es: 'Nuevo · 1 disponible', en: 'New · 1 available'},
+      description: {
+        es: 'Estuche negro de exterior acanalado con asa, cierre y una rosa de tela en el frente. El interior tiene forro rojo y un bolsillo fruncido. Se vende vacío.',
+        en: 'Black ribbed makeup case with a carrying handle, zip closure and a fabric rose on the front. The red lining has a gathered pocket. Sold empty.'
+      },
+      photoNote: {
+        es: 'Fotos editadas con IA a partir de las imágenes del estuche.',
+        en: 'Catalog photos edited with AI from photos of this case.'
+      },
+      confirmShelfLife: false,
+      images: beautyImages('lancome-case', [
+        ['collage.webp', 'Collage', 'Collage'],
+        ['front.webp', 'Frente', 'Front'],
+        ['top.webp', 'Desde arriba', 'From above'],
+        ['interior.webp', 'Interior y etiqueta', 'Interior and label']
+      ])
+    },
+    {
+      id: 'lancome-ribete-rojo',
+      department: 'beauty',
+      category: 'cases',
+      brand: 'Lancôme',
+      name: {es: 'Estuche Lancôme con ribete rojo', en: 'Lancôme Red-Trim Makeup Case'},
+      price: 28,
+      priceUnit: noUnit,
+      size: '',
+      color: noColor,
+      stock: {es: 'Nuevo · 2 disponibles', en: 'New · 2 available'},
+      description: {
+        es: 'Estuche negro con motivos tejidos, ribete rojo y dos tiradores en forma de torre Eiffel. El interior rojo tiene un bolsillo fruncido y una etiqueta que dice «Designed Exclusively For Lancôme».',
+        en: 'Black patterned case with red piping and two Eiffel Tower zipper pulls. The red lining has a gathered pocket and a label reading “Designed Exclusively For Lancôme”.'
+      },
+      photoNote: {
+        es: 'Fotos editadas con IA a partir de las imágenes del estuche.',
+        en: 'Catalog photos edited with AI from photos of this case.'
+      },
+      confirmShelfLife: false,
+      images: beautyImages('lancome-red-trim', [
+        ['collage.webp?v=2', 'Collage', 'Collage'],
+        ['front.webp?v=2', 'Frente', 'Front'],
+        ['top.webp', 'Desde arriba', 'From above'],
+        ['interior.webp', 'Interior y etiqueta', 'Interior and label'],
+        ['base.webp', 'Base', 'Base'],
+        ['reverse.webp?v=2', 'Reverso', 'Back']
+      ])
+    },
+    {
+      id: 'lancome-set-maquillaje',
+      department: 'beauty',
+      category: 'makeup',
+      brand: 'Lancôme',
+      name: {es: 'Set de maquillaje Lancôme de 2 piezas', en: 'Lancôme 2-Piece Makeup Set'},
+      price: 35,
+      priceUnit: noUnit,
+      size: '',
+      color: noColor,
+      stock: {es: 'Nuevo, sin uso · 1 set', en: 'New, unused · 1 set'},
+      description: {
+        es: 'Incluye una paleta de cuatro sombras y un dúo para mejillas. Los estuches tienen leves marcas superficiales. La paleta de sombras se entrega sin brocha ni aplicador. El precio ya refleja ese detalle. Vigencia por verificar antes de la compra.',
+        en: 'Includes a four-shade eyeshadow palette and a cheek duo. The cases have minor surface marks. The eyeshadow palette comes without a brush or applicator, and the price reflects that. Shelf life to be verified before purchase.'
+      },
+      photoNote: {
+        es: 'Galería editada con IA a partir de fotos del set. El detalle original muestra el compartimento sin aplicador.',
+        en: 'Gallery images edited with AI from photos of this set. The original close-up shows the empty applicator slot.'
+      },
+      confirmShelfLife: true,
+      images: beautyImages('lancome-makeup-set', [
+        ['collage.webp', 'Set abierto', 'Open set'],
+        ['front.webp', 'Estuches cerrados', 'Closed cases'],
+        ['angle.webp', 'Vista en ángulo', 'Angled view'],
+        ['original.webp', 'Detalle original', 'Original close-up']
+      ])
+    },
+    {
+      id: 'lancome-juicy-tubes',
+      department: 'beauty',
+      category: 'lips',
+      brand: 'Lancôme',
+      name: {es: 'Dúo de brillos labiales Lancôme Juicy Tubes', en: 'Lancôme Juicy Tubes Lip Gloss Duo'},
+      price: 25,
+      priceUnit: noUnit,
+      size: '',
+      color: noColor,
+      stock: {es: 'Nuevos, sin uso · 1 dúo', en: 'New, unused · 1 duo'},
+      description: {
+        es: 'Dos brillos labiales de 15 mL cada uno. Bolole es un rojo con destellos y Hallucination es un nude durazno con destellos. Precio por el dúo. Vigencia por verificar antes de la compra.',
+        en: 'Two 15 mL lip glosses. Bolole is a shimmery red and Hallucination is a shimmery peach nude. Price is for both tubes. Shelf life to be verified before purchase.'
+      },
+      photoNote: {
+        es: 'Fotos de frente editadas con IA a partir de las fotos de los tubos. Las etiquetas se muestran en fotos originales recortadas.',
+        en: 'Front views edited with AI from photos of these tubes. The label photos are cropped originals.'
+      },
+      confirmShelfLife: true,
+      images: beautyImages('lancome-juicy-tubes', [
+        ['collage.webp', 'Ambos tonos', 'Both shades'],
+        ['bolole.webp', 'Bolole', 'Bolole'],
+        ['hallucination.webp', 'Hallucination', 'Hallucination'],
+        ['bolole-label.webp', 'Etiqueta Bolole', 'Bolole label'],
+        ['hallucination-label.webp', 'Etiqueta Hallucination', 'Hallucination label']
+      ])
+    },
+    {
+      id: 'lancome-color-design',
+      department: 'beauty',
+      category: 'lips',
+      brand: 'Lancôme',
+      name: {es: 'Labiales Lancôme Color Design', en: 'Lancôme Color Design Lipsticks'},
+      price: 25,
+      priceUnit: {es: 'c/u', en: 'each'},
+      size: '',
+      color: noColor,
+      stock: {es: 'Estuches en muy buen estado · 1 por tono', en: 'Cases in very good condition · 1 per shade'},
+      description: {
+        es: 'Debut, Sugared Maple y Visionary, todos con acabado Sheen. Los estuches presentan leve desgaste en las etiquetas de la base. Son piezas de un set promocional. Vigencia por verificar antes de la compra.',
+        en: 'Debut, Sugared Maple, and Visionary, all with a Sheen finish. The labels on the bottom show slight wear. These pieces came from a promotional set. Shelf life to be verified before purchase.'
+      },
+      photoNote: {
+        es: 'Foto grupal editada con IA. Las etiquetas se muestran en fotos originales recortadas.',
+        en: 'Group photo edited with AI. The label photos are cropped originals.'
+      },
+      confirmShelfLife: true,
+      images: beautyImages('lancome-color-design', [
+        ['trio.webp', 'Los tres tonos', 'All three shades'],
+        ['debut-label.webp', 'Debut', 'Debut'],
+        ['sugared-maple-label.webp', 'Sugared Maple', 'Sugared Maple'],
+        ['visionary-label.webp', 'Visionary', 'Visionary']
+      ])
+    }
+  ];
+
+  // Preserve the shop's existing contact configuration until details are supplied.
+  window.BOW_PURCHASE_CONFIG = {sellerWhatsApp: '', sellerEmail: ''};
+})();
