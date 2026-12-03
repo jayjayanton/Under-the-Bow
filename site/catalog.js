@@ -6,6 +6,13 @@
 
   const clothingFolder = 'assets/products/clothes/';
   const brandCollageVersion = '20261203-brand-collages-1';
+  const authenticBrandingVersion = '20261203-authentic-branding-1';
+  const authenticBrandingViews = {
+    american_eagle_favorite_t_gray_S: ['collage'],
+    american_eagle_striped_racerback_coral_gray_S: ['collage', 'front'],
+    american_eagle_marled_knit_top_black_ivory_S: ['collage'],
+    southpole_lace_up_top_red_L: ['collage', 'front', 'side']
+  };
   const clothingNote = {
     es: 'Fotografías de catálogo editadas con IA a partir de las prendas originales.',
     en: 'Catalog photos edited with AI from photographs of the garments.'
@@ -63,7 +70,8 @@
       ['back', 'Espalda', 'Back'],
       ['side', 'Lado', 'Side']
     ].map(([view, es, en]) => {
-      const path = clothingFolder + prefix + '_' + view + '.png';
+      const revision = authenticBrandingViews[prefix]?.includes(view) ? '?v=' + authenticBrandingVersion : '';
+      const path = clothingFolder + prefix + '_' + view + '.png' + revision;
       return {src: path, full: path, label: {es, en}};
     });
   }
@@ -121,13 +129,13 @@
       name: {es: 'Top de tirantes coral y gris con espalda deportiva', en: 'Coral & Gray Striped Racerback Tank'},
       price: 25,
       priceUnit: noUnit,
-      size: 'S',
+      size: 'S/P',
       color: {es: 'Coral y gris claro', en: 'Coral and light gray'},
       quantity: 1,
       stock: {es: 'Nuevo · 1 disponible', en: 'New · 1 available'},
       description: {
-        es: 'Top American Eagle Outfitters de tirantes con escote redondo y espalda deportiva. Tejido ligero de aspecto jaspeado en coral y gris claro, franjas anchas y cuatro líneas finas coral en la parte inferior. Silueta relajada, bajo curvo y costura central en la espalda. Talla S. Se vende por separado.',
-        en: 'American Eagle Outfitters tank with a scoop neckline and racerback. Lightweight mottled fabric in coral and light gray, with broad bands and four thin coral stripes across the lower body. Relaxed shape, curved hem, and a center-back seam. Size S. Sold separately.'
+        es: 'Top American Eagle Outfitters de tirantes con escote redondo y espalda deportiva. Tejido ligero de aspecto jaspeado en coral y gris claro, franjas anchas y cuatro líneas finas coral en la parte inferior. Silueta relajada, bajo curvo y costura central en la espalda. Talla de etiqueta S/P (Small, talla S); hecho en Vietnam. Se vende por separado.',
+        en: 'American Eagle Outfitters tank with a scoop neckline and racerback. Lightweight mottled fabric in coral and light gray, with broad bands and four thin coral stripes across the lower body. Relaxed shape, curved hem, and a center-back seam. Label size S/P (Small); made in Vietnam. Sold separately.'
       },
       photoNote: mensPhotoNote,
       confirmShelfLife: false,

@@ -1,0 +1,95 @@
+{
+  "method": "Direct crops of supplied photographs; no generative redraw, text replacement, sharpening or color adjustment.",
+  "crops": [
+    {
+      "file": "american-eagle-racerback-label.png",
+      "source": "IMG_3412.jpeg",
+      "rectangle": {
+        "left": 380,
+        "top": 460,
+        "width": 380,
+        "height": 380
+      }
+    },
+    {
+      "file": "american-eagle-racerback-brand-tag.png",
+      "source": "IMG_3412.jpeg",
+      "rectangle": {
+        "left": 433,
+        "top": 575,
+        "width": 262,
+        "height": 66
+      }
+    },
+    {
+      "file": "american-eagle-racerback-size-tag.png",
+      "source": "IMG_3412.jpeg",
+      "rectangle": {
+        "left": 516,
+        "top": 639,
+        "width": 87,
+        "height": 94
+      }
+    },
+    {
+      "file": "american-eagle-favorite-t-label.png",
+      "source": "IMG_3415.jpeg",
+      "rectangle": {
+        "left": 220,
+        "top": 480,
+        "width": 560,
+        "height": 560
+      }
+    },
+    {
+      "file": "american-eagle-knit-label.png",
+      "source": "IMG_3417.jpeg",
+      "rectangle": {
+        "left": 170,
+        "top": 550,
+        "width": 600,
+        "height": 600
+      }
+    },
+    {
+      "file": "southpole-original-label.png",
+      "source": "IMG_3407.jpeg",
+      "rectangle": {
+        "left": 280,
+        "top": 390,
+        "width": 480,
+        "height": 480
+      }
+    },
+    {
+      "file": "southpole-brand-tag.png",
+      "source": "IMG_3407.jpeg",
+      "rectangle": {
+        "left": 345,
+        "top": 508,
+        "width": 359,
+        "height": 128
+      }
+    },
+    {
+      "file": "southpole-size-tag.png",
+      "source": "IMG_3407.jpeg",
+      "rectangle": {
+        "left": 457,
+        "top": 638,
+        "width": 143,
+        "height": 112
+      }
+    },
+    {
+      "file": "southpole-original-chest-print.png",
+      "source": "IMG_3406.jpeg",
+      "rectangle": {
+        "left": 155,
+        "top": 255,
+        "width": 795,
+        "height": 580
+      }
+    }
+  ]
+}

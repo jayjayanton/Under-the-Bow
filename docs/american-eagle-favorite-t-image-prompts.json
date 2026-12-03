@@ -107,5 +107,20 @@
       "sha256": "39b499574e08421364715410a3c71b51a969308a8a63cd506628ef22e0e259c6",
       "git_blob_verified": true
     }
-  ]
+  ],
+  "authentic_branding_correction": {
+    "date": "2026-12-03",
+    "record": "docs/authentic-brand-artwork-correction.json",
+    "status": "Applied; source-asset composition reviewed",
+    "method": "Official current AMERICAN EAGLE PNG placed without redrawing; direct photo crop of the garment own label used in inset. Historical generation prompts below remain historical.",
+    "outputs": [
+      {
+        "product": "favorite",
+        "view": "collage",
+        "file": "assets/products/clothes/american_eagle_favorite_t_gray_S_collage.png",
+        "sha256": "7cf12acbd6fd9971a43b877884ec27b41c0f119f6911ccfc1792368313b99626",
+        "gitBlob": "8833da7ce7b1bbdd44c6d5aa1f508fb36e0208cb"
+      }
+    ]
+  }
 }

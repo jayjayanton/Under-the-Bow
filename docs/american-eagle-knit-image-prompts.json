@@ -68,5 +68,20 @@
       "gitBlobSha": "4c770bc0de879279c9080eb4160ebc3a50a2f95a",
       "bytes": 2526616
     }
+  },
+  "authentic_branding_correction": {
+    "date": "2026-12-03",
+    "record": "docs/authentic-brand-artwork-correction.json",
+    "status": "Applied; source-asset composition reviewed",
+    "method": "Official current AMERICAN EAGLE PNG placed without redrawing; direct photo crop of the garment own label used in inset. Historical generation prompts below remain historical.",
+    "outputs": [
+      {
+        "product": "knit",
+        "view": "collage",
+        "file": "assets/products/clothes/american_eagle_marled_knit_top_black_ivory_S_collage.png",
+        "sha256": "47657fd4463d50d739ef865e43b9b294410c5961cf52c1923c33a356ad9b42b5",
+        "gitBlob": "5341c62bc5757b56527b362682e17a218d64ae8a"
+      }
+    ]
   }
 }

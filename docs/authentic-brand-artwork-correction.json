@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-03",
+  "reason": "Owner rejected approximate American Eagle collage logos and gibberish in Southpole lettering; supplied clear racerback label IMG_3412.jpeg.",
+  "baseCommit": "0ac4d471087718e7bbd3158cb9438c915706b9cd",
+  "cacheVersion": "20261203-authentic-branding-1",
+  "artwork": [
+    {
+      "brand": "American Eagle",
+      "page": "https://www.aeo-inc.com/american-eagle/",
+      "url": "https://www.aeo-inc.com/wp-content/uploads/sites/4/2023/06/AmericanEagle_Logo-4.png",
+      "file": "assets/brands/american-eagle-official-wordmark-white.png",
+      "variant": "Current official white AMERICAN EAGLE wordmark; placed on a navy field. Not claimed to match the older garment-label variant.",
+      "sha256": "b1e936eee4e7a989132b915951790a7f4f32964e991d8a3d08aa5df090dd3583",
+      "treatment": "Official PNG downloaded unchanged; proportionally placed, no generative redraw or retyping."
+    },
+    {
+      "brand": "Southpole",
+      "page": "https://www.southpole-usa.com/",
+      "url": "https://static.wixstatic.com/media/6a77db_b5646f9d354f4b7a805dc8a878def6ab~mv2.png",
+      "file": "assets/brands/southpole-official-wordmark.png",
+      "variant": "Official current website header with red hexagonal symbol and black SOUTHPOLE wordmark. Used only as collage heading, not substituted for garment chest script.",
+      "sha256": "c91b0974fe302ab1b41432b1b1c736c12f9fa047bde71e14d0c97b1e5c86143f",
+      "treatment": "Official PNG downloaded unchanged; proportionally placed, no generative redraw or retyping."
+    }
+  ],
+  "sourceCrops": [
+    {
+      "file": "assets/products/source-details/american-eagle-racerback-label.png",
+      "source": "IMG_3412.jpeg",
+      "rectangle": {
+        "left": 380,
+        "top": 460,
+        "width": 380,
+        "height": 380
+      },
+      "sha256": "675937b1a92869243460c6064a81421f8586875d007e136b208358c3031624bb"
+    },
+    {
+      "file": "assets/products/source-details/american-eagle-racerback-brand-tag.png",
+      "source": "IMG_3412.jpeg",
+      "rectangle": {
+        "left": 433,
+        "top": 575,
+        "width": 262,
+        "height": 66
+      },
+      "sha256": "03a6c360c7d26de584fe56935ab9913203591db196159be6fd634119144cbf67"
+    },
+    {
+      "file": "assets/products/source-details/american-eagle-racerback-size-tag.png",
+      "source": "IMG_3412.jpeg",
+      "rectangle": {
+        "left": 516,
+        "top": 639,
+        "width": 87,
+        "height": 94
+      },
+      "sha256": "ac5c4f663ab6c2dd26157c9ba0fb3228cb50af54a75b1b102b0352c61850e06a"
+    },
+    {
+      "file": "assets/products/source-details/american-eagle-favorite-t-label.png",
+      "source": "IMG_3415.jpeg",
+      "rectangle": {
+        "left": 220,
+        "top": 480,
+        "width": 560,
+        "height": 560
+      },
+      "sha256": "67f6233b8a5cc512bf08aefdbb57761ca2f5a70885d7b9765e875afc8b113c34"
+    },
+    {
+      "file": "assets/products/source-details/american-eagle-knit-label.png",
+      "source": "IMG_3417.jpeg",
+      "rectangle": {
+        "left": 170,
+        "top": 550,
+        "width": 600,
+        "height": 600
+      },
+      "sha256": "21d0c7406a15c52ad6e2f64a0b90c6f23adc41515e4613198c798f030007f005"
+    },
+    {
+      "file": "assets/products/source-details/southpole-original-label.png",
+      "source": "IMG_3407.jpeg",
+      "rectangle": {
+        "left": 280,
+        "top": 390,
+        "width": 480,
+        "height": 480
+      },
+      "sha256": "3021aa40b64b59c7a3ceae41c308062e464aa6f62a72fb9699f38eef4c85c03a"
+    },
+    {
+      "file": "assets/products/source-details/southpole-brand-tag.png",
+      "source": "IMG_3407.jpeg",
+      "rectangle": {
+        "left": 345,
+        "top": 508,
+        "width": 359,
+        "height": 128
+      },
+      "sha256": "3e887cb0ebbc8872ab462e7b4fcae99473407edd782a62854adc342af8e97e99"
+    },
+    {
+      "file": "assets/products/source-details/southpole-size-tag.png",
+      "source": "IMG_3407.jpeg",
+      "rectangle": {
+        "left": 457,
+        "top": 638,
+        "width": 143,
+        "height": 112
+      },
+      "sha256": "c39ce8a5594d5fa0dad47ce30bffb84a24437f1021ee5918d2555aa07b530809"
+    },
+    {
+      "file": "assets/products/source-details/southpole-original-chest-print.png",
+      "source": "IMG_3406.jpeg",
+      "rectangle": {
+        "left": 155,
+        "top": 255,
+        "width": 795,
+        "height": 580
+      },
+      "sha256": "66b6eab1ed5d8658664389b7d984175c9394510b96ab14dbd9adb7d521762e5f"
+    }
+  ],
+  "compositionScript": "scripts/refresh-authentic-branding.mjs",
+  "method": "Exact official wordmark PNGs and original-photo label crops are composited as native graphic layers. Southpole front and side were corrected separately with imagegen; the collage includes an additional actual chest-print photo crop.",
+  "racerbackLabel": {
+    "brand": "AMERICAN EAGLE OUTFITTERS",
+    "size": "S/P",
+    "origin": "Vietnam",
+    "source": "IMG_3412.jpeg"
+  },
+  "outputs": [
+    {
+      "product": "favorite",
+      "view": "collage",
+      "file": "assets/products/clothes/american_eagle_favorite_t_gray_S_collage.png",
+      "sha256": "7cf12acbd6fd9971a43b877884ec27b41c0f119f6911ccfc1792368313b99626",
+      "gitBlob": "8833da7ce7b1bbdd44c6d5aa1f508fb36e0208cb"
+    },
+    {
+      "product": "racerback",
+      "view": "collage",
+      "file": "assets/products/clothes/american_eagle_striped_racerback_coral_gray_S_collage.png",
+      "sha256": "3d7382fe9fef7b990c9db4ce94dab859a4cbda5e1169060777a8a1be31b39484",
+      "gitBlob": "034454600a346760b422e2550003d0171da69692"
+    },
+    {
+      "product": "racerback",
+      "view": "front",
+      "file": "assets/products/clothes/american_eagle_striped_racerback_coral_gray_S_front.png",
+      "sha256": "fbac8d76e2bf886708758cd0493e5de1efaff3759d71e7057cb94d727c6a4065",
+      "gitBlob": "4f184979999d6401f8dc56ccc06a5e50dab46757"
+    },
+    {
+      "product": "knit",
+      "view": "collage",
+      "file": "assets/products/clothes/american_eagle_marled_knit_top_black_ivory_S_collage.png",
+      "sha256": "47657fd4463d50d739ef865e43b9b294410c5961cf52c1923c33a356ad9b42b5",
+      "gitBlob": "5341c62bc5757b56527b362682e17a218d64ae8a"
+    },
+    {
+      "product": "southpole",
+      "view": "collage",
+      "file": "assets/products/clothes/southpole_lace_up_top_red_L_collage.png",
+      "sha256": "712b89aad73fef59fa57c19565e560e1adb8b13e3cb2ef28c898e37cbd04c3e7",
+      "gitBlob": "511dccceb658c793275f86b6a9f8aeaa3674d858"
+    },
+    {
+      "product": "southpole",
+      "view": "front",
+      "file": "assets/products/clothes/southpole_lace_up_top_red_L_front.png",
+      "sha256": "95688b1b564cbb224de205377581852c1461ac1519c46a757d272fedddf67ebb",
+      "gitBlob": "1504b75762bd2674f2f26515b9b4db5f7cee50f7"
+    },
+    {
+      "product": "southpole",
+      "view": "side",
+      "file": "assets/products/clothes/southpole_lace_up_top_red_L_side.png",
+      "sha256": "f17186af41fac21217f5d64cb77eb96e44761be0a14d38c2a237dc70942a7ef6",
+      "gitBlob": "9fe440cb2d0962d7a020b4f3beaa81c3e860db13"
+    }
+  ],
+  "limitations": "Studio garment views remain AI-edited illustrative views. Southpole chest artwork is a corrected photographic rendition, not a pixel-identical transfer. The original print inset preserves the source photo.",
+  "validation": {
+    "visual": "Root inspected all four collages. Independent AE and Southpole reviews passed; actual label crops, four racerback stripes, six Southpole eyelets, readable chest lettering, plain rear and complete image framing confirmed.",
+    "scope": "Seven gallery images across four existing products. Prices, stock, gallery order, existing plain backs and cart behavior unchanged.",
+    "catalog": "Exactly seven image entries / fourteen src and full URLs refreshed. All 246 gallery references resolve. Only racerback size and origin copy changed; all prices, quantities, configurations, gallery order and cart logic unchanged."
+  }
+}

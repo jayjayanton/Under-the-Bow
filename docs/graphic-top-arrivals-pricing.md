@@ -7,12 +7,14 @@ Repository batch: `20261203`. Currency: USD. This record covers only the three n
 | Garment | Verified size | Upper-end asking price | Practical asking range |
 | --- | --- | ---: | ---: |
 | American Eagle Favorite T light-gray long-sleeve top with pink/coral stacked AMER / ICAN / EAGLE graphic and gray neckline/cuffs | S/P/CH | $30 | $25–30 |
-| American Eagle coral/light-gray striped racerback tank with a burnout-style appearance | S, confirmed by owner | $25 | $20–25 |
+| American Eagle coral/light-gray striped racerback tank with a burnout-style appearance | S/P (Small), consistent with owner-confirmed S | $25 | $20–25 |
 | Southpole red sleeveless long top with a lace-up front and gold/animal/baroque graphics | L; brand confirmed by owner | $30 | $25–30 |
 
 These are proposed listing prices at the upper end of a practical Ecuador asking range. They are not appraisals, verified selling prices, original MSRP, or a claim that the items cost less than every current retail promotion. The working condition is new/unused under the owner's standing inventory convention; no claim of new-with-tags is added without evidence. Each garment is separate, with one unit.
 
-The owner's source photographs are in `/workspace/scratch/69e2ac4f117a/upload/`: Favorite T `IMG_3414.jpeg`, `IMG_3415.jpeg`, `IMG_3416.jpeg`; racerback `IMG_3410.jpeg`, `IMG_3411(1).jpeg`, `IMG_3413.jpeg`; Southpole `IMG_3406.jpeg`, `IMG_3407.jpeg`, `IMG_3409.jpeg`. These references identify the batch. The pricing research does not infer fabric composition, manufacturing origin, SKU, or an item's age from its appearance.
+The owner's source photographs are in `/workspace/scratch/69e2ac4f117a/upload/`: Favorite T `IMG_3414.jpeg`, `IMG_3415.jpeg`, `IMG_3416.jpeg`; racerback `IMG_3410.jpeg`, `IMG_3411(1).jpeg` (earlier blurred label), `IMG_3412.jpeg` (new clear label), `IMG_3413.jpeg`; Southpole `IMG_3406.jpeg`, `IMG_3407.jpeg`, `IMG_3409.jpeg`. These references identify the batch. The pricing research does not infer fabric composition, manufacturing origin, SKU, or an item's age from its appearance.
+
+Racerback label follow-up: the newly supplied `IMG_3412.jpeg` clearly identifies **AMERICAN EAGLE OUTFITTERS**, **S/P**, and **MADE IN VIETNAM / FABRIQUE AU VIETNAM**. Its label size is recorded as **S/P (Small)**, consistent with the owner's earlier S confirmation; Vietnam is a directly photographed label fact, not an inference from a comparable listing. This clarification leaves its $25 asking price and one-unit quantity unchanged.
 
 ## Evidence and comparison limits
 
@@ -30,7 +32,7 @@ American Eagle Ecuador's gray Soft & Sexy tank displays **$29.99**. The same pro
 
 A closer US style listing is an American Eagle coral-and-white striped racerback with contrasting black trim, **size L**, asking **$10**. The seller describes it as worn twice and the condition is marked good. The black trim, color description, size, and used condition differ from the owner's coral/light-gray size-S item. It is an asking-price reference, not proof of an exact match or sold value. [S5]
 
-**Judgment:** $25 is the upper recommendation, with $20–25 as a practical range for the new/unused garment. It should not be advertised as cheaper than American Eagle's current promotion because that promotion's actual checkout price was not verified. Size S is owner-confirmed; the research listing's size is not transferred to the inventory.
+**Judgment:** $25 is the upper recommendation, with $20–25 as a practical range for the new/unused garment. It should not be advertised as cheaper than American Eagle's current promotion because that promotion's actual checkout price was not verified. Label size S/P (Small) is now verified by `IMG_3412.jpeg` and agrees with the owner's earlier S confirmation; the research listing's size is not transferred to the inventory.
 
 ### 3. Southpole lace-up graphic long top — $30
 

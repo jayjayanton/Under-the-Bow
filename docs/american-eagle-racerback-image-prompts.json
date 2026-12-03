@@ -6,13 +6,28 @@
   "sourcePhotos": {
     "front": "/workspace/scratch/69e2ac4f117a/upload/IMG_3410.jpeg",
     "back": "/workspace/scratch/69e2ac4f117a/upload/IMG_3413.jpeg",
-    "brandLabel": "/workspace/scratch/69e2ac4f117a/upload/IMG_3411(1).jpeg"
+    "brandLabel": "/workspace/scratch/69e2ac4f117a/upload/IMG_3412.jpeg",
+    "earlierBlurredBrandLabel": "/workspace/scratch/69e2ac4f117a/upload/IMG_3411(1).jpeg"
   },
-  "sizeEvidence": "Owner confirmed S in the active conversation; the photographed lower size tag is blurred and must not be reconstructed as readable label evidence.",
+  "sizeEvidence": "The newly supplied clear source IMG_3412.jpeg reads S/P and MADE IN VIETNAM / FABRIQUE AU VIETNAM. S/P (Small) agrees with the owner's earlier confirmation of size S. This source supersedes the uncertainty from the earlier blurred lower tag.",
+  "labelEvidenceUpdate": {
+    "source": "/workspace/scratch/69e2ac4f117a/upload/IMG_3412.jpeg",
+    "observedBrandText": "AMERICAN EAGLE OUTFITTERS",
+    "observedSizeText": "S/P",
+    "normalizedSize": "S (Small)",
+    "observedOriginLines": [
+      "MADE IN",
+      "VIETNAM",
+      "FABRIQUE AU",
+      "VIETNAM"
+    ],
+    "provenanceNote": "This clear label was supplied after the initial image generation. Historical prompts, ordered references and results below remain verbatim; earlier statements that the lower label was blurred describe the evidence available at that time. Updating label provenance does not claim that those earlier outputs already incorporate the new clear source."
+  },
   "verifiedFacts": [
     "American Eagle Outfitters cream sewn brand strip",
-    "Size S confirmed by owner",
-    "Coral and light-gray mottled knit appearance; no fiber composition or country of origin verified",
+    "Label size S/P (Small), consistent with the owner's earlier S confirmation",
+    "Made in Vietnam, directly legible on the newly supplied IMG_3412.jpeg label",
+    "Coral and light-gray mottled knit appearance; fiber composition remains unverified",
     "Scoop front neckline and racerback with center-back seam",
     "One broad pale band, one broad coral band, and FOUR fine coral lines in lower pale panel",
     "Four coral lines are separated by three pale gaps",
@@ -249,5 +264,27 @@
       "sha256": "c19914888ff91d58a6bf50c80a9cebce10b5cf628621b09efaa986ed881afd2d",
       "gitBlobSha": "c992cb28224f8e83d0e7b6d6f74ac9d3211d8581"
     }
+  },
+  "authentic_branding_correction": {
+    "date": "2026-12-03",
+    "record": "docs/authentic-brand-artwork-correction.json",
+    "status": "Applied; source-asset composition reviewed",
+    "method": "Official current AMERICAN EAGLE PNG placed without redrawing; direct photo crop of the garment own label used in inset. Historical generation prompts below remain historical.",
+    "outputs": [
+      {
+        "product": "racerback",
+        "view": "collage",
+        "file": "assets/products/clothes/american_eagle_striped_racerback_coral_gray_S_collage.png",
+        "sha256": "3d7382fe9fef7b990c9db4ce94dab859a4cbda5e1169060777a8a1be31b39484",
+        "gitBlob": "034454600a346760b422e2550003d0171da69692"
+      },
+      {
+        "product": "racerback",
+        "view": "front",
+        "file": "assets/products/clothes/american_eagle_striped_racerback_coral_gray_S_front.png",
+        "sha256": "fbac8d76e2bf886708758cd0493e5de1efaff3759d71e7057cb94d727c6a4065",
+        "gitBlob": "4f184979999d6401f8dc56ccc06a5e50dab46757"
+      }
+    ]
   }
 }
