@@ -21,6 +21,11 @@ BCX black, fine-pinstriped flared dress trousers, size **3** as verified from th
 
 The collage includes a cropped **original photographed BCX label**, not a generated transcription, maintaining genuine branding and size provenance. The source photographs are preserved as `bcx_black_pinstripe_flared_trousers_3_front.jpeg`, `..._back.jpeg` and `..._label.jpeg` in `assets/products/clothes/` and remain available for comparison. The four website WebP assets have a cache-busting query `?v=20261203-ghost-mannequin-1` so browsers load the revised images.
 
+
+### Updated BCX collage — matched to the white 2b bebe trousers
+
+The BCX product collage now follows the established pink-border, authentic-brand-at-top, three-dimensional ghost-mannequin **front/back/side** template used by `2b_bebe_pinstripe_trousers_white_M_collage.png`, with an original-label inset, size-3 tile and a three-feature footer. The top BCX lettering was extracted from the owner's own sewn label, not from another business with the same acronym or an invented logo. The close-up provided by the owner confirms a fold-over waist tab with **three metal hooks and a concealed zipper fly**; these are tailored dress trousers, **not pull-on leggings**. The original closure photo is included in the collage. The side view and modeled fit are illustrative; the brand, size and closure details are documented by the owner's photos. Listing remains at **US$45**. New collage cache-buster: `20261203-bcx-reference-1`.
+
 ## Selling prices
 
 The leopard-print 2b bebe skirt (size S) and the multicolor 2b bebe skirt (size M) are now listed for **US$40 each**, with reasonable offers considered privately. The Victoria's Secret cardholder remains `price: null` (price to be confirmed). The US$14.00 printed on its original retail hangtag is not an Under the Bow selling price. Both skirt sizes and their one-unit stock counts are unchanged.

@@ -133,18 +133,18 @@
         "en": "1 available"
       },
       "description": {
-        "es": "Pantalón de vestir BCX negro con rayas verticales muy sutiles y pierna acampanada. Tiene pretina ancha con costura en V en el frente y dos detalles de botón en la parte posterior. Talla 3 confirmada en la etiqueta original. El ajuste, la cintura y el largo interior no se han medido; consulta antes de comprar. Precio indicado en dólares estadounidenses.",
-        "en": "BCX black dress trousers with very subtle vertical pinstripes and flared legs. Features a wide waistband with a V-shaped front seam and two button details at the back. Size 3 confirmed by the original label. Fit, waist, and inseam have not been measured; please inquire before purchasing. Price in US dollars."
+        "es": "Pantalón de vestir BCX negro con rayas verticales muy sutiles y pierna acampanada. Tiene una pretina ancha con solapa superpuesta y un cierre de tres ganchos metálicos con cremallera oculta en la parte delantera, según las fotos originales. Hay dos detalles de botón en la parte posterior. Talla 3 confirmada en la etiqueta original. El ajuste, la cintura y el largo interior no se han medido; consulta antes de comprar. Precio indicado en dólares estadounidenses.",
+        "en": "BCX black dress trousers with very subtle vertical pinstripes and flared legs. Features a wide waistband with an overlapping front tab secured by three metal hooks and a concealed zipper fly, as confirmed by the original close-up photos. Two button details are visible at the back. Size 3 confirmed by the original label. Fit, waist, and inseam have not been measured; please inquire before purchasing. Price in US dollars."
       },
       "photoNote": {
-        "es": "Fotografías de catálogo editadas con IA en estilo maniquí invisible, a partir de las fotos originales. Las vistas frontal, posterior y lateral presentan el volumen y la caída de la prenda de forma ilustrativa; los detalles no fotografiados y el ajuste son aproximados. El collage conserva una fotografía auténtica de la etiqueta BCX y talla 3 sin reconstruir su texto.",
-        "en": "AI-edited invisible-mannequin catalog visualizations based on the original garment photos. The front, back, and side views illustrate garment volume and drape; unseen details and fit are approximations. The collage preserves a genuine photo of the BCX size-3 label without re-creating its lettering."
+        "es": "Fotografías de catálogo editadas con IA en estilo maniquí invisible, a partir de las fotos originales. Las vistas frontal, posterior y lateral presentan el volumen y la caída de la prenda de forma ilustrativa; los detalles no fotografiados y el ajuste son aproximados. El collage sigue la composición de los pantalones blancos 2b bebe: marca BCX extraída de la etiqueta de esta prenda, tres vistas sobre maniquí invisible, foto auténtica de talla 3, detalle fotográfico del cierre y características del pantalón. No se inventó ningún logotipo ni se transcribió la etiqueta con IA.",
+        "en": "AI-edited invisible-mannequin catalog visualizations based on the original garment photos. The front, back, and side views illustrate garment volume and drape; unseen details and fit are approximations. The collage follows the white 2b bebe trousers reference: the authentic BCX lettering derived from the actual garment tag, three ghost-mannequin views, a genuine size-3 tag photo, the original hook-and-zip closure detail, and accurate garment features. No brand logo was fabricated or label text generated."
       },
       "confirmShelfLife": false,
       "images": [
         {
-          "src": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_collage.webp?v=20261203-ghost-mannequin-1",
-          "full": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_collage.webp?v=20261203-ghost-mannequin-1",
+          "src": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_collage.webp?v=20261203-bcx-reference-1",
+          "full": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_collage.webp?v=20261203-bcx-reference-1",
           "label": {
             "es": "Collage",
             "en": "Collage"
