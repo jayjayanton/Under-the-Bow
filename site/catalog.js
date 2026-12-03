@@ -1616,6 +1616,73 @@
         ['gris-back.webp', 'Gris · reverso original', 'Gray · original back'],
         ['gris-detail.webp', 'Gris · etiqueta original', 'Gray · original label']
       ])
+    },
+    {
+      id: 'pink-love-leopard-tote',
+      department: 'beauty', category: 'accessories', brand: 'Victoria’s Secret PINK',
+      name: {es: 'Bolso rosa LOVE PINK con estampado animal', en: 'LOVE PINK Leopard-Print Pink Tote'},
+      price: null, priceUnit: noUnit, size: '',
+      color: {es: 'Rosa fucsia animal print', en: 'Hot pink leopard print'},
+      quantity: 1, stock: {es: '1 bolso disponible', en: '1 tote available'},
+      description: {
+        es: 'Bolso grande PINK con estampado animal en dos tonos de rosa, letras negras LOVE PINK en el frente, base de tela rosa intenso, asas estampadas y distintivo PINK cosido en el reverso. Una pieza disponible. Precio por confirmar.',
+        en: 'PINK tote with two-tone pink animal print, black LOVE PINK front lettering, solid hot-pink fabric base, printed handles and sewn PINK badge on the reverse. One available; price to be confirmed.'
+      },
+      photoNote: {
+        es: 'Collage compuesto con las fotos originales del bolso real. Las imágenes muestran frente, reverso y distintivo PINK; no son vistas inventadas de un modelo similar.',
+        en: 'Collage assembled from the actual bag photographs, showing front, reverse and sewn PINK badge rather than fabricated views of a similar bag.'
+      },
+      images: productImages('accessories/pink-leopard', [
+        ['collage.webp?v=20261203-new-bags-1', 'Collage · foto real', 'Collage · actual photos'],
+        ['front.webp', 'Frente original', 'Original front'],
+        ['back.webp', 'Reverso original', 'Original reverse'],
+        ['detail.webp', 'Distintivo PINK', 'PINK sewn badge']
+      ])
+    },
+    {
+      id: 'aeropostale-athletic-cream-brown-tote',
+      department: 'beauty', category: 'accessories', brand: 'Aéropostale',
+      name: {es: 'Bolso crema Athletic Dept. con asas marrones', en: 'Cream Athletic Dept. Tote with Brown Straps'},
+      price: null, priceUnit: noUnit, size: '',
+      color: {es: 'Crema, turquesa y marrón', en: 'Cream, turquoise and brown'},
+      quantity: 1, stock: {es: '1 bolso disponible', en: '1 tote available'},
+      description: {
+        es: 'Bolso de tela color crema con bordado AÉROPOSTALE Athletic Dept. 87 N.Y. CITY en turquesa y azul oscuro. Tiene asas largas marrones de símil cuero, sujetas con remaches y ojales metálicos, parte trasera lisa, costuras visibles y forro azul marino de lunares blancos. La etiqueta original indica «Imitation Leather» y fabricación en China. Una pieza disponible; precio por confirmar.',
+        en: 'Cream fabric tote with AÉROPOSTALE Athletic Dept. 87 N.Y. CITY turquoise and navy embroidery. Long brown imitation-leather straps attached with metal studs and grommets, plain reverse, visible seams and navy lining with white polka dots. Original label states «Imitation Leather» and made in China. One available; price to be confirmed.'
+      },
+      photoNote: {
+        es: 'Collage construido con las fotos originales del frente, reverso, interior y etiqueta; las asas y el diseño bordado se reproducen directamente de las fotografías del producto.',
+        en: 'Collage built from the original front, reverse, interior and label photographs; straps and embroidered artwork are shown from the actual item.'
+      },
+      images: productImages('accessories/aero-athletic', [
+        ['collage.webp?v=20261203-new-bags-1', 'Collage · fotos originales', 'Original photo collage'],
+        ['front.webp', 'Frente', 'Front'],
+        ['back.webp', 'Reverso', 'Reverse'],
+        ['detail.webp', 'Interior y etiqueta', 'Interior and label'],
+        ['label.webp', 'Detalle de etiqueta', 'Label detail']
+      ])
+    },
+    {
+      id: 'pink-eat-sleep-beach-tote',
+      department: 'beauty', category: 'accessories', brand: 'Victoria’s Secret PINK',
+      name: {es: 'Bolso fucsia EAT SLEEP BEACH REPEAT', en: 'Hot Pink Eat Sleep Beach Repeat Tote'},
+      price: 25, priceUnit: noUnit, size: '',
+      color: {es: 'Fucsia intenso', en: 'Hot pink'},
+      quantity: 1, stock: {es: '1 bolso disponible · etiqueta con precio', en: '1 tote available · priced tag attached'},
+      description: {
+        es: 'Bolso tote fucsia de PINK con letras negras EAT SLEEP BEACH REPEAT y #PINKSPRINGBREAK en el frente, reverso de tela rosa liso, asas a juego y base con costuras marcadas. Conserva etiqueta PINK con precio manuscrito de US$25. Una unidad disponible.',
+        en: 'Hot-pink PINK tote with black EAT SLEEP BEACH REPEAT and #PINKSPRINGBREAK lettering on the front, solid pink reverse, matching handles and stitched bottom panel. Attached PINK tag has handwritten US$25 price. One available.'
+      },
+      photoNote: {
+        es: 'Collage de las fotografías originales de esta bolsa, incluyendo el texto frontal, reverso y etiqueta con precio manuscrito. El precio de US$25 se tomó directamente de la etiqueta fotografiada.',
+        en: 'Collage of original photographs of this exact bag, including front lettering, reverse and handwritten price tag. US$25 is taken directly from the photographed tag.'
+      },
+      images: productImages('accessories/pink-beach', [
+        ['collage.webp?v=20261203-new-bags-1', 'Collage · fotos reales', 'Original-photo collage'],
+        ['front.webp', 'Frente y estampado', 'Front and print'],
+        ['back.webp', 'Reverso', 'Reverse'],
+        ['detail.webp', 'Etiqueta con precio original', 'Original price tag']
+      ])
     }
   ];
 
