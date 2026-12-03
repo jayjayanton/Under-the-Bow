@@ -265,6 +265,25 @@ test('refreshed covers lead galleries with verified sizes, original photos and t
   assert.match(leopard.description.en, /zipper in the side seam/i);
 });
 
+test('each PINK mask has two units at US$5 with separate photos and inquiry lines', () => {
+  const id = 'pink-sheet-masks';
+  const masks = catalog.find(p => p.id === id);
+  assert.equal(masks.price, 5);
+  assert.equal(model.resolve(selection(id)), null);
+  for (const variant of masks.variants) {
+    assert.equal(variant.quantity, 2);
+    assert.ok(masks.images[variant.imageIndex].src.endsWith('/' + variant.id + '.webp'));
+  }
+  const lines = model.add(model.add([], id, 'unicorn-glow', 3), id, 'rose-water', 3);
+  assert.deepEqual(lines, [selection(id, 2, 'unicorn-glow'), selection(id, 2, 'rose-water')]);
+  assert.equal(model.summarize(lines).subtotal, 20);
+  for (const [language, label] of [['es', 'Tipo de mascarilla'], ['en', 'Mask type']]) {
+    const message = model.message(lines, {language, baseURL});
+    assert.ok(message.includes(label + ': Unicorn Glow'));
+    assert.ok(message.includes(label + ': Rose Water Biocellulose'));
+  }
+});
+
 test('the two new skirts are US$40 and the exact fixed-price exceptions are preserved', () => {
   const leopard = catalog.find(p => p.id === 'bebe-leopard-side-zip-skirt');
   const abstract = catalog.find(p => p.id === 'bebe-abstract-print-skirt-m');

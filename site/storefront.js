@@ -20,11 +20,11 @@
       holidayEdit: 'La selección de Navidad', heroLineOne: 'Pequeños detalles.', heroLineTwo: 'Grandes sonrisas.', heroIntro: 'Moda y belleza para sorprender a alguien especial. O para darte ese gusto.', forHer: 'Para ella', forHim: 'Para él', heroFootnote: 'Piezas seleccionadas · Cantidades limitadas', editorialAlt: 'Top rojo de lentejuelas junto a un estuche negro sobre una superficie de piedra',
       findSomething: 'Encuentra algo especial', shopByDepartment: 'A cada quien, su detalle.', viewCollection: 'Ver la colección', womenTileAlt: 'Top peplum Papaya rojo coral', beautyTileAlt: 'Estuche Lancôme negro con ribete rojo', menTileAlt: 'Polo Merona azul marino de rayas y manga corta', womenTileLine: 'Para salir, celebrar y disfrutar', shopWomen: 'Explorar mujer', beautyTileLine: 'Favoritos para regalar', beautyAndMore: 'Belleza y accesorios', shopBeauty: 'Explorar belleza', menTileLine: 'Camisas y polos para cada ocasión', exploreMen: 'Explorar hombre',
       selectedForYou: 'Elegidos para ti', featuredTitle: 'Detalles que hacen ilusión.', viewAll: 'Ver todos', aPersonalTouch: 'Una compra más personal', shoppingNoteTitle: '¿Encontraste tu favorito?', shoppingNoteText: 'Explora los detalles y las fotos, prepara tu solicitud y confirma tu compra con la tienda.',
-      breadcrumbs: 'Ruta de navegación', collectionEyebrow: 'La colección Under the Bow', womenTitle: 'Mujer', womenIntro: 'Piezas para vestir a tu manera. Tops, camisetas, faldas, pantalones, trajes de baño y ropa interior en una selección de cantidades limitadas.', beautyTitle: 'Belleza y accesorios', beautyIntro: 'Un toque de color, un detalle especial. Descubre maquillaje, labiales, estuches y accesorios.', shopTitle: 'La colección', shopIntro: 'Todos nuestros favoritos en un solo lugar. Encuentra el detalle que estabas buscando.',
+      breadcrumbs: 'Ruta de navegación', collectionEyebrow: 'La colección Under the Bow', womenTitle: 'Mujer', womenIntro: 'Piezas para vestir a tu manera. Tops, camisetas, faldas, pantalones, trajes de baño y ropa interior en una selección de cantidades limitadas.', beautyTitle: 'Belleza y accesorios', beautyIntro: 'Un toque de color, un detalle especial. Descubre maquillaje, labiales, mascarillas, estuches y accesorios.', shopTitle: 'La colección', shopIntro: 'Todos nuestros favoritos en un solo lugar. Encuentra el detalle que estabas buscando.',
       catalog: 'Catálogo', filterProducts: 'Filtrar productos', sortBy: 'Ordenar', sortFeatured: 'Selección de la tienda', sortLow: 'Precio: menor a mayor', sortHigh: 'Precio: mayor a menor', sortName: 'Nombre: A–Z', noResults: 'No encontramos esa combinación.', noResultsHelp: 'Prueba con otra marca, producto o talla.', clearFilters: 'Restablecer búsqueda', catalogNote: 'Fotografías originales y algunas vistas de catálogo editadas con IA a partir de los artículos. Revisa las vistas y los detalles en cada producto.', crossWomen: 'Completa el detalle con una pieza de nuestra colección de mujer.', crossBeauty: 'Encuentra más ideas en belleza y accesorios.',
       menTitle: 'Hombre', menIntro: 'Camisas de vestir y polos para el día a día y ocasiones especiales. Explora los detalles, las tallas y la disponibilidad de cada prenda.', allMen: 'Todos', dressshirts: 'Camisas de vestir', polos: 'Polos',
       loadingProduct: 'Cargando producto…', relatedTitle: 'También te puede gustar', helpIntro: 'Una pequeña selección de piezas, con atención a cada detalle.', stepChooseTitle: 'Encuentra tu pieza', stepChooseText: 'Explora las colecciones, revisa las fotografías y consulta la talla, el estado y el precio de cada artículo.', stepRequestTitle: 'Prepara tu solicitud', stepRequestText: 'En la página del producto, elige «Solicitar compra» o «Consultar disponibilidad». Puedes copiar el mensaje para compartirlo con la persona de la tienda que te dio este catálogo.', stepConfirmTitle: 'Confirma con la tienda', stepConfirmText: 'Confirma disponibilidad, precio final y entrega antes de pagar. La tienda coordina contigo el enlace de pago de PayPhone.', beforeYouBuy: 'Antes de comprar', helpNote: 'Preparar o copiar una solicitud no envía un pedido ni reserva una pieza. La mayoría de los artículos tienen una sola unidad; revisa la cantidad indicada en cada producto. Esta web no procesa pagos.',
-      all: 'Todas', tshirts: 'Camisetas', tops: 'Tops', skirts: 'Faldas', trousers: 'Pantalones', swimwear: 'Trajes de baño', underwear: 'Ropa interior', cases: 'Estuches', accessories: 'Accesorios', makeup: 'Maquillaje', lips: 'Labiales y brillos', size: 'Talla', color: 'Color', pricePending: 'Precio por confirmar', photos: 'fotos', result: 'producto', results: 'productos', resultsFor: 'Resultados para', clearSearch: 'Quitar búsqueda',
+      all: 'Todas', tshirts: 'Camisetas', tops: 'Tops', skirts: 'Faldas', trousers: 'Pantalones', swimwear: 'Trajes de baño', bras: 'Brasieres', skincare: 'Mascarillas', underwear: 'Ropa interior', cases: 'Estuches', accessories: 'Accesorios', makeup: 'Maquillaje', lips: 'Labiales y brillos', size: 'Talla', color: 'Color', pricePending: 'Precio por confirmar', photos: 'fotos', result: 'producto', results: 'productos', resultsFor: 'Resultados para', clearSearch: 'Quitar búsqueda',
       request: 'Solicitar compra', availability: 'Consultar disponibilidad', requestNote: 'Confirma precio, disponibilidad y entrega con la tienda. La solicitud no reserva el artículo.', photoDetails: 'Acerca de estas fotografías', previous: 'Foto anterior', next: 'Foto siguiente', enlarge: 'Ampliar foto', gallery: 'Galería del producto', viewPhoto: 'Ver foto', notFound: 'No encontramos esta pieza.', notFoundHelp: 'Puedes seguir explorando la colección disponible.',
       close: 'Cerrar', requestMessage: 'Tu mensaje', copyRequest: 'Copiar solicitud', copied: 'Solicitud copiada. Compártela con la tienda para continuar.', copyFallback: 'Selecciona y copia el mensaje para compartirlo con la tienda.', dialogNote: 'Copia el mensaje y compártelo con la persona de la tienda que te dio este catálogo. Preparar esta solicitud no envía un pedido ni realiza un pago.', whatsapp: 'Enviar por WhatsApp', email: 'Enviar por correo',
       titleHome: 'Moda, belleza y regalos', titleWomen: 'Ropa de mujer', titleMen: 'Ropa de hombre', titleBeauty: 'Belleza y accesorios', titleShop: 'La colección', titleHelp: 'Cómo comprar', titleProduct: 'Detalle del producto',
@@ -37,11 +37,11 @@
       holidayEdit: 'The holiday edit', heroLineOne: 'Little details.', heroLineTwo: 'Lovely surprises.', heroIntro: 'Fashion and beauty for someone special. Including you.', forHer: 'For her', forHim: 'For him', heroFootnote: 'Carefully selected · Limited quantities', editorialAlt: 'Red sequin top beside a black makeup case on a stone surface',
       findSomething: 'Find something special', shopByDepartment: 'A little something for everyone.', viewCollection: 'Shop the collection', womenTileAlt: 'Coral-red Papaya peplum top', beautyTileAlt: 'Black Lancôme makeup case with red trim', menTileAlt: 'Navy striped short-sleeve Merona polo', womenTileLine: 'For going out and celebrating', shopWomen: 'Shop women', beautyTileLine: 'Favorites worth giving', beautyAndMore: 'Beauty & accessories', shopBeauty: 'Shop beauty', menTileLine: 'Shirts and polos for every occasion', exploreMen: 'Shop men',
       selectedForYou: 'Selected for you', featuredTitle: 'Small things. Big smiles.', viewAll: 'View all', aPersonalTouch: 'A more personal purchase', shoppingNoteTitle: 'Found your favorite?', shoppingNoteText: 'Explore the details and photographs, prepare your inquiry, and confirm your purchase with the shop.',
-      breadcrumbs: 'Breadcrumb', collectionEyebrow: 'The Under the Bow collection', womenTitle: 'Women', womenIntro: 'Pieces to make your own. Discover tops, T-shirts, skirts, trousers, swimwear, and underwear in a limited selection.', beautyTitle: 'Beauty & accessories', beautyIntro: 'A little color. A thoughtful detail. Explore makeup, lip color, cases, and accessories.', shopTitle: 'The collection', shopIntro: 'All our favorites in one place. Find the little detail you have been looking for.',
+      breadcrumbs: 'Breadcrumb', collectionEyebrow: 'The Under the Bow collection', womenTitle: 'Women', womenIntro: 'Pieces to make your own. Discover tops, T-shirts, skirts, trousers, swimwear, and underwear in a limited selection.', beautyTitle: 'Beauty & accessories', beautyIntro: 'A little color. A thoughtful detail. Explore makeup, lip color, face masks, cases, and accessories.', shopTitle: 'The collection', shopIntro: 'All our favorites in one place. Find the little detail you have been looking for.',
       catalog: 'Catalog', filterProducts: 'Filter products', sortBy: 'Sort by', sortFeatured: 'Our selection', sortLow: 'Price: low to high', sortHigh: 'Price: high to low', sortName: 'Name: A–Z', noResults: 'No pieces match this combination.', noResultsHelp: 'Try another brand, product, or size.', clearFilters: 'Reset search', catalogNote: 'Original photos and some AI-edited catalog views are based on the actual items. Explore every view and detail on the product pages.', crossWomen: 'Complete your gift with a piece from our women’s collection.', crossBeauty: 'Find more gift ideas in beauty and accessories.',
       menTitle: 'Men', menIntro: 'Dress shirts and polos for everyday plans and special occasions. Explore the details, sizes, and availability of each piece.', allMen: 'All', dressshirts: 'Dress shirts', polos: 'Polos',
       loadingProduct: 'Loading product…', relatedTitle: 'You may also like', helpIntro: 'A small selection of pieces, with attention to every detail.', stepChooseTitle: 'Find your piece', stepChooseText: 'Explore the collections, browse the photographs, and check the size, condition, and price of each item.', stepRequestTitle: 'Prepare your inquiry', stepRequestText: 'On the product page, choose “Request to buy” or “Ask about availability.” Copy the message to share it with the person at the shop who gave you this catalog.', stepConfirmTitle: 'Confirm with the shop', stepConfirmText: 'Confirm availability, the final price, and delivery before paying. The shop arranges a PayPhone payment link with you.', beforeYouBuy: 'Before you buy', helpNote: 'Preparing or copying an inquiry does not send an order or reserve a piece. Most items have a single unit; check the quantity shown on each product. This website does not process payments.',
-      all: 'All', tshirts: 'T-shirts', tops: 'Tops', skirts: 'Skirts', trousers: 'Trousers', swimwear: 'Swimwear', underwear: 'Underwear', cases: 'Cases', accessories: 'Accessories', makeup: 'Makeup', lips: 'Lip color & gloss', size: 'Size', color: 'Color', pricePending: 'Price to be confirmed', photos: 'photos', result: 'product', results: 'products', resultsFor: 'Results for', clearSearch: 'Clear search',
+      all: 'All', tshirts: 'T-shirts', tops: 'Tops', skirts: 'Skirts', trousers: 'Trousers', swimwear: 'Swimwear', bras: 'Bras', skincare: 'Face masks', underwear: 'Underwear', cases: 'Cases', accessories: 'Accessories', makeup: 'Makeup', lips: 'Lip color & gloss', size: 'Size', color: 'Color', pricePending: 'Price to be confirmed', photos: 'photos', result: 'product', results: 'products', resultsFor: 'Results for', clearSearch: 'Clear search',
       request: 'Request to buy', availability: 'Ask about availability', requestNote: 'Confirm price, availability, and delivery with the shop. An inquiry does not reserve the item.', photoDetails: 'About these photographs', previous: 'Previous photo', next: 'Next photo', enlarge: 'Enlarge photo', gallery: 'Product gallery', viewPhoto: 'View photo', notFound: 'We could not find this piece.', notFoundHelp: 'You can keep exploring the available collection.',
       close: 'Close', requestMessage: 'Your message', copyRequest: 'Copy inquiry', copied: 'Inquiry copied. Share it with the shop to continue.', copyFallback: 'Select and copy the message to share it with the shop.', dialogNote: 'Copy the message and share it with the person at the shop who gave you this catalog. Preparing this inquiry does not send an order or make a payment.', whatsapp: 'Send via WhatsApp', email: 'Send by email',
       titleHome: 'Fashion, beauty & gifts', titleWomen: 'Women’s clothing', titleMen: 'Men’s clothing', titleBeauty: 'Beauty & accessories', titleShop: 'The collection', titleHelp: 'How to buy', titleProduct: 'Product details',
@@ -56,7 +56,8 @@
     priceFixed: 'Precio fijo · no negociable',
     pricingPolicy: 'Se aceptan ofertas en nuestros artículos. Solo tienen precio fijo la falda 2b bebe de lentejuelas (US$45) y la camisa Club Room (US$50).',
     cart: 'Carrito', openCart: 'Abrir carrito', viewCart: 'Ver carrito', cartTitle: 'Tu carrito',
-    addCart: 'Añadir al carrito', inCart: 'En el carrito', chooseShade: 'Elegir tono', shade: 'Tono',
+    addCart: 'Añadir al carrito', inCart: 'En el carrito', chooseShade: 'Elegir tono', shade: 'Tono', chooseMask: 'Elegir mascarilla', maskType: 'Tipo de mascarilla',
+    chooseMaskHelp: 'Elige una mascarilla para añadirla al carrito o consultar su disponibilidad.',
     chooseShadeHelp: 'Elige un tono para añadirlo al carrito o consultar su disponibilidad.',
     quantity: 'Cantidad', remove: 'Quitar', increase: 'Aumentar cantidad', decrease: 'Reducir cantidad',
     cartEmpty: 'Tu carrito está vacío', cartEmptyHelp: 'Añade tus favoritos para consultar su disponibilidad en un solo mensaje.',
@@ -85,7 +86,8 @@
     priceFixed: 'Fixed price · not negotiable',
     pricingPolicy: 'We welcome offers on our items. Only the 2b bebe sequin skirt (US$45) and the Club Room dress shirt (US$50) have fixed prices.',
     cart: 'Cart', openCart: 'Open cart', viewCart: 'View cart', cartTitle: 'Your cart',
-    addCart: 'Add to cart', inCart: 'In your cart', chooseShade: 'Choose a shade', shade: 'Shade',
+    addCart: 'Add to cart', inCart: 'In your cart', chooseShade: 'Choose a shade', shade: 'Shade', chooseMask: 'Choose a mask', maskType: 'Mask type',
+    chooseMaskHelp: 'Choose a mask to add it to your cart or ask about availability.',
     chooseShadeHelp: 'Choose a shade to add it to your cart or ask about availability.',
     quantity: 'Quantity', remove: 'Remove', increase: 'Increase quantity', decrease: 'Decrease quantity',
     cartEmpty: 'Your cart is empty', cartEmptyHelp: 'Add your favorites to ask about their availability in one message.',
@@ -110,6 +112,15 @@
   });
   const t = key => copy[language][key] || key;
   const local = value => typeof value === 'object' ? (value?.[language] || value?.es || '') : (value || '');
+  const variantLabels = product => product.variantKind === 'mask'
+    ? {name: 'maskType', choose: 'chooseMask', help: 'chooseMaskHelp'}
+    : {name: 'shade', choose: 'chooseShade', help: 'chooseShadeHelp'};
+
+  function variantImageIndex(product, variant) {
+    const index = variant?.imageIndex;
+    return Number.isInteger(index) && product.images[index] ? index : 0;
+  }
+
   const productURL = product => 'product.html?id=' + encodeURIComponent(product.id);
   const photoIcon = '<svg viewBox="0 0 18 18" fill="none" stroke="currentColor" aria-hidden="true"><rect x="4" y="2" width="12" height="12" rx="1"/><path d="M12 17H2V6"/><path d="m5 11 3-4 3 3 2-2 2 3"/></svg>';
   const chevron = direction => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="${direction < 0 ? 'm14 5-7 7 7 7' : 'm10 5 7 7-7 7'}"/></svg>`;
@@ -358,7 +369,7 @@
       const {product, variant, key, quantity, available} = line;
       const name = local(product.name);
       const itemLabel = name + (variant ? ' · ' + local(variant.name) : '');
-      const metadata = [product.size ? `${t('size')} ${product.size}` : '', local(product.color), variant ? `${t('shade')}: ${local(variant.name)}` : ''].filter(Boolean).join(' · ');
+      const metadata = [product.size ? `${t('size')} ${product.size}` : '', local(product.color), variant ? `${t(variantLabels(product).name)}: ${local(variant.name)}` : ''].filter(Boolean).join(' · ');
       const href = productURL(product) + (variant ? '&variant=' + encodeURIComponent(variant.id) : '');
       const linePrice = line.unitPrice == null ? t('pricePending') : `${money(line.unitPrice)} × ${quantity} = ${money(line.lineSubtotal)}`;
       let row = rows.get(key);
@@ -368,7 +379,8 @@
       }
       row.querySelectorAll('a').forEach(link => { link.href = href; });
       const image = row.querySelector('.cart-item-image');
-      if (image.getAttribute('src') !== product.images[0].src) image.src = product.images[0].src;
+      const photo = product.images[variantImageIndex(product, variant)].src;
+      if (image.getAttribute('src') !== photo) image.src = photo;
       row.querySelector('.cart-item-name').textContent = name;
       row.querySelector('.cart-item-meta').textContent = metadata;
       row.querySelector('.cart-item-meta').hidden = !metadata;
@@ -480,7 +492,7 @@
     const previewImage = product.images[0];
     const metadata = [product.size ? t('size') + ' ' + product.size : '', local(product.color)].filter(Boolean).join(' · ');
     const cartAction = product.variants?.length
-      ? `<a class="button button-outline cart-add" href="${productURL(product)}">${t('chooseShade')}</a>`
+      ? `<a class="button button-outline cart-add" href="${productURL(product)}">${t(variantLabels(product).choose)}</a>`
       : `<button class="button button-outline cart-add" type="button" data-add-to-cart="${escape(product.id)}">${t('addCart')}</button>`;
     return `<article class="product-card" data-product-id="${escape(product.id)}"><a class="product-image" href="${productURL(product)}" aria-label="${escape(name)}"><img src="${escape(previewImage.src)}" alt="${escape(name)}" loading="lazy" decoding="async" width="640" height="800"><span class="image-count" aria-label="${product.images.length} ${t('photos')}">${photoIcon}${product.images.length}</span></a><div class="product-info"><p class="product-brand">${escape(product.brand)}</p><h3><a href="${productURL(product)}">${escape(name)}</a></h3>${metadata ? `<p class="product-meta">${escape(metadata)}</p>` : ''}<p class="product-price${product.price == null ? ' is-pending' : ''}">${priceMarkup(product)}</p>${pricePolicyMarkup(product)}${offerEligible(product) && offerAvailable() ? `<a class="product-offer" href="underwear.html">${language === 'es' ? 'O ' : 'Or '}${escape(offerTitle())}</a>` : ''}${product.id === lipstickOffer?.productId && lipstickAvailable() ? `<a class="product-offer" href="${productURL(product)}">${escape(lipstickTitle())} · ${language === 'es' ? 'Ahorra US$15' : 'Save US$15'}</a>` : ''}<p class="product-stock">${escape(local(product.stock))}</p><div class="product-card-actions">${cartAction}</div></div></article>`;
   }
@@ -488,7 +500,7 @@
   let category = params.get('category') || 'all';
   let sort = ['featured', 'price-asc', 'price-desc', 'name'].includes(params.get('sort')) ? params.get('sort') : 'featured';
   let query = params.get('q') || '';
-  const categoryKeys = page === 'underwear' ? ['all', 'plain', 'lace', 'print'] : page === 'women' ? ['all', 'tshirts', 'tops', 'skirts', 'trousers', 'swimwear', 'underwear'] : page === 'men' ? ['all', 'dressshirts', 'polos'] : page === 'beauty' ? ['all', 'cases', 'accessories', 'makeup', 'lips'] : ['all', 'women', 'men', 'beauty'];
+  const categoryKeys = page === 'underwear' ? ['all', 'plain', 'lace', 'print'] : page === 'women' ? ['all', 'tshirts', 'tops', 'skirts', 'trousers', 'swimwear', 'bras', 'underwear'] : page === 'men' ? ['all', 'dressshirts', 'polos'] : page === 'beauty' ? ['all', 'cases', 'accessories', 'makeup', 'lips', 'skincare'] : ['all', 'women', 'men', 'beauty'];
   if (!categoryKeys.includes(category)) category = 'all';
 
   function syncListingURL() {
@@ -509,7 +521,8 @@
   }
 
   function matchesSearch(product) {
-    const searchable = normalize([product.brand, product.name.es, product.name.en, product.size, product.color.es, product.color.en, product.description.es, product.description.en, product.category, copy.es[product.category], copy.en[product.category], product.underwearStyle, copy.es[product.underwearStyle], copy.en[product.underwearStyle]].join(' '));
+    const variantNames = (product.variants || []).flatMap(variant => [variant.name.es, variant.name.en]);
+    const searchable = normalize([...variantNames, product.brand, product.name.es, product.name.en, product.size, product.color.es, product.color.en, product.description.es, product.description.en, product.category, copy.es[product.category], copy.en[product.category], product.underwearStyle, copy.es[product.underwearStyle], copy.en[product.underwearStyle]].join(' '));
     const tokens = searchable.split(/[^a-z0-9]+/).filter(Boolean);
     return normalize(query.trim()).split(/\s+/).filter(Boolean).every(term => term.length <= 2 ? tokens.includes(term) : searchable.includes(term));
   }
@@ -553,15 +566,16 @@
   }
 
   const selectedProduct = catalog.find(product => product.id === params.get('id'));
-  let imageIndex = 0;
+  let imageIndex = variantImageIndex(selectedProduct, selectedProduct?.variants?.find(variant => variant.id === productVariant));
 
   function productSelectionMarkup(product) {
     const variants = product.variants || [];
+    const labels = variantLabels(product);
     if (variants.length && !variants.some(variant => variant.id === productVariant)) productVariant = '';
-    return `<div class="detail-purchase-options">${variants.length ? `<div class="variant-control"><label for="product-variant">${t('shade')}</label><select id="product-variant" required aria-describedby="product-selection-hint"><option value="">${t('chooseShade')}</option>${variants.map(variant => {
+    return `<div class="detail-purchase-options">${variants.length ? `<div class="variant-control"><label for="product-variant">${t(labels.name)}</label><select id="product-variant" required aria-describedby="product-selection-hint"><option value="">${t(labels.choose)}</option>${variants.map(variant => {
       const available = cartModel.resolve({productId: product.id, variantId: variant.id})?.available || 0;
       return `<option value="${escape(variant.id)}"${productVariant === variant.id ? ' selected' : ''}${!available ? ' disabled' : ''}>${escape(local(variant.name))}${!available ? ' — ' + t('soldOut') : ''}</option>`;
-    }).join('')}</select></div>` : ''}<div class="quantity-control"><label for="product-quantity">${t('quantity')}</label><select id="product-quantity"><option value="1">1</option></select></div></div><p id="product-selection-hint" class="selection-hint" role="status"${variants.length && !productVariant ? '' : ' hidden'}>${t('chooseShadeHelp')}</p>`;
+    }).join('')}</select></div>` : ''}<div class="quantity-control"><label for="product-quantity">${t('quantity')}</label><select id="product-quantity"><option value="1">1</option></select></div></div><p id="product-selection-hint" class="selection-hint" role="status"${variants.length && !productVariant ? '' : ' hidden'}>${t(labels.help)}</p>`;
   }
 
   function syncProductSelection() {
@@ -628,6 +642,10 @@
     });
     $('#product-variant')?.addEventListener('change', event => {
       productVariant = event.target.value; productQuantity = 1;
+      if (product.variants.some(variant => Number.isInteger(variant.imageIndex))) {
+        imageIndex = variantImageIndex(product, product.variants.find(variant => variant.id === productVariant));
+        updateImage();
+      }
       const url = new URL(window.location.href);
       if (productVariant) url.searchParams.set('variant', productVariant); else url.searchParams.delete('variant');
       window.history.replaceState(null, '', url);

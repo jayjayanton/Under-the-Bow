@@ -82,11 +82,21 @@
     ];
   }
 
-  function beautyImages(folder, views) {
+  function productImages(folder, views) {
     return views.map(function (view) {
-      const path = 'assets/products/beauty/' + folder + '/' + view[0];
+      const path = 'assets/products/' + folder + '/' + view[0];
       return {src: path, full: path, label: {es: view[1], en: view[2]}};
     });
+  }
+
+  function garmentGallery(folder) {
+    return productImages('clothes/' + folder, [
+      ['collage.webp', 'Collage', 'Collage'],
+      ['front.webp', 'Frente', 'Front'],
+      ['back.webp', 'Espalda', 'Back'],
+      ['side.webp', 'Perfil ilustrativo', 'Illustrative side view'],
+      ['label.webp', 'Etiqueta original', 'Original label']
+    ]);
   }
 
   function studioClothingImages(prefix) {
@@ -129,6 +139,74 @@
   }
 
   window.BOW_CATALOG = [
+    {
+      id: 'pink-sheet-masks',
+      department: 'beauty',
+      category: 'skincare',
+      brand: 'Victoria’s Secret PINK',
+      name: {es: 'Mascarillas faciales PINK', en: 'PINK Sheet Masks'},
+      price: 5,
+      priceUnit: {es: 'por mascarilla', en: 'per mask'},
+      size: '',
+      color: noColor,
+      variantKind: 'mask',
+      variants: [
+        {id: 'unicorn-glow', name: {es: 'Unicorn Glow', en: 'Unicorn Glow'}, quantity: 2, imageIndex: 1},
+        {id: 'rose-water', name: {es: 'Rose Water Biocellulose', en: 'Rose Water Biocellulose'}, quantity: 2, imageIndex: 2}
+      ],
+      stock: {es: '2 de cada tipo · 4 en total', en: '2 of each type · 4 total'},
+      description: {
+        es: 'Cada sobre contiene una mascarilla facial. Elige Unicorn Glow Rainbow Sheet Mask (27 g) o Rose Water Biocellulose Mask (12 g). Se venden por separado.',
+        en: 'Each packet contains one sheet mask. Choose Unicorn Glow Rainbow Sheet Mask (27 g) or Rose Water Biocellulose Mask (12 g). Sold individually.'
+      },
+      photoNote: {
+        es: 'Las fotos muestran el frente de los dos sobres originales con el nombre y el peso impresos.',
+        en: 'The photos show the fronts of the original packets with their printed names and weights.'
+      },
+      images: productImages('beauty/pink-sheet-masks', [
+        ['collage.webp', 'Ambas mascarillas', 'Both masks'],
+        ['unicorn-glow.webp', 'Unicorn Glow · 27 g', 'Unicorn Glow · 27 g'],
+        ['rose-water.webp', 'Rose Water Biocellulose · 12 g', 'Rose Water Biocellulose · 12 g']
+      ])
+    },
+    {
+      id: 'maidenform-lace-bra',
+      department: 'women',
+      category: 'bras',
+      brand: 'Maidenform',
+      name: {es: 'Brasier negro con encaje y broche delantero', en: 'Black Front-Clasp Bra with Lace Trim'},
+      price: 30,
+      priceUnit: noUnit,
+      size: '38C / 85C',
+      color: {es: 'Negro con encaje beige', en: 'Black with beige lace'},
+      quantity: 1,
+      stock: {es: '1 disponible', en: '1 available'},
+      description: {
+        es: 'Brasier Maidenform de copas lisas, con encaje festoneado beige, broche delantero y tirantes ajustables. La banda posterior es continua. La etiqueta interior indica talla 38C / 85C y modelo 7199.',
+        en: 'Maidenform bra with smooth cups, scalloped beige lace, a front clasp, adjustable straps and a continuous back band. The printed inner label shows size 38C / 85C and style 7199.'
+      },
+      photoNote: mensPhotoNote,
+      images: garmentGallery('maidenform-lace-bra')
+    },
+    {
+      id: 'jenni-check-lounge-pants',
+      department: 'women',
+      category: 'trousers',
+      brand: 'Jenni by Jennifer Moore',
+      name: {es: 'Pantalón de pijama a cuadros con cordón', en: 'Buffalo-Check Drawstring Lounge Pants'},
+      price: 22,
+      priceUnit: noUnit,
+      size: 'M',
+      color: {es: 'Negro, gris y blanco', en: 'Black, gray and white'},
+      quantity: 1,
+      stock: {es: '1 disponible', en: '1 available'},
+      description: {
+        es: 'Pantalón de pijama de pierna recta, con cuadros grandes en negro, gris y blanco, pretina negra y cordón claro en el frente. La etiqueta indica talla M, 100 % poliéster y confección en Camboya.',
+        en: 'Straight-leg lounge pants with a large black, gray and white check, a black waistband and a light drawstring at the front. The sewn label reads size M, 100% polyester, made in Cambodia.'
+      },
+      photoNote: mensPhotoNote,
+      images: garmentGallery('jenni-check-lounge')
+    },
     {
       "id": "bcx-black-pinstripe-flared-trousers-size-3",
       "department": "women",
@@ -950,7 +1028,7 @@
         en: 'Catalog photos edited with AI from photos of this case.'
       },
       confirmShelfLife: false,
-      images: beautyImages('lancome-case', [
+      images: productImages('beauty/lancome-case', [
         ['collage.png?v=20261203-beauty-brand-1', 'Collage', 'Collage'],
         ['front.webp', 'Frente', 'Front'],
         ['top.webp', 'Desde arriba', 'From above'],
@@ -978,7 +1056,7 @@
         en: 'Catalog photos edited with AI from photos of this case.'
       },
       confirmShelfLife: false,
-      images: beautyImages('lancome-red-trim', [
+      images: productImages('beauty/lancome-red-trim', [
         ['collage.png?v=20261203-beauty-brand-1', 'Collage', 'Collage'],
         ['front.webp?v=2', 'Frente', 'Front'],
         ['top.webp', 'Desde arriba', 'From above'],
@@ -1007,7 +1085,7 @@
         en: 'Gallery images edited with AI from photos of this set. The original close-up shows the empty applicator slot.'
       },
       confirmShelfLife: false,
-      images: beautyImages('lancome-makeup-set', [
+      images: productImages('beauty/lancome-makeup-set', [
         ['collage.png?v=20261203-beauty-brand-1', 'Set abierto', 'Open set'],
         ['front.webp', 'Estuches cerrados', 'Closed cases'],
         ['angle.webp', 'Vista en ángulo', 'Angled view'],
@@ -1034,7 +1112,7 @@
         en: 'Front views edited with AI from photos of these tubes. The label photos are cropped originals.'
       },
       confirmShelfLife: false,
-      images: beautyImages('lancome-juicy-tubes', [
+      images: productImages('beauty/lancome-juicy-tubes', [
         ['collage.png?v=20261203-beauty-brand-1', 'Ambos tonos', 'Both shades'],
         ['bolole.webp', 'Bolole', 'Bolole'],
         ['hallucination.webp', 'Hallucination', 'Hallucination'],
@@ -1067,7 +1145,7 @@
         en: 'Group photo edited with AI. The label photos are cropped originals.'
       },
       confirmShelfLife: false,
-      images: beautyImages('lancome-color-design', [
+      images: productImages('beauty/lancome-color-design', [
         ['trio.png?v=20261203-beauty-brand-1', 'Los tres tonos', 'All three shades'],
         ['debut-label.webp', 'Debut', 'Debut'],
         ['sugared-maple-label.webp', 'Sugared Maple', 'Sugared Maple'],

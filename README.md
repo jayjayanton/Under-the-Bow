@@ -26,6 +26,11 @@ Women, Men, and Beauty are separate documents, with ordinary links that work on 
 
 The Pages workflow continues to deploy static files from `main`. Product cards lead to full product pages; gallery controls support buttons, thumbnails, keyboard arrows, and horizontal touch gestures. Photographs edited with AI are disclosed in the catalog and individual product details. Product condition descriptions follow the owner’s latest clarifications.
 
+### PINK sheet masks, Maidenform bra and Jenni lounge pants
+
+- PINK masks are sold individually at US$5. Each design has two packets available. `IMG_3506.jpeg` and `IMG_3507.jpeg` supply the front photographs and the PINK artwork. Each Unicorn Glow packet contains one 27 g mask and each Rose Water Biocellulose packet contains one 12 g mask. The group gallery opens with both packages. Selecting a mask displays its own photograph and tracks its quantity separately in the cart.
+- Maidenform style 7199 has a printed size of 38C / 85C. The original references are `IMG_3510(1).jpeg` through `IMG_3513(1).jpeg`. The Jenni by Jennifer Moore pants are size M and 100% polyester per the sewn label in `IMG_3516(1).jpeg`, with `IMG_3515(1).jpeg` and `IMG_3517(1).jpeg` showing front and back. Each garment gallery includes the collage, individual front/back/profile views and the original label. Each garment is one inventory unit.
+
 ### Swimwear arrivals — 3 December 2026
 
 Three complete bikini sets are listed under Women → **Trajes de baño / Swimwear**. Each has one available set; the listed price includes its top and bottom. These products are not part of the Victoria's Secret underwear offer.

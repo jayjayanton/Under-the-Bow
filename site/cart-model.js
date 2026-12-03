@@ -147,7 +147,12 @@
         if (product.size) details.push((spanish ? 'Talla: ' : 'Size: ') + product.size);
         const color = localized(product.color, language);
         if (color) details.push((spanish ? 'Color: ' : 'Color: ') + color);
-        if (line.variant) details.push((spanish ? 'Tono: ' : 'Shade: ') + localized(line.variant.name, language));
+        if (line.variant) {
+          const label = product.variantKind === 'mask'
+            ? {es: 'Tipo de mascarilla', en: 'Mask type'}
+            : {es: 'Tono', en: 'Shade'};
+          details.push(label[language] + ': ' + localized(line.variant.name, language));
+        }
         messages.push('', (index + 1) + '. ' + details.join(' · '));
         messages.push((spanish ? 'Cantidad: ' : 'Quantity: ') + line.quantity + ' · ' + (line.unitPrice === null
           ? (spanish ? 'Precio por confirmar' : 'Price to be confirmed')
