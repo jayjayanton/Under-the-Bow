@@ -48,12 +48,78 @@
       comboEyebrow: 'Mix your favorites', comboRequest: 'Your underwear combo', comboPair: 'Pair', comboStyle: 'Choose a style', comboSelectionHelp: 'You can repeat a style up to the quantity available.', comboAvailability: 'Availability and delivery must be confirmed. An inquiry does not reserve the items.'
     }
   };
+  // Keep purchase instructions and all cart interactions bilingual.
+  Object.assign(copy.es, {
+    cart: 'Carrito', openCart: 'Abrir carrito', viewCart: 'Ver carrito', cartTitle: 'Tu carrito',
+    addCart: 'Añadir al carrito', inCart: 'En el carrito', chooseShade: 'Elegir tono', shade: 'Tono',
+    chooseShadeHelp: 'Elige un tono para añadirlo al carrito o consultar su disponibilidad.',
+    quantity: 'Cantidad', remove: 'Quitar', increase: 'Aumentar cantidad', decrease: 'Reducir cantidad',
+    cartEmpty: 'Tu carrito está vacío', cartEmptyHelp: 'Añade tus favoritos para consultar su disponibilidad en un solo mensaje.',
+    continueShopping: 'Seguir comprando', subtotal: 'Subtotal de productos', bundleDiscount: 'Descuento de ropa interior',
+    beforeDiscount: 'Productos', pendingPrices: 'Hay precios por confirmar; el subtotal incluye solo los precios publicados.',
+    cartNote: 'Disponibilidad y entrega por confirmar. El carrito no reserva los productos ni realiza un pago.',
+    messagePreview: 'Ver mensaje preparado', whatsapp: 'Consultar por WhatsApp',
+    whatsappCart: 'Consultar carrito por WhatsApp', whatsappItem: 'Consultar artículo por WhatsApp',
+    addedCart: 'Añadido al carrito', removedCart: 'Producto eliminado del carrito.',
+    maxQuantity: 'Ya tienes la cantidad disponible en tu carrito.', soldOut: 'No disponible',
+    quantityUpdated: 'Cantidad actualizada.', inquiryReady: 'Tu consulta está lista. Toca el icono de WhatsApp para abrir el mensaje.', storageUnavailable: 'Tu selección se mantiene mientras permanezcas en esta página.',
+    dialogNote: 'El mensaje ya está preparado. Abre WhatsApp, revísalo y pulsa «Enviar» para consultar la disponibilidad con la tienda.',
+    request: 'Consultar disponibilidad', copyRequest: 'Copiar mensaje',
+    helpIntro: 'Consulta la disponibilidad de uno o varios productos y coordina tu compra con la tienda por WhatsApp.',
+    stepChooseTitle: 'Elige tus productos', stepChooseText: 'Explora las colecciones, revisa las fotos, la talla o el tono y añade al carrito los artículos que te interesen.',
+    stepCartTitle: 'Revisa tu carrito', stepCartText: 'Reúne varios artículos en una sola consulta, ajusta las cantidades disponibles o elimina productos. También puedes consultar por un solo artículo desde su página.',
+    stepRequestTitle: 'Consulta por WhatsApp', stepRequestText: 'Al preparar una consulta o añadir productos, aparece el icono de WhatsApp en la esquina inferior derecha. Púlsalo para abrir el mensaje preparado, revísalo y toca «Enviar» en WhatsApp.',
+    stepConfirmTitle: 'Confirma con la tienda', stepConfirmText: 'Confirma la disponibilidad, el precio final, la entrega y la forma de pago con la tienda antes de pagar. La tienda coordina contigo el enlace de pago de PayPhone.',
+    helpNote: 'Añadir productos al carrito o enviar una consulta no reserva artículos ni realiza un pago. La mayoría de las piezas son únicas; revisa la cantidad disponible de cada producto. Esta web no procesa pagos.',
+    shoppingNoteText: 'Añade tus favoritos al carrito y consulta su disponibilidad por WhatsApp en un solo mensaje.',
+    footerHelp: 'Consulta por uno o varios artículos en WhatsApp. Confirmamos disponibilidad, precio y entrega antes del pago.'
+  });
+  Object.assign(copy.en, {
+    cart: 'Cart', openCart: 'Open cart', viewCart: 'View cart', cartTitle: 'Your cart',
+    addCart: 'Add to cart', inCart: 'In your cart', chooseShade: 'Choose a shade', shade: 'Shade',
+    chooseShadeHelp: 'Choose a shade to add it to your cart or ask about availability.',
+    quantity: 'Quantity', remove: 'Remove', increase: 'Increase quantity', decrease: 'Decrease quantity',
+    cartEmpty: 'Your cart is empty', cartEmptyHelp: 'Add your favorites to ask about their availability in one message.',
+    continueShopping: 'Keep shopping', subtotal: 'Product subtotal', bundleDiscount: 'Underwear offer savings',
+    beforeDiscount: 'Products', pendingPrices: 'Some prices need confirmation; the subtotal includes only published prices.',
+    cartNote: 'Availability and delivery need confirmation. Your cart does not reserve products or take payment.',
+    messagePreview: 'View prepared message', whatsapp: 'Ask on WhatsApp',
+    whatsappCart: 'Ask about your cart on WhatsApp', whatsappItem: 'Ask about this item on WhatsApp',
+    addedCart: 'Added to cart', removedCart: 'Item removed from your cart.',
+    maxQuantity: 'Your cart already has the available quantity.', soldOut: 'Unavailable',
+    quantityUpdated: 'Quantity updated.', inquiryReady: 'Your inquiry is ready. Tap the WhatsApp icon to open the message.', storageUnavailable: 'Your selection is kept while you stay on this page.',
+    dialogNote: 'Your message is ready. Open WhatsApp, review it and tap “Send” to check availability with the shop.',
+    request: 'Ask about availability', copyRequest: 'Copy message',
+    helpIntro: 'Ask about availability for one or several products and arrange your purchase with the shop on WhatsApp.',
+    stepChooseTitle: 'Choose your products', stepChooseText: 'Browse the collections, check the photos, size or shade, and add the items you like to your cart.',
+    stepCartTitle: 'Review your cart', stepCartText: 'Ask about several items together, adjust the available quantities or remove products. You can also ask about a single item from its product page.',
+    stepRequestTitle: 'Ask on WhatsApp', stepRequestText: 'After you prepare an inquiry or add products, the WhatsApp icon appears in the bottom-right corner. Tap it to open the prepared message, review it and tap “Send” in WhatsApp.',
+    stepConfirmTitle: 'Confirm with the shop', stepConfirmText: 'Confirm availability, the final price, delivery and payment with the shop before paying. The shop will arrange a PayPhone payment link with you.',
+    helpNote: 'Adding products to the cart or sending an inquiry does not reserve items or make a payment. Most pieces are unique; check each product’s available quantity. This website does not process payments.',
+    shoppingNoteText: 'Add your favorites to the cart and ask about their availability on WhatsApp in one message.',
+    footerHelp: 'Ask about one or several items on WhatsApp. We confirm availability, price and delivery before payment.'
+  });
   const t = key => copy[language][key] || key;
   const local = value => typeof value === 'object' ? (value?.[language] || value?.es || '') : (value || '');
   const productURL = product => 'product.html?id=' + encodeURIComponent(product.id);
   const photoIcon = '<svg viewBox="0 0 18 18" fill="none" stroke="currentColor" aria-hidden="true"><rect x="4" y="2" width="12" height="12" rx="1"/><path d="M12 17H2V6"/><path d="m5 11 3-4 3 3 2-2 2 3"/></svg>';
   const chevron = direction => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="${direction < 0 ? 'm14 5-7 7 7 7' : 'm10 5 7 7-7 7'}"/></svg>`;
   const closeIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>';
+  const bagIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 7h14l1 14H4L5 7Z"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/></svg>';
+  const whatsappIcon = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.87 11.87 0 0 0 12.04 0C5.47 0 .12 5.35.12 11.92c0 2.1.55 4.15 1.59 5.96L.02 24l6.26-1.64a11.9 11.9 0 0 0 5.76 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.45-8.43ZM12.04 21.82a9.9 9.9 0 0 1-5.04-1.38l-.36-.22-3.71.97.99-3.61-.24-.37a9.87 9.87 0 0 1-1.52-5.29c0-5.46 4.44-9.9 9.9-9.9a9.83 9.83 0 0 1 7 2.9 9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.9-9.92 9.9Zm5.44-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.18-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.28.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.08c.15.2 2.09 3.19 5.07 4.47.71.31 1.27.49 1.71.62.72.23 1.38.2 1.9.12.58-.09 1.76-.72 2.01-1.42.25-.69.25-1.29.18-1.41-.08-.12-.28-.2-.57-.34Z"/></svg>';
+
+  const cartModel = window.BowCartModel.create(catalog, underwearOffer);
+  const cartStorageKey = 'under-the-bow-cart-v1';
+  let cart = [];
+  let cartStorageAvailable = true;
+  try { cart = cartModel.sanitize(JSON.parse(localStorage.getItem(cartStorageKey) || '[]')); }
+  catch (_) { cartStorageAvailable = false; }
+  let activeInquiry = null;
+  let cartNoticeTimer;
+  let productVariant = selectedVariantFromURL();
+  let productQuantity = 1;
+
+  function selectedVariantFromURL() { return params.get('variant') || ''; }
 
   const money = amount => 'US$' + Number(amount).toLocaleString('en-US', {maximumFractionDigits: 2});
   const validOffer = Boolean(underwearOffer && Number.isInteger(underwearOffer.quantity) && underwearOffer.quantity > 1 &&
@@ -100,11 +166,266 @@
     return `US$${Number(product.price).toLocaleString('en-US', {maximumFractionDigits: 2})}${unit ? ` <span class="price-unit">${escape(unit)}</span>` : ''}`;
   }
 
+  function inquiryMessage(lines) {
+    return cartModel.message(lines, {language, baseURL: window.location.href});
+  }
+
+  function announceCart(message) {
+    const status = $('#cart-status');
+    if (!status) return;
+    clearTimeout(cartNoticeTimer);
+    status.textContent = message;
+    status.classList.add('is-visible');
+    cartNoticeTimer = setTimeout(() => status.classList.remove('is-visible'), 4500);
+  }
+
+  function persistCart() {
+    try { localStorage.setItem(cartStorageKey, JSON.stringify(cart)); cartStorageAvailable = true; }
+    catch (_) { cartStorageAvailable = false; }
+  }
+
+  function updateFloatingWhatsApp() {
+    const floating = $('#whatsapp-floating');
+    if (!floating) return;
+    const lines = activeInquiry && activeInquiry.kind !== 'cart' ? activeInquiry.lines : cart;
+    const message = activeInquiry?.message || inquiryMessage(lines);
+    const url = cartModel.whatsappURL(purchaseConfig.sellerWhatsApp, message);
+    floating.hidden = !lines.length || !url || Boolean(document.querySelector('dialog[open]'));
+    document.body.classList.toggle('has-whatsapp', lines.length > 0 && Boolean(url));
+    if (url) floating.href = url; else floating.removeAttribute('href');
+    const isCart = !activeInquiry || activeInquiry.kind === 'cart';
+    floating.setAttribute('aria-label', t(isCart ? 'whatsappCart' : 'whatsappItem'));
+    floating.querySelector('.whatsapp-floating-label').textContent = t('whatsapp');
+    floating.querySelector('.whatsapp-floating-count').textContent = cartModel.summarize(lines).quantity;
+  }
+
+  function syncCartControls() {
+    const summary = cartModel.summarize(cart);
+    if ($('#cart-count')) $('#cart-count').textContent = summary.quantity;
+    $('#cart-toggle')?.setAttribute('aria-label', `${t('openCart')} (${summary.quantity})`);
+    document.querySelectorAll('[data-add-to-cart]').forEach(button => {
+      const resolved = cartModel.resolve({productId: button.dataset.addToCart, variantId: button.dataset.variantId || ''});
+      const count = cart.find(line => cartModel.key(line.productId, line.variantId) === resolved?.key)?.quantity || 0;
+      const available = resolved?.available || 0;
+      button.disabled = !available || count >= available;
+      button.textContent = t(!available ? 'soldOut' : count >= available ? 'inCart' : 'addCart');
+    });
+    updateFloatingWhatsApp();
+  }
+
+  function setCart(lines, notice) {
+    cart = cartModel.sanitize(lines);
+    activeInquiry = {kind: 'cart', lines: cart};
+    persistCart();
+    syncCartControls();
+    syncProductSelection();
+    if ($('#cart-dialog')?.open) renderCartDialog();
+    if (notice) announceCart(notice + (cartStorageAvailable ? '' : ' ' + t('storageUnavailable')));
+  }
+
+  function addToCart(productId, variantId = '', quantity = 1) {
+    const before = cartModel.summarize(cart).quantity;
+    const next = cartModel.add(cart, productId, variantId, quantity);
+    const added = cartModel.summarize(next).quantity - before;
+    setCart(next, added ? `${t('addedCart')} · ${added}` : t('maxQuantity'));
+  }
+
+  function setActiveInquiry(lines, kind = 'single', message = '') {
+    activeInquiry = {kind, lines: cartModel.sanitize(lines), message};
+    updateFloatingWhatsApp();
+  }
+
+  function renderCartDialog() {
+    const dialog = $('#cart-dialog');
+    if (!dialog) return;
+    const focused = document.activeElement;
+    const focusKey = dialog.contains(focused) ? focused.dataset.cartKey : null;
+    const focusAction = dialog.contains(focused) ? focused.dataset.cartAction : null;
+    const oldRows = [...dialog.querySelectorAll('[data-cart-row-key]')];
+    const focusedRowIndex = oldRows.findIndex(row => row.dataset.cartRowKey === focusKey);
+    const contentScroll = dialog.querySelector('.cart-content')?.scrollTop || 0;
+    const dialogScroll = dialog.scrollTop;
+
+    // Keep action links, buttons and quantity inputs mounted while an input blurs.
+    // Replacing the dialog here would detach a pending click's original target.
+    if (!dialog.querySelector('.cart-header')) {
+      dialog.innerHTML = `<div class="cart-header"><div><p class="eyebrow">Under the Bow</p><h2 id="cart-title"></h2></div><button type="button" class="dialog-close">${closeIcon}</button></div><div class="cart-content"><ul class="cart-items"></ul><details class="cart-message"><summary></summary><label class="sr-only" for="cart-message-text"></label><textarea id="cart-message-text" rows="7" readonly></textarea></details><div class="cart-empty">${bagIcon}<h3></h3><p></p><a class="button button-primary" href="shop.html"></a></div></div><div class="cart-footer"><div class="cart-totals"><div class="cart-total-row" data-cart-regular><span></span><span></span></div><div class="cart-total-row cart-discount"><span></span><span></span></div><div class="cart-total-row cart-subtotal"><span></span><strong></strong></div></div><p class="cart-fine-print" data-cart-pending></p><p class="cart-fine-print" data-cart-note></p><a id="cart-whatsapp" class="button button-whatsapp" target="_blank" rel="noopener noreferrer">${whatsappIcon}<span></span></a><button type="button" id="cart-copy-message" class="button button-primary"></button><button type="button" class="cart-continue"></button></div>`;
+      dialog.addEventListener('click', async event => {
+        const button = event.target.closest('button');
+        if (!button || !dialog.contains(button) || button.disabled) return;
+        if (button.matches('.dialog-close, .cart-continue')) { dialog.close(); return; }
+        if (button.id === 'cart-copy-message') {
+          dialog.querySelector('.cart-message').open = true;
+          const message = inquiryMessage(cart);
+          try { await navigator.clipboard.writeText(message); announceCart(t('copied')); }
+          catch (_) { dialog.querySelector('#cart-message-text').focus(); dialog.querySelector('#cart-message-text').select(); }
+          return;
+        }
+        const action = button.dataset.cartAction;
+        const key = button.dataset.cartKey;
+        const line = cartModel.summarize(cart).lines.find(item => item.key === key);
+        if (!line) return;
+        if (action === 'remove') setCart(cartModel.remove(cart, key), t('removedCart'));
+        else if (action === 'increase' || action === 'decrease') {
+          setCart(cartModel.setQuantity(cart, key, line.quantity + (action === 'increase' ? 1 : -1)), t('quantityUpdated'));
+        }
+      });
+      const updateQuantity = event => {
+        const input = event.target.closest('input[data-cart-action="quantity"]');
+        if (!input || !dialog.contains(input)) return;
+        const line = cartModel.summarize(cart).lines.find(item => item.key === input.dataset.cartKey);
+        if (!line) return;
+        const value = input.valueAsNumber;
+        if (!Number.isInteger(value) || value < 1) {
+          // Clearing the field is a normal intermediate editing state.
+          if (event.type !== 'input') input.value = line.quantity;
+          return;
+        }
+        const quantity = Math.min(value, line.available);
+        if (quantity === line.quantity) {
+          if (value !== quantity || event.type !== 'input') input.value = quantity;
+          return;
+        }
+        setCart(cartModel.setQuantity(cart, input.dataset.cartKey, quantity), t('quantityUpdated'));
+      };
+      dialog.addEventListener('input', updateQuantity);
+      dialog.addEventListener('change', updateQuantity);
+      dialog.addEventListener('focusout', updateQuantity);
+    }
+
+    const summary = cartModel.summarize(cart);
+    const message = inquiryMessage(cart);
+    const whatsappURL = cartModel.whatsappURL(purchaseConfig.sellerWhatsApp, message);
+    const list = dialog.querySelector('.cart-items');
+    const rows = new Map([...list.children].map(row => [row.dataset.cartRowKey, row]));
+    const currentKeys = new Set(summary.lines.map(line => line.key));
+    rows.forEach((row, key) => { if (!currentKeys.has(key)) row.remove(); });
+    summary.lines.forEach((line, index) => {
+      const {product, variant, key, quantity, available} = line;
+      const name = local(product.name);
+      const itemLabel = name + (variant ? ' · ' + local(variant.name) : '');
+      const metadata = [product.size ? `${t('size')} ${product.size}` : '', local(product.color), variant ? `${t('shade')}: ${local(variant.name)}` : ''].filter(Boolean).join(' · ');
+      const href = productURL(product) + (variant ? '&variant=' + encodeURIComponent(variant.id) : '');
+      const linePrice = line.unitPrice == null ? t('pricePending') : `${money(line.unitPrice)} × ${quantity} = ${money(line.lineSubtotal)}`;
+      let row = rows.get(key);
+      if (!row) {
+        row = document.createElement('li'); row.className = 'cart-item'; row.dataset.cartRowKey = key;
+        row.innerHTML = '<a class="cart-item-photo" tabindex="-1" aria-hidden="true"><img class="cart-item-image" alt="" width="80" height="100"></a><div class="cart-item-info"><a class="cart-item-name"></a><p class="cart-item-meta"></p><p class="cart-item-price"></p><div class="cart-item-controls"><div class="cart-quantity"><button type="button" data-cart-action="decrease">−</button><label class="sr-only"></label><input type="number" inputmode="numeric" min="1" step="1" data-cart-action="quantity"><button type="button" data-cart-action="increase">+</button></div><button type="button" class="cart-remove" data-cart-action="remove"></button></div></div>';
+      }
+      row.querySelectorAll('a').forEach(link => { link.href = href; });
+      const image = row.querySelector('.cart-item-image');
+      if (image.getAttribute('src') !== product.images[0].src) image.src = product.images[0].src;
+      row.querySelector('.cart-item-name').textContent = name;
+      row.querySelector('.cart-item-meta').textContent = metadata;
+      row.querySelector('.cart-item-meta').hidden = !metadata;
+      row.querySelector('.cart-item-price').textContent = linePrice;
+      const input = row.querySelector('input');
+      input.id = 'quantity-' + key; input.max = available;
+      // Leave an unchanged input value alone so its caret and editing state survive.
+      if (input.valueAsNumber !== quantity) input.value = quantity;
+      const label = row.querySelector('label');
+      label.htmlFor = input.id; label.textContent = t('quantity') + ': ' + itemLabel;
+      row.querySelectorAll('[data-cart-action]').forEach(control => {
+        control.dataset.cartKey = key;
+        if (control.tagName === 'BUTTON') control.setAttribute('aria-label', t(control.dataset.cartAction) + ': ' + itemLabel);
+      });
+      row.querySelector('[data-cart-action="decrease"]').disabled = quantity <= 1;
+      row.querySelector('[data-cart-action="increase"]').disabled = quantity >= available;
+      row.querySelector('.cart-remove').textContent = t('remove');
+      if (list.children[index] !== row) list.insertBefore(row, list.children[index] || null);
+    });
+
+    const setText = (selector, value) => { dialog.querySelector(selector).textContent = value; };
+    setText('#cart-title', `${t('cartTitle')} (${summary.quantity})`);
+    dialog.querySelector('.dialog-close').setAttribute('aria-label', t('close'));
+    list.hidden = !summary.quantity;
+    dialog.querySelector('.cart-message').hidden = !summary.quantity;
+    setText('.cart-message summary', t('messagePreview'));
+    setText('.cart-message label', t('requestMessage'));
+    const messageField = dialog.querySelector('#cart-message-text');
+    if (messageField.value !== message) messageField.value = message;
+    dialog.querySelector('.cart-empty').hidden = Boolean(summary.quantity);
+    setText('.cart-empty h3', t('cartEmpty')); setText('.cart-empty p', t('cartEmptyHelp'));
+    setText('.cart-empty a', t('viewCollection'));
+    dialog.querySelector('.cart-totals').hidden = !summary.quantity;
+    dialog.querySelector('[data-cart-regular]').hidden = !summary.discount;
+    dialog.querySelector('.cart-discount').hidden = !summary.discount;
+    setText('[data-cart-regular] > :first-child', t('beforeDiscount'));
+    setText('[data-cart-regular] > :last-child', money(summary.regularSubtotal));
+    setText('.cart-discount > :first-child', t('bundleDiscount'));
+    setText('.cart-discount > :last-child', '−' + money(summary.discount));
+    setText('.cart-subtotal > span', t('subtotal'));
+    setText('.cart-subtotal > strong', summary.lines.length && summary.unknownPriceCount === summary.lines.length ? t('pricePending') : money(summary.subtotal));
+    dialog.querySelector('[data-cart-pending]').hidden = !summary.unknownPriceCount;
+    setText('[data-cart-pending]', t('pendingPrices'));
+    dialog.querySelector('[data-cart-note]').hidden = !summary.quantity;
+    setText('[data-cart-note]', t('cartNote'));
+    const whatsapp = dialog.querySelector('#cart-whatsapp');
+    whatsapp.hidden = !summary.quantity || !whatsappURL;
+    if (whatsappURL) whatsapp.href = whatsappURL; else whatsapp.removeAttribute('href');
+    setText('#cart-whatsapp span', t('whatsapp'));
+    dialog.querySelector('#cart-copy-message').hidden = !summary.quantity || Boolean(whatsappURL);
+    setText('#cart-copy-message', t('copyRequest'));
+    setText('.cart-continue', t('continueShopping'));
+
+    if (focusAction && (!focused.isConnected || focused.disabled)) {
+      const row = [...list.children].find(item => item.dataset.cartRowKey === focusKey) || list.children[Math.min(focusedRowIndex, list.children.length - 1)];
+      const sameAction = row?.querySelector(`[data-cart-action="${focusAction}"]`);
+      const target = sameAction && !sameAction.disabled ? sameAction : row?.querySelector('input');
+      (target || dialog.querySelector('.dialog-close')).focus({preventScroll: true});
+    }
+    dialog.querySelector('.cart-content').scrollTop = contentScroll;
+    dialog.scrollTop = dialogScroll;
+  }
+
+  function openCart() {
+    const dialog = $('#cart-dialog');
+    activeInquiry = {kind: 'cart', lines: cart};
+    renderCartDialog();
+    if (!dialog.open) dialog.showModal();
+    dialog.querySelector('.dialog-close').focus();
+    updateFloatingWhatsApp();
+  }
+
+  function initializeCart() {
+    const dialog = document.createElement('dialog');
+    dialog.id = 'cart-dialog'; dialog.className = 'cart-dialog';
+    dialog.setAttribute('aria-labelledby', 'cart-title');
+    dialog.addEventListener('close', updateFloatingWhatsApp);
+    dialog.addEventListener('click', event => {
+      const rect = dialog.getBoundingClientRect();
+      if (event.target === dialog && (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom)) dialog.close();
+    });
+    const floating = document.createElement('a');
+    floating.id = 'whatsapp-floating'; floating.className = 'whatsapp-floating'; floating.hidden = true;
+    floating.target = '_blank'; floating.rel = 'noopener noreferrer';
+    floating.innerHTML = `${whatsappIcon}<span class="whatsapp-floating-label"></span><span class="whatsapp-floating-count" aria-hidden="true"></span>`;
+    const status = document.createElement('div');
+    status.id = 'cart-status'; status.className = 'cart-status'; status.setAttribute('role', 'status'); status.setAttribute('aria-live', 'polite');
+    document.body.append(dialog, floating, status);
+    $('#cart-toggle')?.addEventListener('click', openCart);
+    document.querySelectorAll('[data-open-cart]').forEach(button => button.addEventListener('click', openCart));
+    document.addEventListener('click', event => {
+      const button = event.target.closest('[data-add-to-cart]');
+      if (button && !button.disabled) addToCart(button.dataset.addToCart, button.dataset.variantId || '');
+    });
+    window.addEventListener('storage', event => {
+      if (event.key !== cartStorageKey && event.key !== null) return;
+      try { cart = cartModel.sanitize(JSON.parse(event.newValue || '[]')); } catch (_) {cart = [];}
+      activeInquiry = {kind: 'cart', lines: cart};
+      syncCartControls(); syncProductSelection();
+      if (dialog.open) renderCartDialog();
+    });
+  }
+
   function productCard(product) {
     const name = local(product.name);
     const previewImage = product.images[0];
     const metadata = [product.size ? t('size') + ' ' + product.size : '', local(product.color)].filter(Boolean).join(' · ');
-    return `<article class="product-card" data-product-id="${escape(product.id)}"><a class="product-image" href="${productURL(product)}" aria-label="${escape(name)}"><img src="${escape(previewImage.src)}" alt="${escape(name)}" loading="lazy" decoding="async" width="640" height="800"><span class="image-count" aria-label="${product.images.length} ${t('photos')}">${photoIcon}${product.images.length}</span></a><div class="product-info"><p class="product-brand">${escape(product.brand)}</p><h3><a href="${productURL(product)}">${escape(name)}</a></h3>${metadata ? `<p class="product-meta">${escape(metadata)}</p>` : ''}<p class="product-price${product.price == null ? ' is-pending' : ''}">${priceMarkup(product)}</p>${offerEligible(product) && offerAvailable() ? `<a class="product-offer" href="underwear.html">${language === 'es' ? 'O ' : 'Or '}${escape(offerTitle())}</a>` : ''}<p class="product-stock">${escape(local(product.stock))}</p></div></article>`;
+    const cartAction = product.variants?.length
+      ? `<a class="button button-outline cart-add" href="${productURL(product)}">${t('chooseShade')}</a>`
+      : `<button class="button button-outline cart-add" type="button" data-add-to-cart="${escape(product.id)}">${t('addCart')}</button>`;
+    return `<article class="product-card" data-product-id="${escape(product.id)}"><a class="product-image" href="${productURL(product)}" aria-label="${escape(name)}"><img src="${escape(previewImage.src)}" alt="${escape(name)}" loading="lazy" decoding="async" width="640" height="800"><span class="image-count" aria-label="${product.images.length} ${t('photos')}">${photoIcon}${product.images.length}</span></a><div class="product-info"><p class="product-brand">${escape(product.brand)}</p><h3><a href="${productURL(product)}">${escape(name)}</a></h3>${metadata ? `<p class="product-meta">${escape(metadata)}</p>` : ''}<p class="product-price${product.price == null ? ' is-pending' : ''}">${priceMarkup(product)}</p>${offerEligible(product) && offerAvailable() ? `<a class="product-offer" href="underwear.html">${language === 'es' ? 'O ' : 'Or '}${escape(offerTitle())}</a>` : ''}<p class="product-stock">${escape(local(product.stock))}</p><div class="product-card-actions">${cartAction}</div></div></article>`;
   }
 
   let category = params.get('category') || 'all';
@@ -171,10 +492,36 @@
       query = ''; $('#site-search').value = ''; syncListingURL(); renderListing();
       $('#site-search').focus();
     });
+    syncCartControls();
   }
 
   const selectedProduct = catalog.find(product => product.id === params.get('id'));
   let imageIndex = 0;
+
+  function productSelectionMarkup(product) {
+    const variants = product.variants || [];
+    if (variants.length && !variants.some(variant => variant.id === productVariant)) productVariant = '';
+    return `<div class="detail-purchase-options">${variants.length ? `<div class="variant-control"><label for="product-variant">${t('shade')}</label><select id="product-variant" required aria-describedby="product-selection-hint"><option value="">${t('chooseShade')}</option>${variants.map(variant => {
+      const available = cartModel.resolve({productId: product.id, variantId: variant.id})?.available || 0;
+      return `<option value="${escape(variant.id)}"${productVariant === variant.id ? ' selected' : ''}${!available ? ' disabled' : ''}>${escape(local(variant.name))}${!available ? ' — ' + t('soldOut') : ''}</option>`;
+    }).join('')}</select></div>` : ''}<div class="quantity-control"><label for="product-quantity">${t('quantity')}</label><select id="product-quantity"><option value="1">1</option></select></div></div><p id="product-selection-hint" class="selection-hint" role="status"${variants.length && !productVariant ? '' : ' hidden'}>${t('chooseShadeHelp')}</p>`;
+  }
+
+  function syncProductSelection() {
+    const addButton = $('#detail-add-cart');
+    if (!addButton || !selectedProduct) return;
+    const resolved = cartModel.resolve({productId: selectedProduct.id, variantId: productVariant});
+    const available = resolved?.available || 0;
+    const inCart = cart.find(line => cartModel.key(line.productId, line.variantId) === resolved?.key)?.quantity || 0;
+    productQuantity = Math.min(Math.max(1, productQuantity), Math.max(1, available));
+    const quantitySelect = $('#product-quantity');
+    quantitySelect.innerHTML = Array.from({length: Math.max(1, available)}, (_, index) => `<option value="${index + 1}"${index + 1 === productQuantity ? ' selected' : ''}>${index + 1}</option>`).join('');
+    quantitySelect.disabled = available <= 1;
+    addButton.disabled = !available || inCart >= available;
+    addButton.textContent = t(!resolved && selectedProduct.variants?.length ? 'addCart' : !available ? 'soldOut' : inCart >= available ? 'inCart' : 'addCart');
+    $('#request-purchase').disabled = !available;
+    $('#product-selection-hint').hidden = !selectedProduct.variants?.length || Boolean(resolved);
+  }
 
   function renderProduct() {
     const container = $('#product-content');
@@ -191,7 +538,7 @@
     $(`[data-nav="${product.category === 'underwear' ? 'underwear' : department}"]`)?.setAttribute('aria-current', 'page');
     container.innerHTML = `<nav class="breadcrumbs" aria-label="${t('breadcrumbs')}"><a href="./">${t('home')}</a><span aria-hidden="true">/</span><a href="${department}.html">${t(department)}</a><span aria-hidden="true">/</span>${product.category === 'underwear' ? `<a href="underwear.html">${t('underwear')}</a><span aria-hidden="true">/</span>` : ''}<span aria-current="page">${escape(name)}</span></nav>
       <div class="product-detail"><section class="product-gallery" aria-label="${t('gallery')}"><div class="gallery-stage" id="gallery-stage" tabindex="0" aria-label="${t('gallery')}"><img id="gallery-main-image" class="gallery-main-image" src="${escape(product.images[imageIndex].src)}" alt="${escape(name)}" width="800" height="850"><button type="button" class="gallery-button prev" id="gallery-prev" aria-label="${t('previous')}">${chevron(-1)}</button><button type="button" class="gallery-button next" id="gallery-next" aria-label="${t('next')}">${chevron(1)}</button><span id="gallery-counter" class="gallery-counter" role="status" aria-live="polite"></span></div><div class="gallery-thumbnails" role="group" aria-label="${t('photos')}">${product.images.map((image, index) => `<button type="button" class="gallery-thumbnail" data-image-index="${index}" aria-pressed="${index === imageIndex}" aria-label="${escape(t('viewPhoto') + ': ' + local(image.label))}"><img src="${escape(image.src)}" alt="" loading="lazy" width="72" height="78"></button>`).join('')}</div><div class="gallery-caption"><span id="gallery-label"></span><a id="gallery-full-image" href="${escape(product.images[imageIndex].full)}" target="_blank" rel="noopener noreferrer">${t('enlarge')}</a></div></section>
-      <section class="detail-info" aria-labelledby="product-name"><p class="product-brand">${escape(product.brand)}</p><h1 id="product-name">${escape(name)}</h1><p class="detail-price${product.price == null ? ' is-pending' : ''}">${priceMarkup(product)}</p><p class="detail-stock">${escape(local(product.stock))}</p>${product.size || local(product.color) ? `<dl class="detail-meta">${product.size ? `<div><dt>${t('size')}</dt><dd><span class="size-tag">${escape(product.size)}</span></dd></div>` : ''}${local(product.color) ? `<div><dt>${t('color')}</dt><dd>${escape(local(product.color))}</dd></div>` : ''}</dl>` : ''}<p class="detail-description">${escape(local(product.description))}</p><button class="button button-primary detail-inquiry" id="request-purchase" type="button">${t(product.confirmShelfLife ? 'availability' : 'request')}</button><p class="detail-request-note">${t('requestNote')}</p><details class="detail-disclosure"><summary>${t('photoDetails')}</summary><p>${escape(local(product.photoNote))}</p></details><a class="detail-help" href="how-to-buy.html">${t('how')}</a></section></div>`;
+      <section class="detail-info" aria-labelledby="product-name"><p class="product-brand">${escape(product.brand)}</p><h1 id="product-name">${escape(name)}</h1><p class="detail-price${product.price == null ? ' is-pending' : ''}">${priceMarkup(product)}</p><p class="detail-stock">${escape(local(product.stock))}</p>${product.size || local(product.color) ? `<dl class="detail-meta">${product.size ? `<div><dt>${t('size')}</dt><dd><span class="size-tag">${escape(product.size)}</span></dd></div>` : ''}${local(product.color) ? `<div><dt>${t('color')}</dt><dd>${escape(local(product.color))}</dd></div>` : ''}</dl>` : ''}<p class="detail-description">${escape(local(product.description))}</p>${productSelectionMarkup(product)}<div class="detail-actions"><button class="button button-primary" id="detail-add-cart" type="button">${t('addCart')}</button><button class="button button-outline detail-inquiry" id="request-purchase" type="button">${t('availability')}</button></div><p class="detail-request-note">${t('requestNote')}</p><details class="detail-disclosure"><summary>${t('photoDetails')}</summary><p>${escape(local(product.photoNote))}</p></details><a class="detail-help" href="how-to-buy.html">${t('how')}</a></section></div>`;
     const stage = $('#gallery-stage');
     function updateImage() {
       const image = product.images[imageIndex];
@@ -222,7 +569,17 @@
       pointerStart = null;
       if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.3) advanceImage(dx < 0 ? 1 : -1);
     });
-    $('#request-purchase').addEventListener('click', () => openPurchaseRequest(product));
+    $('#product-variant')?.addEventListener('change', event => {
+      productVariant = event.target.value; productQuantity = 1;
+      const url = new URL(window.location.href);
+      if (productVariant) url.searchParams.set('variant', productVariant); else url.searchParams.delete('variant');
+      window.history.replaceState(null, '', url);
+      syncProductSelection();
+    });
+    $('#product-quantity').addEventListener('change', event => {productQuantity = Number(event.target.value);});
+    $('#detail-add-cart').addEventListener('click', () => addToCart(product.id, productVariant, productQuantity));
+    $('#request-purchase').addEventListener('click', () => openPurchaseRequest(product, productVariant, productQuantity));
+    syncProductSelection();
     if (offerEligible(product) && offerAvailable()) {
       const panel = document.createElement('section');
       panel.className = 'underwear-offer detail-offer';
@@ -236,6 +593,7 @@
       .sort((a, b) => Number(b.category === product.category) - Number(a.category === product.category)).slice(0, 4);
     $('#related-products').innerHTML = related.map(productCard).join('');
     $('#related-section').hidden = related.length === 0;
+    syncCartControls();
   }
 
   function purchaseDialog() {
@@ -245,6 +603,7 @@
       dialog.setAttribute('aria-labelledby', 'request-title');
       dialog.setAttribute('aria-describedby', 'request-note');
       document.body.append(dialog);
+      dialog.addEventListener('close', updateFloatingWhatsApp);
       dialog.addEventListener('click', event => {
         const rect = dialog.getBoundingClientRect();
         if (event.target === dialog && (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom)) dialog.close();
@@ -267,6 +626,11 @@
     });
     const addContactLink = (label, destination, external) => {
       const link = document.createElement('a'); link.className = 'button button-outline'; link.textContent = label;
+      if (label === t('whatsapp')) {
+        link.id = 'inquiry-whatsapp'; link.className = 'button button-whatsapp';
+        link.innerHTML = whatsappIcon + '<span>' + escape(label) + '</span>';
+        copyButton.classList.replace('button-primary', 'button-outline');
+      }
       link.setAttribute('role', 'link');
       if (external) {link.target = '_blank'; link.rel = 'noopener noreferrer';}
       link.addEventListener('click', event => {
@@ -276,7 +640,7 @@
       dialog.querySelector('.dialog-actions').append(link);
       contactLinks.push({link, destination});
     };
-    if (purchaseConfig.sellerWhatsApp) addContactLink(t('whatsapp'), () => 'https://wa.me/' + purchaseConfig.sellerWhatsApp.replace(/\D/g, '') + '?text=' + encodeURIComponent(field.value), true);
+    if (cartModel.whatsappURL(purchaseConfig.sellerWhatsApp, 'inquiry')) addContactLink(t('whatsapp'), () => cartModel.whatsappURL(purchaseConfig.sellerWhatsApp, field.value), true);
     if (purchaseConfig.sellerEmail) addContactLink(t('email'), () => 'mailto:' + purchaseConfig.sellerEmail + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(field.value), false);
     const refresh = () => {
       const enabled = ready();
@@ -287,25 +651,36 @@
         if (enabled) link.href = destination(); else link.removeAttribute('href');
       });
     };
-    field.addEventListener('input', () => {status.textContent = ''; refresh();});
+    field.addEventListener('input', () => {
+      status.textContent = '';
+      if (activeInquiry && activeInquiry.kind !== 'cart') activeInquiry.message = field.value;
+      refresh(); updateFloatingWhatsApp();
+    });
     refresh();
     return refresh;
   }
 
-  function openPurchaseRequest(product) {
+  function openPurchaseRequest(product, variantId = '', quantity = 1) {
+    const lines = cartModel.add([], product.id, variantId, quantity);
+    if (!lines.length) return;
+    setActiveInquiry(lines);
+    if (cartModel.whatsappURL(purchaseConfig.sellerWhatsApp, inquiryMessage(lines))) {
+      announceCart(t('inquiryReady'));
+      $('#whatsapp-floating').focus({preventScroll: true});
+      return;
+    }
     const dialog = purchaseDialog();
     dialog.classList.remove('combo-dialog');
     const name = local(product.name);
     const brand = normalize(name).includes(normalize(product.brand)) ? '' : product.brand;
-    const item = [brand, name, product.size ? t('size') + ' ' + product.size : '', local(product.color)].filter(Boolean).join(' · ');
-    const unitPrice = product.category === 'underwear' && Number.isFinite(product.price)
-      ? ` ${language === 'es' ? 'Precio por par' : 'Price per pair'}: ${money(product.price)}.` : '';
-    const message = language === 'es'
-      ? `Hola, me interesa: ${item}.${unitPrice} ¿Podrían confirmar la disponibilidad, el precio total y la entrega? Gracias.`
-      : `Hello, I’m interested in: ${item}.${unitPrice} Could you confirm availability, the total price, and delivery? Thank you.`;
+    const variant = cartModel.resolve(lines[0]).variant;
+    const item = [brand, name, product.size ? t('size') + ' ' + product.size : '', local(product.color), variant ? local(variant.name) : '', `${t('quantity')}: ${lines[0].quantity}`].filter(Boolean).join(' · ');
+    const message = inquiryMessage(lines);
+    setActiveInquiry(lines);
     dialog.innerHTML = `<div class="dialog-header"><h2 id="request-title">${t(product.confirmShelfLife ? 'availability' : 'request')}</h2><button type="button" class="dialog-close" aria-label="${t('close')}">${closeIcon}</button></div><p class="dialog-item">${escape(item)}</p><p class="dialog-note" id="request-note">${t('dialogNote')}</p><label for="request-message">${t('requestMessage')}</label><textarea id="request-message" rows="5">${escape(message)}</textarea><div class="dialog-actions"><button class="button button-primary" type="button" id="copy-request">${t('copyRequest')}</button></div><p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>`;
     wireInquiryActions(dialog, t('request') + ': ' + name);
     dialog.showModal();
+    updateFloatingWhatsApp();
   }
 
   function openComboRequest(prefillProduct) {
@@ -319,11 +694,12 @@
       ? `Elige los ${underwearOffer.quantity} pares para preparar tu solicitud.`
       : `Choose all ${underwearOffer.quantity} pairs to prepare your inquiry.`;
     const choices = Array.from({length: underwearOffer.quantity}, (_, index) => `<div class="combo-choice"><label for="combo-pair-${index}">${t('comboPair')} ${index + 1}</label><select id="combo-pair-${index}" required aria-describedby="combo-selection-help combo-selection-status"><option value="">${t('comboStyle')}</option>${products.map(product => `<option value="${escape(product.id)}"${index === 0 && product.id === prefillProduct?.id ? ' selected' : ''}>${escape(optionLabel(product))}</option>`).join('')}</select></div>`).join('');
-    dialog.innerHTML = `<div class="dialog-header"><h2 id="request-title">${t('comboRequest')}</h2><button type="button" class="dialog-close" aria-label="${t('close')}">${closeIcon}</button></div><p class="dialog-item">${escape(offerTitle())}</p><p class="dialog-note" id="request-note">${escape(offerDescription())}</p><fieldset class="combo-selections"><legend class="sr-only">${escape(offerAction())}</legend>${choices}</fieldset><p class="combo-help" id="combo-selection-help">${t('comboSelectionHelp')}</p><p class="combo-selection-status" id="combo-selection-status" role="status" aria-live="polite"></p><label for="request-message">${t('requestMessage')}</label><textarea id="request-message" rows="5" readonly placeholder="${escape(instruction)}"></textarea><p class="combo-availability">${t('comboAvailability')}</p><div class="dialog-actions"><button class="button button-primary" type="button" id="copy-request" disabled>${t('copyRequest')}</button></div><p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>`;
+    dialog.innerHTML = `<div class="dialog-header"><h2 id="request-title">${t('comboRequest')}</h2><button type="button" class="dialog-close" aria-label="${t('close')}">${closeIcon}</button></div><p class="dialog-item">${escape(offerTitle())}</p><p class="dialog-note" id="request-note">${escape(offerDescription())}</p><fieldset class="combo-selections"><legend class="sr-only">${escape(offerAction())}</legend>${choices}</fieldset><p class="combo-help" id="combo-selection-help">${t('comboSelectionHelp')}</p><p class="combo-selection-status" id="combo-selection-status" role="status" aria-live="polite"></p><label for="request-message">${t('requestMessage')}</label><textarea id="request-message" rows="5" readonly placeholder="${escape(instruction)}"></textarea><p class="combo-availability">${t('comboAvailability')}</p><div class="dialog-actions"><button class="button button-primary" type="button" id="copy-request" disabled>${t('copyRequest')}</button><button class="button button-outline" type="button" id="combo-add-cart" disabled>${t('addCart')}</button></div><p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>`;
     const selects = [...dialog.querySelectorAll('.combo-choice select')];
     const field = dialog.querySelector('#request-message');
     const selectionStatus = dialog.querySelector('#combo-selection-status');
     let validSelection = false;
+    let comboLines = [];
     const refreshActions = wireInquiryActions(dialog, t('comboRequest') + ': ' + offerTitle(), () => validSelection);
 
     function updateSelection() {
@@ -345,17 +721,33 @@
         ? (language === 'es' ? `Solo hay ${overLimit.quantity} de este estilo: ${optionLabel(overLimit)}. Ajusta tu selección.` : `Only ${overLimit.quantity} of this style ${overLimit.quantity === 1 ? 'is' : 'are'} available: ${optionLabel(overLimit)}. Adjust your selection.`)
         : validSelection ? (language === 'es' ? `Total: ${money(underwearOffer.total)} · Ahorras ${money(offerSaving())}` : `Total: ${money(underwearOffer.total)} · You save ${money(offerSaving())}`) : instruction;
       if (validSelection) {
-        const items = [...counts].map(([id, count]) => `${count} × ${local(productById.get(id).name)}`).join('\n');
-        field.value = language === 'es'
-          ? `Hola, me interesa el combo de ${underwearOffer.quantity} pares Victoria's Secret, todos talla ${underwearOffer.size}:\n${items}\n\nTotal del combo: ${money(underwearOffer.total)} (${money(underwearOffer.total / underwearOffer.quantity)} por par). Ahorro: ${money(offerSaving())} frente a ${money(underwearOffer.quantity * underwearOffer.unitPrice)} por separado. ¿Podrían confirmar disponibilidad, precio final con entrega y cómo continuar? Entiendo que esta solicitud no reserva las prendas. Gracias.`
-          : `Hello, I’m interested in the ${underwearOffer.quantity}-pair Victoria's Secret combo, all size ${underwearOffer.size}:\n${items}\n\nCombo total: ${money(underwearOffer.total)} (${money(underwearOffer.total / underwearOffer.quantity)} per pair). Savings: ${money(offerSaving())} compared with ${money(underwearOffer.quantity * underwearOffer.unitPrice)} separately. Could you confirm availability, the final price including delivery, and how to continue? I understand this inquiry does not reserve the items. Thank you.`;
-      } else field.value = '';
+        comboLines = cartModel.sanitize([...counts].map(([productId, quantity]) => ({productId, variantId: '', quantity})));
+        field.value = inquiryMessage(comboLines);
+        setActiveInquiry(comboLines, 'combo');
+      } else {
+        comboLines = []; field.value = '';
+        if (activeInquiry?.kind === 'combo') activeInquiry = null;
+        updateFloatingWhatsApp();
+      }
+      dialog.querySelector('#combo-add-cart').disabled = !validSelection;
       dialog.querySelector('#copy-status').textContent = '';
       refreshActions();
     }
     selects.forEach(select => select.addEventListener('change', updateSelection));
+    dialog.querySelector('#combo-add-cart').addEventListener('click', () => {
+      if (!validSelection) return;
+      const next = cartModel.sanitize([...cart, ...comboLines]);
+      if (cartModel.summarize(next).quantity - cartModel.summarize(cart).quantity !== underwearOffer.quantity) {
+        selectionStatus.textContent = language === 'es' ? 'El carrito ya contiene parte de estas unidades. Revisa las cantidades antes de añadir el combo.' : 'Your cart already contains some of these units. Review the quantities before adding this combo.';
+        selectionStatus.classList.add('is-error');
+        return;
+      }
+      setCart(next, `${t('addedCart')} · ${underwearOffer.quantity}`);
+      dialog.close();
+    });
     updateSelection();
     dialog.showModal();
+    updateFloatingWhatsApp();
     (selects.find(select => !select.value) || selects[0]).focus();
   }
 
@@ -381,6 +773,8 @@
     renderListing();
     renderUnderwearOffer();
     renderProduct();
+    syncCartControls();
+    if ($('#cart-dialog')?.open) renderCartDialog();
   }
 
   $('#site-search').value = query;
@@ -389,8 +783,10 @@
   $('#language-toggle').addEventListener('click', () => {
     language = language === 'es' ? 'en' : 'es';
     try {localStorage.setItem('store-language', language);} catch (_) {}
+    if (activeInquiry) activeInquiry.message = '';
     translatePage();
   });
   $('#year').textContent = new Date().getFullYear();
+  initializeCart();
   translatePage();
 })();

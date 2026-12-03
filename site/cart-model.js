@@ -1,0 +1,163 @@
+/* Shared, side-effect-free rules for the availability inquiry cart. */
+(function (factory) {
+  'use strict';
+  const api = factory();
+  if (typeof module === 'object' && module.exports) module.exports = api;
+  if (typeof window !== 'undefined') window.BowCartModel = api;
+})(function () {
+  'use strict';
+
+  const own = (object, property) => Object.prototype.hasOwnProperty.call(object, property);
+  const positiveInteger = value => Number.isSafeInteger(value) && value > 0;
+  const cents = value => Math.round((value + Number.EPSILON) * 100);
+  const price = value => typeof value === 'number' && Number.isFinite(value) && value >= 0 ? cents(value) / 100 : null;
+  const blocked = item => item.available === false || ['sold', 'reserved', 'held', 'unavailable', 'out-of-stock'].includes(String(item.status || '').trim().toLowerCase());
+  const stock = item => blocked(item) ? 0 : !own(item, 'quantity') ? 1 : positiveInteger(item.quantity) ? item.quantity : 0;
+  const localized = (value, language) => value && typeof value === 'object' ? String(value[language] || value.es || value.en || '') : String(value || '');
+  const money = value => 'US$' + value.toLocaleString('en-US', {minimumFractionDigits: 0, maximumFractionDigits: 2});
+
+  function whatsappURL(number, message) {
+    const formatted = String(number || '').trim();
+    if (!/^\+?[\d\s().-]+$/.test(formatted) || typeof message !== 'string' || !message.trim()) return '';
+    const digits = formatted.replace(/\D/g, '');
+    if (!/^[1-9]\d{7,14}$/.test(digits)) return '';
+    return 'https://wa.me/' + digits + '?text=' + encodeURIComponent(message.trim());
+  }
+
+  function create(catalog, offer) {
+    const products = new Map((Array.isArray(catalog) ? catalog : []).filter(item => item && typeof item.id === 'string').map(item => [item.id, item]));
+    const validOffer = Boolean(offer && positiveInteger(offer.quantity) && offer.quantity > 1 && price(offer.total) !== null &&
+      price(offer.unitPrice) !== null && offer.unitPrice > 0 && offer.total < offer.quantity * offer.unitPrice && typeof offer.size === 'string');
+    const key = (productId, variantId = '') => encodeURIComponent(productId) + '::' + encodeURIComponent(variantId || '');
+
+    function resolve(selection) {
+      if (!selection || typeof selection !== 'object' || typeof selection.productId !== 'string') return null;
+      const product = products.get(selection.productId);
+      if (!product) return null;
+      const variantId = selection.variantId == null ? '' : selection.variantId;
+      if (typeof variantId !== 'string') return null;
+      let variant = null;
+      if (Array.isArray(product.variants) && product.variants.length) {
+        variant = product.variants.find(option => option && option.id === variantId);
+        if (!variant) return null;
+      } else if (variantId) return null;
+      const available = blocked(product) || product.quantity === 0 ? 0 : stock(variant || product);
+      return {key: key(product.id, variantId), product, variant, available};
+    }
+
+    function sanitize(input) {
+      if (!Array.isArray(input)) return [];
+      const accepted = new Map();
+      for (const entry of input) {
+        if (!entry || typeof entry !== 'object' || !positiveInteger(entry.quantity)) continue;
+        const item = resolve(entry);
+        if (!item || item.available < 1) continue;
+        const previous = accepted.get(item.key);
+        const currentQuantity = previous ? previous.quantity : 0;
+        const quantity = currentQuantity + Math.min(entry.quantity, item.available - currentQuantity);
+        accepted.set(item.key, {productId: item.product.id, variantId: item.variant ? item.variant.id : '', quantity});
+      }
+      return [...accepted.values()];
+    }
+
+    function add(lines, productId, variantId = '', quantity = 1) {
+      const clean = sanitize(lines);
+      if (!positiveInteger(quantity)) return clean;
+      return sanitize([...clean, {productId, variantId, quantity}]);
+    }
+
+    function remove(lines, itemKey) {
+      return sanitize(lines).filter(line => key(line.productId, line.variantId) !== itemKey);
+    }
+
+    function setQuantity(lines, itemKey, quantity) {
+      if (quantity === 0) return remove(lines, itemKey);
+      const clean = sanitize(lines);
+      if (!positiveInteger(quantity)) return clean;
+      return sanitize(clean.map(line => key(line.productId, line.variantId) === itemKey ? {...line, quantity} : line));
+    }
+
+    function summarize(input) {
+      const lines = sanitize(input).map(line => {
+        const item = resolve(line);
+        const unitPrice = price(item.variant && own(item.variant, 'price') ? item.variant.price : item.product.price);
+        return {...line, ...item, unitPrice, lineSubtotal: unitPrice === null ? null : cents(unitPrice) * line.quantity / 100};
+      });
+      const regularCents = lines.reduce((total, line) => total + (line.unitPrice === null ? 0 : cents(line.unitPrice) * line.quantity), 0);
+      const offerQuantity = validOffer ? lines.reduce((total, line) => total + (
+        line.product.category === 'underwear' && line.product.size === offer.size && line.unitPrice === price(offer.unitPrice) ? line.quantity : 0
+      ), 0) : 0;
+      const offerBundles = validOffer ? Math.floor(offerQuantity / offer.quantity) : 0;
+      const discountCents = offerBundles ? offerBundles * (cents(offer.unitPrice) * offer.quantity - cents(offer.total)) : 0;
+      return {
+        lines,
+        quantity: lines.reduce((total, line) => total + line.quantity, 0),
+        regularSubtotal: regularCents / 100,
+        discount: discountCents / 100,
+        subtotal: (regularCents - discountCents) / 100,
+        unknownPriceCount: lines.filter(line => line.unitPrice === null).length,
+        offerBundles
+      };
+    }
+
+    function productLink(line, baseURL) {
+      try {
+        const url = new URL('product.html', baseURL);
+        if (!['http:', 'https:'].includes(url.protocol)) return '';
+        url.searchParams.set('id', line.productId);
+        if (line.variantId) url.searchParams.set('variant', line.variantId);
+        return url.href;
+      } catch (_) { return ''; }
+    }
+
+    function message(input, options = {}) {
+      const summary = summarize(input);
+      if (!summary.lines.length) return '';
+      const language = options.language === 'en' ? 'en' : 'es';
+      const spanish = language === 'es';
+      const singleProduct = summary.lines.length === 1;
+      const messages = [spanish
+        ? (singleProduct ? 'Hola, quisiera consultar la disponibilidad de este producto de Under the Bow:' : 'Hola, quisiera consultar la disponibilidad de estos productos de Under the Bow:')
+        : (singleProduct ? 'Hello, I’d like to check availability for this Under the Bow product:' : 'Hello, I’d like to check availability for these Under the Bow products:')];
+      summary.lines.forEach((line, index) => {
+        const product = line.product;
+        const name = localized(product.name, language);
+        const brand = localized(product.brand, language);
+        const fullName = brand && !name.toLocaleLowerCase().includes(brand.toLocaleLowerCase()) ? brand + ' · ' + name : name;
+        const details = [fullName];
+        if (product.size) details.push((spanish ? 'Talla: ' : 'Size: ') + product.size);
+        const color = localized(product.color, language);
+        if (color) details.push((spanish ? 'Color: ' : 'Color: ') + color);
+        if (line.variant) details.push((spanish ? 'Tono: ' : 'Shade: ') + localized(line.variant.name, language));
+        messages.push('', (index + 1) + '. ' + details.join(' · '));
+        messages.push((spanish ? 'Cantidad: ' : 'Quantity: ') + line.quantity + ' · ' + (line.unitPrice === null
+          ? (spanish ? 'Precio por confirmar' : 'Price to be confirmed')
+          : (spanish ? 'Precio publicado por unidad: ' : 'Listed unit price: ') + money(line.unitPrice) + ' · ' + (spanish ? 'Importe: ' : 'Line subtotal: ') + money(line.lineSubtotal)));
+        const url = productLink(line, options.baseURL);
+        if (url) messages.push(url);
+      });
+      if (summary.discount > 0) {
+        messages.push('', (spanish ? 'Subtotal antes de la oferta: ' : 'Subtotal before offer: ') + money(summary.regularSubtotal));
+        messages.push((spanish ? 'Descuento ropa interior' : 'Underwear discount') + ' (' + summary.offerBundles + ' × ' + offer.quantity + (spanish ? ' pares por ' : ' pairs for ') + money(price(offer.total)) + '): −' + money(summary.discount));
+      }
+      if (summary.unknownPriceCount === summary.lines.length) {
+        messages.push('', spanish ? 'Subtotal de productos: por confirmar.' : 'Product subtotal: to be confirmed.');
+      } else {
+        messages.push('', (summary.unknownPriceCount
+          ? (spanish ? 'Subtotal de productos con precio publicado: ' : 'Subtotal of products with listed prices: ')
+          : (spanish ? 'Subtotal de productos: ' : 'Product subtotal: ')) + money(summary.subtotal) + '.');
+      }
+      if (summary.unknownPriceCount) messages.push(spanish ? 'Hay productos cuyo precio debe confirmarse.' : 'Some product prices still need confirmation.');
+      messages.push(spanish
+        ? '¿Podrían confirmar disponibilidad, precio final, pago y entrega? El subtotal no incluye entrega ni cargos adicionales por confirmar.'
+        : 'Could you confirm availability, the final price, payment, and delivery? The subtotal excludes delivery and any additional charges to be confirmed.');
+      if (summary.lines.some(line => line.product.confirmShelfLife)) messages.push(spanish ? 'Por favor, confirmen también la vigencia de los cosméticos.' : 'Please also confirm the shelf life of the cosmetics.');
+      messages.push(spanish ? 'Entiendo que esta consulta no reserva los artículos. Gracias.' : 'I understand this inquiry does not reserve the items. Thank you.');
+      return messages.join('\n');
+    }
+
+    return {key, resolve, sanitize, add, setQuantity, remove, summarize, message, whatsappURL};
+  }
+
+  return {create, whatsappURL};
+});

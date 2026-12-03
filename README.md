@@ -18,15 +18,17 @@ A bilingual fashion, beauty, and gift catalog in Quito, Ecuador. The public stor
 Women, Men, and Beauty are separate documents, with ordinary links that work on direct visits and refreshes under the repository's GitHub Pages path. Old department and beauty-product hash links redirect to their new destinations.
 
 - `site/catalog.js` is the shared source of product facts, bilingual descriptions, prices, quantities, image views, and contact configuration. A `null` price stays unconfirmed. The men's department includes four individually browsable garments.
-- `site/storefront.js` handles search, filters, sorting, Spanish/English preference, galleries, and copyable purchase requests. It requires no backend or GitHub API calls.
+- `site/storefront.js` handles search, filters, sorting, Spanish/English preference, galleries, the shopping cart, and prepared WhatsApp purchase inquiries. It requires no backend or GitHub API calls.
+- `site/cart-model.js` contains the cart's quantity and variant rules and the shared underwear bundle calculation. It loads before `site/storefront.js`.
 - `site/storefront.css` defines the shared responsive design.
+- `site/cart.css` adds the cart dialog, header shopping-bag control and bottom-right WhatsApp action. It loads after `site/storefront.css`.
 - `scripts/build-pages.mjs` contains page templates and shared header/footer markup. After changing templates, run `node scripts/build-pages.mjs` and commit the generated root HTML files. Catalog and stylesheet edits do not require generation.
 
 The Pages workflow continues to deploy static files from `main`. Product cards lead to full product pages; gallery controls support buttons, thumbnails, keyboard arrows, and horizontal touch gestures. Photographs edited with AI are disclosed in the catalog and individual product details. Product condition descriptions follow the owner’s latest clarifications.
 
 ### Local backend prototype
 
-Clothing and beauty accessories storefront. Zero-subscription-cost MVP: FastAPI + SQLite locally (PostgreSQL-ready) + vanilla HTML/CSS/JS. Multiple images per clothing or beauty accessory product, inventory dashboard, storefront, and contact inquiries. No cart or online checkout. No AI APIs or paid services required.
+Clothing and beauty accessories storefront. Zero-subscription-cost MVP: FastAPI + SQLite locally (PostgreSQL-ready) + vanilla HTML/CSS/JS. Multiple images per clothing or beauty accessory product, inventory dashboard, storefront, and contact inquiries. This legacy local prototype has no cart or online checkout; the public GitHub Pages storefront has the inquiry cart described below. No AI APIs or paid services required.
 
 ## Run locally
 1. `python -m venv .venv` and activate it.
@@ -41,18 +43,33 @@ The local backend accepts uploaded product images. There is no runtime AI integr
 ## Future
 Secure authentication, cloud image storage, PostgreSQL hosting, seller accounts, pagination and deployment.
 
-## One-off garment purchase requests (GitHub Pages)
-The public catalog now includes **Solicitar compra / Request to buy** on each garment. It opens a bilingual request containing the garment name, brand, size and color. Buyers can copy the request; no payment is collected, no card details are requested, and **clicking the button does not reserve inventory**.
+## WhatsApp inquiries and shopping cart (GitHub Pages)
 
-### Enable contact delivery
-In `site/catalog.js`, set `BOW_PURCHASE_CONFIG.sellerWhatsApp` to an approved business WhatsApp number in international format (Ecuador example: `5939XXXXXXXX`, no +) **or** set `BOW_PURCHASE_CONFIG.sellerEmail` to the seller's public business email. Leave blank until the seller approves publishing contact information. The contact buttons appear only after configuration; until then customers can copy the request. Do not commit private contact details.
+Customers can ask about one product from its detail page or add several items to the cart and send one availability inquiry. The header's shopping-bag button opens the cart for reviewing quantities and removing items. The cart persists in the customer's browser across page navigation and reloads when browser storage is available. The bottom-right WhatsApp action appears after preparing an inquiry or adding items, and the bilingual **Cómo comprar / How to purchase** page explains the complete flow.
+
+WhatsApp opens with a **prepared message** containing the selected products and quantities; the customer reviews it and taps **Send** in WhatsApp. Opening the link does not send a message automatically. No payment is collected, no card details are requested, and **adding items or sending an inquiry does not reserve inventory**.
+
+### Quantities, variants and pricing
+
+- Cart quantities are capped at the catalog's available stock. Unique garments allow one unit; products with multiple verified units use their own recorded limits.
+- Lip products with different shades require a shade selection. Each shade is a separate cart line with its own stock limit, so a group photograph does not imply several units of the same shade.
+- The existing Victoria's Secret size-M offer is applied automatically across eligible styles: **US$13 per pair or any 3 for US$36**. Complete groups of three use the bundle price and remaining pairs use the individual price. Stock is still tracked per style.
+- The seller confirms availability, the final price, payment and delivery before a purchase.
+
+### Approved contact configuration
+
+`BOW_PURCHASE_CONFIG.sellerWhatsApp` in `site/catalog.js` uses **`15404069434`**, the seller's approved WhatsApp contact **+1 540 406 9434** supplied on 3 December 2026. WhatsApp links require the international number as digits without a leading `+`. `BOW_PURCHASE_CONFIG.sellerEmail` remains optional. This is a click-to-chat integration; it does not read WhatsApp conversations or automatically answer customers.
+
+### Validation
+
+Run `node scripts/test-cart.cjs` to check the cart model's stock limits, shade variants and underwear bundle totals. After editing page templates, run `node scripts/build-pages.mjs` to regenerate the eight public root HTML pages.
 
 ### Manual order workflow
-1. Customer requests a garment, providing the item and size to the seller via configured contact channel.
+1. Customer sends the prepared WhatsApp inquiry for one or several products, including the relevant sizes or shades and quantities.
 2. Seller verifies stock, condition, final price, delivery/shipping and any applicable taxes; agrees on the total with buyer.
 3. Seller creates a **one-time PayPhone payment link** in their verified merchant account and sends it directly to that buyer.
 4. Seller independently verifies successful payment in the merchant dashboard, **not from a screenshot or buyer message**.
-5. Seller records the sale and removes or marks the garment sold in the catalog. Until inventory automation exists, this is a manual action; avoid sending simultaneous links for the same unique item.
+5. Seller records the sale and updates the quantities or marks sold items in the catalog. Until inventory automation exists, this is a manual action; avoid sending simultaneous links for the same unique item.
 
 ### Future automation (not yet implemented)
 A secure backend can track item statuses `available → held → sold`, hold expiration, authenticated admin updates, and verified provider payment callbacks/webhooks. Never embed payment API secrets or trust client-side payment confirmations on GitHub Pages. No PayPhone integration or automatic sold-out updates are currently active.
@@ -166,7 +183,7 @@ For individual beauty bottles, use the front-facing product photo. For a group o
 
 ### Beauty cover refresh
 
-These five PNG covers replace only the first gallery image's `src` and `full` URLs. Each uses `?v=20261203-beauty-brand-1`, which is also the shared CSS/JavaScript cache version in all eight generated storefront pages. The remaining individual gallery views and their existing query versions stay unchanged.
+These five PNG covers replace only the first gallery image's `src` and `full` URLs. Each uses `?v=20261203-beauty-brand-1`. The shared CSS/JavaScript cache version is updated separately by the page generator. The remaining individual gallery views and their existing query versions stay unchanged.
 
 | Product | Cover asset |
 | --- | --- |

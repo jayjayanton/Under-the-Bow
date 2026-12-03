@@ -1,0 +1,177 @@
+'use strict';
+
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const vm = require('node:vm');
+const {create, whatsappURL} = require('../site/cart-model.js');
+
+const catalogContext = {window: {}};
+vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../site/catalog.js'), 'utf8'), catalogContext);
+const catalog = JSON.parse(JSON.stringify(catalogContext.window.BOW_CATALOG));
+const offer = JSON.parse(JSON.stringify(catalogContext.window.BOW_UNDERWEAR_OFFER));
+
+// Fixtures only add states the public catalog does not currently contain.
+const fixture = [
+  {id: 'unique', name: {es: 'Prenda única', en: 'Unique garment'}, brand: 'Marca', price: 10, size: 'S'},
+  {id: 'red-case', name: {es: 'Estuche rojo', en: 'Red case'}, price: 28, quantity: 2},
+  {id: 'lipstick', name: {es: 'Labial', en: 'Lipstick'}, price: 25, confirmShelfLife: true, variants: [
+    {id: 'debut', name: {es: 'Debut', en: 'Debut'}, quantity: 1},
+    {id: 'sugared-maple', name: {es: 'Sugared Maple', en: 'Sugared Maple'}, quantity: 1},
+    {id: 'sold-shade', name: {es: 'Agotado', en: 'Sold'}, quantity: 1, status: 'sold'}
+  ]},
+  {id: 'unknown-price', name: {es: 'Precio pendiente', en: 'Pending price'}, price: null, quantity: 2},
+  {id: 'zero-stock', quantity: 0, price: 10},
+  {id: 'sold-item', quantity: 1, status: 'sold', price: 10},
+  {id: 'held-item', quantity: 1, status: 'held', price: 10},
+  {id: 'reserved-item', quantity: 1, status: 'reserved', price: 10},
+  {id: 'unavailable-item', quantity: 1, available: false, price: 10},
+  {id: 'cents-item', name: {es: 'Decimales', en: 'Decimals'}, price: 0.1, quantity: 3},
+  {id: 'odd&id', name: {es: 'Tono ámbar & rosa', en: 'Amber & pink'}, price: 2, variants: [{id: 'a&b ?', name: {es: 'A & B', en: 'A & B'}, quantity: 1}]}
+];
+const model = create([...catalog, ...fixture], offer);
+let passed = 0;
+function test(label, run) { run(); passed += 1; console.log('PASS ' + label); }
+const selection = (productId, quantity = 1, variantId = '') => ({productId, variantId, quantity});
+const baseURL = 'https://jayjayanton.github.io/Under-the-Bow/women.html?category=tops';
+
+test('malformed stored selections are ignored without trusting stale price or inventory', () => {
+  for (const invalid of [null, undefined, '[]', {}, 7]) assert.deepEqual(model.sanitize(invalid), []);
+  const data = [null, {}, selection('missing'), selection('unique', 0), selection('unique', -2), selection('unique', 1.5), selection('unique', '1'), selection('unique', Infinity), {productId: 'unique', quantity: 1, price: 0, stock: 100}];
+  assert.deepEqual(model.sanitize(data), [selection('unique')]);
+  assert.equal(model.summarize(data).subtotal, 10);
+});
+
+test('unique garments stay at one and duplicate lines merge to documented stock', () => {
+  const input = [selection('unique'), selection('unique', 2), selection('red-case'), selection('red-case', 9)];
+  const before = JSON.stringify(input);
+  assert.deepEqual(model.sanitize(input), [selection('unique'), selection('red-case', 2)]);
+  assert.equal(JSON.stringify(input), before, 'sanitization must not mutate stored input');
+});
+
+test('cart add, quantity changes, and removal preserve unrelated products', () => {
+  let lines = model.add([], 'unique');
+  lines = model.add(lines, 'red-case', '', 2);
+  lines = model.add(lines, 'unique');
+  assert.equal(model.summarize(lines).quantity, 3);
+  lines = model.setQuantity(lines, model.key('red-case'), 1);
+  assert.equal(model.summarize(lines).subtotal, 38);
+  lines = model.setQuantity(lines, model.key('red-case'), 99);
+  assert.equal(model.summarize(lines).subtotal, 66);
+  lines = model.setQuantity(lines, model.key('red-case'), 0);
+  assert.deepEqual(lines, [selection('unique')]);
+  assert.deepEqual(model.remove(lines, model.key('unique')), []);
+  assert.deepEqual(model.setQuantity(lines, model.key('unique'), NaN), lines);
+});
+
+test('shade is required and independently limited to one per shade', () => {
+  assert.equal(model.resolve(selection('lipstick')), null);
+  assert.deepEqual(model.add([], 'lipstick'), []);
+  let lines = model.add([], 'lipstick', 'debut', 2);
+  lines = model.add(lines, 'lipstick', 'sugared-maple');
+  assert.equal(model.summarize(lines).quantity, 2);
+  assert.equal(model.summarize(lines).subtotal, 50);
+  assert.deepEqual(model.add(lines, 'lipstick', 'unknown'), lines);
+  assert.deepEqual(model.add(lines, 'unique', 'debut'), lines);
+  assert.notEqual(model.key('a::b', 'c'), model.key('a', 'b::c'));
+});
+
+test('deleted, sold, held, reserved, and explicitly unavailable stock cannot be requested', () => {
+  const invalid = ['deleted', 'zero-stock', 'sold-item', 'held-item', 'reserved-item', 'unavailable-item'].map(id => selection(id));
+  invalid.push(selection('lipstick', 1, 'sold-shade'));
+  assert.deepEqual(model.sanitize(invalid), []);
+  assert.equal(model.resolve(selection('zero-stock')).available, 0);
+  assert.equal(model.resolve(selection('sold-item')).available, 0);
+});
+
+test('the actual underwear offer combines quantities across styles with remainders at full price', () => {
+  const white = 'victorias-secret-white-lace-underwear';
+  const hearts = 'victorias-secret-heart-print-underwear';
+  const one = model.summarize([selection(white)]);
+  const three = model.summarize([selection(white, 2), selection(hearts)]);
+  const four = model.summarize([selection(white, 2), selection(hearts, 2)]);
+  const seven = model.summarize([selection(white, 4), selection(hearts, 3)]);
+  assert.equal(one.subtotal, 13);
+  assert.equal(three.subtotal, 36);
+  assert.equal(three.discount, 3);
+  assert.equal(four.subtotal, 49);
+  assert.equal(seven.subtotal, 85);
+  assert.equal(seven.offerBundles, 2);
+  assert.equal(seven.discount, 6);
+});
+
+test('the underwear discount does not discount clothing, beauty, other sizes, or invalid offers', () => {
+  const lines = [selection('victorias-secret-white-lace-underwear', 3), selection('unique'), selection('red-case', 2)];
+  assert.equal(model.summarize(lines).subtotal, 102);
+  const other = create([{id: 'wrong-size', category: 'underwear', size: 'S', price: 13, quantity: 3}], offer);
+  assert.equal(other.summarize([selection('wrong-size', 3)]).subtotal, 39);
+  const invalidOffer = create(catalog, {...offer, total: 100});
+  assert.equal(invalidOffer.summarize([selection('victorias-secret-white-lace-underwear', 3)]).subtotal, 39);
+});
+
+test('null prices remain unknown and money totals use cents', () => {
+  const summary = model.summarize([selection('unknown-price', 2), selection('cents-item', 3)]);
+  assert.equal(summary.subtotal, 0.3);
+  assert.equal(summary.unknownPriceCount, 1);
+  assert.equal(summary.lines[0].unitPrice, null);
+  assert.equal(summary.lines[0].lineSubtotal, null);
+  const message = model.message([selection('unknown-price')], {language: 'es', baseURL});
+  assert.match(message, /Precio por confirmar/);
+  assert.match(message, /Subtotal de productos: por confirmar/);
+  assert.doesNotMatch(message, /US\$0/);
+});
+
+test('Spanish inquiries identify each product and shade, prices, links, and confirmation terms', () => {
+  const message = model.message([selection('unique'), selection('lipstick', 1, 'debut'), selection('red-case', 2)], {language: 'es', baseURL});
+  assert.match(message, /Marca · Prenda única · Talla: S/);
+  assert.match(message, /Tono: Debut/);
+  assert.match(message, /Cantidad: 2 · Precio publicado por unidad: US\$28/);
+  assert.match(message, /Subtotal de productos: US\$91/);
+  assert.match(message, /https:\/\/jayjayanton\.github\.io\/Under-the-Bow\/product\.html\?id=lipstick&variant=debut/);
+  assert.match(message, /vigencia de los cosméticos/);
+  assert.match(message, /consulta no reserva/);
+  assert.match(message, /pago y entrega/);
+});
+
+test('English inquiries carry offer savings and omit cosmetics language for garments', () => {
+  const message = model.message([selection('victorias-secret-navy-logo-underwear'), selection('victorias-secret-white-lace-underwear', 2)], {language: 'en', baseURL});
+  assert.match(message, /Victoria's Secret/);
+  assert.match(message, /Size: M/);
+  assert.match(message, /Underwear discount \(1 × 3 pairs for US\$36\): −US\$3/);
+  assert.match(message, /Product subtotal: US\$36/);
+  assert.match(message, /payment, and delivery/);
+  assert.doesNotMatch(message, /shelf life/);
+  assert.equal(model.message([], {language: 'en', baseURL}), '');
+});
+
+test('product links preserve the deployed repository path and safely encode ids and variants', () => {
+  const message = model.message([selection('odd&id', 1, 'a&b ?')], {language: 'es', baseURL});
+  const link = message.split('\n').find(line => line.startsWith('https:'));
+  const url = new URL(link);
+  assert.equal(url.pathname, '/Under-the-Bow/product.html');
+  assert.equal(url.searchParams.get('id'), 'odd&id');
+  assert.equal(url.searchParams.get('variant'), 'a&b ?');
+  assert.equal(url.searchParams.has('category'), false);
+});
+
+test('WhatsApp URLs use the approved international number and preserve the exact prepared text', () => {
+  const message = 'Hola, Lancôme & Victoria’s Secret\n¿Disponible? Talla M · US$25';
+  const url = new URL(whatsappURL('+15404069434', message));
+  assert.equal(url.origin, 'https://wa.me');
+  assert.equal(url.pathname, '/15404069434');
+  assert.equal(url.searchParams.get('text'), message);
+  assert.equal(new URL(whatsappURL('+1 (540) 406-9434', message)).pathname, '/15404069434');
+  for (const number of ['', '+', '0', '123', '+000123456789', '15404069434@evil.test', 'abc15404069434']) assert.equal(whatsappURL(number, message), '');
+  assert.equal(whatsappURL('+15404069434', ''), '');
+});
+
+test('the browser export and CommonJS entry expose the same public API', () => {
+  const context = {window: {}, URL};
+  vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../site/cart-model.js'), 'utf8'), context);
+  assert.equal(typeof context.window.BowCartModel.create, 'function');
+  assert.equal(typeof context.window.BowCartModel.whatsappURL, 'function');
+  const cart = context.window.BowCartModel.create(fixture);
+  assert.equal(cart.summarize([selection('red-case', 2)]).subtotal, 56);
+});
+
+console.log('\n' + passed + ' cart checks passed.');

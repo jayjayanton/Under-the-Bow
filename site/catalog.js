@@ -474,6 +474,7 @@
       brand: 'Lancôme',
       name: {es: 'Estuche Lancôme con ribete rojo', en: 'Lancôme Red-Trim Makeup Case'},
       price: 28,
+      quantity: 2,
       priceUnit: noUnit,
       size: '',
       color: noColor,
@@ -558,6 +559,11 @@
       brand: 'Lancôme',
       name: {es: 'Labiales Lancôme Color Design', en: 'Lancôme Color Design Lipsticks'},
       price: 25,
+      variants: [
+        {id: 'debut', name: {es: 'Debut', en: 'Debut'}, quantity: 1},
+        {id: 'sugared-maple', name: {es: 'Sugared Maple', en: 'Sugared Maple'}, quantity: 1},
+        {id: 'visionary', name: {es: 'Visionary', en: 'Visionary'}, quantity: 1}
+      ],
       priceUnit: {es: 'c/u', en: 'each'},
       size: '',
       color: noColor,
@@ -582,6 +588,6 @@
 
   window.BOW_UNDERWEAR_OFFER = {quantity: 3, total: 36, unitPrice: 13, size: 'M'};
 
-  // Preserve the shop's existing contact configuration until details are supplied.
-  window.BOW_PURCHASE_CONFIG = {sellerWhatsApp: '', sellerEmail: ''};
+  // Public customer-inquiry number supplied by the shop owner.
+  window.BOW_PURCHASE_CONFIG = {sellerWhatsApp: '15404069434', sellerEmail: ''};
 })();
