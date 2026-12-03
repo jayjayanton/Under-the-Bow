@@ -342,3 +342,6 @@ footer a:not(.brand) { font-size: .875rem; }
 
 /* Single header brand; crop duplicate wordmark from existing campaign art. */
 .hero{display:block;background:#fbe5df}.hero-inner{display:none}.holiday-poster{width:min(100%,42rem);aspect-ratio:2/2.27;overflow:hidden}.holiday-poster .hero-photo{position:absolute;top:-32.16%;height:132.16%;width:100%;max-height:none;object-fit:fill}.holiday-poster>a{top:10%;height:28%;-webkit-tap-highlight-color:transparent}.holiday-poster>a:hover,.holiday-poster>a:active,.holiday-poster>a:focus:not(:focus-visible){outline:none;background:transparent;box-shadow:none}.holiday-poster>a:focus-visible{outline:2px dashed #870e1b;outline-offset:-3px;background:transparent}.department:focus,.mens-preview:focus,main:focus{outline:none}
+
+/* Correct campaign crop: preserve headline and native image proportions. */
+.holiday-poster{aspect-ratio:1/1.18;width:min(100%,42rem)}.holiday-poster .hero-photo{top:auto;bottom:0;height:auto;aspect-ratio:2/3;object-fit:contain}.holiday-poster>a{top:14%;height:24%}.departments{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.masthead-inner{min-height:5rem}.hero{margin-top:0}.shop-tools{margin-top:1rem}.masthead-inner>.brand{font-size:clamp(1.65rem,5vw,2.8rem)}
