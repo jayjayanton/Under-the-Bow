@@ -1550,6 +1550,36 @@
         ['side.webp', 'Perfil ilustrativo', 'Illustrative side'],
         ['label.webp', 'Etiqueta original · talla 3–6 M', 'Original size label · 3–6 M']
       ])
+    },
+    {
+      id: '32-degrees-heat-thermal-shirts',
+      department: 'women', category: 'tops', brand: '32 Degrees HEAT',
+      name: {es: 'Camisetas térmicas de manga larga', en: 'Long-Sleeve Thermal Insulating Tops'},
+      price: null, priceUnit: {es: 'por camiseta', en: 'per shirt'},
+      size: 'M (negro y morado; blanco por confirmar)',
+      color: {es: 'Negro, blanco y morado jaspeado', en: 'Black, white and heather purple'},
+      variantKind: 'style',
+      variants: [
+        {id: 'negro', name: {es: 'Negro · talla M', en: 'Black · size M'}, quantity: 2, imageIndex: 1},
+        {id: 'blanco', name: {es: 'Blanco · talla por confirmar', en: 'White · size unconfirmed'}, quantity: 1, imageIndex: 2},
+        {id: 'morado', name: {es: 'Morado jaspeado · talla M', en: 'Heather purple · size M'}, quantity: 1, imageIndex: 3}
+      ],
+      stock: {es: '4 disponibles: 2 negras, 1 blanca y 1 morada', en: '4 available: 2 black, 1 white, 1 purple'},
+      description: {
+        es: 'Camisetas térmicas 32 Degrees HEAT de manga larga y cuello redondo. Tres colores, cuatro prendas en total. Las etiquetas visibles de las versiones negra y morada indican talla M; la talla blanca queda pendiente de verificación. Precio individual pendiente de confirmación.',
+        en: '32 Degrees HEAT thermal tops with long sleeves and crew neckline. Three colors, four pieces total. Visible black and purple shirt labels show size M; the white shirt size still needs verification. Individual price to be confirmed.'
+      },
+      photoNote: {
+        es: 'Collage y vistas por color con maniquí invisible, ilustrativas y creadas con IA a partir de fotografías originales. El acercamiento de la etiqueta negra proviene de la foto original. La composición textil, el ajuste exacto y la talla blanca no están verificados.',
+        en: 'The collage and color views are illustrative AI-assisted ghost-mannequin images based on original garment photographs. The black label detail is cropped from an original photograph. Fabric composition, exact fit and white shirt size are unverified.'
+      },
+      images: productImages('clothes/32-degrees-heat-thermal', [
+        ['collage.webp?v=20261203-thermal-1', 'Collage de los tres colores', 'Three-color collage'],
+        ['negro.webp', 'Negro', 'Black'],
+        ['blanco.webp', 'Blanco', 'White'],
+        ['morado.webp', 'Morado jaspeado', 'Heather purple'],
+        ['etiqueta-original.webp', 'Etiqueta original negra', 'Original black label']
+      ])
     }
   ];
 
