@@ -1,0 +1,226 @@
+{
+  "product": "2b bebe coral-red slashed-back sleeveless top",
+  "size": "L",
+  "made_in": "U.S.A.",
+  "mode": "Built-in image_gen studio edit/reconstruction from supplied originals",
+  "repository": "jayjayanton/Under-the-Bow",
+  "asset_prefix": "assets/products/clothes/2b_bebe_slashed_back_top_red_L",
+  "gallery_order": [
+    "collage",
+    "front",
+    "back",
+    "side"
+  ],
+  "original_sources": [
+    {
+      "role": "front",
+      "path": "/workspace/scratch/69e2ac4f117a/upload/IMG_3423.jpeg"
+    },
+    {
+      "role": "own brand and size label",
+      "path": "/workspace/scratch/69e2ac4f117a/upload/IMG_3424.jpeg"
+    },
+    {
+      "role": "back",
+      "path": "/workspace/scratch/69e2ac4f117a/upload/IMG_3425.jpeg"
+    }
+  ],
+  "approved_style_reference": "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/bebe_skirt_snakeskin_S_collage.png",
+  "verified_notes": "Coral-red sleeveless top with a plain deep scoop front and higher rear neckline; a broad center column of raw horizontal slashes and two narrower interlaced ladders decorate only the back. Own older thin pink 2b/bebe label confirms L and MADE IN U.S.A. No fabric composition or exact dimensions verified.",
+  "production_history": "Front and back generated from originals; the back received a narrow correction removing an incorrect exterior label. Side is a conservative visualization from the finished front and actual originals. Final collage uses the selected front/back/side, the item's own label and the approved style reference.",
+  "publication_status": "Exactly four selected PNG assets copied into the repository and immutable GitHub blobs staged. No catalog/README edits, commit, ref update or publication performed by this agent.",
+  "images": [
+    {
+      "view": "collage",
+      "destination": "assets/products/clothes/2b_bebe_slashed_back_top_red_L_collage.png",
+      "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-3479b3af-63a8-4a9b-9ed0-623950b67d7f.png",
+      "selected_path": "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/2b_bebe_slashed_back_top_red_L_collage.png",
+      "blob_sha": "9cf65901bdacc00d611b491a4046e5f1e10ab7c7",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1741947,
+      "transparent_background": false,
+      "prompt": "Create ONE polished portrait 4:5 clothing product-information collage with an opaque pure-white background, a thin restrained blush-pink border and clean premium retail typography. It contains ONLY the one coral-red 2b bebe slashed-back sleeveless top, size L. References 1, 2 and 3 are the selected finished FRONT, BACK and SIDE views of this same top. Reference 4 is this top's actual sewn brand/size label. Reference 5 is the approved collage presentation example ONLY; use its clear brand/detail hierarchy, never its garment, country, size, pattern or older black headline treatment.\n\nBRAND HEADING AT TOP: Faithfully reproduce this item's own older THIN PINK \"2b\" above \"bebe\" wordmark from reference 4, preserving the distinctive slim lowercase rounded letterforms, proportions, spacing and pink color. A modest black rectangular brand field may preserve the original label contrast. Do not use a brush-style \"2B\" mark, a generic brand font, the black logo from the skirt example, or a new emblem. Add the concise title \"SLASHED-BACK TOP\" below the true mark, in restrained dark type.\n\nPRODUCT VIEWS: Recompose the three finished images without redesigning the garment. Give both the FRONT and BACK generous prominence so the rear cutwork can be inspected, with a smaller complete SIDE view. Caption each accurately \"FRONT\", \"BACK\", \"SIDE\". Keep every shoulder, neckline, armhole and hem fully visible and unclipped, with comfortable margins and consistent color, lighting and scale relationships. Preserve the actual warm coral-red color and natural RELAXED adult-female size-L ghost-mannequin fit, not tightly fitted or exaggerated. No visible person, skin, body or mannequin shell.\n\nThe FRONT must remain a plain uncut torso with its deep U-shaped scoop neckline; the slashes visible inside that neckline belong to the back panel behind, never to the front exterior. The BACK must keep the higher rear neckline and exactly the same three-column construction in reference 2: one broad central column of many close-set raw horizontal slashes with irregular rolled edges and slight twists, plus two narrow braided/interlaced side ladders separated by intact coral vertical strips. Keep the cuts on the rear only and preserve the irregular photographed character, not a new laser-cut grid or mesh. The BACK has no exterior black brand patch, zipper, studs or hardware. The SIDE preserves the existing conservative fit and limited rear cutwork visible at its trailing edge. Do not add sleeves, shorten the hem, invent seams or change construction.\n\nACTUAL LABEL INSET AND SIZE: Include a clear authentic photographic inset cropped from reference 4 of the genuine black sewn label with the thin pink 2b/bebe logo and the small attached label reading \"MADE IN U.S.A.\" and \"L\". Preserve its actual textile texture and stitching; do not substitute the skirt's label, a brush-logo label, a hangtag, a different country or a different size. Exclude the holiday tablecloth from the inset wherever possible. Do not invent care text, fiber content, dates or unreadable details. Add a clear modest pink \"SIZE L\" badge separately.\n\nVERIFIED FEATURE FOOTER: Exactly three concise factual callouts: \"SCOOP NECK\" | \"SLASHED BACK\" | \"BRAIDED DETAIL\". Use subtle separators and soft blush accents, with readable text and good spacing. No price, stock count, condition claim, fabric composition, measurements or other unsupported text. No other garments, including no white top, black studded top, trousers or skirt. Output ONE finished portrait 4:5 collage.",
+      "referenced_image_paths": [
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-16422aee-d380-47ad-9b92-231e20c16356.png",
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-3523822e-40d1-4b75-8e7a-02fa16f9d038.png",
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-ac886f61-fef5-428e-adf0-95ddccba314a.png",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3424.jpeg",
+        "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/bebe_skirt_snakeskin_S_collage.png"
+      ],
+      "generation_history": [
+        {
+          "prompt": "Create ONE polished portrait 4:5 clothing product-information collage with an opaque pure-white background, a thin restrained blush-pink border and clean premium retail typography. It contains ONLY the one coral-red 2b bebe slashed-back sleeveless top, size L. References 1, 2 and 3 are the selected finished FRONT, BACK and SIDE views of this same top. Reference 4 is this top's actual sewn brand/size label. Reference 5 is the approved collage presentation example ONLY; use its clear brand/detail hierarchy, never its garment, country, size, pattern or older black headline treatment.\n\nBRAND HEADING AT TOP: Faithfully reproduce this item's own older THIN PINK \"2b\" above \"bebe\" wordmark from reference 4, preserving the distinctive slim lowercase rounded letterforms, proportions, spacing and pink color. A modest black rectangular brand field may preserve the original label contrast. Do not use a brush-style \"2B\" mark, a generic brand font, the black logo from the skirt example, or a new emblem. Add the concise title \"SLASHED-BACK TOP\" below the true mark, in restrained dark type.\n\nPRODUCT VIEWS: Recompose the three finished images without redesigning the garment. Give both the FRONT and BACK generous prominence so the rear cutwork can be inspected, with a smaller complete SIDE view. Caption each accurately \"FRONT\", \"BACK\", \"SIDE\". Keep every shoulder, neckline, armhole and hem fully visible and unclipped, with comfortable margins and consistent color, lighting and scale relationships. Preserve the actual warm coral-red color and natural RELAXED adult-female size-L ghost-mannequin fit, not tightly fitted or exaggerated. No visible person, skin, body or mannequin shell.\n\nThe FRONT must remain a plain uncut torso with its deep U-shaped scoop neckline; the slashes visible inside that neckline belong to the back panel behind, never to the front exterior. The BACK must keep the higher rear neckline and exactly the same three-column construction in reference 2: one broad central column of many close-set raw horizontal slashes with irregular rolled edges and slight twists, plus two narrow braided/interlaced side ladders separated by intact coral vertical strips. Keep the cuts on the rear only and preserve the irregular photographed character, not a new laser-cut grid or mesh. The BACK has no exterior black brand patch, zipper, studs or hardware. The SIDE preserves the existing conservative fit and limited rear cutwork visible at its trailing edge. Do not add sleeves, shorten the hem, invent seams or change construction.\n\nACTUAL LABEL INSET AND SIZE: Include a clear authentic photographic inset cropped from reference 4 of the genuine black sewn label with the thin pink 2b/bebe logo and the small attached label reading \"MADE IN U.S.A.\" and \"L\". Preserve its actual textile texture and stitching; do not substitute the skirt's label, a brush-logo label, a hangtag, a different country or a different size. Exclude the holiday tablecloth from the inset wherever possible. Do not invent care text, fiber content, dates or unreadable details. Add a clear modest pink \"SIZE L\" badge separately.\n\nVERIFIED FEATURE FOOTER: Exactly three concise factual callouts: \"SCOOP NECK\" | \"SLASHED BACK\" | \"BRAIDED DETAIL\". Use subtle separators and soft blush accents, with readable text and good spacing. No price, stock count, condition claim, fabric composition, measurements or other unsupported text. No other garments, including no white top, black studded top, trousers or skirt. Output ONE finished portrait 4:5 collage.",
+          "referenced_image_paths": [
+            "/workspace/scratch/69e2ac4f117a/generated_images/exec-16422aee-d380-47ad-9b92-231e20c16356.png",
+            "/workspace/scratch/69e2ac4f117a/generated_images/exec-3523822e-40d1-4b75-8e7a-02fa16f9d038.png",
+            "/workspace/scratch/69e2ac4f117a/generated_images/exec-ac886f61-fef5-428e-adf0-95ddccba314a.png",
+            "/workspace/scratch/69e2ac4f117a/upload/IMG_3424.jpeg",
+            "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/bebe_skirt_snakeskin_S_collage.png"
+          ],
+          "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-3479b3af-63a8-4a9b-9ed0-623950b67d7f.png",
+          "status": "selected collage using finished views, own actual label and approved presentation reference"
+        }
+      ],
+      "review": {
+        "status": "Visually inspected by generating agent and independently approved by root",
+        "identity": "Only the coral-red 2b bebe sleeveless top, size L",
+        "complete_garment": true,
+        "source_color": "Warm coral-red",
+        "construction": "Plain deep scoop front; higher rear neckline; broad central column of raw horizontal slashes and two narrow interlaced side ladders; intact natural hem",
+        "fit": "Relaxed invisible adult female mannequin; fit and side view illustrative",
+        "original_brand_heading": "Own older thin pink 2b/bebe mark from IMG_3424; no brush-style 2B substitution",
+        "own_label_inset": "Sewn black label with thin pink 2b/bebe, MADE IN U.S.A., L",
+        "size_badge": "SIZE L",
+        "callouts": [
+          "SCOOP NECK",
+          "SLASHED BACK",
+          "BRAIDED DETAIL"
+        ],
+        "rear_tag_correction": "Selected rear photo and collage contain no incorrect exterior brand/size patch; the original rear generation is retained as superseded history",
+        "exclusions": "No studs, zipper, new material claims, prices, stock counts, invented measurements or other garments",
+        "copied_file_matches_generated_source": true,
+        "local_git_blob_hash_matches_staged_blob": true
+      }
+    },
+    {
+      "view": "front",
+      "destination": "assets/products/clothes/2b_bebe_slashed_back_top_red_L_front.png",
+      "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-16422aee-d380-47ad-9b92-231e20c16356.png",
+      "selected_path": "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/2b_bebe_slashed_back_top_red_L_front.png",
+      "blob_sha": "643ae256522c09d1e6f75712b9e55e3fee12b90e",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1887588,
+      "transparent_background": false,
+      "prompt": "Create ONE standalone product-only studio photograph of the EXACT coral-red 2b bebe sleeveless top from the supplied photographs. Reference 1 is the actual FRONT, reference 2 is this top's own older thin pink \"2b / bebe\" sewn label, reference 3 is the actual BACK. The label confirms size L and MADE IN U.S.A. Preserve the photographed warm coral-red color, fine lightweight knit appearance, real edge stitching, shape and simple natural hem. Do not assign a fabric composition or precise measurements. Use a completely invisible ADULT FEMALE size-L mannequin with natural comfortable proportions and RELAXED drape: soft three-dimensional shoulder/bust volume, a loose straight body with natural small folds, no tightly pinched waist, no exaggerated hourglass, no bulky sack. This is a sleeveless top with fairly broad shoulder bands, not a dress, short-sleeve shirt or cropped top.\n\nOpaque pure-white portrait 4:5 canvas, soft neutral studio light, delicate grounding shadow. Show exactly ONE complete garment centered, both shoulder edges, neckline, armhole outlines and full hem unclipped, with generous margins. No visible body, skin, mannequin shell, face, limbs, hanger, hands, table or patterned source background. Openings show empty space and subtle fabric interior shadows, never skin. No graphic text, logo heading, size badge, caption, border, collage, detail panel or watermark. Actual sewn label may remain naturally visible inside the neckline; it must be the photographed older thin pink 2b/bebe label, never the newer brush-style 2B logo. No studs, rhinestones, zipper, pockets, invented seams or accessories.\n\nVIEW: straight-on FRONT. The entire exterior FRONT body is PLAIN, uncut coral-red fabric. It has a DEEP U-shaped scoop front neckline with bound/stitched edge and natural sleeveless armholes. Preserve this deep neckline and relaxed shape exactly from reference 1. IMPORTANT: the slashed fabric visible through the deep neckline in the flat source photograph belongs to the BACK panel behind it, not the front. Do not put horizontal slashes, braids, keyholes, decorative cutouts or ladders on the front. Keep the front torso fully plain. The rear neckline sits higher and a subtle glimpse of the correct inside rear/label may appear through the neck, but do not confuse the back decoration with a front design. Produce one clean full front view.",
+      "referenced_image_paths": [
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3423.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3424.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3425.jpeg"
+      ],
+      "generation_history": [
+        {
+          "prompt": "Create ONE standalone product-only studio photograph of the EXACT coral-red 2b bebe sleeveless top from the supplied photographs. Reference 1 is the actual FRONT, reference 2 is this top's own older thin pink \"2b / bebe\" sewn label, reference 3 is the actual BACK. The label confirms size L and MADE IN U.S.A. Preserve the photographed warm coral-red color, fine lightweight knit appearance, real edge stitching, shape and simple natural hem. Do not assign a fabric composition or precise measurements. Use a completely invisible ADULT FEMALE size-L mannequin with natural comfortable proportions and RELAXED drape: soft three-dimensional shoulder/bust volume, a loose straight body with natural small folds, no tightly pinched waist, no exaggerated hourglass, no bulky sack. This is a sleeveless top with fairly broad shoulder bands, not a dress, short-sleeve shirt or cropped top.\n\nOpaque pure-white portrait 4:5 canvas, soft neutral studio light, delicate grounding shadow. Show exactly ONE complete garment centered, both shoulder edges, neckline, armhole outlines and full hem unclipped, with generous margins. No visible body, skin, mannequin shell, face, limbs, hanger, hands, table or patterned source background. Openings show empty space and subtle fabric interior shadows, never skin. No graphic text, logo heading, size badge, caption, border, collage, detail panel or watermark. Actual sewn label may remain naturally visible inside the neckline; it must be the photographed older thin pink 2b/bebe label, never the newer brush-style 2B logo. No studs, rhinestones, zipper, pockets, invented seams or accessories.\n\nVIEW: straight-on FRONT. The entire exterior FRONT body is PLAIN, uncut coral-red fabric. It has a DEEP U-shaped scoop front neckline with bound/stitched edge and natural sleeveless armholes. Preserve this deep neckline and relaxed shape exactly from reference 1. IMPORTANT: the slashed fabric visible through the deep neckline in the flat source photograph belongs to the BACK panel behind it, not the front. Do not put horizontal slashes, braids, keyholes, decorative cutouts or ladders on the front. Keep the front torso fully plain. The rear neckline sits higher and a subtle glimpse of the correct inside rear/label may appear through the neck, but do not confuse the back decoration with a front design. Produce one clean full front view.",
+          "referenced_image_paths": [
+            "/workspace/scratch/69e2ac4f117a/upload/IMG_3423.jpeg",
+            "/workspace/scratch/69e2ac4f117a/upload/IMG_3424.jpeg",
+            "/workspace/scratch/69e2ac4f117a/upload/IMG_3425.jpeg"
+          ],
+          "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-16422aee-d380-47ad-9b92-231e20c16356.png",
+          "status": "initial selected front generation from originals"
+        }
+      ],
+      "review": {
+        "status": "Visually inspected and approved by generating agent",
+        "identity": "Only the coral-red 2b bebe sleeveless top, size L",
+        "complete_garment": true,
+        "source_color": "Warm coral-red",
+        "construction": "Plain deep scoop front; higher rear neckline; broad central column of raw horizontal slashes and two narrow interlaced side ladders; intact natural hem",
+        "fit": "Relaxed invisible adult female mannequin; fit and side view illustrative",
+        "product_only": true,
+        "no_added_graphic_text": true,
+        "rear_tag_correction": "Selected rear photo and collage contain no incorrect exterior brand/size patch; the original rear generation is retained as superseded history",
+        "exclusions": "No studs, zipper, new material claims, prices, stock counts, invented measurements or other garments",
+        "copied_file_matches_generated_source": true,
+        "local_git_blob_hash_matches_staged_blob": true
+      }
+    },
+    {
+      "view": "back",
+      "destination": "assets/products/clothes/2b_bebe_slashed_back_top_red_L_back.png",
+      "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-3523822e-40d1-4b75-8e7a-02fa16f9d038.png",
+      "selected_path": "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/2b_bebe_slashed_back_top_red_L_back.png",
+      "blob_sha": "40287022c0353ae0f36a96e63db891f46a70ab3d",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1944304,
+      "transparent_background": false,
+      "prompt": "Make ONE narrow product-fidelity edit to reference 1, the generated rear studio view of the coral-red slashed-back 2b bebe top. REMOVE the black brand/size tag that incorrectly appears on the OUTSIDE upper back below the neckline. The real tag is sewn inside the neck; it is not an exterior badge. Restore the underlying coral-red fabric in this small location, matching adjacent texture and the existing upper-back construction. Keep the high rear neckline and all three columns of raw cutwork exactly as they are; do not cover, simplify or alter the central horizontal slashes or either narrow side interlaced ladder. The outside rear view must have NO exposed brand or size patch.\n\nPreserve the entire rest of the image: exact warm coral-red color, relaxed size-L adult female ghost-mannequin shape, bound edges, plain side panels, natural wrinkles, hem, framing, white background, lighting and shadows. No visible skin, mannequin, hanger, text, new accessories, studs or zipper. No other changes. Output the same complete portrait 4:5 rear product photo.",
+      "referenced_image_paths": [
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-07038d54-a541-4843-b558-48c385e10c9d.png",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3425.jpeg"
+      ],
+      "generation_history": [
+        {
+          "prompt": "Create ONE standalone product-only studio photograph of the EXACT coral-red 2b bebe sleeveless top from the supplied photographs. Reference 1 is the actual FRONT, reference 2 is this top's own older thin pink \"2b / bebe\" sewn label, reference 3 is the actual BACK. The label confirms size L and MADE IN U.S.A. Preserve the photographed warm coral-red color, fine lightweight knit appearance, real edge stitching, shape and simple natural hem. Do not assign a fabric composition or precise measurements. Use a completely invisible ADULT FEMALE size-L mannequin with natural comfortable proportions and RELAXED drape: soft three-dimensional shoulder/bust volume, a loose straight body with natural small folds, no tightly pinched waist, no exaggerated hourglass, no bulky sack. This is a sleeveless top with fairly broad shoulder bands, not a dress, short-sleeve shirt or cropped top.\n\nOpaque pure-white portrait 4:5 canvas, soft neutral studio light, delicate grounding shadow. Show exactly ONE complete garment centered, both shoulder edges, neckline, armhole outlines and full hem unclipped, with generous margins. No visible body, skin, mannequin shell, face, limbs, hanger, hands, table or patterned source background. Openings show empty space and subtle fabric interior shadows, never skin. No graphic text, logo heading, size badge, caption, border, collage, detail panel or watermark. Actual sewn label may remain naturally visible inside the neckline; it must be the photographed older thin pink 2b/bebe label, never the newer brush-style 2B logo. No studs, rhinestones, zipper, pockets, invented seams or accessories.\n\nVIEW: straight-on BACK, driven by reference 3. The back has a HIGHER, shallow rounded rear neckline, unlike the deep front scoop. Accurately reproduce the unusual THREE-COLUMN back cutwork from the original: one BROAD CENTRAL VERTICAL COLUMN of MANY close-set raw HORIZONTAL SLASHES, forming soft narrow transverse coral fabric strips with uneven rolled edges, small twists and natural irregularity; on EACH SIDE is a much narrower parallel vertical LADDER of interlaced/braided coral fabric loops. Thus exactly one broad central slashed ladder plus two narrow side interlaced ladders, separated by intact vertical coral fabric strips. These three zones begin beneath the upper rear neckline and run down almost the whole back, stopping above the intact stitched hem. The center retains many thin bands and varied narrow openings from the photograph, not four or five giant holes, regular laser-cut rectangles, net mesh or a solid uncut panel. Keep the two braided side ladders narrow and made from the actual fabric; do not invent chains or hardware. Keep the side body panels plain, with the same large sleeveless armholes. Preserve the source pattern's irregular raw-cut character, not a newly designed symmetric geometric motif. Cutwork belongs ONLY on the rear. Show it clearly with subtle depth and empty openings without exposing a human or mannequin. Produce one clean full rear view.",
+          "referenced_image_paths": [
+            "/workspace/scratch/69e2ac4f117a/upload/IMG_3423.jpeg",
+            "/workspace/scratch/69e2ac4f117a/upload/IMG_3424.jpeg",
+            "/workspace/scratch/69e2ac4f117a/upload/IMG_3425.jpeg"
+          ],
+          "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-07038d54-a541-4843-b558-48c385e10c9d.png",
+          "status": "superseded: sewn label incorrectly appeared on exterior back"
+        },
+        {
+          "prompt": "Make ONE narrow product-fidelity edit to reference 1, the generated rear studio view of the coral-red slashed-back 2b bebe top. REMOVE the black brand/size tag that incorrectly appears on the OUTSIDE upper back below the neckline. The real tag is sewn inside the neck; it is not an exterior badge. Restore the underlying coral-red fabric in this small location, matching adjacent texture and the existing upper-back construction. Keep the high rear neckline and all three columns of raw cutwork exactly as they are; do not cover, simplify or alter the central horizontal slashes or either narrow side interlaced ladder. The outside rear view must have NO exposed brand or size patch.\n\nPreserve the entire rest of the image: exact warm coral-red color, relaxed size-L adult female ghost-mannequin shape, bound edges, plain side panels, natural wrinkles, hem, framing, white background, lighting and shadows. No visible skin, mannequin, hanger, text, new accessories, studs or zipper. No other changes. Output the same complete portrait 4:5 rear product photo.",
+          "referenced_image_paths": [
+            "/workspace/scratch/69e2ac4f117a/generated_images/exec-07038d54-a541-4843-b558-48c385e10c9d.png",
+            "/workspace/scratch/69e2ac4f117a/upload/IMG_3425.jpeg"
+          ],
+          "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-3523822e-40d1-4b75-8e7a-02fa16f9d038.png",
+          "status": "selected rear view: incorrect exterior label removed"
+        }
+      ],
+      "review": {
+        "status": "Visually inspected and approved by generating agent",
+        "identity": "Only the coral-red 2b bebe sleeveless top, size L",
+        "complete_garment": true,
+        "source_color": "Warm coral-red",
+        "construction": "Plain deep scoop front; higher rear neckline; broad central column of raw horizontal slashes and two narrow interlaced side ladders; intact natural hem",
+        "fit": "Relaxed invisible adult female mannequin; fit and side view illustrative",
+        "product_only": true,
+        "no_added_graphic_text": true,
+        "rear_tag_correction": "Selected rear photo and collage contain no incorrect exterior brand/size patch; the original rear generation is retained as superseded history",
+        "exclusions": "No studs, zipper, new material claims, prices, stock counts, invented measurements or other garments",
+        "copied_file_matches_generated_source": true,
+        "local_git_blob_hash_matches_staged_blob": true
+      }
+    },
+    {
+      "view": "side",
+      "destination": "assets/products/clothes/2b_bebe_slashed_back_top_red_L_side.png",
+      "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-ac886f61-fef5-428e-adf0-95ddccba314a.png",
+      "selected_path": "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/2b_bebe_slashed_back_top_red_L_side.png",
+      "blob_sha": "4089c3d718cd9f3a14450f69c5cbc9727f682b69",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1504837,
+      "transparent_background": false,
+      "prompt": "Create ONE standalone product-only studio SIDE view of this exact coral-red 2b bebe sleeveless top, size L. Reference 1 is the finished front studio view for consistent color, drape, proportions and lighting. Reference 2 is the actual original FRONT, reference 3 the actual BACK, and reference 4 this garment's own sewn label. Derive a conservative side visualization from them.\n\nView the garment at approximately 75 degrees from the front, facing toward the left of the image. Show the large natural arm opening and loose side silhouette, with enough front edge to establish the deep U-shaped scoop front neckline, and a limited view of the rear cutwork toward the trailing right edge. The front panel is entirely PLAIN. The rear neckline is higher. On the BACK only, preserve one broad central vertical column of many narrow raw horizontal slashes and two narrower braided/interlaced side ladders, separated by intact vertical fabric strips. Keep the cuts and loops consistent with the original, with irregular rolled raw edges, not regular netting or metal chains. Do not move any cutwork to the front or invent a side zipper, studs, rhinestones, pockets or extra construction. No exterior black brand patch: the sewn label belongs inside the neckline.\n\nNatural RELAXED drape on a completely invisible ADULT FEMALE size-L mannequin, subtle shoulder/bust volume and gentle loose straight torso with real folds. Do not exaggerate or tightly pinch the waist, shorten the hem, turn it into a dress or add sleeves. Preserve the true warm coral-red color, lightweight knit appearance, bound edges and simple full hem; no invented fiber composition or measurements.\n\nPure-white opaque portrait 4:5 background, soft neutral studio lighting and subtle shadow. One complete garment centered with the full shoulder/neck edges and entire hem unclipped, generous margins and matching scale to the finished front. No visible person, skin, face, body, mannequin shell, hanger, hand or source background. Empty garment openings with subtle fabric shadows. No collage, caption, detached label, brand heading, badge, border, watermark or added text. Output ONE clean separate side-view PNG.",
+      "referenced_image_paths": [
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-16422aee-d380-47ad-9b92-231e20c16356.png",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3423.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3425.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3424.jpeg"
+      ],
+      "generation_history": [
+        {
+          "prompt": "Create ONE standalone product-only studio SIDE view of this exact coral-red 2b bebe sleeveless top, size L. Reference 1 is the finished front studio view for consistent color, drape, proportions and lighting. Reference 2 is the actual original FRONT, reference 3 the actual BACK, and reference 4 this garment's own sewn label. Derive a conservative side visualization from them.\n\nView the garment at approximately 75 degrees from the front, facing toward the left of the image. Show the large natural arm opening and loose side silhouette, with enough front edge to establish the deep U-shaped scoop front neckline, and a limited view of the rear cutwork toward the trailing right edge. The front panel is entirely PLAIN. The rear neckline is higher. On the BACK only, preserve one broad central vertical column of many narrow raw horizontal slashes and two narrower braided/interlaced side ladders, separated by intact vertical fabric strips. Keep the cuts and loops consistent with the original, with irregular rolled raw edges, not regular netting or metal chains. Do not move any cutwork to the front or invent a side zipper, studs, rhinestones, pockets or extra construction. No exterior black brand patch: the sewn label belongs inside the neckline.\n\nNatural RELAXED drape on a completely invisible ADULT FEMALE size-L mannequin, subtle shoulder/bust volume and gentle loose straight torso with real folds. Do not exaggerate or tightly pinch the waist, shorten the hem, turn it into a dress or add sleeves. Preserve the true warm coral-red color, lightweight knit appearance, bound edges and simple full hem; no invented fiber composition or measurements.\n\nPure-white opaque portrait 4:5 background, soft neutral studio lighting and subtle shadow. One complete garment centered with the full shoulder/neck edges and entire hem unclipped, generous margins and matching scale to the finished front. No visible person, skin, face, body, mannequin shell, hanger, hand or source background. Empty garment openings with subtle fabric shadows. No collage, caption, detached label, brand heading, badge, border, watermark or added text. Output ONE clean separate side-view PNG.",
+          "referenced_image_paths": [
+            "/workspace/scratch/69e2ac4f117a/generated_images/exec-16422aee-d380-47ad-9b92-231e20c16356.png",
+            "/workspace/scratch/69e2ac4f117a/upload/IMG_3423.jpeg",
+            "/workspace/scratch/69e2ac4f117a/upload/IMG_3425.jpeg",
+            "/workspace/scratch/69e2ac4f117a/upload/IMG_3424.jpeg"
+          ],
+          "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-ac886f61-fef5-428e-adf0-95ddccba314a.png",
+          "status": "selected conservative side visualization"
+        }
+      ],
+      "review": {
+        "status": "Visually inspected and approved by generating agent",
+        "identity": "Only the coral-red 2b bebe sleeveless top, size L",
+        "complete_garment": true,
+        "source_color": "Warm coral-red",
+        "construction": "Plain deep scoop front; higher rear neckline; broad central column of raw horizontal slashes and two narrow interlaced side ladders; intact natural hem",
+        "fit": "Relaxed invisible adult female mannequin; fit and side view illustrative",
+        "product_only": true,
+        "no_added_graphic_text": true,
+        "rear_tag_correction": "Selected rear photo and collage contain no incorrect exterior brand/size patch; the original rear generation is retained as superseded history",
+        "exclusions": "No studs, zipper, new material claims, prices, stock counts, invented measurements or other garments",
+        "copied_file_matches_generated_source": true,
+        "local_git_blob_hash_matches_staged_blob": true
+      }
+    }
+  ]
+}

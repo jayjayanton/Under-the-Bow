@@ -1,0 +1,112 @@
+{
+  "product": "2b_bebe_slashed_back_top_white_L",
+  "source_mapping": {
+    "front": "/workspace/scratch/69e2ac4f117a/upload/IMG_3420.jpeg",
+    "label": "/workspace/scratch/69e2ac4f117a/upload/IMG_3421.jpeg",
+    "back": "/workspace/scratch/69e2ac4f117a/upload/IMG_3422.jpeg",
+    "style": "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/bebe_skirt_snakeskin_S_collage.png"
+  },
+  "verified_facts": [
+    "Ivory-white sleeveless top",
+    "Size L",
+    "Plain deep-scoop front",
+    "Higher back neckline",
+    "Three vertical areas of back cutwork: broad central horizontal slashes and two narrow interlaced ladder columns",
+    "Thin pink old-style 2b/bebe sewn label",
+    "MADE IN U.S.A. on secondary tag"
+  ],
+  "history": [
+    {
+      "key": "collage",
+      "tool": "built-in image_gen",
+      "prompt": "Use case: compositing.\nAsset type: polished finished retail collage, portrait4:5, for ONE specific ivory-white 2b bebe sleeveless slashed-back top, size L.\nINPUT ROLES: Image1 is this top's actual FRONT photograph. Image2 is its own original sewn brand/size label and a close-up of its back cutwork. Image3 is its actual BACK photograph and the decisive construction reference. Image4 is the approved snakeskin-skirt collage STYLE ONLY; copy its hierarchy, not its garment, brand color, size or feature text.\nPRIMARY REQUEST: Create consistent complete FRONT, BACK and conservative SIDE product views of this exact top on a natural ADULT FEMALE invisible mannequin, plus its original label inset. The fit must be relaxed and gently draped with the source's loose straight silhouette and modest natural torso volume, NOT tight or cinched, NOT an exaggerated hourglass, NOT a dress. No visible person, skin, mannequin, hanger or body. Clean white studio background, soft even lighting and gentle shadows. Preserve the actual warm ivory/off-white color, fine fabric texture, source proportions and hem. Do not infer a material composition.\nCRITICAL FRONT: The front panel is entirely PLAIN and uncut, with the same DEEP U-SCOOP neckline and broad shoulder sections/sleeveless armholes as image1. The cutwork visible behind the neckline in that flat photo belongs to the BACK layer, not a cutout in the front chest. Do not add any front slashes, chest keyhole, extra inset panel, zipper, studs, rhinestones, pocket or decoration. No extra sleeves beyond the source's shoulder edges. Preserve the ordinary stitched neck binding and nearly straight lower hem. The back panel may be seen naturally inside the scoop opening, without pretending that its cuts are on the front.\nCRITICAL BACK: Faithfully preserve image3's HIGHER back neckline and EXACT THREE vertical areas of cutwork extending down most of the back and ending above the intact hem: (1) a BROAD CENTER column composed of MANY closely spaced irregular HORIZONTAL slashes and loose slightly twisted fabric strips, (2) one NARROW INTERLACED LADDER column to its LEFT, (3) one matching NARROW INTERLACED LADDER column to its RIGHT. There are solid vertical fabric separators between these sections and intact outer side/back areas. The center is wide, irregular, raw slashed horizontal bands, NOT a braid, NOT a vertical slit, NOT lace and NOT a regular mesh/perfect laser-cut grid. The two side ladders retain their small looped/interlaced horizontal rungs, narrow proportions and original construction. Preserve the source's number/density and pattern placement as closely as possible; do not simplify the back into three giant gaps. Keep the cuts open with subtle shadows and truthful hollow garment/fabric layering, never skin or a smooth mannequin filling the openings. Do not add a lining that closes the slashes. Absolutely no zipper or hardware anywhere.\nSIDE: a conservative approximately70-degree side visualization consistent with these front/back sources, showing relaxed drape, the real armhole and a truthful edge of the rear cutwork. No invented seams, closures, waist shaping or added cutwork.\nBRAND HEADING: isolate/reproduce the ACTUAL thin hot-pink stacked old-style '2b' over 'bebe' mark from image2 on its compact black square. Preserve the thin smooth line letterforms, lowercase b, exact proportions, spacing and pink color. Do NOT use the newer thick brush-stroke 2B logo; do not replace it with a generic typeface. This item's own mark is the only brand reference.\nLAYOUT: portrait4:5, crisp pure-white background, thin soft-blush border, restrained pale-pink title band, neutral charcoal captions and ample margins. Brand mark at top, short title below. Complete front view at left, a generous complete back view at right large enough to inspect the three cutwork columns, and a smaller complete side view below/right. Include a readable circular or tidy rectangular original-label inset from image2, preserving its real sewn black fabric form and the exact secondary-tag text 'MADE IN' / 'U.S.A.' / 'L'. Do not invent care text or fabric details. Prominent SIZE L badge. All garment edges and hem fully inside the canvas.\nExact title: 'SLASHED-BACK TOP'.\nView captions: 'FRONT', 'BACK', 'SIDE · ILLUSTRATIVE', 'ORIGINAL LABEL'.\nSize badge: 'SIZE' above a large 'L'.\nThree short bottom callouts with small simple icons: 'SCOOP NECK', 'SLASHED BACK', 'SLEEVELESS CUT'.\nNo prices, inventory quantities, advertising claims, arbitrary measurements, unsupported materials, additional products, footwear, people, watermarks or extra graphics. The authentic label may show MADE IN U.S.A.; no other invented label wording. Keep the natural drape and side fit clearly illustrative and preserve source-specific details.",
+      "refs": [
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3420.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3421.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3422.jpeg",
+        "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/bebe_skirt_snakeskin_S_collage.png"
+      ],
+      "intended_repo_path": "assets/products/clothes/2b_bebe_slashed_back_top_white_L_collage.png",
+      "intended_absolute_path": "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/2b_bebe_slashed_back_top_white_L_collage.png",
+      "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-cca427fc-1c67-4ffd-9f5d-8ab9a5f75656.png",
+      "blob_sha": "6ef989f1692c19ee4b418c46e134f81d909269b4",
+      "status": "visually-approved-copied-to-repo-blob-staged-not-published",
+      "output_hint": "Generated images are saved to /workspace/scratch/69e2ac4f117a/generated_images as /workspace/scratch/69e2ac4f117a/generated_images/exec-cca427fc-1c67-4ffd-9f5d-8ab9a5f75656.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "visual_notes": "Root and image author approved: own thin pink 2b/bebe mark, original MADE IN U.S.A. L sewn-label inset, size L badge, plain scoop-front, three-section cutwork back and illustrative side. No price, quantity or composition claims.",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1860451,
+      "sha256": "224786ac6b4025abb154e396a8b63a1e9af2add1eab91f5c054a255c0f99ed39",
+      "git_blob_verified": true
+    },
+    {
+      "key": "front",
+      "tool": "built-in image_gen",
+      "prompt": "Use case: compositing.\nAsset type: ONE standalone product-only PNG, portrait4:5.\nINPUT ROLES: Image1 is the approved collage of this exact ivory-white 2b bebe slashed-back top size L; it is the appearance and relaxed-fit anchor. Image2 is its actual FRONT photo. Image3 is its actual BACK photo and construction reference. Image4 is its own original thin pink2b/bebe sewn label.\nPRIMARY REQUEST: Derive the specified SINGLE full garment view below, matching the approved collage and source photographs. Center the complete garment on pure white with generous margins, soft neutral studio lighting and a subtle shadow. Preserve the warm ivory/off-white tone, actual thin fabric texture and naturally relaxed loose drape. Use a natural ADULT FEMALE size-L invisible-mannequin shape, not a tight bodycon/hourglass fit. No visible human, skin, body, mannequin, hanger or support. Keep shoulder edges and hem fully in frame.\nOutput only ONE garment view: no collage, panels, insets, logo heading, captions, size badge, icons, price, border, watermark or extra product. A real small inner sewn label is allowed only if naturally visible from the requested angle.\nCONSTRUCTION LOCK: Plain uncut front with deep U-scoop neckline, broad shoulder sections, sleeveless armholes, intact ordinary stitched neck binding and near-straight hem. Higher back neckline. The BACK alone has three distinct vertical cutwork sections running down most of the back to above the intact hem: one broad central column of many closely spaced IRREGULAR HORIZONTAL SLASHES and slightly twisted fabric strips; two narrow interlaced LADDER columns, one on each side, separated from the center by intact vertical fabric strips. Preserve original cut density/placement, raw fabric edges and looped side rungs. Do not replace the center with a braid, lace, a vertical gap or a perfectly regular grid. There are no studs, rhinestones, zippers, hardware, extra seams, waist panels, pockets or lining. Do not turn the rear cutwork seen behind the neck in the front photo into cuts in the front itself.\nKeep openings hollow and truthful: show the white studio background and/or the opposite garment's actual fabric, with only soft interior shadows. Do not fill armholes or slashes with a smooth beige mannequin/body. No invented material composition or dimensions.\nREQUESTED CAMERA VIEW: FRONT straight-on, matching the complete front image in the approved collage. The main front body panel must remain entirely PLAIN. Preserve its deep U-scoop neck, soft loose drape and broad shoulder sections. Only the rear upper cutwork and the actual small neck label may be naturally visible inside/behind the scoop-neck opening; those are the BACK layer. Do not add any separate opening, embellishment or closure to the front chest. One complete front-facing garment only.",
+      "refs": [
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-cca427fc-1c67-4ffd-9f5d-8ab9a5f75656.png",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3420.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3422.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3421.jpeg"
+      ],
+      "intended_repo_path": "assets/products/clothes/2b_bebe_slashed_back_top_white_L_front.png",
+      "intended_absolute_path": "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/2b_bebe_slashed_back_top_white_L_front.png",
+      "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-9912b333-151d-44a6-972e-d0f78c0f8dde.png",
+      "blob_sha": "e0ab27fca3833cee0882ce948ef7c98c07e513c7",
+      "status": "visually-approved-copied-to-repo-blob-staged-not-published",
+      "output_hint": "Generated images are saved to /workspace/scratch/69e2ac4f117a/generated_images as /workspace/scratch/69e2ac4f117a/generated_images/exec-9912b333-151d-44a6-972e-d0f78c0f8dde.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "visual_notes": "Visually approved: full plain deep-scoop front, relaxed ivory drape and intact hem; real rear cutwork appears behind neckline, with own inner label. No external graphic, person or visible mannequin.",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1788873,
+      "sha256": "a7742012ed0089830e384c23dbbab256edec7808ed199289d23c4ac7ba1ccb5a",
+      "git_blob_verified": true
+    },
+    {
+      "key": "back",
+      "tool": "built-in image_gen",
+      "prompt": "Use case: compositing.\nAsset type: ONE standalone product-only PNG, portrait4:5.\nINPUT ROLES: Image1 is the approved collage of this exact ivory-white 2b bebe slashed-back top size L; it is the appearance and relaxed-fit anchor. Image2 is its actual FRONT photo. Image3 is its actual BACK photo and construction reference. Image4 is its own original thin pink2b/bebe sewn label.\nPRIMARY REQUEST: Derive the specified SINGLE full garment view below, matching the approved collage and source photographs. Center the complete garment on pure white with generous margins, soft neutral studio lighting and a subtle shadow. Preserve the warm ivory/off-white tone, actual thin fabric texture and naturally relaxed loose drape. Use a natural ADULT FEMALE size-L invisible-mannequin shape, not a tight bodycon/hourglass fit. No visible human, skin, body, mannequin, hanger or support. Keep shoulder edges and hem fully in frame.\nOutput only ONE garment view: no collage, panels, insets, logo heading, captions, size badge, icons, price, border, watermark or extra product. A real small inner sewn label is allowed only if naturally visible from the requested angle.\nCONSTRUCTION LOCK: Plain uncut front with deep U-scoop neckline, broad shoulder sections, sleeveless armholes, intact ordinary stitched neck binding and near-straight hem. Higher back neckline. The BACK alone has three distinct vertical cutwork sections running down most of the back to above the intact hem: one broad central column of many closely spaced IRREGULAR HORIZONTAL SLASHES and slightly twisted fabric strips; two narrow interlaced LADDER columns, one on each side, separated from the center by intact vertical fabric strips. Preserve original cut density/placement, raw fabric edges and looped side rungs. Do not replace the center with a braid, lace, a vertical gap or a perfectly regular grid. There are no studs, rhinestones, zippers, hardware, extra seams, waist panels, pockets or lining. Do not turn the rear cutwork seen behind the neck in the front photo into cuts in the front itself.\nKeep openings hollow and truthful: show the white studio background and/or the opposite garment's actual fabric, with only soft interior shadows. Do not fill armholes or slashes with a smooth beige mannequin/body. No invented material composition or dimensions.\nREQUESTED CAMERA VIEW: BACK straight-on, matching the complete back image in the approved collage but giving its cutwork maximum clarity at full standalone size. The back has a higher shallow neckline, NOT the deep front scoop. Preserve all THREE vertical cutwork areas exactly: broad central many horizontal slashes/strips, two narrow side ladders with looped/interlaced rungs. Keep original solid fabric separators, outer side panels and intact hem. Cutwork stays BACK ONLY. Keep the small reverse of the original inner neck label unobtrusive as naturally visible. Do not reduce the count/density of the cut strips, add zipper or studs, add a new long rear neckline, or cut through the hem. One complete rear-facing garment only.\nADDITIONAL SOURCE-FIDELITY REQUIREMENT: the original sewn brand tag stays INSIDE the garment at the back neckline. Never add it as an exterior patch. If any small reverse of the inner tag is visible through an existing cutout, keep it inside and do not move it onto the outer back fabric.",
+      "refs": [
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-cca427fc-1c67-4ffd-9f5d-8ab9a5f75656.png",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3420.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3422.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3421.jpeg"
+      ],
+      "intended_repo_path": "assets/products/clothes/2b_bebe_slashed_back_top_white_L_back.png",
+      "intended_absolute_path": "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/2b_bebe_slashed_back_top_white_L_back.png",
+      "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-1e4c9006-162e-4aec-a469-ce5b76427f53.png",
+      "blob_sha": "345fdf25b9c20a5d4bc43bdb1241bca1185474f9",
+      "status": "visually-approved-copied-to-repo-blob-staged-not-published",
+      "output_hint": "Generated images are saved to /workspace/scratch/69e2ac4f117a/generated_images as /workspace/scratch/69e2ac4f117a/generated_images/exec-1e4c9006-162e-4aec-a469-ce5b76427f53.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "visual_notes": "Visually approved: high back neckline, broad central horizontal-slash region and two narrow ladder regions separated by solid fabric; outer panels and hem intact. The label reverse remains inside the upper opening, not an exterior patch.",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1891016,
+      "sha256": "b1baa6351f7c4502ac6c1018ede2185dd208ad9f341a106743985bdbc262e97e",
+      "git_blob_verified": true
+    },
+    {
+      "key": "side",
+      "tool": "built-in image_gen",
+      "prompt": "Use case: compositing.\nAsset type: ONE standalone product-only PNG, portrait4:5.\nINPUT ROLES: Image1 is the approved collage of this exact ivory-white 2b bebe slashed-back top size L; it is the appearance and relaxed-fit anchor. Image2 is its actual FRONT photo. Image3 is its actual BACK photo and construction reference. Image4 is its own original thin pink2b/bebe sewn label.\nPRIMARY REQUEST: Derive the specified SINGLE full garment view below, matching the approved collage and source photographs. Center the complete garment on pure white with generous margins, soft neutral studio lighting and a subtle shadow. Preserve the warm ivory/off-white tone, actual thin fabric texture and naturally relaxed loose drape. Use a natural ADULT FEMALE size-L invisible-mannequin shape, not a tight bodycon/hourglass fit. No visible human, skin, body, mannequin, hanger or support. Keep shoulder edges and hem fully in frame.\nOutput only ONE garment view: no collage, panels, insets, logo heading, captions, size badge, icons, price, border, watermark or extra product. A real small inner sewn label is allowed only if naturally visible from the requested angle.\nCONSTRUCTION LOCK: Plain uncut front with deep U-scoop neckline, broad shoulder sections, sleeveless armholes, intact ordinary stitched neck binding and near-straight hem. Higher back neckline. The BACK alone has three distinct vertical cutwork sections running down most of the back to above the intact hem: one broad central column of many closely spaced IRREGULAR HORIZONTAL SLASHES and slightly twisted fabric strips; two narrow interlaced LADDER columns, one on each side, separated from the center by intact vertical fabric strips. Preserve original cut density/placement, raw fabric edges and looped side rungs. Do not replace the center with a braid, lace, a vertical gap or a perfectly regular grid. There are no studs, rhinestones, zippers, hardware, extra seams, waist panels, pockets or lining. Do not turn the rear cutwork seen behind the neck in the front photo into cuts in the front itself.\nKeep openings hollow and truthful: show the white studio background and/or the opposite garment's actual fabric, with only soft interior shadows. Do not fill armholes or slashes with a smooth beige mannequin/body. No invented material composition or dimensions.\nREQUESTED CAMERA VIEW: conservative approximately70-degree SIDE angle facing LEFT, matching the side view in image1 with the same relaxed drape. Clearly retain the deep front scoop toward the left, higher rear neck toward the right, sleeveless armhole, loose straight body and hem, and the truthful edge of the rear ladder/cutwork toward the right. It is a conservative illustrative view derived from the actual front and back. No invented side slit, side cutwork, closures, dart or cinched waist. Make the armhole read as an open hollow garment with a white background or actual softly shaded inner fabric, NOT a solid beige mannequin surface. One complete side-view garment only.",
+      "refs": [
+        "/workspace/scratch/69e2ac4f117a/generated_images/exec-cca427fc-1c67-4ffd-9f5d-8ab9a5f75656.png",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3420.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3422.jpeg",
+        "/workspace/scratch/69e2ac4f117a/upload/IMG_3421.jpeg"
+      ],
+      "intended_repo_path": "assets/products/clothes/2b_bebe_slashed_back_top_white_L_side.png",
+      "intended_absolute_path": "/workspace/scratch/69e2ac4f117a/under-the-bow/assets/products/clothes/2b_bebe_slashed_back_top_white_L_side.png",
+      "generated_path": "/workspace/scratch/69e2ac4f117a/generated_images/exec-cd0987e7-2827-4a7a-8e94-d727c9ebe2bc.png",
+      "blob_sha": "12ced904770647807b42f11e69a2bb05a3ae01d4",
+      "status": "visually-approved-copied-to-repo-blob-staged-not-published",
+      "output_hint": "Generated images are saved to /workspace/scratch/69e2ac4f117a/generated_images as /workspace/scratch/69e2ac4f117a/generated_images/exec-cd0987e7-2827-4a7a-8e94-d727c9ebe2bc.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "visual_notes": "Visually approved as illustrative: full side view facing left, relaxed drape, low front scoop and higher cutwork rear; plain outer side panel and intact hem. Warm interior shading is garment fabric; no skin or visible mannequin.",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1560993,
+      "sha256": "63d48fb94d5eb154e919b412972a979a6c2618289d82f6d5c83a4b2e36eae3a7",
+      "git_blob_verified": true
+    }
+  ]
+}

@@ -223,3 +223,30 @@ Each product uses exactly **four separate PNGs**, ordered **collage, front, back
 Append `_collage.png`, `_front.png`, `_back.png`, or `_side.png`. The helper `studioClothingImages` supplies this four-PNG order, including each collage as the collection-card cover. The Women collection now includes **Pantalones / Trousers** as a separate filter. The shared page asset version is `20261203-bebe-arrivals-1`; product image filenames are new and do not need replacement-image cache keys.
 
 Prices use the upper end of researched Ecuador asking ranges for locally available new stock; no exact-current-SKU or completed-sale match was verified. See [the pricing record](docs/2b-bebe-new-arrivals-pricing.md) for comparators and [the complete image production prompts](docs/2b-bebe-new-arrivals-image-prompts.md) for exact prompts, ordered references, final filenames and selected image hashes. The original uploaded source photographs remain unchanged.
+
+
+## Slashed-back tops and American Eagle knit arrival — 3 December 2026
+
+Three additional separate new garments, one unit each, following the standing inventory convention:
+
+| Product ID | Garment | Exact label size | Asking price | Original source photos: front / label / back |
+| --- | --- | --- | ---: | --- |
+| `bebe-red-slashed-back-top` | Coral red 2b bebe sleeveless top | L | US$25 | `IMG_3423.jpeg` / `IMG_3424.jpeg` / `IMG_3425.jpeg` |
+| `bebe-white-slashed-back-top` | Ivory white 2b bebe sleeveless top | L | US$25 | `IMG_3420.jpeg` / `IMG_3421.jpeg` / `IMG_3422.jpeg` |
+| `american-eagle-marled-knit-top` | Black/ivory American Eagle Outfitters sleeveless knit top | S/P (Small) | US$30 | `IMG_3418.jpeg` / `IMG_3417.jpeg` / `IMG_3419.jpeg` |
+
+Both 2b tops have a plain deep-scoop front and a higher back neckline with three vertical cutwork sections: a broad center of horizontal slashes and two narrow interlaced side columns. Keep that cutwork on the back. Their own labels use the older thin pink stacked **2b / bebe** mark and confirm made in USA; do not substitute the brush-script 2B logo from the earlier studded tops.
+
+The American Eagle top has a relaxed shape, round neck, broad shoulder straps, black/ivory marled yarn, a textured open-knit front and a more closely knitted back with textured lower-edge detail. Its own navy label reads **AMERICAN EAGLE OUTFITTERS**, **S/P**, made in China. Preserve that original wordmark; do not invent an eagle icon, fibers, measurements or hardware.
+
+Each garment has four separate PNGs: **collage, front, back, side**. The collage uses the actual own-label wordmark as its heading, an own-label inset, exact size and verified detail callouts. Individual views use clean white backgrounds and natural, relaxed invisible-mannequin presentation. Inferred side shape and displayed fit remain disclosed as illustrative.
+
+| Product | Asset prefix under `assets/products/clothes/` |
+| --- | --- |
+| Red 2b top | `2b_bebe_slashed_back_top_red_L` |
+| White 2b top | `2b_bebe_slashed_back_top_white_L` |
+| American Eagle top | `american_eagle_marled_knit_top_black_ivory_S` |
+
+Append `_collage.png`, `_front.png`, `_back.png` or `_side.png`. All three use `studioClothingImages` and the existing Tops filter. Latest shared page asset version: `20261203-knit-arrivals-1`. Catalog total after this addition: **27 products, including 18 women’s products**.
+
+The [pricing record](docs/slashed-and-knit-arrivals-pricing.md) separates exact garment facts from approximate market comparisons. Full built-in image-generation prompts and ordered source references are recorded in [the red top record](docs/red-slashed-top-image-prompts.json), [the white top record](docs/white-slashed-top-image-prompts.json), and [the American Eagle record](docs/american-eagle-knit-image-prompts.json).

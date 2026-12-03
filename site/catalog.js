@@ -94,6 +94,66 @@
 
   window.BOW_CATALOG = [
     {
+      id: 'bebe-red-slashed-back-top',
+      department: 'women',
+      category: 'tops',
+      brand: '2b bebe',
+      name: {es: 'Top rojo coral con espalda de tiras', en: 'Coral Red Slashed-Back Top'},
+      price: 25,
+      priceUnit: noUnit,
+      size: 'L',
+      color: {es: 'Rojo coral', en: 'Coral red'},
+      quantity: 1,
+      stock: {es: 'Nuevo · 1 disponible', en: 'New · 1 available'},
+      description: {
+        es: 'Top rojo coral sin mangas 2b bebe, con frente liso y escote redondo profundo. La espalda tiene un panel central de aberturas horizontales y dos columnas laterales de tiras entrelazadas. Corte relajado. Talla L; hecho en Estados Unidos según la etiqueta. Se vende por separado.',
+        en: 'Coral red sleeveless 2b bebe top with a plain front and deep scoop neckline. The back has a broad center panel of horizontal slashes and two narrow columns of interlaced strips. Relaxed shape. Size L; made in the USA according to the label. Sold separately.'
+      },
+      photoNote: mensPhotoNote,
+      confirmShelfLife: false,
+      images: studioClothingImages('2b_bebe_slashed_back_top_red_L')
+    },
+    {
+      id: 'bebe-white-slashed-back-top',
+      department: 'women',
+      category: 'tops',
+      brand: '2b bebe',
+      name: {es: 'Top blanco con espalda de tiras', en: 'White Slashed-Back Top'},
+      price: 25,
+      priceUnit: noUnit,
+      size: 'L',
+      color: {es: 'Blanco marfil', en: 'Ivory white'},
+      quantity: 1,
+      stock: {es: 'Nuevo · 1 disponible', en: 'New · 1 available'},
+      description: {
+        es: 'Top blanco marfil sin mangas 2b bebe, con frente liso y escote redondo profundo. La espalda tiene un panel central de aberturas horizontales y dos columnas laterales de tiras entrelazadas. Corte relajado. Talla L; hecho en Estados Unidos según la etiqueta. Se vende por separado.',
+        en: 'Ivory white sleeveless 2b bebe top with a plain front and deep scoop neckline. The back has a broad center panel of horizontal slashes and two narrow columns of interlaced strips. Relaxed shape. Size L; made in the USA according to the label. Sold separately.'
+      },
+      photoNote: mensPhotoNote,
+      confirmShelfLife: false,
+      images: studioClothingImages('2b_bebe_slashed_back_top_white_L')
+    },
+    {
+      id: 'american-eagle-marled-knit-top',
+      department: 'women',
+      category: 'tops',
+      brand: 'American Eagle Outfitters',
+      name: {es: 'Top de punto jaspeado negro y marfil', en: 'Black & Ivory Marled Knit Top'},
+      price: 30,
+      priceUnit: noUnit,
+      size: 'S/P',
+      color: {es: 'Negro y marfil', en: 'Black and ivory'},
+      quantity: 1,
+      stock: {es: 'Nuevo · 1 disponible', en: 'New · 1 available'},
+      description: {
+        es: 'Top sin mangas American Eagle Outfitters de punto jaspeado negro y marfil, con escote redondo y hombros anchos. Frente de tejido calado texturizado, espalda de punto más cerrado y bordes tejidos. Silueta relajada. Etiqueta S/P (Small, talla S); hecho en China. Se vende por separado.',
+        en: 'Black and ivory marled knit sleeveless top by American Eagle Outfitters, with a round neckline and broad shoulder straps. Textured open-knit front, a more closely knitted back, and finished knit edges. Relaxed silhouette. Label size S/P (Small); made in China. Sold separately.'
+      },
+      photoNote: mensPhotoNote,
+      confirmShelfLife: false,
+      images: studioClothingImages('american_eagle_marled_knit_top_black_ivory_S')
+    },
+    {
       id: 'bebe-white-pinstripe-trousers',
       department: 'women',
       category: 'trousers',
