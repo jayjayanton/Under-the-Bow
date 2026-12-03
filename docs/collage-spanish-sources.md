@@ -9,6 +9,8 @@ Under the Bow uses Spanish for the descriptions added to cover images. Brand nam
 | 2b bebe | The owner's garments span two identities. The brush-script and geometric drawings were taken from pages 10 and 12 of the [brand's trademark filing](https://ttabvue.uspto.gov/ttabvue/ttabvue-91302612-OPP-1.pdf). The two recent skirts use the geometric mark. |
 | BCX | The [standalone artwork](https://bcxdress.com/images/bcx-clothing-logo.webp) was checked against the photographed sewn label and the [BCX apparel registration](https://trademarks.justia.com/786/70/bcx-78670052.html). Ownership of the artwork-hosting site is unconfirmed. The item's own label and the three-hook closure remain visible in the right column. |
 | C9 by Champion | The historical C9 by Champion drawing is reproduced on page 12 of the [brand owner's filing](https://ttabvue.uspto.gov/ttabvue/ttabvue-91211253-OPP-1.pdf#page=12). |
+| St. John’s Bay | JCPenney’s brand-design agency documented the [historical St. John’s Bay logo](https://wink-mpls.com/featured/st-johns-bay/). The inset shows this sweater’s own Classic Sweater and size M tags. |
+| Jones New York Signature | The original standalone Jones New York Signature artwork appears on page 3 of [Jones Apparel Group’s annual report](https://www.sec.gov/Archives/edgar/vprr/0402/04026909.pdf#page=3). |
 | Levi's | [Red batwing artwork and file history](https://commons.wikimedia.org/wiki/File:Levi%27s_logo.svg). |
 | Ann Taylor | [Wordmark from the brand's website header](https://www.anntaylor.com/on/demandware.static/Sites-AnnTaylor-Site/-/default/dw6d9adf1f/images/ds-logos/AT.svg). |
 | American Eagle and Southpole | [Official assets and individual label photographs](authentic-brand-artwork-correction.json). Each brand's current website header is distinct from the historical branding on the garment. |
@@ -32,6 +34,11 @@ The Princess tee has a descriptive Spanish header. The visible “Princess” sl
 | --- | --- | --- | --- |
 | C9 by Champion black athletic pants | IMG_3527 | IMG_3529 | IMG_3528, size M/M, made in Jordan |
 | Levi's Demi Curve jeans | IMG_3534 | IMG_3536 | IMG_3535, Classic Rise Straight, size 8/29 |
-| Ann Taylor sleeveless top | IMG_3537 | IMG_3540 | IMG_3538, size M, made in Indonesia |
+| Ann Taylor plum sleeveless top | IMG_3537 | IMG_3540 | IMG_3538, size M, made in Indonesia |
+| Ann Taylor abstract-print sleeveless top | IMG_3545 | IMG_3547 | IMG_3546, size M, made in Indonesia |
+| St. John’s Bay Classic Sweater | IMG_3541 | IMG_3544 | IMG_3542, size M, made in China |
+| Jones New York Signature black-and-white print | IMG_3550 | IMG_3552 | IMG_3551, size M, made in China |
 
 Each gallery opens with a Spanish collage and offers separate front, back and side views. The original photos establish the garment details. The modeled shape and side profile are illustrative.
+
+The Jones New York photographs end below the waist tie. The gallery shows only the photographed portion.

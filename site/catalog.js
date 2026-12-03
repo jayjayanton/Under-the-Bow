@@ -29,6 +29,7 @@
     es: 'Visualizaciones de catálogo sobre maniquí invisible, creadas con IA a partir de las fotos originales. La vista lateral, las partes no visibles de la espalda y el ajuste son ilustrativos. El collage incluye una fotografía de la etiqueta original.',
     en: 'Ghost-mannequin catalog visualizations created with AI from the original photographs. The side view, unseen rear details, and displayed fit are illustrative. The collage includes a photograph of the original label.'
   };
+  const annTaylorAskingPrice = 55;
   const noUnit = {es: '', en: ''};
   const noColor = {es: '', en: ''};
 
@@ -135,6 +136,66 @@
 
   window.BOW_CATALOG = [
     {
+      id: 'ann-taylor-abstract-top',
+      department: 'women',
+      category: 'tops',
+      brand: 'Ann Taylor',
+      name: {es: 'Blusa sin mangas con frente estampado', en: 'Abstract-Print Sleeveless Top'},
+      price: annTaylorAskingPrice,
+      priceUnit: noUnit,
+      size: 'M',
+      color: {es: 'Negro, azul grisáceo y crema', en: 'Black, blue-gray and cream'},
+      quantity: 1,
+      stock: {es: '1 disponible', en: '1 available'},
+      description: {
+        es: 'El estampado abstracto cubre el frente de esta blusa sin mangas. Tiene escote ancho, costuras curvas y espalda lisa de color crema. Conserva la etiqueta de cartón de Ann Taylor. La etiqueta interior indica talla M y confección en Indonesia.',
+        en: 'An abstract print covers the front of this sleeveless top. It has a wide neckline, curved seams and a solid cream back. The Ann Taylor paper hangtag is attached. The inside label reads M, made in Indonesia.'
+      },
+      photoNote: mensPhotoNote,
+      images: garmentGallery('ann-taylor-abstract-top', false)
+    },
+    {
+      id: 'jones-new-york-signature-black-white',
+      department: 'women',
+      category: 'apparel',
+      brand: 'Jones New York Signature',
+      name: {es: 'Prenda sin mangas con escote calado', en: 'Sleeveless Style with Openwork V-Neck'},
+      price: 45,
+      priceUnit: noUnit,
+      size: 'M',
+      color: {es: 'Negro y blanco', en: 'Black and white'},
+      quantity: 1,
+      stock: {es: '1 disponible', en: '1 available'},
+      description: {
+        es: 'Estampado gráfico en blanco y negro por ambos lados. El escote en V lleva un panel calado negro en el frente. Un cordón anuda la cintura. Conserva la etiqueta de cartón de Jones New York Signature. La etiqueta interior indica talla M y confección en China.',
+        en: 'A black-and-white graphic print continues across the front and back. The V-neck has a black openwork front panel, and a drawstring ties at the waist. The Jones New York Signature paper hangtag is attached. The sewn label reads M, made in China.'
+      },
+      photoNote: {
+        es: 'Las fotos originales muestran la prenda hasta un poco por debajo de la cintura. El bajo y el largo total quedan fuera del encuadre. Las imágenes sobre maniquí invisible recrean la parte visible. El perfil y el ajuste son ilustrativos.',
+        en: 'The original photos show the garment to just below the waist. The hem and full length are outside the frame. The ghost-mannequin views show the photographed portion. The side profile and fit are illustrative.'
+      },
+      images: garmentGallery('jones-new-york-signature-black-white', false)
+    },
+    {
+      id: 'st-johns-bay-striped-sweater',
+      department: 'women',
+      category: 'sweaters',
+      brand: 'St. John’s Bay',
+      name: {es: 'Suéter de rayas con cuello en V', en: 'Striped Ribbed V-Neck Sweater'},
+      price: 35,
+      priceUnit: noUnit,
+      size: 'M',
+      color: {es: 'Gris, negro y crema', en: 'Gray, black and cream'},
+      quantity: 1,
+      stock: {es: '1 disponible', en: '1 available'},
+      description: {
+        es: 'Suéter de manga larga y punto acanalado. Las rayas horizontales de distintos anchos recorren el cuerpo y las mangas. Tiene escote en V al frente y cuello alto redondeado en la espalda. La etiqueta St. John’s Bay Classic Sweater indica talla M y confección en China.',
+        en: 'Long-sleeve ribbed sweater with horizontal stripes of varying widths across the body and sleeves. It has a V-neck front and a higher rounded back neckline. The St. John’s Bay Classic Sweater label reads M, made in China.'
+      },
+      photoNote: mensPhotoNote,
+      images: garmentGallery('st-johns-bay-striped-sweater', false)
+    },
+    {
       id: 'c9-purple-waist-pants',
       department: 'women',
       category: 'trousers',
@@ -178,7 +239,7 @@
       category: 'tops',
       brand: 'Ann Taylor',
       name: {es: 'Blusa ciruela sin mangas', en: 'Plum Sleeveless Top'},
-      price: 30,
+      price: annTaylorAskingPrice,
       priceUnit: noUnit,
       size: 'M',
       color: {es: 'Ciruela', en: 'Plum'},

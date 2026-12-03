@@ -318,6 +318,16 @@ test('the two new skirts are US$40 and the exact fixed-price exceptions are pres
   assert.equal(catalog.find(p => p.id === 'club-room-plaid-dress-shirt').price, 50);
 });
 
+test('Ann Taylor listings respect the US$50 floor and both sleeveless tops are US$55', () => {
+  const annTaylor = catalog.filter(product => product.brand === 'Ann Taylor');
+  for (const product of annTaylor) {
+    assert.ok(Number.isFinite(product.price) && product.price >= 50, product.id);
+  }
+  for (const id of ['ann-taylor-plum-top', 'ann-taylor-abstract-top']) {
+    assert.equal(model.summarize([selection(id)]).subtotal, 55);
+  }
+});
+
 test('WhatsApp inquiries mark fixed-price and negotiable items without an unapproved automatic discount', () => {
   const lines = [selection('bebe-leopard-side-zip-skirt'), selection('bebe-snakeskin-skirt'), selection('club-room-plaid-dress-shirt')];
   const summary = model.summarize(lines);

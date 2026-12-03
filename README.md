@@ -2,6 +2,12 @@
 
 A bilingual fashion, beauty, and gift catalog in Quito, Ecuador. The public storefront uses static HTML, CSS, and JavaScript and publishes to the existing [GitHub Pages website](https://jayjayanton.github.io/Under-the-Bow/).
 
+## Ann Taylor and Jones New York pricing
+
+Ann Taylor has a default asking price of US$55 and a minimum listing price of US$50. Apply this to future Ann Taylor uploads. Both the plum and abstract-print sleeveless tops are listed at US$55 each. The owner set US$45 as the opening price for the black-and-white Jones New York Signature piece.
+
+The St. John’s Bay Classic Sweater is listed at a suggested US$35. Comparable Ecuador listings include [Excellent Ecuador’s striped Donna Karan sweater](https://excellent.com.ec/producto/sueter-donna-karan-e3afehlu/) and [Mango Ecuador’s striped V-neck pullover](https://shop.mango.com/ec/es/p/mujer/jerseis-y-cardigans/rayas/sudadera-algodon-rayas/17084145/05/00). The three new listings each show size M and one available unit.
+
 ## Public storefront
 
 | Page | Purpose |
@@ -33,9 +39,9 @@ The Pages workflow continues to deploy static files from `main`. Product cards l
 | --- | --- | --- | ---: |
 | C9 by Champion athletic pants | M | Wide heather-purple waistband, longitudinal seams and slightly flared hems. Made in Jordan. | US$30 |
 | Levi’s Demi Curve jeans | 8/29 | Classic Rise, Straight, light-wash denim, arcuate stitching on the back pockets and attached paper hangtag. | US$60 |
-| Ann Taylor plum sleeveless top | M | Wide neckline, seamed front panels, plain back and attached paper hangtag. Made in Indonesia. | US$30 |
+| Ann Taylor plum sleeveless top | M | Wide neckline, seamed front panels, plain back and attached paper hangtag. Made in Indonesia. | US$55 |
 
-These are suggested negotiable asking prices set for the upload. Inventory assumes one garment per listing. Each gallery opens with its Spanish collage, followed by the individual front, back and side views. The photographed garments and labels establish the details above. The side profiles and modeled fit are illustrative. See the [collage artwork sources](docs/collage-spanish-sources.md).
+The C9 and Levi’s prices are suggested asking prices. The owner set the Ann Taylor price. Inventory assumes one garment per listing. Each gallery opens with its Spanish collage, followed by the individual front, back and side views. The photographed garments and labels establish the details above. The side profiles and modeled fit are illustrative. See the [collage artwork sources](docs/collage-spanish-sources.md).
 
 ### Knit socks, Princess graphic tee and Circo skirt
 
