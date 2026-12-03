@@ -152,6 +152,9 @@
         messages.push((spanish ? 'Cantidad: ' : 'Quantity: ') + line.quantity + ' · ' + (line.unitPrice === null
           ? (spanish ? 'Precio por confirmar' : 'Price to be confirmed')
           : (spanish ? 'Precio publicado por unidad: ' : 'Listed unit price: ') + money(line.unitPrice) + ' · ' + (spanish ? 'Importe: ' : 'Line subtotal: ') + money(line.lineSubtotal)));
+        messages.push(product.priceNegotiable === false
+          ? (spanish ? 'Precio fijo; no negociable.' : 'Fixed price; not negotiable.')
+          : (spanish ? 'Precio negociable; se aceptan ofertas sujetas a confirmación.' : 'Price negotiable; offers welcome subject to confirmation.'));
         const url = productLink(line, options.baseURL);
         if (url) messages.push(url);
       });

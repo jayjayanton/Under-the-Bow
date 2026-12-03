@@ -259,4 +259,30 @@ test('new inventory uses original photos, honest unknown prices and the side-zip
   assert.match(leopard.description.en, /SIDE of the skirt—not at the front or back/);
 });
 
+test('the two new skirts are US$40 and the exact fixed-price exceptions are preserved', () => {
+  const leopard = catalog.find(p => p.id === 'bebe-leopard-side-zip-skirt');
+  const abstract = catalog.find(p => p.id === 'bebe-abstract-print-skirt-m');
+  assert.equal(leopard.price, 40);
+  assert.equal(abstract.price, 40);
+  assert.equal(model.summarize([selection(leopard.id), selection(abstract.id)]).subtotal, 80);
+  const fixed = catalog.filter(p => p.priceNegotiable === false).map(p => p.id).sort();
+  assert.deepEqual(fixed, ['bebe-snakeskin-skirt', 'club-room-plaid-dress-shirt']);
+  assert.equal(catalog.find(p => p.id === 'bebe-snakeskin-skirt').price, 45);
+  assert.equal(catalog.find(p => p.id === 'club-room-plaid-dress-shirt').price, 50);
+});
+
+test('WhatsApp inquiries mark fixed-price and negotiable items without an unapproved automatic discount', () => {
+  const lines = [selection('bebe-leopard-side-zip-skirt'), selection('bebe-snakeskin-skirt'), selection('club-room-plaid-dress-shirt')];
+  const summary = model.summarize(lines);
+  assert.equal(summary.subtotal, 135);
+  assert.equal(summary.discount, 0);
+  for (const lang of ['es', 'en']) {
+    const message = model.message(lines, {language: lang, baseURL});
+    const negotiable = lang === 'es' ? 'Precio negociable; se aceptan ofertas' : 'Price negotiable; offers welcome';
+    const fixed = lang === 'es' ? 'Precio fijo; no negociable.' : 'Fixed price; not negotiable.';
+    assert.equal(message.split(negotiable).length - 1, 1);
+    assert.equal(message.split(fixed).length - 1, 2);
+  }
+});
+
 console.log('\n' + passed + ' cart checks passed.');

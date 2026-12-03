@@ -16,6 +16,10 @@ Three newly photographed, single-unit items were added using the owner's origina
 
 The leopard-print 2b bebe skirt (size S) and the multicolor 2b bebe skirt (size M) are now listed for **US$40 each**, with reasonable offers considered privately. The Victoria's Secret cardholder remains `price: null` (price to be confirmed). The US$14.00 printed on its original retail hangtag is not an Under the Bow selling price. Both skirt sizes and their one-unit stock counts are unchanged.
 
+## Negotiation policy
+
+Prices are negotiable across the shop, including the two newly priced US$40 skirts, **except** for the 2b bebe snakeskin/sequin mini skirt (`bebe-snakeskin-skirt`) at **US$45 fixed** and the Club Room dress shirt (`club-room-plaid-dress-shirt`) at **US$50 fixed**. Negotiation is handled through the seller's availability inquiry; no unconfirmed discount is deducted automatically.
+
 ## Lipstick trio offer
 
 The existing lipsticks are **Lancôme Color Design**, not standalone L'Oréal-branded items. The public catalog has exactly three shades: Debut, Sugared Maple and Visionary, each US$25 and one per shade.

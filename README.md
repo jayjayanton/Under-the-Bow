@@ -71,6 +71,7 @@ WhatsApp opens with a **prepared message** containing the selected products and 
 - Lip products with different shades require a shade selection. Each shade is a separate cart line with its own stock limit, so a group photograph does not imply several units of the same shade.
 - The existing Victoria's Secret size-M offer is applied automatically across eligible styles: **US$13 per pair or any 3 for US$35**. Complete groups of three use the bundle price and remaining pairs use the individual price. Stock is still tracked per style.
 - The seller confirms availability, the final price, payment and delivery before a purchase.
+- **Owner-defined pricing policy:** All shop prices are negotiable unless the listing is explicitly marked fixed-price. The only fixed-price items are the **2b bebe snakeskin/sequin mini skirt at US$45** (`bebe-snakeskin-skirt`) and the **Club Room tartan dress shirt at US$50** (`club-room-plaid-dress-shirt`). Listings and product detail pages label prices in Spanish and English; WhatsApp inquiry messages distinguish negotiable from fixed prices. Negotiation happens with the seller rather than as an automatic cart discount.
 
 ### Approved contact configuration
 
@@ -116,6 +117,13 @@ Present underwear fitted and gently stretched on an **invisible adult mannequin*
 - **Every underwear item in the current batch is size M.** Use an adult size-M fit without assigning arbitrary dimensions. Do not apply that size to future batches without confirmation.
 - Track each style's stock independently from its photographs. Multiple views do not represent multiple units, and a new style must not inherit another style's quantity.
 
+
+### Two 2b bebe skirts with owner-set asking prices
+
+- `bebe-leopard-side-zip-skirt`: size S, **US$40 (negotiable)**. The zipper is on the **SIDE seam**, not front or back.
+- `bebe-abstract-print-skirt-m`: size M, **US$40 (negotiable)**.
+- The separate `bebe-snakeskin-skirt` remains **US$45 (fixed, not negotiable)**.
+
 ### Current underwear inventory
 
 The owner's latest counts supersede the earlier plain-black count. All six styles below are **size M**, available at **US$13 each or any 3 pairs for US$35**, for **18 pairs total**. The three-pair offer works out to approximately **US$11.67 per pair**, saving **US$4** compared with three individual pairs. Customers may mix styles and colors, subject to each style's available stock. Front/back photographs are views of the same style and do not increase stock.
@@ -159,8 +167,8 @@ The first men's batch contains **four distinct products: one short-sleeve polo a
 | --- | --- | --- | ---: | --- |
 | `merona-striped-polo` | Merona navy/ivory striped short-sleeve polo | L | US$25 | `IMG_3451.jpeg` front, `IMG_3452.jpeg` label, `IMG_3453.jpeg` back |
 | `kirkland-gingham-dress-shirt` | Kirkland Signature Non-Iron navy/white gingham shirt | Neck 16½ in; sleeve 34 in | US$35 | `IMG_3454.jpeg` label, `IMG_3455.jpeg` front, `IMG_3456.jpeg` back |
-| `club-room-plaid-dress-shirt` | Club Room Estate Easy Care Irish Tartan shirt | Neck 16½ in; sleeve 32/33 in | US$35 | `IMG_3457.jpeg` packaged front, `IMG_3458.jpeg` brand label, `IMG_3459.jpeg` packaged reverse and size |
-| `van-heusen-windowpane-dress-shirt` | Van Heusen blue windowpane shirt | M; neck 15–15½ in | US$35 | `IMG_3460.jpeg` folded front and inner label |
+| `club-room-plaid-dress-shirt` | Club Room Estate Easy Care Irish Tartan shirt | Neck 16½ in; sleeve 32/33 in | US$50 (fixed) | `IMG_3457.jpeg` packaged front, `IMG_3458.jpeg` brand label, `IMG_3459.jpeg` packaged reverse and size |
+| `van-heusen-windowpane-dress-shirt` | Van Heusen blue windowpane shirt | M; neck 15–15½ in | US$50 (negotiable) | `IMG_3460.jpeg` folded front and inner label |
 
 ### Verified garment details
 

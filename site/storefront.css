@@ -115,6 +115,14 @@ h1, h2, h3, p { margin: 0; }
 .product-meta { font-size: .875rem; color: var(--muted); margin-top: 5px; min-height: 1.55em; }
 .product-price { font-size: 1rem; font-weight: 600; margin-top: 7px; line-height: 1.5; }
 .product-price.is-pending { font-size: .875rem; font-weight: 400; color: #5b5550; }
+/* Quiet, consistent price policy on every card and product detail. */
+.product-price-policy { margin-top: 2px; color: var(--muted); font-size: .8rem; font-weight: 400; line-height: 1.45; }
+.product-price-policy.is-fixed { color: var(--ink); font-weight: 600; }
+.pricing-policy-note { margin: 16px 0 25px; font-size: .9375rem; line-height: 1.7; color: var(--muted); }
+.pricing-policy-note.wrap { margin: 21px auto 0; }
+.collection-intro + .pricing-policy-note { margin-top: 0; }
+.help-intro + .pricing-policy-note { margin-top: 18px; }
+
 .price-unit { font-size: .8125rem; font-weight: 400; margin-left: 4px; }
 .product-stock { font-size: .8125rem; color: var(--muted); margin-top: 5px; line-height: 1.5; }
 .shopping-note { display: grid; grid-template-columns: 86px 1fr auto; align-items: center; gap: 30px; background: var(--soft); margin-top: 64px; margin-bottom: 64px; padding: 30px 38px; }
@@ -194,6 +202,8 @@ h1, h2, h3, p { margin: 0; }
 .detail-info h1 { font: 400 2.5rem/1.16 var(--serif); letter-spacing: -.025em; margin: 13px 0 18px; overflow-wrap: break-word; }
 .detail-price { font-size: 1.5rem; font-weight: 600; margin-bottom: 10px; }
 .detail-price.is-pending { font-size: 1.125rem; font-weight: 400; }
+.detail-info > .product-price-policy { font-size: .875rem; margin: -5px 0 12px; }
+.detail-info > .product-price-policy.is-fixed { color: var(--ink); }
 .detail-price .price-unit { font-size: .9375rem; }
 .detail-stock { font-size: .875rem; color: var(--muted); padding-bottom: 25px; border-bottom: 1px solid var(--line); }
 .detail-meta { display: flex; flex-wrap: wrap; gap: 24px; margin: 23px 0; }

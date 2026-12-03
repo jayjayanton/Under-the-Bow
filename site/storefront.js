@@ -52,6 +52,9 @@
   // Keep purchase instructions and all cart interactions bilingual.
   Object.assign(copy.es, {
     lipstickBundleDiscount: 'Oferta labiales Lancôme · 3 por US$60',
+    priceNegotiable: 'Precio negociable',
+    priceFixed: 'Precio fijo · no negociable',
+    pricingPolicy: 'Se aceptan ofertas en nuestros artículos. Solo tienen precio fijo la falda 2b bebe de lentejuelas (US$45) y la camisa Club Room (US$50).',
     cart: 'Carrito', openCart: 'Abrir carrito', viewCart: 'Ver carrito', cartTitle: 'Tu carrito',
     addCart: 'Añadir al carrito', inCart: 'En el carrito', chooseShade: 'Elegir tono', shade: 'Tono',
     chooseShadeHelp: 'Elige un tono para añadirlo al carrito o consultar su disponibilidad.',
@@ -59,7 +62,7 @@
     cartEmpty: 'Tu carrito está vacío', cartEmptyHelp: 'Añade tus favoritos para consultar su disponibilidad en un solo mensaje.',
     continueShopping: 'Seguir comprando', subtotal: 'Subtotal de productos', bundleDiscount: 'Descuento de ropa interior',
     beforeDiscount: 'Productos', pendingPrices: 'Hay precios por confirmar; el subtotal incluye solo los precios publicados.',
-    cartNote: 'Disponibilidad y entrega por confirmar. El carrito no reserva los productos ni realiza un pago.',
+    cartNote: 'Los precios son negociables, excepto los artículos marcados como precio fijo. Disponibilidad y entrega por confirmar. El carrito no reserva productos ni realiza pagos.',
     messagePreview: 'Ver mensaje preparado', whatsapp: 'Consultar por WhatsApp',
     whatsappCart: 'Consultar carrito por WhatsApp', whatsappItem: 'Consultar artículo por WhatsApp',
     addedCart: 'Añadido al carrito', removedCart: 'Producto eliminado del carrito.',
@@ -78,6 +81,9 @@
   });
   Object.assign(copy.en, {
     lipstickBundleDiscount: 'Lancôme lipstick trio · 3 for US$60',
+    priceNegotiable: 'Price negotiable',
+    priceFixed: 'Fixed price · not negotiable',
+    pricingPolicy: 'We welcome offers on our items. Only the 2b bebe sequin skirt (US$45) and the Club Room dress shirt (US$50) have fixed prices.',
     cart: 'Cart', openCart: 'Open cart', viewCart: 'View cart', cartTitle: 'Your cart',
     addCart: 'Add to cart', inCart: 'In your cart', chooseShade: 'Choose a shade', shade: 'Shade',
     chooseShadeHelp: 'Choose a shade to add it to your cart or ask about availability.',
@@ -85,7 +91,7 @@
     cartEmpty: 'Your cart is empty', cartEmptyHelp: 'Add your favorites to ask about their availability in one message.',
     continueShopping: 'Keep shopping', subtotal: 'Product subtotal', bundleDiscount: 'Underwear offer savings',
     beforeDiscount: 'Products', pendingPrices: 'Some prices need confirmation; the subtotal includes only published prices.',
-    cartNote: 'Availability and delivery need confirmation. Your cart does not reserve products or take payment.',
+    cartNote: 'Prices are negotiable except for items marked fixed price. Availability and delivery need confirmation. Your cart does not reserve products or take payment.',
     messagePreview: 'View prepared message', whatsapp: 'Ask on WhatsApp',
     whatsappCart: 'Ask about your cart on WhatsApp', whatsappItem: 'Ask about this item on WhatsApp',
     addedCart: 'Added to cart', removedCart: 'Item removed from your cart.',
@@ -183,6 +189,20 @@
     if (destination) { window.location.replace(destination); return; }
   }
 
+  const pricePolicyMarkup = product => `<p class="product-price-policy${product.priceNegotiable === false ? ' is-fixed' : ''}">${escape(t(product.priceNegotiable === false ? 'priceFixed' : 'priceNegotiable'))}</p>`;
+  function renderPricingPolicy() {
+    if (page === 'product') return;
+    const anchor = page === 'home' ? $('.hero') : page === 'help' ? $('.help-intro') : $('.collection-intro');
+    if (!anchor) return;
+    let note = $('#pricing-policy');
+    if (!note) {
+      note = document.createElement('p');
+      note.id = 'pricing-policy';
+      note.className = 'pricing-policy-note' + (page === 'home' ? ' wrap' : '');
+      anchor.insertAdjacentElement('afterend', note);
+    }
+    note.textContent = t('pricingPolicy');
+  }
   function priceMarkup(product) {
     if (product.price == null) return escape(t('pricePending'));
     const unit = local(product.priceUnit);
@@ -462,7 +482,7 @@
     const cartAction = product.variants?.length
       ? `<a class="button button-outline cart-add" href="${productURL(product)}">${t('chooseShade')}</a>`
       : `<button class="button button-outline cart-add" type="button" data-add-to-cart="${escape(product.id)}">${t('addCart')}</button>`;
-    return `<article class="product-card" data-product-id="${escape(product.id)}"><a class="product-image" href="${productURL(product)}" aria-label="${escape(name)}"><img src="${escape(previewImage.src)}" alt="${escape(name)}" loading="lazy" decoding="async" width="640" height="800"><span class="image-count" aria-label="${product.images.length} ${t('photos')}">${photoIcon}${product.images.length}</span></a><div class="product-info"><p class="product-brand">${escape(product.brand)}</p><h3><a href="${productURL(product)}">${escape(name)}</a></h3>${metadata ? `<p class="product-meta">${escape(metadata)}</p>` : ''}<p class="product-price${product.price == null ? ' is-pending' : ''}">${priceMarkup(product)}</p>${offerEligible(product) && offerAvailable() ? `<a class="product-offer" href="underwear.html">${language === 'es' ? 'O ' : 'Or '}${escape(offerTitle())}</a>` : ''}${product.id === lipstickOffer?.productId && lipstickAvailable() ? `<a class="product-offer" href="${productURL(product)}">${escape(lipstickTitle())} · ${language === 'es' ? 'Ahorra US$15' : 'Save US$15'}</a>` : ''}<p class="product-stock">${escape(local(product.stock))}</p><div class="product-card-actions">${cartAction}</div></div></article>`;
+    return `<article class="product-card" data-product-id="${escape(product.id)}"><a class="product-image" href="${productURL(product)}" aria-label="${escape(name)}"><img src="${escape(previewImage.src)}" alt="${escape(name)}" loading="lazy" decoding="async" width="640" height="800"><span class="image-count" aria-label="${product.images.length} ${t('photos')}">${photoIcon}${product.images.length}</span></a><div class="product-info"><p class="product-brand">${escape(product.brand)}</p><h3><a href="${productURL(product)}">${escape(name)}</a></h3>${metadata ? `<p class="product-meta">${escape(metadata)}</p>` : ''}<p class="product-price${product.price == null ? ' is-pending' : ''}">${priceMarkup(product)}</p>${pricePolicyMarkup(product)}${offerEligible(product) && offerAvailable() ? `<a class="product-offer" href="underwear.html">${language === 'es' ? 'O ' : 'Or '}${escape(offerTitle())}</a>` : ''}${product.id === lipstickOffer?.productId && lipstickAvailable() ? `<a class="product-offer" href="${productURL(product)}">${escape(lipstickTitle())} · ${language === 'es' ? 'Ahorra US$15' : 'Save US$15'}</a>` : ''}<p class="product-stock">${escape(local(product.stock))}</p><div class="product-card-actions">${cartAction}</div></div></article>`;
   }
 
   let category = params.get('category') || 'all';
@@ -575,7 +595,7 @@
     $(`[data-nav="${product.category === 'underwear' ? 'underwear' : department}"]`)?.setAttribute('aria-current', 'page');
     container.innerHTML = `<nav class="breadcrumbs" aria-label="${t('breadcrumbs')}"><a href="./">${t('home')}</a><span aria-hidden="true">/</span><a href="${department}.html">${t(department)}</a><span aria-hidden="true">/</span>${product.category === 'underwear' ? `<a href="underwear.html">${t('underwear')}</a><span aria-hidden="true">/</span>` : ''}<span aria-current="page">${escape(name)}</span></nav>
       <div class="product-detail"><section class="product-gallery" aria-label="${t('gallery')}"><div class="gallery-stage" id="gallery-stage" tabindex="0" aria-label="${t('gallery')}"><img id="gallery-main-image" class="gallery-main-image" src="${escape(product.images[imageIndex].src)}" alt="${escape(name)}" width="800" height="850"><button type="button" class="gallery-button prev" id="gallery-prev" aria-label="${t('previous')}">${chevron(-1)}</button><button type="button" class="gallery-button next" id="gallery-next" aria-label="${t('next')}">${chevron(1)}</button><span id="gallery-counter" class="gallery-counter" role="status" aria-live="polite"></span></div><div class="gallery-thumbnails" role="group" aria-label="${t('photos')}">${product.images.map((image, index) => `<button type="button" class="gallery-thumbnail" data-image-index="${index}" aria-pressed="${index === imageIndex}" aria-label="${escape(t('viewPhoto') + ': ' + local(image.label))}"><img src="${escape(image.src)}" alt="" loading="lazy" width="72" height="78"></button>`).join('')}</div><div class="gallery-caption"><span id="gallery-label"></span><a id="gallery-full-image" href="${escape(product.images[imageIndex].full)}" target="_blank" rel="noopener noreferrer">${t('enlarge')}</a></div></section>
-      <section class="detail-info" aria-labelledby="product-name"><p class="product-brand">${escape(product.brand)}</p><h1 id="product-name">${escape(name)}</h1><p class="detail-price${product.price == null ? ' is-pending' : ''}">${priceMarkup(product)}</p><p class="detail-stock">${escape(local(product.stock))}</p>${product.size || local(product.color) ? `<dl class="detail-meta">${product.size ? `<div><dt>${t('size')}</dt><dd><span class="size-tag">${escape(product.size)}</span></dd></div>` : ''}${local(product.color) ? `<div><dt>${t('color')}</dt><dd>${escape(local(product.color))}</dd></div>` : ''}</dl>` : ''}<p class="detail-description">${escape(local(product.description))}</p>${productSelectionMarkup(product)}<div class="detail-actions"><button class="button button-primary" id="detail-add-cart" type="button">${t('addCart')}</button><button class="button button-outline detail-inquiry" id="request-purchase" type="button">${t('availability')}</button></div><p class="detail-request-note">${t('requestNote')}</p><details class="detail-disclosure"><summary>${t('photoDetails')}</summary><p>${escape(local(product.photoNote))}</p></details><a class="detail-help" href="how-to-buy.html">${t('how')}</a></section></div>`;
+      <section class="detail-info" aria-labelledby="product-name"><p class="product-brand">${escape(product.brand)}</p><h1 id="product-name">${escape(name)}</h1><p class="detail-price${product.price == null ? ' is-pending' : ''}">${priceMarkup(product)}</p>${pricePolicyMarkup(product)}<p class="detail-stock">${escape(local(product.stock))}</p>${product.size || local(product.color) ? `<dl class="detail-meta">${product.size ? `<div><dt>${t('size')}</dt><dd><span class="size-tag">${escape(product.size)}</span></dd></div>` : ''}${local(product.color) ? `<div><dt>${t('color')}</dt><dd>${escape(local(product.color))}</dd></div>` : ''}</dl>` : ''}<p class="detail-description">${escape(local(product.description))}</p>${productSelectionMarkup(product)}<div class="detail-actions"><button class="button button-primary" id="detail-add-cart" type="button">${t('addCart')}</button><button class="button button-outline detail-inquiry" id="request-purchase" type="button">${t('availability')}</button></div><p class="detail-request-note">${t('requestNote')}</p><details class="detail-disclosure"><summary>${t('photoDetails')}</summary><p>${escape(local(product.photoNote))}</p></details><a class="detail-help" href="how-to-buy.html">${t('how')}</a></section></div>`;
     const stage = $('#gallery-stage');
     function updateImage() {
       const image = product.images[imageIndex];
@@ -815,6 +835,7 @@
       const featured = ['bebe-sequin-top', 'lancome-ribete-rojo', 'pink-vneck-tshirt', 'lancome-color-design'].map(id => catalog.find(item => item.id === id)).filter(Boolean);
       $('#featured-products').innerHTML = featured.map(productCard).join('');
     }
+    renderPricingPolicy();
     renderListing();
     renderUnderwearOffer();
     renderLipstickOffer();

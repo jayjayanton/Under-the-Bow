@@ -4,7 +4,7 @@ import {dirname, resolve} from 'node:path';
 
 // The generated HTML documents are published directly by GitHub Pages.
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const version = '20261203-skirts-40-1';
+const version = '20261203-negotiable-prices-1';
 const icon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>';
 const bag = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 7h14l1 14H4L5 7Z"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/></svg>';
 const gift = '<svg viewBox="0 0 160 160" fill="none" stroke="currentColor" aria-hidden="true"><path stroke-width="2" d="M29 72h102v60H29zM22 55h116v19H22zM71 55h18v77"/><path stroke-width="2.4" d="M80 55C34 56 35 20 53 24c16 4 27 31 27 31Zm0 0c46 1 45-35 27-31-16 4-27 31-27 31Z"/><path stroke-width="1.4" d="m74 54-15 25m27-25 15 25"/></svg>';
@@ -72,7 +72,7 @@ const pages = [
   ['beauty.html', 'beauty', 'Belleza y accesorios', 'Explora estuches Lancôme, maquillaje y labiales. Revisa el estado, las fotos y la disponibilidad de cada artículo.', collection('beauty', 'Belleza y accesorios', 'Un toque de color, un detalle especial. Descubre maquillaje, labiales y estuches Lancôme.')],
   ['shop.html', 'shop', 'La colección', 'Toda la colección de ropa de mujer y hombre, belleza y accesorios de Under the Bow. Busca por marca, producto o talla.', collection('shop', 'La colección', 'Todos nuestros favoritos en un solo lugar. Encuentra el detalle que estabas buscando.')],
   ['product.html', 'product', 'Detalle del producto', 'Fotografías, características y disponibilidad de cada pieza de Under the Bow.', product],
-  ['how-to-buy.html', 'help', 'Cómo comprar', 'Cómo consultar disponibilidad y preparar tu solicitud de compra en Under the Bow.', help]
+  ['how-to-buy.html', 'help', 'Cómo comprar', 'Cómo consultar disponibilidad, negociar precios y preparar tu solicitud de compra en Under the Bow.', help]
 ];
 
 for (const [filename, page, title, description, content] of pages) {
