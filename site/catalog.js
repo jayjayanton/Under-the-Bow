@@ -1686,6 +1686,33 @@
       description: {"es":"Suéter masculino Covington talla M, de punto acanalado con franjas horizontales en relieve, cuello alto con cierre medio y puños y bajo tejidos. Etiqueta interior indica fabricación en Bangladesh. Se incluyen fotos del frente, etiqueta y espalda.","en":"Men's Covington size M tan ribbed sweater with horizontal raised knit bands, stand collar with half zipper, ribbed cuffs and hem. Interior label states made in Bangladesh. Front, tag and back photos included."},
       photoNote: {es:'Collage de fotografías originales de la prenda real. No se han inventado vistas no fotografiadas.', en:'Collage of actual item photographs. Unphotographed angles have not been invented.'},
       images: productImages('accessories-batch/covington-beige-ribbed-halfzip-sweater-m', [['collage.webp?v=20261203-batch-2', "Collage", "Collage"], ['original-1.webp', "Frente original", "Frente original"], ['original-2.webp', "Etiqueta original", "Etiqueta original"], ['original-3.webp', "Espalda original", "Espalda original"]])
+    },
+    {
+      id: 'tricots-raphael-charcoal-sweater-m', department: 'men', category: 'sweaters', brand: "Tricots de Raphaël",
+      name: {"es":"Suéter gris carbón de punto con líneas discretas","en":"Charcoal Knit Sweater with Subtle Lines"}, price: null, priceUnit: noUnit, size: "M",
+      color: {"es":"Gris carbón","en":"Charcoal"}, quantity: 1,
+      stock: {es: '1 disponible · precio por confirmar', en: '1 available · price to be confirmed'},
+      description: {"es":"Suéter masculino Tricots de Raphaël talla M, de manga larga y cuello redondo con ribetes acanalados. Presenta líneas tejidas discretas y puños y cintura ajustados. La etiqueta indica fabricación en China.","en":"Men's Tricots de Raphaël size M long-sleeve crewneck sweater with ribbed neckline, cuffs and hem, and subtle knitted lines. Label indicates made in China."},
+      photoNote: {es: 'Collage y fotografías originales del artículo. La vista sobre maniquí invisible todavía no está disponible; no se han inventado detalles de construcción.', en:'Collage and actual item photographs. A ghost-mannequin visualization is not yet available; no unseen details were invented.'},
+      images: productImages('mens-dec03/tricots-raphael-charcoal-sweater-m', [['collage.webp?v=20261203-men-knit-1', "Collage", "Collage"], ['original-1.webp', "Frente original", "Frente original"], ['original-2.webp', "Etiqueta de talla", "Etiqueta de talla"]])
+    },
+    {
+      id: 'dockers-colorblock-sweater-sc', department: 'men', category: 'sweaters', brand: "Dockers",
+      name: {"es":"Suéter de bloques gris, vino y camel","en":"Gray Burgundy and Camel Colorblock Sweater"}, price: null, priceUnit: noUnit, size: "S/C",
+      color: {"es":"Gris, vino y camel","en":"Gray, burgundy and camel"}, quantity: 1,
+      stock: {es: '1 disponible · precio por confirmar', en: '1 available · price to be confirmed'},
+      description: {"es":"Suéter masculino Dockers con frente en bloques de gris, vino, marrón y camel, cuello redondo y mangas largas grises. Espalda gris lisa. La etiqueta indica talla S/C, composición 100 % acrílico y fabricación en China.","en":"Men's Dockers colorblock crewneck sweater, with gray, burgundy, brown and camel front panels and long gray sleeves. Plain gray back. Label reads S/C, 100% acrylic, made in China."},
+      photoNote: {es: 'Collage y fotografías originales del artículo. La vista sobre maniquí invisible todavía no está disponible; no se han inventado detalles de construcción.', en:'Collage and actual item photographs. A ghost-mannequin visualization is not yet available; no unseen details were invented.'},
+      images: productImages('mens-dec03/dockers-colorblock-sweater-sc', [['collage.webp?v=20261203-men-knit-1', "Collage", "Collage"], ['original-1.webp', "Frente original", "Frente original"], ['original-3.webp', "Espalda original", "Espalda original"], ['original-2.webp', "Etiqueta original", "Etiqueta original"]])
+    },
+    {
+      id: 'tunnel-homme-fleece-vest-xl', department: 'men', category: 'vests', brand: "TUNNEL homme",
+      name: {"es":"Chaleco polar negro con cierre frontal","en":"Black Zip-Up Fleece Vest"}, price: null, priceUnit: noUnit, size: "XL",
+      color: {"es":"Negro","en":"Black"}, quantity: 1,
+      stock: {es: '1 disponible · precio por confirmar', en: '1 available · price to be confirmed'},
+      description: {"es":"Chaleco polar masculino TUNNEL homme talla XL, sin mangas, con cuello alto, cierre frontal completo, dos bolsillos delanteros verticales y cordón de ajuste en la parte inferior. Conserva etiqueta colgante; espalda lisa.","en":"Men's TUNNEL homme size XL sleeveless fleece vest, with stand collar, full-length zip, two vertical front pockets and adjustable drawcord at hem. Original hang tag attached; plain back."},
+      photoNote: {es: 'Collage y fotografías originales del artículo. La vista sobre maniquí invisible todavía no está disponible; no se han inventado detalles de construcción.', en:'Collage and actual item photographs. A ghost-mannequin visualization is not yet available; no unseen details were invented.'},
+      images: productImages('mens-dec03/tunnel-homme-fleece-vest-xl', [['collage.webp?v=20261203-men-knit-1', "Collage", "Collage"], ['original-1.webp', "Frente original", "Frente original"], ['original-3.webp', "Espalda original", "Espalda original"], ['original-2.webp', "Etiqueta original", "Etiqueta original"]])
     }
   ];
 
