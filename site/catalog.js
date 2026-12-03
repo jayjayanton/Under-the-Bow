@@ -461,7 +461,7 @@
       },
       confirmShelfLife: false,
       images: beautyImages('lancome-case', [
-        ['collage.webp', 'Collage', 'Collage'],
+        ['collage.png?v=20261203-beauty-brand-1', 'Collage', 'Collage'],
         ['front.webp', 'Frente', 'Front'],
         ['top.webp', 'Desde arriba', 'From above'],
         ['interior.webp', 'Interior y etiqueta', 'Interior and label']
@@ -488,7 +488,7 @@
       },
       confirmShelfLife: false,
       images: beautyImages('lancome-red-trim', [
-        ['collage.webp?v=2', 'Collage', 'Collage'],
+        ['collage.png?v=20261203-beauty-brand-1', 'Collage', 'Collage'],
         ['front.webp?v=2', 'Frente', 'Front'],
         ['top.webp', 'Desde arriba', 'From above'],
         ['interior.webp', 'Interior y etiqueta', 'Interior and label'],
@@ -508,16 +508,16 @@
       color: noColor,
       stock: {es: 'Nuevo, sin uso · 1 set', en: 'New, unused · 1 set'},
       description: {
-        es: 'Incluye una paleta de cuatro sombras y un dúo para mejillas. Los estuches tienen leves marcas superficiales. La paleta de sombras se entrega sin brocha ni aplicador. El precio ya refleja ese detalle. Vigencia por verificar antes de la compra.',
-        en: 'Includes a four-shade eyeshadow palette and a cheek duo. The cases have minor surface marks. The eyeshadow palette comes without a brush or applicator, and the price reflects that. Shelf life to be verified before purchase.'
+        es: 'Set nuevo, sin uso, con cubiertas plásticas protectoras; ha permanecido guardado durante un tiempo. Incluye una paleta de cuatro sombras y un dúo para mejillas. Se entrega sin brocha ni aplicador.',
+        en: 'New, unused set with protective plastic covers; stored for some time. Includes a four-shade eyeshadow palette and a cheek duo. No brush or applicator is included.'
       },
       photoNote: {
         es: 'Galería editada con IA a partir de fotos del set. El detalle original muestra el compartimento sin aplicador.',
         en: 'Gallery images edited with AI from photos of this set. The original close-up shows the empty applicator slot.'
       },
-      confirmShelfLife: true,
+      confirmShelfLife: false,
       images: beautyImages('lancome-makeup-set', [
-        ['collage.webp', 'Set abierto', 'Open set'],
+        ['collage.png?v=20261203-beauty-brand-1', 'Set abierto', 'Open set'],
         ['front.webp', 'Estuches cerrados', 'Closed cases'],
         ['angle.webp', 'Vista en ángulo', 'Angled view'],
         ['original.webp', 'Detalle original', 'Original close-up']
@@ -535,16 +535,16 @@
       color: noColor,
       stock: {es: 'Nuevos, sin uso · 1 dúo', en: 'New, unused · 1 duo'},
       description: {
-        es: 'Dos brillos labiales de 15 mL cada uno. Bolole es un rojo con destellos y Hallucination es un nude durazno con destellos. Precio por el dúo. Vigencia por verificar antes de la compra.',
-        en: 'Two 15 mL lip glosses. Bolole is a shimmery red and Hallucination is a shimmery peach nude. Price is for both tubes. Shelf life to be verified before purchase.'
+        es: 'Dos brillos labiales nuevos, sin uso, de 15 mL cada uno; han permanecido guardados durante un tiempo. Bolole es un rojo con destellos y Hallucination es un nude durazno con destellos. Precio por el dúo.',
+        en: 'Two new, unused lip glosses, 15 mL each; stored for some time. Bolole is a shimmery red and Hallucination is a shimmery peach nude. Price is for both tubes.'
       },
       photoNote: {
         es: 'Fotos de frente editadas con IA a partir de las fotos de los tubos. Las etiquetas se muestran en fotos originales recortadas.',
         en: 'Front views edited with AI from photos of these tubes. The label photos are cropped originals.'
       },
-      confirmShelfLife: true,
+      confirmShelfLife: false,
       images: beautyImages('lancome-juicy-tubes', [
-        ['collage.webp', 'Ambos tonos', 'Both shades'],
+        ['collage.png?v=20261203-beauty-brand-1', 'Ambos tonos', 'Both shades'],
         ['bolole.webp', 'Bolole', 'Bolole'],
         ['hallucination.webp', 'Hallucination', 'Hallucination'],
         ['bolole-label.webp', 'Etiqueta Bolole', 'Bolole label'],
@@ -561,18 +561,18 @@
       priceUnit: {es: 'c/u', en: 'each'},
       size: '',
       color: noColor,
-      stock: {es: 'Estuches en muy buen estado · 1 por tono', en: 'Cases in very good condition · 1 per shade'},
+      stock: {es: 'Nuevos, sin uso · 1 por tono', en: 'New, unused · 1 per shade'},
       description: {
-        es: 'Debut, Sugared Maple y Visionary, todos con acabado Sheen. Los estuches presentan leve desgaste en las etiquetas de la base. Son piezas de un set promocional. Vigencia por verificar antes de la compra.',
-        en: 'Debut, Sugared Maple, and Visionary, all with a Sheen finish. The labels on the bottom show slight wear. These pieces came from a promotional set. Shelf life to be verified before purchase.'
+        es: 'Labiales nuevos, sin uso; han permanecido guardados durante un tiempo. Debut, Sugared Maple y Visionary, todos con acabado Sheen. Los estuches presentan leve desgaste en las etiquetas de la base.',
+        en: 'New, unused lipsticks; stored for some time. Debut, Sugared Maple, and Visionary, all with a Sheen finish. The labels on the bottom show slight wear.'
       },
       photoNote: {
         es: 'Foto grupal editada con IA. Las etiquetas se muestran en fotos originales recortadas.',
         en: 'Group photo edited with AI. The label photos are cropped originals.'
       },
-      confirmShelfLife: true,
+      confirmShelfLife: false,
       images: beautyImages('lancome-color-design', [
-        ['trio.webp', 'Los tres tonos', 'All three shades'],
+        ['trio.png?v=20261203-beauty-brand-1', 'Los tres tonos', 'All three shades'],
         ['debut-label.webp', 'Debut', 'Debut'],
         ['sugared-maple-label.webp', 'Sugared Maple', 'Sugared Maple'],
         ['visionary-label.webp', 'Visionary', 'Visionary']

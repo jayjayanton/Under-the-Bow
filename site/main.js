@@ -146,7 +146,7 @@ const cosmeticsCopy = {
     es: {
       name: 'Set de maquillaje Lancôme de 2 piezas',
       condition: 'Nuevo, sin uso · 1 set',
-      description: 'Incluye una paleta de cuatro sombras y un dúo para mejillas. Los estuches tienen leves marcas superficiales. La paleta de sombras se entrega sin brocha ni aplicador. El precio ya refleja ese detalle.',
+      description: 'Set nuevo, sin uso, con cubiertas plásticas protectoras; ha permanecido guardado durante un tiempo. Incluye una paleta de cuatro sombras y un dúo para mejillas. Se entrega sin brocha ni aplicador.',
       price: 'US$35',
       photoNote: 'Galería editada con IA a partir de fotos del set. El detalle original muestra el compartimento sin aplicador.',
       collage: 'Set abierto', front: 'Estuches cerrados', angle: 'Vista en ángulo', original: 'Detalle original',
@@ -160,7 +160,7 @@ const cosmeticsCopy = {
     en: {
       name: 'Lancôme 2-Piece Makeup Set',
       condition: 'New, unused · 1 set',
-      description: 'Includes a four-shade eyeshadow palette and a cheek duo. The cases have minor surface marks. The eyeshadow palette comes without a brush or applicator, and the price reflects that.',
+      description: 'New, unused set with protective plastic covers; stored for some time. Includes a four-shade eyeshadow palette and a cheek duo. No brush or applicator is included.',
       price: 'US$35',
       photoNote: 'Gallery images edited with AI from photos of this set. The original close-up shows the empty applicator slot.',
       collage: 'Open set', front: 'Closed cases', angle: 'Angled view', original: 'Original close-up',
@@ -175,8 +175,8 @@ const cosmeticsCopy = {
   'lancome-color-design': {
     es: {
       name: 'Labiales Lancôme Color Design',
-      condition: 'Estuches en muy buen estado · 1 por tono',
-      description: 'Debut, Sugared Maple y Visionary, todos con acabado Sheen. Los estuches presentan leve desgaste en las etiquetas de la base. Son piezas de un set promocional.',
+      condition: 'Nuevos, sin uso · 1 por tono',
+      description: 'Labiales nuevos, sin uso; han permanecido guardados durante un tiempo. Debut, Sugared Maple y Visionary, todos con acabado Sheen. Los estuches presentan leve desgaste en las etiquetas de la base.',
       price: 'US$25 c/u',
       photoNote: 'Foto grupal editada con IA. Las etiquetas se muestran en fotos originales recortadas.',
       trio: 'Los tres tonos', debut: 'Debut', 'sugared-maple': 'Sugared Maple', visionary: 'Visionary',
@@ -189,8 +189,8 @@ const cosmeticsCopy = {
     },
     en: {
       name: 'Lancôme Color Design Lipsticks',
-      condition: 'Cases in very good condition · 1 per shade',
-      description: 'Debut, Sugared Maple, and Visionary, all with a Sheen finish. The labels on the bottom show slight wear. These pieces came from a promotional set.',
+      condition: 'New, unused · 1 per shade',
+      description: 'New, unused lipsticks; stored for some time. Debut, Sugared Maple, and Visionary, all with a Sheen finish. The labels on the bottom show slight wear.',
       price: 'US$25 each',
       photoNote: 'Group photo edited with AI. The label photos are cropped originals.',
       trio: 'All three shades', debut: 'Debut', 'sugared-maple': 'Sugared Maple', visionary: 'Visionary',
@@ -206,7 +206,7 @@ const cosmeticsCopy = {
     es: {
       name: 'Dúo de brillos labiales Lancôme Juicy Tubes',
       condition: 'Nuevos, sin uso · 1 dúo',
-      description: 'Dos brillos labiales de 15 mL cada uno. Bolole es un rojo con destellos y Hallucination es un nude durazno con destellos. Precio por el dúo.',
+      description: 'Dos brillos labiales nuevos, sin uso, de 15 mL cada uno; han permanecido guardados durante un tiempo. Bolole es un rojo con destellos y Hallucination es un nude durazno con destellos. Precio por el dúo.',
       price: 'US$25',
       photoNote: 'Fotos de frente editadas con IA a partir de las fotos de los tubos. Las etiquetas se muestran en fotos originales recortadas.',
       collage: 'Ambos tonos', bolole: 'Bolole', hallucination: 'Hallucination',
@@ -222,7 +222,7 @@ const cosmeticsCopy = {
     en: {
       name: 'Lancôme Juicy Tubes Lip Gloss Duo',
       condition: 'New, unused · 1 duo',
-      description: 'Two 15 mL lip glosses. Bolole is a shimmery red and Hallucination is a shimmery peach nude. Price is for both tubes.',
+      description: 'Two new, unused lip glosses, 15 mL each; stored for some time. Bolole is a shimmery red and Hallucination is a shimmery peach nude. Price is for both tubes.',
       price: 'US$25',
       photoNote: 'Front views edited with AI from photos of these tubes. The label photos are cropped originals.',
       collage: 'Both shades', bolole: 'Bolole', hallucination: 'Hallucination',
@@ -238,8 +238,8 @@ const cosmeticsCopy = {
   }
 };
 const cosmeticsSharedCopy = {
-  es: {views: 'Fotos del producto', inquiry: 'Consultar disponibilidad', shelfLife: 'Vigencia por verificar antes de la compra.'},
-  en: {views: 'Product photos', inquiry: 'Ask about availability', shelfLife: 'Shelf life to be verified before purchase.'}
+  es: {views: 'Fotos del producto', inquiry: 'Consultar disponibilidad'},
+  en: {views: 'Product photos', inquiry: 'Ask about availability'}
 };
 const caseSections = document.querySelectorAll('.beauty-product');
 function galleryCopy(section, language) {

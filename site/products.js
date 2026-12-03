@@ -73,8 +73,8 @@ function openPurchaseRequest(product){
  const spanish=document.documentElement.lang==='es';
  const message=product.confirmShelfLife
    ? (spanish
-     ? 'Hola, me interesa: '+item+'. ¿Podrían confirmar la disponibilidad y la vigencia del producto? Gracias.'
-     : 'Hello, I’m interested in '+item+'. Could you confirm availability and whether the product is still within its shelf life? Thank you.')
+     ? 'Hola, me interesa: '+item+'. ¿Podrían confirmar la disponibilidad, el precio total y la entrega? Gracias.'
+     : 'Hello, I’m interested in '+item+'. Could you confirm availability, the total price, and delivery? Thank you.')
    : 'Hola, quisiera comprar '+itemType+': '+item+'. ¿Sigue disponible? Por favor confirme el precio total y envíeme un enlace de pago seguro de PayPhone. Gracias.';
  let dialog=document.querySelector('#purchase-request-dialog');
  if(!dialog){dialog=document.createElement('dialog');dialog.id='purchase-request-dialog';dialog.className='purchase-dialog';document.body.append(dialog)}
@@ -82,7 +82,7 @@ function openPurchaseRequest(product){
  const title=document.createElement('h2');title.textContent=product.confirmShelfLife ? 'Consultar disponibilidad / Ask about availability' : 'Solicitar compra / Request to buy';
  const detail=document.createElement('p');detail.textContent=item;
  const note=document.createElement('p');note.textContent=product.confirmShelfLife
-   ? (spanish ? 'Consulta con la tienda la vigencia del cosmético antes de comprar.' : 'Check the product’s shelf life with the shop before purchasing.')
+   ? (spanish ? 'Confirma disponibilidad, precio y entrega con la tienda.' : 'Confirm availability, price, and delivery with the shop.')
    : 'Esta solicitud no es un pago ni reserva. Confirmaremos precio y disponibilidad antes de enviar un enlace seguro de PayPhone. No ingreses datos de tarjeta aquí.';
  const textarea=document.createElement('textarea');textarea.value=message;textarea.rows=5;textarea.setAttribute('aria-label','Mensaje de solicitud');
  const actions=document.createElement('div');actions.className='purchase-actions';

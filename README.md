@@ -22,7 +22,7 @@ Women, Men, and Beauty are separate documents, with ordinary links that work on 
 - `site/storefront.css` defines the shared responsive design.
 - `scripts/build-pages.mjs` contains page templates and shared header/footer markup. After changing templates, run `node scripts/build-pages.mjs` and commit the generated root HTML files. Catalog and stylesheet edits do not require generation.
 
-The Pages workflow continues to deploy static files from `main`. Product cards lead to full product pages; gallery controls support buttons, thumbnails, keyboard arrows, and horizontal touch gestures. Photographs edited with AI are disclosed in the catalog and individual product details. Existing product condition and cosmetic shelf-life notes are retained.
+The Pages workflow continues to deploy static files from `main`. Product cards lead to full product pages; gallery controls support buttons, thumbnails, keyboard arrows, and horizontal touch gestures. Photographs edited with AI are disclosed in the catalog and individual product details. Product condition descriptions follow the owner’s latest clarifications.
 
 ### Local backend prototype
 
@@ -106,16 +106,16 @@ For every product with a collage, put the collage first in `site/catalog.js`. Us
 
 ## Collage photography and brand standard
 
-Apply this standing rule to **all new product collages**. Use `assets/products/clothes/bebe_skirt_snakeskin_S_collage.png` as the approved reference for the level of detail and presentation: the actual brand mark, a clear size badge, complete garment views, the original label, and concise feature callouts on a clean white background.
+Apply this standing rule to **all product collages and group covers, including every beauty, makeup and accessory cover as well as clothing**. Use `assets/products/clothes/bebe_skirt_snakeskin_S_collage.png` as the approved reference for the level of branding, detail and presentation: the actual brand mark, complete product views, an original label or product-detail inset, and concise verified feature callouts on a clean white background. Adapt the view types and information badges to the product category.
 
-- Place the **original brand logo or wordmark from the item's actual label** at the top. Preserve its distinctive letterforms, proportions, spacing and colors; a generic-font rendering of the brand name does not satisfy this requirement. Do not invent an insignia, monogram or decorative brand element.
-- Add a clear size badge using the photographed label or the owner's confirmed size. Preserve exact neck/sleeve designations where provided; do not substitute a guessed size or measurement.
-- Show complete, unclipped views of the same item with consistent scale, lighting and margins. Keep the separate front, back and side images available in the gallery; the collage does not replace those files or change their order.
+- Place the **original brand logo or wordmark from the item's actual label or packaging** at the top. Preserve its distinctive letterforms, proportions, spacing and colors; a generic-font rendering of the brand name does not satisfy this requirement. Do not invent an insignia, monogram or decorative brand element.
+- For clothing, add a clear size badge using the photographed label or the owner's confirmed size. Preserve exact neck/sleeve designations where provided; do not substitute a guessed size or measurement. Beauty and makeup covers may use a verified volume, piece count or shade detail when relevant; an apparel size badge is not required.
+- Show complete, unclipped views of the same item with consistent scale, lighting and margins. Keep clothing's separate front, back and side images and beauty's existing category-appropriate individual views available in the gallery; the collage does not replace those files or change their order.
 - Include a readable close-up of the item's **original label** where the supplied references show it. Preserve whether it is a paper hangtag, printed label or sewn label. If its own label is absent or unreadable, use a genuine waistband, trim or other product-detail inset instead. A clear logo on another item may establish the shared brand mark, but must not be presented as this item's label. Do not fabricate an absent label, unreadable text, care instructions, materials or manufacturing details.
-- Include **two or three short, verified feature callouts** supported by the original photographs, readable label or the owner's explicit corrections. Highlight real details such as trim, closure, pattern or verified fabric composition; do not add unverified garment features.
-- Keep the existing category-specific photography requirements for **beauty products and socks**. This branding and detail rule does not impose apparel views on those categories. Retain any required disclosure that unseen views or fit are illustrative.
+- Include **two or three short, verified feature callouts** supported by the original photographs, readable label or the owner's explicit corrections. Highlight real details such as trim, closure, pattern, compartments, shades or verified composition; do not add unverified product claims.
+- Apply the same logo-heading and verified-detail standard to **beauty, makeup and group covers**, while retaining their category-specific photography requirements. Keep the established photography requirements for socks as well. These categories do not need apparel views or irrelevant apparel badges. Retain any required disclosure that unseen views or fit are illustrative.
 
-The current refresh covers eleven collages: the six Victoria's Secret underwear styles, the Planet Gold top, and the four men's garments. Only their collage URLs use `?v=20261203-brand-collages-1`; every separate front, back and side URL stays unchanged. The five earlier approved women's collage designs remain unchanged as established references. Product facts, prices, stock and collage-first display order are unaffected by a collage refresh.
+The current refresh covers **16 collages: 11 apparel covers and 5 beauty/makeup covers**. The apparel group contains the six Victoria's Secret underwear styles, the Planet Gold top and the four men's garments; their collage URLs retain `?v=20261203-brand-collages-1`. The five beauty covers use PNGs with `?v=20261203-beauty-brand-1`. Every separate product view remains unchanged. The five earlier approved women's collage designs remain unchanged as established references. Prices, stock and collage-first display order are unaffected. The owner's separate corrections to beauty descriptions are documented below. The exact apparel production records are in [the collage brand refresh prompts](docs/collage-brand-refresh-prompts.md); beauty records are in [the beauty collage brand refresh prompts](docs/beauty-collage-brand-refresh-prompts.md).
 
 ## First men's collection
 
@@ -156,10 +156,28 @@ The prices are upper-end **asking-price recommendations for locally available ne
 
 ## Accessory and beauty product photography
 
-Lead accessory and beauty product galleries with a collage. For branded items, include a readable close-up of the product’s own label. After the collage, provide individually selectable photos in this order:
+Lead accessory and beauty product galleries with a detailed collage or group cover headed by the actual brand logo, following the shared brand standard above. For branded items, include a readable close-up of the product’s own label or packaging where available. After the collage, provide individually selectable photos appropriate to the item in this order:
 
 1. Front view of the complete item.
 2. Top view.
 3. Interior view when the item opens and the inside helps shoppers see its lining, pockets, compartments or capacity.
 
 For individual beauty bottles, use the front-facing product photo. For a group of bottle variants, lead with a group collage and include a separate front photo of each variant.
+
+### Beauty cover refresh
+
+These five PNG covers replace only the first gallery image's `src` and `full` URLs. Each uses `?v=20261203-beauty-brand-1`, which is also the shared CSS/JavaScript cache version in all eight generated storefront pages. The remaining individual gallery views and their existing query versions stay unchanged.
+
+| Product | Cover asset |
+| --- | --- |
+| Lancôme makeup case | `assets/products/beauty/lancome-case/collage.png` |
+| Lancôme red-trim makeup case | `assets/products/beauty/lancome-red-trim/collage.png` |
+| Lancôme two-piece makeup set | `assets/products/beauty/lancome-makeup-set/collage.png` |
+| Lancôme Juicy Tubes duo | `assets/products/beauty/lancome-juicy-tubes/collage.png` |
+| Lancôme Color Design lipstick group | `assets/products/beauty/lancome-color-design/trio.png` |
+
+Preserve the catalog's existing prices and inventory quantities. The owner's latest clarification confirms that **all three cosmetic groups—the two-piece makeup set, Juicy Tubes duo and Color Design lipsticks—are unused and have been stored for some time**. Use that condition consistently in Spanish and English. Protective plastic covers are explicitly confirmed for the two-piece makeup set; do not extend that claim to the lip products. Per the owner's request, remove promotional-package assertions and validity/shelf-life-verification wording from product descriptions, inquiry messages and purchasing guidance. The three cosmetic `confirmShelfLife` flags are false. Do not replace those removed checks with unverified freshness, safety or expiry guarantees. Makeup-case accessories keep their category-appropriate descriptions and are sold empty.
+
+The makeup set contains a four-shade eyeshadow palette and a separate cheek duo, and **no brush or applicator is included**. This omission applies only to the palette set; do not add a no-brush claim to lip products. Keep the set's empty applicator compartment visible. Earlier descriptions of scratches on the makeup-set cases, or statements implying that its price reflects damage or the missing brush, are superseded by the owner's correction.
+
+Do not describe these cosmetics as pieces from a promotional set or package. That unsupported provenance assertion is removed from customer copy; preserve genuine photographed label printing such as “NOT FOR INDIVIDUAL SALE” without turning it into an added marketing claim. Keep the verified shades, finishes and visible original-label details. Color Design remains one per shade, now described as new and unused; its price and quantity remain unchanged. The exact generation prompts and reference paths are recorded in [the beauty collage brand refresh prompts](docs/beauty-collage-brand-refresh-prompts.md).
