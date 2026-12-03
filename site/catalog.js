@@ -10,6 +10,10 @@
     en: 'Catalog photos edited with AI from photographs of the garments.'
   };
   const clothingStock = {es: 'Nueva · 1 disponible', en: 'New · 1 available'};
+  const underwearNote = {
+    es: 'Visualización de catálogo sobre maniquí invisible, creada con IA a partir de las fotos originales. La forma y el ajuste mostrados son ilustrativos.',
+    en: 'Ghost-mannequin catalog visualization created with AI from the original photographs. The displayed shape and fit are illustrative.'
+  };
   const noUnit = {es: '', en: ''};
   const noColor = {es: '', en: ''};
 
@@ -157,13 +161,53 @@
         es: "Panty negro Victoria's Secret con ribete de encaje en la cintura y las aberturas de las piernas. Talla M. Disponible por unidad; hay 4 unidades en total.",
         en: "Black Victoria's Secret underwear with lace trim at the waist and leg openings. Size M. Sold individually; 4 units available in total."
       },
-      photoNote: clothingNote,
+      photoNote: underwearNote,
       confirmShelfLife: false,
       images: [
         {
-          src: clothingFolder + 'victorias_secret_lace_trim_underwear_black_M_front.png',
-          full: clothingFolder + 'victorias_secret_lace_trim_underwear_black_M_front.png',
+          src: clothingFolder + 'victorias_secret_lace_trim_underwear_black_M_front_ghost.png',
+          full: clothingFolder + 'victorias_secret_lace_trim_underwear_black_M_front_ghost.png',
           label: {es: 'Vista principal', en: 'Main view'}
+        }
+      ]
+    },
+    {
+      id: 'victorias-secret-black-logo-underwear',
+      department: 'women',
+      category: 'underwear',
+      brand: "Victoria's Secret",
+      name: {es: 'Panty negro con logo en la cintura', en: 'Black Logo-Waistband Underwear'},
+      price: 15,
+      priceUnit: {es: 'c/u', en: 'each'},
+      size: 'M',
+      color: {es: 'Negro', en: 'Black'},
+      stock: {es: 'Nuevo · 4 disponibles', en: 'New · 4 available'},
+      description: {
+        es: "Panty negro Victoria's Secret con pretina elástica de la marca y bordes lisos. Talla M. Se vende por unidad; hay 4 unidades en total.",
+        en: "Black Victoria's Secret underwear with a branded elastic waistband and plain trim. Size M. Sold individually; 4 units available in total."
+      },
+      photoNote: underwearNote,
+      confirmShelfLife: false,
+      images: [
+        {
+          src: clothingFolder + 'victorias_secret_logo_waistband_underwear_black_M_collage.png',
+          full: clothingFolder + 'victorias_secret_logo_waistband_underwear_black_M_collage.png',
+          label: {es: 'Collage', en: 'Collage'}
+        },
+        {
+          src: clothingFolder + 'victorias_secret_logo_waistband_underwear_black_M_front.png',
+          full: clothingFolder + 'victorias_secret_logo_waistband_underwear_black_M_front.png',
+          label: {es: 'Frente', en: 'Front'}
+        },
+        {
+          src: clothingFolder + 'victorias_secret_logo_waistband_underwear_black_M_back.png',
+          full: clothingFolder + 'victorias_secret_logo_waistband_underwear_black_M_back.png',
+          label: {es: 'Espalda', en: 'Back'}
+        },
+        {
+          src: clothingFolder + 'victorias_secret_logo_waistband_underwear_black_M_side.png',
+          full: clothingFolder + 'victorias_secret_logo_waistband_underwear_black_M_side.png',
+          label: {es: 'Lado', en: 'Side'}
         }
       ]
     },

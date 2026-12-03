@@ -4,7 +4,7 @@ import {dirname, resolve} from 'node:path';
 
 // The generated HTML documents are published directly by GitHub Pages.
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const version = '20261202-underwear';
+const version = '20261202-underwear-fit';
 const icon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>';
 const gift = '<svg viewBox="0 0 160 160" fill="none" stroke="currentColor" aria-hidden="true"><path stroke-width="2" d="M29 72h102v60H29zM22 55h116v19H22zM71 55h18v77"/><path stroke-width="2.4" d="M80 55C34 56 35 20 53 24c16 4 27 31 27 31Zm0 0c46 1 45-35 27-31-16 4-27 31-27 31Z"/><path stroke-width="1.4" d="m74 54-15 25m27-25 15 25"/></svg>';
 

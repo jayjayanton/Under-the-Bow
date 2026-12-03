@@ -56,6 +56,18 @@ In `site/catalog.js`, set `BOW_PURCHASE_CONFIG.sellerWhatsApp` to an approved bu
 ### Future automation (not yet implemented)
 A secure backend can track item statuses `available → held → sold`, hold expiration, authenticated admin updates, and verified provider payment callbacks/webhooks. Never embed payment API secrets or trust client-side payment confirmations on GitHub Pages. No PayPhone integration or automatic sold-out updates are currently active.
 
+## Underwear photography standard
+
+Present underwear fitted and gently stretched on an **invisible adult mannequin**, with a clear three-dimensional shape. This supersedes flat-laid product treatment. Use a clean white background, with no visible body, skin, or mannequin.
+
+- Create **four separate image outputs** for each style: collage, front, back, and side. Keep them consistent in shape, scale, lighting, and orientation.
+- Preserve the photographed garment's actual color, fabric texture, cut, seams, trim, and real waistband lettering. Do not invent labels, material claims, or size-based measurements.
+- Supplied front and back photographs may support a conservative ghost-mannequin shape and side visualization. Keep inferred structure consistent with the references, and retain the catalog's AI-edited image disclosure.
+- **Every underwear item in the current batch is size M.** Use an adult size-M fit without assigning arbitrary dimensions. Do not apply that size to future batches without confirmation.
+- Track each style's stock independently from its photographs. Multiple views do not represent multiple units, and a new style must not inherit another style's quantity.
+
+Current batch distinction: `IMG_3490` (front) and `IMG_3491` (back) show a plain black logo-waistband style, separate from the earlier lace-trim style. **Four size-M units are confirmed for each style**, for eight pairs in total.
+
 ## Accessory and beauty product photography
 
 Lead accessory and beauty product galleries with a collage. For branded items, include a readable close-up of the product’s own label. After the collage, provide individually selectable photos in this order:
