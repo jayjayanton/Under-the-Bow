@@ -137,33 +137,41 @@
         "en": "BCX black dress trousers with very subtle vertical pinstripes and flared legs. Features a wide waistband with a V-shaped front seam and two button details at the back. Size 3 confirmed by the original label. Fit, waist, and inseam have not been measured; please inquire before purchasing. Price in US dollars."
       },
       "photoNote": {
-        "es": "Fotos originales de la prenda real: frente, espalda y etiqueta BCX. No se ha generado ni reemplazado el logotipo ni se han inventado detalles de ajuste. Se ven algunas arrugas y pelusas propias de las fotos.",
-        "en": "Original photographs of the actual trousers: front, back, and BCX label. No brand mark or fit details were generated or replaced. Some creases and lint are visible in the source photos."
+        "es": "Cuatro imágenes del catálogo en el orden collage, frente, espalda y lado ilustrativo. Las vistas sobre fondo blanco se prepararon a partir de las fotografías originales; el lado es una proyección ilustrativa, no una foto de costado. El collage incluye la etiqueta BCX auténtica, fotografiada, con talla 3. No se reconstruyeron letras ni logos ni se inventaron costuras, medidas o estado de conservación.",
+        "en": "Four catalog images in collage, front, back, and illustrative-side order. The white-background views were prepared from original photographs; the side is an illustrative projection, not a photographed side view. The collage includes the genuine photographed BCX size-3 label. No letters or logos were reconstructed and no unseen seams, measurements, or condition were invented."
       },
       "confirmShelfLife": false,
       "images": [
         {
-          "src": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_front.jpeg",
-          "full": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_front.jpeg",
+          "src": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_collage.webp",
+          "full": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_collage.webp",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_front.webp",
+          "full": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_front.webp",
           "label": {
             "es": "Frente",
             "en": "Front"
           }
         },
         {
-          "src": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_back.jpeg",
-          "full": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_back.jpeg",
+          "src": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_back.webp",
+          "full": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_back.webp",
           "label": {
             "es": "Espalda",
             "en": "Back"
           }
         },
         {
-          "src": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_label.jpeg",
-          "full": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_label.jpeg",
+          "src": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_side.webp",
+          "full": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_side.webp",
           "label": {
-            "es": "Etiqueta BCX · talla 3",
-            "en": "BCX label · size 3"
+            "es": "Lado ilustrativo",
+            "en": "Illustrative side view"
           }
         }
       ]

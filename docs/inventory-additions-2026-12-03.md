@@ -1,6 +1,6 @@
 # Under the Bow · December 3, 2026 inventory additions
 
-Four newly photographed, single-unit items were added using the owner's original images. The image processing consists of resized WebP copies, rotation of the two cardholder photographs for legibility, and editorial collages assembled from those unchanged photos. No brand logo or woven-label lettering was generated or replaced.
+Four newly photographed, single-unit items were added using the owner's original images. For the three earlier arrivals, the photo processing consists of resized WebP copies, rotation of the cardholder photographs and editorial collages assembled from original photographs. The BCX addition has four separate photo-derived studio-white product images, including a marked illustrative side perspective. No brand logo or woven-label lettering was generated or replaced.
 
 | Item | Confirmed size | Original source photographs | Public product ID |
 | --- | --- | --- | --- |
@@ -15,7 +15,7 @@ Four newly photographed, single-unit items were added using the owner's original
 
 ## BCX trouser listing
 
-The black BCX flared dress trousers are listed for **US$45**, one unit, size **3** according to the original tag. Fine dark pinstripes, a V-seamed front waistband and two button details on the rear are visible. The source photos show some wrinkles and lint. We have not inferred fabric composition, condition as new, or precise measurements. Product views are the owner's three unchanged original JPEG photographs committed as front, back, and label under `assets/products/clothes/`.
+The black BCX flared dress trousers are listed for **US$45**, one unit, size **3** according to the original tag. Fine dark pinstripes, a V-seamed front waistband and two button details on the rear are visible. The source photos show some wrinkles and lint. We have not inferred fabric composition, condition as new, or precise measurements. The three unedited source JPEGs remain archived in `assets/products/clothes/` for authenticity. The actual public gallery now uses exactly **four separate white-background WebP images** under the same folder, ordered **collage → front → back → illustrative side**. The collage has the **photographed BCX wordmark and size-3 label** (no regenerated logo); the side is a geometric, illustrative perspective inferred from the supplied front photograph, not evidence of unseen side construction. The garment cutouts are photo-derived, without invented condition, pocket placement or sizing measurements.
 
 ## Selling prices
 
