@@ -130,7 +130,9 @@
     ? `<p class="product-brand">${escape(product.brand)}</p>`
     : '';
 
+  const displayGallery = product => product?.galleryImages || product?.images || [];
   function primaryImageIndex(product, variant) {
+    if (product?.galleryImages) return product.galleryVariantIndices?.[variant?.id] ?? product.galleryPrimaryIndex ?? 0;
     const index = variant?.imageIndex;
     return Number.isInteger(index) && product?.images[index] ? index : (product?.primaryImageIndex ?? 0);
   }
@@ -408,7 +410,7 @@
       }
       row.querySelectorAll('a').forEach(link => { link.href = href; });
       const image = row.querySelector('.cart-item-image');
-      const photo = product.images[primaryImageIndex(product, variant)].src;
+      const photo = displayGallery(product)[primaryImageIndex(product, variant)].src;
       if (image.getAttribute('src') !== photo) image.src = photo;
       row.querySelector('.cart-item-name').textContent = name;
       row.querySelector('.cart-item-meta').textContent = metadata;
@@ -518,15 +520,14 @@
     });
   }
 
-  // Underwear galleries store the details collage first, followed by the approved garment views.
-  const underwearViews = ['viewCollage', 'viewFront', 'viewBack', 'viewSide'];
-  const gallerySize = product => product.galleryViewCount ?? product.images.length;
+  // Individual product views and detail photographs are the visible gallery.
+  const gallerySize = product => displayGallery(product).length;
   const displaySize = product => local(product.sizeDisplay) || product.size;
   function productCard(product) {
     const name = local(product.name);
     const underwear = product.category === 'underwear';
     const tier = underwear ? underwearOfferFor(product) : null;
-    const previewImage = product.images[primaryImageIndex(product)];
+    const previewImage = displayGallery(product)[primaryImageIndex(product)];
     const photoCount = gallerySize(product);
     const metadata = [product.size ? t('size') + ' ' + displaySize(product) : '', local(product.color)].filter(Boolean).join(' · ');
     const cartAction = product.variants?.length
@@ -724,7 +725,7 @@
     if (views.length === 1) return '';
     const underwear = product.category === 'underwear';
     const tiles = views.map((image, index) => {
-      const label = underwear && underwearViews[index] ? t(underwearViews[index]) : local(image.label);
+      const label = local(image.label);
       return `<button type="button" class="product-view${underwear ? ' underwear-view' : ''}" data-image-index="${index}" aria-pressed="${index === imageIndex}">
         <img src="${escape(image.src)}" alt="" loading="lazy" decoding="async" width="360" height="260"><span>${index + 1}. ${escape(label)}</span></button>`;
     });
@@ -733,7 +734,7 @@
   }
 
   function photoDetails(product) {
-    const evidence = product.images.slice(gallerySize(product));
+    const evidence = product.galleryEvidence || product.images.slice(product.galleryViewCount ?? product.images.length);
     const links = evidence.map(image => `<li><a href="${escape(image.full)}" target="_blank" rel="noopener noreferrer">${escape(local(image.label))}</a></li>`).join('');
     return `<details class="detail-disclosure"><summary>${t('photoDetails')}</summary><p>${escape(local(product.photoNote))}</p>
       ${links ? `<ul class="photo-sources">${links}</ul>` : ''}</details>`;
@@ -755,7 +756,7 @@
     $('meta[name="description"]').content = local(product.description);
     $(`[data-nav="${navKey}"]`)?.setAttribute('aria-current', 'page');
     const breadcrumb = `<nav class="breadcrumbs" aria-label="${t('breadcrumbs')}"><a href="./">${t('home')}</a><span aria-hidden="true">/</span><a href="${departmentURL}">${t(department)}</a><span aria-hidden="true">/</span>${product.category === 'underwear' ? `<a href="underwear.html">${t('underwear')}</a><span aria-hidden="true">/</span>` : ''}<span aria-current="page">${escape(name)}</span></nav>`;
-    const views = product.images.slice(0, gallerySize(product));
+    const views = displayGallery(product);
     const gallery = productGallery(product, views);
     const board = photoBoard(product, views);
     const underwear = product.category === 'underwear';

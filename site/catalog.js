@@ -134,6 +134,2601 @@
     });
   }
 
+
+  // Gallery presentation is separate from the legacy source array; existing purchase
+  // metadata and variant image indices continue to refer to the original photographs.
+  // Crops are built from the committed source image at deployment; no new AI imagery.
+  const galleryDetailSources = {
+    "ann-navy-pleated-v": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/ann-navy-pleated-v/detail-1.webp",
+          "full": "assets/products/gallery-details/ann-navy-pleated-v/detail-1.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/clothes/ann-navy-pleated-v/collage.webp",
+            "rect": [
+              0.110849,
+              0.658203,
+              0.271226,
+              0.816406
+            ]
+          }
+        }
+      ]
+    },
+    "ann-petite-blue-tab-blouse": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/ann-petite-blue-tab-blouse/detail-1.webp",
+          "full": "assets/products/gallery-details/ann-petite-blue-tab-blouse/detail-1.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/clothes/ann-petite-blue-tab-blouse/collage.webp",
+            "rect": [
+              0.099057,
+              0.658203,
+              0.283019,
+              0.816406
+            ]
+          }
+        }
+      ]
+    },
+    "ann-plum-gold-brushstroke": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/ann-plum-gold-brushstroke/detail-1.webp",
+          "full": "assets/products/gallery-details/ann-plum-gold-brushstroke/detail-1.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/clothes/ann-plum-gold-brushstroke/collage.webp",
+            "rect": [
+              0.113208,
+              0.658203,
+              0.268868,
+              0.816406
+            ]
+          }
+        }
+      ]
+    },
+    "jones-collection-fuchsia-draped-top": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/jones-collection-fuchsia-draped-top/detail-1.webp",
+          "full": "assets/products/gallery-details/jones-collection-fuchsia-draped-top/detail-1.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/clothes/jones-collection-fuchsia-draped-top/collage.webp",
+            "rect": [
+              0.054245,
+              0.683594,
+              0.330189,
+              0.785156
+            ]
+          }
+        }
+      ]
+    },
+    "jones-collection-black-sequin-top": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/jones-collection-black-sequin-top/detail-1.webp",
+          "full": "assets/products/gallery-details/jones-collection-black-sequin-top/detail-1.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/clothes/jones-collection-black-sequin-top/collage.webp",
+            "rect": [
+              0.054245,
+              0.669922,
+              0.330189,
+              0.798828
+            ]
+          }
+        }
+      ]
+    },
+    "nyco-knit-cuff-blouse": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/nyco-knit-cuff-blouse/detail-1.webp",
+          "full": "assets/products/gallery-details/nyco-knit-cuff-blouse/detail-1.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/clothes/nyco-knit-cuff-blouse/collage.webp",
+            "rect": [
+              0.066038,
+              0.697266,
+              0.365566,
+              0.763672
+            ]
+          }
+        }
+      ]
+    },
+    "ann-taylor-abstract-top": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/ann-taylor-abstract-top/detail-1.webp",
+          "full": "assets/products/gallery-details/ann-taylor-abstract-top/detail-1.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/clothes/ann-taylor-abstract-top/collage.webp",
+            "rect": [
+              0.153659,
+              0.667969,
+              0.358537,
+              0.830078
+            ]
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/ann-taylor-abstract-top/detail-2.webp",
+          "full": "assets/products/gallery-details/ann-taylor-abstract-top/detail-2.webp",
+          "label": {
+            "es": "Detalle del estampado",
+            "en": "Print detail"
+          },
+          "crop": {
+            "source": "assets/products/clothes/ann-taylor-abstract-top/collage.webp",
+            "rect": [
+              0.641463,
+              0.669922,
+              0.843902,
+              0.830078
+            ]
+          }
+        }
+      ]
+    },
+    "jones-new-york-signature-black-white": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/jones-new-york-signature-black-white/detail-1.webp",
+          "full": "assets/products/gallery-details/jones-new-york-signature-black-white/detail-1.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/clothes/jones-new-york-signature-black-white/collage.webp",
+            "rect": [
+              0.24878,
+              0.65625,
+              0.426829,
+              0.796875
+            ]
+          }
+        }
+      ]
+    },
+    "st-johns-bay-striped-sweater": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/st-johns-bay-striped-sweater/detail-1.webp",
+          "full": "assets/products/gallery-details/st-johns-bay-striped-sweater/detail-1.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/clothes/st-johns-bay-striped-sweater/collage.webp",
+            "rect": [
+              0.193359,
+              0.761719,
+              0.380859,
+              0.882813
+            ]
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/st-johns-bay-striped-sweater/detail-2.webp",
+          "full": "assets/products/gallery-details/st-johns-bay-striped-sweater/detail-2.webp",
+          "label": {
+            "es": "Detalle del tejido",
+            "en": "Fabric detail"
+          },
+          "crop": {
+            "source": "assets/products/clothes/st-johns-bay-striped-sweater/collage.webp",
+            "rect": [
+              0.753906,
+              0.765625,
+              0.863281,
+              0.875
+            ]
+          }
+        }
+      ]
+    },
+    "c9-purple-waist-pants": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/c9-purple-waist-pants/detail-1.webp",
+          "full": "assets/products/gallery-details/c9-purple-waist-pants/detail-1.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/clothes/c9-purple-waist-pants/collage.webp",
+            "rect": [
+              0.25122,
+              0.710938,
+              0.421951,
+              0.847656
+            ]
+          }
+        }
+      ]
+    },
+    "levis-demi-curve-jeans": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/levis-demi-curve-jeans/detail-1.webp",
+          "full": "assets/products/gallery-details/levis-demi-curve-jeans/detail-1.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/clothes/levis-demi-curve-jeans/collage.webp",
+            "rect": [
+              0.35363,
+              0.697266,
+              0.686183,
+              0.769531
+            ]
+          }
+        }
+      ]
+    },
+    "ann-taylor-plum-top": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/ann-taylor-plum-top/detail-1.webp",
+          "full": "assets/products/gallery-details/ann-taylor-plum-top/detail-1.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/clothes/ann-taylor-plum-top/collage.webp",
+            "rect": [
+              0.153659,
+              0.669922,
+              0.360976,
+              0.833984
+            ]
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/ann-taylor-plum-top/detail-2.webp",
+          "full": "assets/products/gallery-details/ann-taylor-plum-top/detail-2.webp",
+          "label": {
+            "es": "Detalle de costura",
+            "en": "Seam detail"
+          },
+          "crop": {
+            "source": "assets/products/clothes/ann-taylor-plum-top/collage.webp",
+            "rect": [
+              0.639024,
+              0.669922,
+              0.846341,
+              0.833984
+            ]
+          }
+        }
+      ]
+    },
+    "princess-graphic-tee": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/princess-graphic-tee/detail-1.webp",
+          "full": "assets/products/gallery-details/princess-graphic-tee/detail-1.webp",
+          "label": {
+            "es": "Detalle del estampado frontal",
+            "en": "Front graphic detail"
+          },
+          "crop": {
+            "source": "assets/products/clothes/princess-tee/collage.webp",
+            "rect": [
+              0.658537,
+              0.658203,
+              0.94878,
+              0.779297
+            ]
+          }
+        }
+      ]
+    },
+    "circo-red-skirt": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/circo-red-skirt/detail-1.webp",
+          "full": "assets/products/gallery-details/circo-red-skirt/detail-1.webp",
+          "label": {
+            "es": "Detalle del lazo",
+            "en": "Bow detail"
+          },
+          "crop": {
+            "source": "assets/products/clothes/circo-red-skirt/collage.webp",
+            "rect": [
+              0.048828,
+              0.855469,
+              0.126953,
+              0.935547
+            ]
+          }
+        }
+      ]
+    },
+    "jenni-check-lounge-pants": {
+      "extra": [
+        {
+          "src": "assets/products/clothes/jenni-check-lounge/label.webp",
+          "full": "assets/products/clothes/jenni-check-lounge/label.webp",
+          "label": {
+            "es": "Etiqueta original",
+            "en": "Original label"
+          }
+        }
+      ]
+    },
+    "bcx-black-pinstripe-flared-trousers-size-3": {
+      "extra": [
+        {
+          "src": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_label.jpeg",
+          "full": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_label.jpeg",
+          "label": {
+            "es": "Etiqueta original",
+            "en": "Original label"
+          }
+        }
+      ],
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/bcx-black-pinstripe-flared-trousers-size-3/detail-1.webp",
+          "full": "assets/products/gallery-details/bcx-black-pinstripe-flared-trousers-size-3/detail-1.webp",
+          "label": {
+            "es": "Detalle del cierre",
+            "en": "Fastening detail"
+          },
+          "crop": {
+            "source": "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_collage.webp",
+            "rect": [
+              0.795122,
+              0.525391,
+              0.958537,
+              0.644531
+            ]
+          }
+        }
+      ]
+    },
+    "bebe-leopard-side-zip-skirt": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/bebe-leopard-side-zip-skirt/detail-1.webp",
+          "full": "assets/products/gallery-details/bebe-leopard-side-zip-skirt/detail-1.webp",
+          "label": {
+            "es": "Detalle del cierre",
+            "en": "Fastening detail"
+          },
+          "crop": {
+            "source": "assets/products/clothes/bebe_leopard_side_zip_skirt_S_collage.webp",
+            "rect": [
+              0.361328,
+              0.855469,
+              0.441406,
+              0.935547
+            ]
+          }
+        }
+      ]
+    },
+    "bebe-abstract-print-skirt-m": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/bebe-abstract-print-skirt-m/detail-1.webp",
+          "full": "assets/products/gallery-details/bebe-abstract-print-skirt-m/detail-1.webp",
+          "label": {
+            "es": "Detalle de la pretina",
+            "en": "Waistband detail"
+          },
+          "crop": {
+            "source": "assets/products/clothes/bebe_abstract_print_skirt_M_collage.webp",
+            "rect": [
+              0.359375,
+              0.855469,
+              0.441406,
+              0.935547
+            ]
+          }
+        }
+      ]
+    },
+    "victorias-secret-new-york-heart-cardholder": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/victorias-secret-new-york-heart-cardholder/detail-1.webp",
+          "full": "assets/products/gallery-details/victorias-secret-new-york-heart-cardholder/detail-1.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/accessories/vs_pink_cardholder_collage.webp",
+            "rect": [
+              0.707317,
+              0.636719,
+              0.890244,
+              0.78125
+            ]
+          }
+        }
+      ]
+    },
+    "old-navy-magenta-floral-bikini-set": {
+      "extra": [
+        {
+          "src": "assets/products/source-details/old-navy-floral-bikini-original-label.png",
+          "full": "assets/products/source-details/old-navy-floral-bikini-original-label.png",
+          "label": {
+            "es": "Etiqueta original",
+            "en": "Original label"
+          }
+        }
+      ]
+    },
+    "decree-red-brown-floral-bikini-set": {
+      "extra": [
+        {
+          "src": "assets/products/source-details/decree-bikini-original-label-upright.png",
+          "full": "assets/products/source-details/decree-bikini-original-label-upright.png",
+          "label": {
+            "es": "Etiqueta original",
+            "en": "Original label"
+          }
+        },
+        {
+          "src": "assets/products/source-details/decree-bikini-brand-tag-upright.png",
+          "full": "assets/products/source-details/decree-bikini-brand-tag-upright.png",
+          "label": {
+            "es": "Detalle de la prenda · foto original",
+            "en": "Garment detail · original photo"
+          }
+        }
+      ]
+    },
+    "old-navy-brown-string-bikini-set": {
+      "extra": [
+        {
+          "src": "assets/products/source-details/old-navy-brown-bikini-original-label.png",
+          "full": "assets/products/source-details/old-navy-brown-bikini-original-label.png",
+          "label": {
+            "es": "Etiqueta original",
+            "en": "Original label"
+          }
+        }
+      ]
+    },
+    "american-eagle-favorite-t-long-sleeve": {
+      "extra": [
+        {
+          "src": "assets/products/source-details/american-eagle-favorite-t-label.png",
+          "full": "assets/products/source-details/american-eagle-favorite-t-label.png",
+          "label": {
+            "es": "Etiqueta original",
+            "en": "Original label"
+          }
+        }
+      ]
+    },
+    "american-eagle-striped-racerback-tank": {
+      "extra": [
+        {
+          "src": "assets/products/source-details/american-eagle-racerback-label.png",
+          "full": "assets/products/source-details/american-eagle-racerback-label.png",
+          "label": {
+            "es": "Etiqueta original",
+            "en": "Original label"
+          }
+        },
+        {
+          "src": "assets/products/source-details/american-eagle-racerback-size-tag.png",
+          "full": "assets/products/source-details/american-eagle-racerback-size-tag.png",
+          "label": {
+            "es": "Detalle de la prenda · foto original",
+            "en": "Garment detail · original photo"
+          }
+        }
+      ]
+    },
+    "southpole-red-lace-up-top": {
+      "extra": [
+        {
+          "src": "assets/products/source-details/southpole-original-label.png",
+          "full": "assets/products/source-details/southpole-original-label.png",
+          "label": {
+            "es": "Etiqueta original",
+            "en": "Original label"
+          }
+        },
+        {
+          "src": "assets/products/source-details/southpole-original-chest-print.png",
+          "full": "assets/products/source-details/southpole-original-chest-print.png",
+          "label": {
+            "es": "Detalle de la prenda · foto original",
+            "en": "Garment detail · original photo"
+          }
+        }
+      ]
+    },
+    "bebe-red-slashed-back-top": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/bebe-red-slashed-back-top/detail-1.webp",
+          "full": "assets/products/gallery-details/bebe-red-slashed-back-top/detail-1.webp",
+          "label": {
+            "es": "Detalle del diseño",
+            "en": "Design detail"
+          },
+          "crop": {
+            "source": "assets/products/clothes/2b_bebe_slashed_back_top_red_L_collage.webp",
+            "rect": [
+              0.106195,
+              0.748047,
+              0.214602,
+              0.845703
+            ]
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/bebe-red-slashed-back-top/detail-2.webp",
+          "full": "assets/products/gallery-details/bebe-red-slashed-back-top/detail-2.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/clothes/2b_bebe_slashed_back_top_red_L_collage.webp",
+            "rect": [
+              0.420354,
+              0.748047,
+              0.49115,
+              0.845703
+            ]
+          }
+        }
+      ]
+    },
+    "bebe-white-slashed-back-top": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/bebe-white-slashed-back-top/detail-1.webp",
+          "full": "assets/products/gallery-details/bebe-white-slashed-back-top/detail-1.webp",
+          "label": {
+            "es": "Detalle del diseño",
+            "en": "Design detail"
+          },
+          "crop": {
+            "source": "assets/products/clothes/2b_bebe_slashed_back_top_white_L_collage.webp",
+            "rect": [
+              0.106195,
+              0.748047,
+              0.214602,
+              0.845703
+            ]
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/bebe-white-slashed-back-top/detail-2.webp",
+          "full": "assets/products/gallery-details/bebe-white-slashed-back-top/detail-2.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/clothes/2b_bebe_slashed_back_top_white_L_collage.webp",
+            "rect": [
+              0.415929,
+              0.748047,
+              0.495575,
+              0.845703
+            ]
+          }
+        }
+      ]
+    },
+    "american-eagle-marled-knit-top": {
+      "extra": [
+        {
+          "src": "assets/products/source-details/american-eagle-knit-label.png",
+          "full": "assets/products/source-details/american-eagle-knit-label.png",
+          "label": {
+            "es": "Etiqueta original",
+            "en": "Original label"
+          }
+        }
+      ]
+    },
+    "bebe-white-pinstripe-trousers": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/bebe-white-pinstripe-trousers/detail-1.webp",
+          "full": "assets/products/gallery-details/bebe-white-pinstripe-trousers/detail-1.webp",
+          "label": {
+            "es": "Detalle del bolsillo",
+            "en": "Pocket detail"
+          },
+          "crop": {
+            "source": "assets/products/clothes/2b_bebe_pinstripe_trousers_white_M_collage.webp",
+            "rect": [
+              0.106195,
+              0.748047,
+              0.214602,
+              0.845703
+            ]
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/bebe-white-pinstripe-trousers/detail-2.webp",
+          "full": "assets/products/gallery-details/bebe-white-pinstripe-trousers/detail-2.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/clothes/2b_bebe_pinstripe_trousers_white_M_collage.webp",
+            "rect": [
+              0.420354,
+              0.748047,
+              0.493363,
+              0.845703
+            ]
+          }
+        }
+      ]
+    },
+    "bebe-white-studded-cutout-top": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/bebe-white-studded-cutout-top/detail-1.webp",
+          "full": "assets/products/gallery-details/bebe-white-studded-cutout-top/detail-1.webp",
+          "label": {
+            "es": "Detalle de los adornos",
+            "en": "Embellishment detail"
+          },
+          "crop": {
+            "source": "assets/products/clothes/2b_bebe_studded_cutout_top_white_S_collage.webp",
+            "rect": [
+              0.106195,
+              0.748047,
+              0.214602,
+              0.845703
+            ]
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/bebe-white-studded-cutout-top/detail-2.webp",
+          "full": "assets/products/gallery-details/bebe-white-studded-cutout-top/detail-2.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/clothes/2b_bebe_studded_cutout_top_white_S_collage.webp",
+            "rect": [
+              0.415929,
+              0.748047,
+              0.497788,
+              0.845703
+            ]
+          }
+        }
+      ]
+    },
+    "bebe-black-studded-cutout-top": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/bebe-black-studded-cutout-top/detail-1.webp",
+          "full": "assets/products/gallery-details/bebe-black-studded-cutout-top/detail-1.webp",
+          "label": {
+            "es": "Detalle de los adornos",
+            "en": "Embellishment detail"
+          },
+          "crop": {
+            "source": "assets/products/clothes/2b_bebe_studded_cutout_top_black_M_collage.webp",
+            "rect": [
+              0.106195,
+              0.748047,
+              0.214602,
+              0.845703
+            ]
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/bebe-black-studded-cutout-top/detail-2.webp",
+          "full": "assets/products/gallery-details/bebe-black-studded-cutout-top/detail-2.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/clothes/2b_bebe_studded_cutout_top_black_M_collage.webp",
+            "rect": [
+              0.415929,
+              0.748047,
+              0.497788,
+              0.845703
+            ]
+          }
+        }
+      ]
+    },
+    "pink-vneck-tshirt": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/pink-vneck-tshirt/detail-1.webp",
+          "full": "assets/products/gallery-details/pink-vneck-tshirt/detail-1.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/clothes/victorias_secret_pink_tshirt_white_L_collage.webp",
+            "rect": [
+              0.15122,
+              0.636719,
+              0.365854,
+              0.8125
+            ]
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/pink-vneck-tshirt/detail-2.webp",
+          "full": "assets/products/gallery-details/pink-vneck-tshirt/detail-2.webp",
+          "label": {
+            "es": "Detalle del estampado",
+            "en": "Print detail"
+          },
+          "crop": {
+            "source": "assets/products/clothes/victorias_secret_pink_tshirt_white_L_collage.webp",
+            "rect": [
+              0.634146,
+              0.636719,
+              0.85122,
+              0.8125
+            ]
+          }
+        }
+      ]
+    },
+    "bebe-snakeskin-skirt": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/bebe-snakeskin-skirt/detail-1.webp",
+          "full": "assets/products/gallery-details/bebe-snakeskin-skirt/detail-1.webp",
+          "label": {
+            "es": "Detalle de los adornos",
+            "en": "Embellishment detail"
+          },
+          "crop": {
+            "source": "assets/products/clothes/bebe_skirt_snakeskin_S_collage.webp",
+            "rect": [
+              0.106195,
+              0.748047,
+              0.214602,
+              0.845703
+            ]
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/bebe-snakeskin-skirt/detail-2.webp",
+          "full": "assets/products/gallery-details/bebe-snakeskin-skirt/detail-2.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/clothes/bebe_skirt_snakeskin_S_collage.webp",
+            "rect": [
+              0.409292,
+              0.748047,
+              0.506637,
+              0.845703
+            ]
+          }
+        }
+      ]
+    },
+    "bebe-sequin-top": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/bebe-sequin-top/detail-1.webp",
+          "full": "assets/products/gallery-details/bebe-sequin-top/detail-1.webp",
+          "label": {
+            "es": "Detalle de los adornos",
+            "en": "Embellishment detail"
+          },
+          "crop": {
+            "source": "assets/products/clothes/2b_bebe_sequin_tube_top_red_S_collage.webp",
+            "rect": [
+              0.106195,
+              0.748047,
+              0.214602,
+              0.845703
+            ]
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/bebe-sequin-top/detail-2.webp",
+          "full": "assets/products/gallery-details/bebe-sequin-top/detail-2.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/clothes/2b_bebe_sequin_tube_top_red_S_collage.webp",
+            "rect": [
+              0.411504,
+              0.748047,
+              0.502212,
+              0.845703
+            ]
+          }
+        }
+      ]
+    },
+    "papaya-peplum-top": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/papaya-peplum-top/detail-1.webp",
+          "full": "assets/products/gallery-details/papaya-peplum-top/detail-1.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/clothes/papaya_peplum_top_coral_red_S_collage.webp",
+            "rect": [
+              0.17759,
+              0.787109,
+              0.391121,
+              0.871094
+            ]
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/papaya-peplum-top/detail-2.webp",
+          "full": "assets/products/gallery-details/papaya-peplum-top/detail-2.webp",
+          "label": {
+            "es": "Detalle del estampado",
+            "en": "Print detail"
+          },
+          "crop": {
+            "source": "assets/products/clothes/papaya_peplum_top_coral_red_S_collage.webp",
+            "rect": [
+              0.486258,
+              0.777344,
+              0.598309,
+              0.880859
+            ]
+          }
+        }
+      ]
+    },
+    "xoxo-animal-print-top": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/xoxo-animal-print-top/detail-1.webp",
+          "full": "assets/products/gallery-details/xoxo-animal-print-top/detail-1.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/clothes/xoxo_animal_print_top_red_black_M_collage.webp",
+            "rect": [
+              0.211416,
+              0.769531,
+              0.357294,
+              0.886719
+            ]
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/xoxo-animal-print-top/detail-2.webp",
+          "full": "assets/products/gallery-details/xoxo-animal-print-top/detail-2.webp",
+          "label": {
+            "es": "Detalle del estampado",
+            "en": "Print detail"
+          },
+          "crop": {
+            "source": "assets/products/clothes/xoxo_animal_print_top_red_black_M_collage.webp",
+            "rect": [
+              0.490486,
+              0.777344,
+              0.598309,
+              0.878906
+            ]
+          }
+        }
+      ]
+    },
+    "planet-gold-strapless-top": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/planet-gold-strapless-top/detail-1.webp",
+          "full": "assets/products/gallery-details/planet-gold-strapless-top/detail-1.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/clothes/planet_gold_couture_strapless_top_black_S_collage.webp",
+            "rect": [
+              0.188161,
+              0.769531,
+              0.382664,
+              0.886719
+            ]
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/planet-gold-strapless-top/detail-2.webp",
+          "full": "assets/products/gallery-details/planet-gold-strapless-top/detail-2.webp",
+          "label": {
+            "es": "Detalle del cuello",
+            "en": "Neckline detail"
+          },
+          "crop": {
+            "source": "assets/products/clothes/planet_gold_couture_strapless_top_black_S_collage.webp",
+            "rect": [
+              0.488372,
+              0.777344,
+              0.598309,
+              0.880859
+            ]
+          }
+        }
+      ]
+    },
+    "victorias-secret-navy-logo-underwear": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/victorias-secret-navy-logo-underwear/detail-1.webp",
+          "full": "assets/products/gallery-details/victorias-secret-navy-logo-underwear/detail-1.webp",
+          "label": {
+            "es": "Detalle de la pretina",
+            "en": "Waistband detail"
+          },
+          "crop": {
+            "source": "assets/products/clothes/victorias_secret_logo_waistband_underwear_navy_M_collage.webp",
+            "rect": [
+              0.107317,
+              0.636719,
+              0.317073,
+              0.804688
+            ]
+          }
+        }
+      ]
+    },
+    "victorias-secret-white-lace-underwear": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/victorias-secret-white-lace-underwear/detail-1.webp",
+          "full": "assets/products/gallery-details/victorias-secret-white-lace-underwear/detail-1.webp",
+          "label": {
+            "es": "Detalle del encaje",
+            "en": "Lace detail"
+          },
+          "crop": {
+            "source": "assets/products/clothes/victorias_secret_lace_trim_underwear_white_M_collage.webp",
+            "rect": [
+              0.107317,
+              0.636719,
+              0.317073,
+              0.804688
+            ]
+          }
+        }
+      ]
+    },
+    "victorias-secret-heart-print-underwear": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/victorias-secret-heart-print-underwear/detail-1.webp",
+          "full": "assets/products/gallery-details/victorias-secret-heart-print-underwear/detail-1.webp",
+          "label": {
+            "es": "Detalle del estampado",
+            "en": "Print detail"
+          },
+          "crop": {
+            "source": "assets/products/clothes/victorias_secret_heart_print_underwear_blush_M_collage.webp",
+            "rect": [
+              0.107317,
+              0.636719,
+              0.317073,
+              0.804688
+            ]
+          }
+        }
+      ]
+    },
+    "victorias-secret-pink-logo-underwear": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/victorias-secret-pink-logo-underwear/detail-1.webp",
+          "full": "assets/products/gallery-details/victorias-secret-pink-logo-underwear/detail-1.webp",
+          "label": {
+            "es": "Detalle de la pretina",
+            "en": "Waistband detail"
+          },
+          "crop": {
+            "source": "assets/products/clothes/victorias_secret_logo_waistband_underwear_pink_M_collage.webp",
+            "rect": [
+              0.107317,
+              0.636719,
+              0.317073,
+              0.804688
+            ]
+          }
+        }
+      ]
+    },
+    "victorias-secret-black-lace-underwear": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/victorias-secret-black-lace-underwear/detail-1.webp",
+          "full": "assets/products/gallery-details/victorias-secret-black-lace-underwear/detail-1.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/clothes/victorias_secret_lace_trim_underwear_black_M_collage.webp",
+            "rect": [
+              0.107317,
+              0.636719,
+              0.317073,
+              0.804688
+            ]
+          }
+        }
+      ]
+    },
+    "victorias-secret-black-logo-underwear": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/victorias-secret-black-logo-underwear/detail-1.webp",
+          "full": "assets/products/gallery-details/victorias-secret-black-logo-underwear/detail-1.webp",
+          "label": {
+            "es": "Detalle de la pretina",
+            "en": "Waistband detail"
+          },
+          "crop": {
+            "source": "assets/products/clothes/victorias_secret_logo_waistband_underwear_black_M_collage.webp",
+            "rect": [
+              0.107317,
+              0.636719,
+              0.317073,
+              0.804688
+            ]
+          }
+        }
+      ]
+    },
+    "merona-striped-polo": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/merona-striped-polo/detail-1.webp",
+          "full": "assets/products/gallery-details/merona-striped-polo/detail-1.webp",
+          "label": {
+            "es": "Detalle del cuello",
+            "en": "Neckline detail"
+          },
+          "crop": {
+            "source": "assets/products/clothes/merona_striped_polo_navy_L_collage.webp",
+            "rect": [
+              0.106195,
+              0.748047,
+              0.214602,
+              0.845703
+            ]
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/merona-striped-polo/detail-2.webp",
+          "full": "assets/products/gallery-details/merona-striped-polo/detail-2.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/clothes/merona_striped_polo_navy_L_collage.webp",
+            "rect": [
+              0.380531,
+              0.748047,
+              0.533186,
+              0.845703
+            ]
+          }
+        }
+      ]
+    },
+    "kirkland-gingham-dress-shirt": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/kirkland-gingham-dress-shirt/detail-1.webp",
+          "full": "assets/products/gallery-details/kirkland-gingham-dress-shirt/detail-1.webp",
+          "label": {
+            "es": "Detalle del estampado",
+            "en": "Print detail"
+          },
+          "crop": {
+            "source": "assets/products/clothes/kirkland_signature_gingham_shirt_navy_white_16_5_34_collage.webp",
+            "rect": [
+              0.106195,
+              0.748047,
+              0.214602,
+              0.845703
+            ]
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/kirkland-gingham-dress-shirt/detail-2.webp",
+          "full": "assets/products/gallery-details/kirkland-gingham-dress-shirt/detail-2.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/clothes/kirkland_signature_gingham_shirt_navy_white_16_5_34_collage.webp",
+            "rect": [
+              0.387168,
+              0.748047,
+              0.526549,
+              0.845703
+            ]
+          }
+        }
+      ]
+    },
+    "club-room-plaid-dress-shirt": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/club-room-plaid-dress-shirt/detail-1.webp",
+          "full": "assets/products/gallery-details/club-room-plaid-dress-shirt/detail-1.webp",
+          "label": {
+            "es": "Detalle del estampado",
+            "en": "Print detail"
+          },
+          "crop": {
+            "source": "assets/products/clothes/club_room_estate_plaid_shirt_green_16_5_32_33_collage.webp",
+            "rect": [
+              0.106195,
+              0.748047,
+              0.214602,
+              0.845703
+            ]
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/club-room-plaid-dress-shirt/detail-2.webp",
+          "full": "assets/products/gallery-details/club-room-plaid-dress-shirt/detail-2.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/clothes/club_room_estate_plaid_shirt_green_16_5_32_33_collage.webp",
+            "rect": [
+              0.340708,
+              0.748047,
+              0.570796,
+              0.845703
+            ]
+          }
+        }
+      ]
+    },
+    "van-heusen-windowpane-dress-shirt": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/van-heusen-windowpane-dress-shirt/detail-1.webp",
+          "full": "assets/products/gallery-details/van-heusen-windowpane-dress-shirt/detail-1.webp",
+          "label": {
+            "es": "Detalle del estampado",
+            "en": "Print detail"
+          },
+          "crop": {
+            "source": "assets/products/clothes/van_heusen_windowpane_shirt_blue_M_collage.webp",
+            "rect": [
+              0.106195,
+              0.748047,
+              0.214602,
+              0.845703
+            ]
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/van-heusen-windowpane-dress-shirt/detail-2.webp",
+          "full": "assets/products/gallery-details/van-heusen-windowpane-dress-shirt/detail-2.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/clothes/van_heusen_windowpane_shirt_blue_M_collage.webp",
+            "rect": [
+              0.40708,
+              0.748047,
+              0.506637,
+              0.845703
+            ]
+          }
+        }
+      ]
+    },
+    "lancome-estuche": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/lancome-estuche/detail-1.webp",
+          "full": "assets/products/gallery-details/lancome-estuche/detail-1.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/beauty/lancome-case/collage.webp",
+            "rect": [
+              0.734146,
+              0.603516,
+              0.92439,
+              0.757813
+            ]
+          }
+        }
+      ]
+    },
+    "lancome-ribete-rojo": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/lancome-ribete-rojo/detail-1.webp",
+          "full": "assets/products/gallery-details/lancome-ribete-rojo/detail-1.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/beauty/lancome-red-trim/collage.webp",
+            "rect": [
+              0.734146,
+              0.603516,
+              0.92439,
+              0.757813
+            ]
+          }
+        }
+      ]
+    },
+    "aeropostale-canvas-tote-colors": {
+      "extra": [
+        {
+          "src": "assets/products/accessories/aeropostale-canvas-totes/verde-detail.webp",
+          "full": "assets/products/accessories/aeropostale-canvas-totes/verde-detail.webp",
+          "label": {
+            "es": "Verde salvia · detalle",
+            "en": "Sage green · detail"
+          }
+        },
+        {
+          "src": "assets/products/accessories/aeropostale-canvas-totes/amarillo-detail.webp",
+          "full": "assets/products/accessories/aeropostale-canvas-totes/amarillo-detail.webp",
+          "label": {
+            "es": "Amarillo · detalle",
+            "en": "Yellow · detail"
+          }
+        },
+        {
+          "src": "assets/products/accessories/aeropostale-canvas-totes/gris-detail.webp",
+          "full": "assets/products/accessories/aeropostale-canvas-totes/gris-detail.webp",
+          "label": {
+            "es": "Gris pizarra · detalle",
+            "en": "Slate gray · detail"
+          }
+        }
+      ]
+    },
+    "pink-love-leopard-tote": {
+      "extra": [
+        {
+          "src": "assets/products/accessories/pink-leopard/back.webp",
+          "full": "assets/products/accessories/pink-leopard/back.webp",
+          "label": {
+            "es": "Vista posterior",
+            "en": "Back view"
+          }
+        },
+        {
+          "src": "assets/products/accessories/pink-leopard/detail.webp",
+          "full": "assets/products/accessories/pink-leopard/detail.webp",
+          "label": {
+            "es": "Detalle de la prenda · foto original",
+            "en": "Garment detail · original photo"
+          }
+        }
+      ]
+    },
+    "aeropostale-athletic-cream-brown-tote": {
+      "extra": [
+        {
+          "src": "assets/products/accessories/aero-athletic/back.webp",
+          "full": "assets/products/accessories/aero-athletic/back.webp",
+          "label": {
+            "es": "Vista posterior",
+            "en": "Back view"
+          }
+        },
+        {
+          "src": "assets/products/accessories/aero-athletic/detail.webp",
+          "full": "assets/products/accessories/aero-athletic/detail.webp",
+          "label": {
+            "es": "Detalle de la prenda · foto original",
+            "en": "Garment detail · original photo"
+          }
+        },
+        {
+          "src": "assets/products/accessories/aero-athletic/label.webp",
+          "full": "assets/products/accessories/aero-athletic/label.webp",
+          "label": {
+            "es": "Etiqueta original",
+            "en": "Original label"
+          }
+        }
+      ]
+    },
+    "pink-eat-sleep-beach-tote": {
+      "extra": [
+        {
+          "src": "assets/products/accessories/pink-beach/back.webp",
+          "full": "assets/products/accessories/pink-beach/back.webp",
+          "label": {
+            "es": "Vista posterior",
+            "en": "Back view"
+          }
+        },
+        {
+          "src": "assets/products/accessories/pink-beach/detail.webp",
+          "full": "assets/products/accessories/pink-beach/detail.webp",
+          "label": {
+            "es": "Detalle de la prenda · foto original",
+            "en": "Garment detail · original photo"
+          }
+        }
+      ]
+    },
+    "croft-barrow-classic-fit-grey-trousers-36x32": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/croft-barrow-classic-fit-grey-trousers-36x32/detail-1.webp",
+          "full": "assets/products/gallery-details/croft-barrow-classic-fit-grey-trousers-36x32/detail-1.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/ghost-studio-dec03/croft-barrow-classic-fit-grey-trousers-36x32/collage.webp",
+            "rect": [
+              0.130859,
+              0.830078,
+              0.210938,
+              0.949219
+            ]
+          }
+        }
+      ]
+    },
+    "covington-beige-ribbed-halfzip-sweater-m": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/covington-beige-ribbed-halfzip-sweater-m/detail-1.webp",
+          "full": "assets/products/gallery-details/covington-beige-ribbed-halfzip-sweater-m/detail-1.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/ghost-studio-dec03/covington-beige-ribbed-halfzip-sweater-m/collage.webp",
+            "rect": [
+              0.070313,
+              0.830078,
+              0.269531,
+              0.949219
+            ]
+          }
+        }
+      ]
+    },
+    "tricots-raphael-charcoal-sweater-m": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/tricots-raphael-charcoal-sweater-m/detail-1.webp",
+          "full": "assets/products/gallery-details/tricots-raphael-charcoal-sweater-m/detail-1.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/ghost-studio-dec03/tricots-raphael-charcoal-sweater-m/collage.webp",
+            "rect": [
+              0.080078,
+              0.830078,
+              0.263672,
+              0.949219
+            ]
+          }
+        }
+      ]
+    },
+    "dockers-colorblock-sweater-sc": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/dockers-colorblock-sweater-sc/detail-1.webp",
+          "full": "assets/products/gallery-details/dockers-colorblock-sweater-sc/detail-1.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/ghost-studio-dec03/dockers-colorblock-sweater-sc/collage.webp",
+            "rect": [
+              0.121094,
+              0.830078,
+              0.220703,
+              0.949219
+            ]
+          }
+        }
+      ]
+    },
+    "tunnel-homme-fleece-vest-xl": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/tunnel-homme-fleece-vest-xl/detail-1.webp",
+          "full": "assets/products/gallery-details/tunnel-homme-fleece-vest-xl/detail-1.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/ghost-studio-dec03/tunnel-homme-fleece-vest-xl/collage.webp",
+            "rect": [
+              0.064453,
+              0.830078,
+              0.277344,
+              0.949219
+            ]
+          }
+        }
+      ]
+    },
+    "vs-navy-boyshort-small": {
+      "extra": [
+        {
+          "src": "assets/products/clothes/underwear-new-small/vs-navy-small/label.webp",
+          "full": "assets/products/clothes/underwear-new-small/vs-navy-small/label.webp",
+          "label": {
+            "es": "Etiqueta original",
+            "en": "Original label"
+          }
+        },
+        {
+          "src": "assets/products/clothes/underwear-new-small/vs-navy-small/detalle.webp",
+          "full": "assets/products/clothes/underwear-new-small/vs-navy-small/detalle.webp",
+          "label": {
+            "es": "Detalle de la prenda · foto original",
+            "en": "Garment detail · original photo"
+          }
+        }
+      ]
+    },
+    "vs-purple-floral-lace-small": {
+      "extra": [
+        {
+          "src": "assets/products/clothes/underwear-new-small/vs-purple-lace-small/label.webp",
+          "full": "assets/products/clothes/underwear-new-small/vs-purple-lace-small/label.webp",
+          "label": {
+            "es": "Etiqueta original",
+            "en": "Original label"
+          }
+        },
+        {
+          "src": "assets/products/clothes/underwear-new-small/vs-purple-lace-small/detalle.webp",
+          "full": "assets/products/clothes/underwear-new-small/vs-purple-lace-small/detalle.webp",
+          "label": {
+            "es": "Detalle de la prenda · foto original",
+            "en": "Garment detail · original photo"
+          }
+        }
+      ]
+    },
+    "pink-lilac-selfie-love-small": {
+      "extra": [
+        {
+          "src": "assets/products/clothes/underwear-new-small/pink-selfie-love-small/label.webp",
+          "full": "assets/products/clothes/underwear-new-small/pink-selfie-love-small/label.webp",
+          "label": {
+            "es": "Etiqueta original",
+            "en": "Original label"
+          }
+        },
+        {
+          "src": "assets/products/clothes/underwear-new-small/pink-selfie-love-small/detalle.webp",
+          "full": "assets/products/clothes/underwear-new-small/pink-selfie-love-small/detalle.webp",
+          "label": {
+            "es": "Detalle de la prenda · foto original",
+            "en": "Garment detail · original photo"
+          }
+        }
+      ]
+    },
+    "vs-raspberry-shortie-medium": {
+      "extra": [
+        {
+          "src": "assets/products/underwear-dec03-batch2/vs-raspberry-shortie-medium/reference-label.webp",
+          "full": "assets/products/underwear-dec03-batch2/vs-raspberry-shortie-medium/reference-label.webp",
+          "label": {
+            "es": "Etiqueta original",
+            "en": "Original label"
+          }
+        }
+      ],
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/vs-raspberry-shortie-medium/detail-1.webp",
+          "full": "assets/products/gallery-details/vs-raspberry-shortie-medium/detail-1.webp",
+          "label": {
+            "es": "Detalle de la pretina",
+            "en": "Waistband detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec03-batch2/vs-raspberry-shortie-medium/collage.webp",
+            "rect": [
+              0.484375,
+              0.638672,
+              0.955078,
+              0.738281
+            ]
+          }
+        }
+      ]
+    },
+    "vs-mauve-floral-lace-small": {
+      "extra": [
+        {
+          "src": "assets/products/underwear-dec03-batch2/vs-mauve-floral-lace-small/reference-label.webp",
+          "full": "assets/products/underwear-dec03-batch2/vs-mauve-floral-lace-small/reference-label.webp",
+          "label": {
+            "es": "Etiqueta original",
+            "en": "Original label"
+          }
+        }
+      ],
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/vs-mauve-floral-lace-small/detail-1.webp",
+          "full": "assets/products/gallery-details/vs-mauve-floral-lace-small/detail-1.webp",
+          "label": {
+            "es": "Detalle del encaje",
+            "en": "Lace detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec03-batch2/vs-mauve-floral-lace-small/collage.webp",
+            "rect": [
+              0.640625,
+              0.625,
+              0.800781,
+              0.75
+            ]
+          }
+        }
+      ]
+    },
+    "pink-powder-blue-lace-hipster-small": {
+      "extra": [
+        {
+          "src": "assets/products/underwear-dec03-batch2/pink-powder-blue-lace-hipster-small/reference-label.webp",
+          "full": "assets/products/underwear-dec03-batch2/pink-powder-blue-lace-hipster-small/reference-label.webp",
+          "label": {
+            "es": "Etiqueta original",
+            "en": "Original label"
+          }
+        }
+      ],
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/pink-powder-blue-lace-hipster-small/detail-1.webp",
+          "full": "assets/products/gallery-details/pink-powder-blue-lace-hipster-small/detail-1.webp",
+          "label": {
+            "es": "Detalle del encaje",
+            "en": "Lace detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec03-batch2/pink-powder-blue-lace-hipster-small/collage.webp",
+            "rect": [
+              0.673828,
+              0.625,
+              0.765625,
+              0.75
+            ]
+          }
+        }
+      ]
+    },
+    "pink-blush-dog-cheekster-small": {
+      "extra": [
+        {
+          "src": "assets/products/underwear-dec03-batch3/pink-blush-dog-cheekster-small/reference-label.webp",
+          "full": "assets/products/underwear-dec03-batch3/pink-blush-dog-cheekster-small/reference-label.webp",
+          "label": {
+            "es": "Etiqueta original",
+            "en": "Original label"
+          }
+        }
+      ],
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/pink-blush-dog-cheekster-small/detail-1.webp",
+          "full": "assets/products/gallery-details/pink-blush-dog-cheekster-small/detail-1.webp",
+          "label": {
+            "es": "Detalle del logotipo",
+            "en": "Logo detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec03-batch3/pink-blush-dog-cheekster-small/collage-ghost-v2.webp",
+            "rect": [
+              0.072266,
+              0.633053,
+              0.326172,
+              0.983193
+            ]
+          }
+        }
+      ]
+    },
+    "pink-cocoa-gold-stars-lace-small": {
+      "extra": [
+        {
+          "src": "assets/products/underwear-dec03-batch3/pink-cocoa-gold-stars-lace-small/reference-label.webp",
+          "full": "assets/products/underwear-dec03-batch3/pink-cocoa-gold-stars-lace-small/reference-label.webp",
+          "label": {
+            "es": "Etiqueta original",
+            "en": "Original label"
+          }
+        }
+      ],
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/pink-cocoa-gold-stars-lace-small/detail-1.webp",
+          "full": "assets/products/gallery-details/pink-cocoa-gold-stars-lace-small/detail-1.webp",
+          "label": {
+            "es": "Detalle del encaje",
+            "en": "Lace detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec03-batch3/pink-cocoa-gold-stars-lace-small/collage.webp",
+            "rect": [
+              0.714844,
+              0.669922,
+              0.988281,
+              0.943359
+            ]
+          }
+        }
+      ]
+    },
+    "pink-pastel-tie-dye-lace-small": {
+      "extra": [
+        {
+          "src": "assets/products/underwear-dec03-batch3/pink-pastel-tie-dye-lace-small/reference-label.webp",
+          "full": "assets/products/underwear-dec03-batch3/pink-pastel-tie-dye-lace-small/reference-label.webp",
+          "label": {
+            "es": "Etiqueta original",
+            "en": "Original label"
+          }
+        }
+      ],
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/pink-pastel-tie-dye-lace-small/detail-1.webp",
+          "full": "assets/products/gallery-details/pink-pastel-tie-dye-lace-small/detail-1.webp",
+          "label": {
+            "es": "Detalle del encaje",
+            "en": "Lace detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec03-batch3/pink-pastel-tie-dye-lace-small/collage.webp",
+            "rect": [
+              0.554688,
+              0.455078,
+              0.775391,
+              0.675781
+            ]
+          }
+        }
+      ]
+    },
+    "pink-red-love-pink-lace-small": {
+      "extra": [
+        {
+          "src": "assets/products/underwear-dec03-batch4/pink-red-love-pink-lace-small/reference-label.webp",
+          "full": "assets/products/underwear-dec03-batch4/pink-red-love-pink-lace-small/reference-label.webp",
+          "label": {
+            "es": "Etiqueta original",
+            "en": "Original label"
+          }
+        }
+      ],
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/pink-red-love-pink-lace-small/detail-1.webp",
+          "full": "assets/products/gallery-details/pink-red-love-pink-lace-small/detail-1.webp",
+          "label": {
+            "es": "Detalle del encaje",
+            "en": "Lace detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec03-batch4/pink-red-love-pink-lace-small/collage.webp",
+            "rect": [
+              0.740234,
+              0.25,
+              0.986328,
+              0.496094
+            ]
+          }
+        }
+      ]
+    },
+    "pink-zebra-bow-lace-small": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/pink-zebra-bow-lace-small/detail-1.webp",
+          "full": "assets/products/gallery-details/pink-zebra-bow-lace-small/detail-1.webp",
+          "label": {
+            "es": "Detalle del lazo",
+            "en": "Bow detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec04-review/pink-zebra-bow-lace-small/collage-details.webp",
+            "rect": [
+              0.021951,
+              0.726563,
+              0.363415,
+              0.914063
+            ]
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/pink-zebra-bow-lace-small/detail-2.webp",
+          "full": "assets/products/gallery-details/pink-zebra-bow-lace-small/detail-2.webp",
+          "label": {
+            "es": "Detalle del encaje",
+            "en": "Lace detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec04-review/pink-zebra-bow-lace-small/collage-details.webp",
+            "rect": [
+              0.67561,
+              0.726563,
+              0.97561,
+              0.914063
+            ]
+          }
+        }
+      ]
+    },
+    "pink-red-dog-lace-cheekster-small": {
+      "extra": [
+        {
+          "src": "assets/products/underwear-dec03-batch4/pink-red-dog-lace-cheekster-small/reference-label.webp",
+          "full": "assets/products/underwear-dec03-batch4/pink-red-dog-lace-cheekster-small/reference-label.webp",
+          "label": {
+            "es": "Etiqueta original",
+            "en": "Original label"
+          }
+        }
+      ],
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/pink-red-dog-lace-cheekster-small/detail-1.webp",
+          "full": "assets/products/gallery-details/pink-red-dog-lace-cheekster-small/detail-1.webp",
+          "label": {
+            "es": "Detalle del logotipo",
+            "en": "Logo detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec03-batch4/pink-red-dog-lace-cheekster-small/collage.webp",
+            "rect": [
+              0.746094,
+              0.367188,
+              0.986328,
+              0.609375
+            ]
+          }
+        }
+      ]
+    },
+    "pink-purple-love-pink-thong-small": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/pink-purple-love-pink-thong-small/detail-1.webp",
+          "full": "assets/products/gallery-details/pink-purple-love-pink-thong-small/detail-1.webp",
+          "label": {
+            "es": "Detalle del estampado frontal",
+            "en": "Front graphic detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-approved-thongs/pink-purple-love-pink-thong-small/collage-details.webp",
+            "rect": [
+              0.04878,
+              0.683594,
+              0.314634,
+              0.896484
+            ]
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/pink-purple-love-pink-thong-small/detail-2.webp",
+          "full": "assets/products/gallery-details/pink-purple-love-pink-thong-small/detail-2.webp",
+          "label": {
+            "es": "Detalle del encaje",
+            "en": "Lace detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-approved-thongs/pink-purple-love-pink-thong-small/collage-details.webp",
+            "rect": [
+              0.368293,
+              0.683594,
+              0.631707,
+              0.896484
+            ]
+          }
+        }
+      ]
+    },
+    "pink-coral-too-much-fun-thong-small": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/pink-coral-too-much-fun-thong-small/detail-1.webp",
+          "full": "assets/products/gallery-details/pink-coral-too-much-fun-thong-small/detail-1.webp",
+          "label": {
+            "es": "Detalle del estampado frontal",
+            "en": "Front graphic detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-approved-thongs/pink-coral-too-much-fun-thong-small/collage-details.webp",
+            "rect": [
+              0.031707,
+              0.683594,
+              0.336585,
+              0.898438
+            ]
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/pink-coral-too-much-fun-thong-small/detail-2.webp",
+          "full": "assets/products/gallery-details/pink-coral-too-much-fun-thong-small/detail-2.webp",
+          "label": {
+            "es": "Detalle del encaje",
+            "en": "Lace detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-approved-thongs/pink-coral-too-much-fun-thong-small/collage-details.webp",
+            "rect": [
+              0.665854,
+              0.683594,
+              0.970732,
+              0.898438
+            ]
+          }
+        }
+      ]
+    },
+    "pink-multicolor-lace-vstring-small": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/pink-multicolor-lace-vstring-small/detail-1.webp",
+          "full": "assets/products/gallery-details/pink-multicolor-lace-vstring-small/detail-1.webp",
+          "label": {
+            "es": "Detalle del encaje",
+            "en": "Lace detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec04-review/pink-multicolor-lace-vstring-small/collage-owner-rear-v4.svg",
+            "rect": [
+              0.034146,
+              0.720703,
+              0.329268,
+              0.894531
+            ],
+            "embedded": 0
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/pink-multicolor-lace-vstring-small/detail-2.webp",
+          "full": "assets/products/gallery-details/pink-multicolor-lace-vstring-small/detail-2.webp",
+          "label": {
+            "es": "Detalle del estampado",
+            "en": "Print detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec04-review/pink-multicolor-lace-vstring-small/collage-owner-rear-v4.svg",
+            "rect": [
+              0.346341,
+              0.720703,
+              0.641463,
+              0.894531
+            ],
+            "embedded": 0
+          }
+        }
+      ]
+    },
+    "pink-turquoise-rhinestone-vstring-small": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/pink-turquoise-rhinestone-vstring-small/detail-1.webp",
+          "full": "assets/products/gallery-details/pink-turquoise-rhinestone-vstring-small/detail-1.webp",
+          "label": {
+            "es": "Detalle del encaje",
+            "en": "Lace detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec04-review/pink-turquoise-rhinestone-vstring-small/collage-construction-fix.jpg",
+            "rect": [
+              0.034146,
+              0.720703,
+              0.329268,
+              0.894531
+            ]
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/pink-turquoise-rhinestone-vstring-small/detail-2.webp",
+          "full": "assets/products/gallery-details/pink-turquoise-rhinestone-vstring-small/detail-2.webp",
+          "label": {
+            "es": "Detalle de los adornos",
+            "en": "Embellishment detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec04-review/pink-turquoise-rhinestone-vstring-small/collage-construction-fix.jpg",
+            "rect": [
+              0.346341,
+              0.720703,
+              0.641463,
+              0.894531
+            ]
+          }
+        }
+      ]
+    },
+    "pink-peach-floral-lace-thong-small": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/pink-peach-floral-lace-thong-small/detail-1.webp",
+          "full": "assets/products/gallery-details/pink-peach-floral-lace-thong-small/detail-1.webp",
+          "label": {
+            "es": "Detalle del encaje",
+            "en": "Lace detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec04-review/pink-peach-floral-lace-thong-small/collage-lace-vertical-v2.jpg",
+            "rect": [
+              0.034146,
+              0.720703,
+              0.329268,
+              0.894531
+            ]
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/pink-peach-floral-lace-thong-small/detail-2.webp",
+          "full": "assets/products/gallery-details/pink-peach-floral-lace-thong-small/detail-2.webp",
+          "label": {
+            "es": "Detalle del logotipo",
+            "en": "Logo detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec04-review/pink-peach-floral-lace-thong-small/collage-lace-vertical-v2.jpg",
+            "rect": [
+              0.660976,
+              0.720703,
+              0.953659,
+              0.894531
+            ]
+          }
+        }
+      ]
+    },
+    "pink-lilac-white-striped-boyshort-small": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/pink-lilac-white-striped-boyshort-small/detail-1.webp",
+          "full": "assets/products/gallery-details/pink-lilac-white-striped-boyshort-small/detail-1.webp",
+          "label": {
+            "es": "Detalle del logotipo",
+            "en": "Logo detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec04-review/pink-lilac-white-striped-boyshort-small/collage-details.webp",
+            "rect": [
+              0.092683,
+              0.685547,
+              0.295122,
+              0.849609
+            ]
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/pink-lilac-white-striped-boyshort-small/detail-2.webp",
+          "full": "assets/products/gallery-details/pink-lilac-white-striped-boyshort-small/detail-2.webp",
+          "label": {
+            "es": "Detalle del estampado",
+            "en": "Print detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec04-review/pink-lilac-white-striped-boyshort-small/collage-details.webp",
+            "rect": [
+              0.397561,
+              0.685547,
+              0.6,
+              0.849609
+            ]
+          }
+        }
+      ]
+    },
+    "pink-green-gimme-more-boyshort-xs": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/pink-green-gimme-more-boyshort-xs/detail-1.webp",
+          "full": "assets/products/gallery-details/pink-green-gimme-more-boyshort-xs/detail-1.webp",
+          "label": {
+            "es": "Detalle del estampado frontal",
+            "en": "Front graphic detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec04-new/pink-green-gimme-more-boyshort-xs/collage.jpg",
+            "rect": [
+              0.041463,
+              0.710938,
+              0.334146,
+              0.857422
+            ]
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/pink-green-gimme-more-boyshort-xs/detail-2.webp",
+          "full": "assets/products/gallery-details/pink-green-gimme-more-boyshort-xs/detail-2.webp",
+          "label": {
+            "es": "Detalle del lazo",
+            "en": "Bow detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec04-new/pink-green-gimme-more-boyshort-xs/collage.jpg",
+            "rect": [
+              0.356098,
+              0.685547,
+              0.646341,
+              0.880859
+            ]
+          }
+        }
+      ]
+    },
+    "pink-orange-heather-lace-back-small": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/pink-orange-heather-lace-back-small/detail-1.webp",
+          "full": "assets/products/gallery-details/pink-orange-heather-lace-back-small/detail-1.webp",
+          "label": {
+            "es": "Detalle del encaje",
+            "en": "Lace detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec04-new/pink-orange-heather-lace-back-small/collage.jpg",
+            "rect": [
+              0.356098,
+              0.685547,
+              0.646341,
+              0.880859
+            ]
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/pink-orange-heather-lace-back-small/detail-2.webp",
+          "full": "assets/products/gallery-details/pink-orange-heather-lace-back-small/detail-2.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec04-new/pink-orange-heather-lace-back-small/collage.jpg",
+            "rect": [
+              0.668293,
+              0.738281,
+              0.960976,
+              0.832031
+            ]
+          }
+        }
+      ]
+    },
+    "pink-black-white-tiedye-hipster-small": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/pink-black-white-tiedye-hipster-small/detail-1.webp",
+          "full": "assets/products/gallery-details/pink-black-white-tiedye-hipster-small/detail-1.webp",
+          "label": {
+            "es": "Detalle del estampado",
+            "en": "Print detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec04-new/pink-black-white-tiedye-hipster-small/collage.jpg",
+            "rect": [
+              0.041463,
+              0.685547,
+              0.334146,
+              0.880859
+            ]
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/pink-black-white-tiedye-hipster-small/detail-2.webp",
+          "full": "assets/products/gallery-details/pink-black-white-tiedye-hipster-small/detail-2.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec04-new/pink-black-white-tiedye-hipster-small/collage.jpg",
+            "rect": [
+              0.668293,
+              0.703125,
+              0.960976,
+              0.867188
+            ]
+          }
+        }
+      ]
+    },
+    "pink-terracotta-hipster-small": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/pink-terracotta-hipster-small/detail-1.webp",
+          "full": "assets/products/gallery-details/pink-terracotta-hipster-small/detail-1.webp",
+          "label": {
+            "es": "Detalle del logotipo",
+            "en": "Logo detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec04-new/pink-terracotta-hipster-small/collage-details-clean-v3.svg",
+            "rect": null,
+            "embedded": 4
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/pink-terracotta-hipster-small/detail-2.webp",
+          "full": "assets/products/gallery-details/pink-terracotta-hipster-small/detail-2.webp",
+          "label": {
+            "es": "Detalle de costura",
+            "en": "Seam detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec04-new/pink-terracotta-hipster-small/collage-details-clean-v3.svg",
+            "rect": null,
+            "embedded": 6
+          }
+        }
+      ]
+    },
+    "pink-black-floral-lace-trim-small": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/pink-black-floral-lace-trim-small/detail-1.webp",
+          "full": "assets/products/gallery-details/pink-black-floral-lace-trim-small/detail-1.webp",
+          "label": {
+            "es": "Detalle del encaje",
+            "en": "Lace detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec04-new/pink-black-floral-lace-trim-small/collage-details-clean-v3.svg",
+            "rect": null,
+            "embedded": 4
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/pink-black-floral-lace-trim-small/detail-2.webp",
+          "full": "assets/products/gallery-details/pink-black-floral-lace-trim-small/detail-2.webp",
+          "label": {
+            "es": "Detalle de costura",
+            "en": "Seam detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec04-new/pink-black-floral-lace-trim-small/collage-details-clean-v3.svg",
+            "rect": null,
+            "embedded": 6
+          }
+        }
+      ]
+    },
+    "pink-do-you-girl-rose-small": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/pink-do-you-girl-rose-small/detail-1.webp",
+          "full": "assets/products/gallery-details/pink-do-you-girl-rose-small/detail-1.webp",
+          "label": {
+            "es": "Detalle del estampado frontal",
+            "en": "Front graphic detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec04-new/pink-do-you-girl-rose-small/collage.svg",
+            "rect": null,
+            "embedded": 4
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/pink-do-you-girl-rose-small/detail-2.webp",
+          "full": "assets/products/gallery-details/pink-do-you-girl-rose-small/detail-2.webp",
+          "label": {
+            "es": "Detalle de costura",
+            "en": "Seam detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec04-new/pink-do-you-girl-rose-small/collage.svg",
+            "rect": null,
+            "embedded": 6
+          }
+        }
+      ]
+    },
+    "pink-black-logo-waist-lace-small": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/pink-black-logo-waist-lace-small/detail-1.webp",
+          "full": "assets/products/gallery-details/pink-black-logo-waist-lace-small/detail-1.webp",
+          "label": {
+            "es": "Detalle de la pretina",
+            "en": "Waistband detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec04-rebuilt/pink-black-logo-waist-lace-small/collage.jpg",
+            "rect": [
+              0.097619,
+              0.716797,
+              0.254762,
+              0.84375
+            ]
+          }
+        }
+      ]
+    },
+    "pink-black-floral-waistband-small": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/pink-black-floral-waistband-small/detail-1.webp",
+          "full": "assets/products/gallery-details/pink-black-floral-waistband-small/detail-1.webp",
+          "label": {
+            "es": "Detalle de la pretina",
+            "en": "Waistband detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec04-rebuilt/pink-black-floral-waistband-small-v2/collage.jpg",
+            "rect": [
+              0.078629,
+              0.697266,
+              0.322581,
+              0.935547
+            ]
+          }
+        }
+      ]
+    },
+    "pink-leopard-bows-cheekster-small": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/pink-leopard-bows-cheekster-small/detail-1.webp",
+          "full": "assets/products/gallery-details/pink-leopard-bows-cheekster-small/detail-1.webp",
+          "label": {
+            "es": "Detalle del estampado",
+            "en": "Print detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec04-rebuilt/pink-leopard-bows-cheekster-small/collage.jpg",
+            "rect": [
+              0.097619,
+              0.716797,
+              0.254762,
+              0.84375
+            ]
+          }
+        }
+      ]
+    },
+    "vs-pastel-striped-lace-hiphugger-small": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/vs-pastel-striped-lace-hiphugger-small/detail-1.webp",
+          "full": "assets/products/gallery-details/vs-pastel-striped-lace-hiphugger-small/detail-1.webp",
+          "label": {
+            "es": "Detalle de la pretina",
+            "en": "Waistband detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec04-batch4/vs-pastel-striped-lace-hiphugger-small/collage.jpg",
+            "rect": [
+              0.098039,
+              0.683594,
+              0.291939,
+              0.857422
+            ]
+          }
+        }
+      ]
+    },
+    "vs-heather-gray-logo-waist-shortie": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/vs-heather-gray-logo-waist-shortie/detail-1.webp",
+          "full": "assets/products/gallery-details/vs-heather-gray-logo-waist-shortie/detail-1.webp",
+          "label": {
+            "es": "Detalle de la pretina",
+            "en": "Waistband detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec04-batch4/vs-heather-gray-logo-waist-shortie/collage.jpg",
+            "rect": [
+              0.098039,
+              0.683594,
+              0.291939,
+              0.857422
+            ]
+          }
+        }
+      ]
+    },
+    "pink-turquoise-leopard-lace-cheekster-small": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/pink-turquoise-leopard-lace-cheekster-small/detail-1.webp",
+          "full": "assets/products/gallery-details/pink-turquoise-leopard-lace-cheekster-small/detail-1.webp",
+          "label": {
+            "es": "Detalle del encaje",
+            "en": "Lace detail"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec04-batch4/pink-turquoise-leopard-lace-cheekster-small/collage.jpg",
+            "rect": [
+              0.098039,
+              0.683594,
+              0.291939,
+              0.857422
+            ]
+          }
+        }
+      ]
+    },
+    "pink-red-love-pink-cheeky-small": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/pink-red-love-pink-cheeky-small/detail-1.webp",
+          "full": "assets/products/gallery-details/pink-red-love-pink-cheeky-small/detail-1.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/underwear-dec04-love-pink/pink-red-love-pink-cheeky-small/collage.webp",
+            "rect": [
+              0.671875,
+              0.736328,
+              0.964844,
+              0.826172
+            ]
+          }
+        }
+      ]
+    },
+    "vs-mint-lace-waist-hiphugger-small": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/vs-mint-lace-waist-hiphugger-small/detail-1.webp",
+          "full": "assets/products/gallery-details/vs-mint-lace-waist-hiphugger-small/detail-1.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/dec04-final/vs-mint-lace-waist-hiphugger-small/collage.webp",
+            "rect": [
+              0.660156,
+              0.734375,
+              0.960938,
+              0.792969
+            ]
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/vs-mint-lace-waist-hiphugger-small/detail-2.webp",
+          "full": "assets/products/gallery-details/vs-mint-lace-waist-hiphugger-small/detail-2.webp",
+          "label": {
+            "es": "Detalle del encaje",
+            "en": "Lace detail"
+          },
+          "crop": {
+            "source": "assets/products/dec04-final/vs-mint-lace-waist-hiphugger-small/front.webp",
+            "rect": [
+              0.224609,
+              0.244792,
+              0.777344,
+              0.424479
+            ],
+            "catalogView": true
+          }
+        }
+      ]
+    },
+    "ambiance-turquoise-sleeveless-top-small": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/ambiance-turquoise-sleeveless-top-small/detail-1.webp",
+          "full": "assets/products/gallery-details/ambiance-turquoise-sleeveless-top-small/detail-1.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/dec04-final/ambiance-turquoise-sleeveless-top-small/collage.webp",
+            "rect": [
+              0.734375,
+              0.65625,
+              0.884766,
+              0.871094
+            ]
+          }
+        }
+      ]
+    },
+    "aeropostale-turquoise-zip-hoodie-large": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/aeropostale-turquoise-zip-hoodie-large/detail-1.webp",
+          "full": "assets/products/gallery-details/aeropostale-turquoise-zip-hoodie-large/detail-1.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/dec04-final/aeropostale-turquoise-zip-hoodie-large/collage.webp",
+            "rect": [
+              0.662109,
+              0.603516,
+              0.828125,
+              0.800781
+            ]
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/aeropostale-turquoise-zip-hoodie-large/detail-2.webp",
+          "full": "assets/products/gallery-details/aeropostale-turquoise-zip-hoodie-large/detail-2.webp",
+          "label": {
+            "es": "Detalle del estampado frontal",
+            "en": "Front graphic detail"
+          },
+          "crop": {
+            "source": "assets/products/dec04-final/aeropostale-turquoise-zip-hoodie-large/front.webp",
+            "rect": [
+              0.308594,
+              0.275391,
+              0.691406,
+              0.5625
+            ],
+            "catalogView": true
+          }
+        }
+      ]
+    },
+    "aeropostale-turquoise-star-graphic-tee-medium": {
+      "crops": [
+        {
+          "src": "assets/products/gallery-details/aeropostale-turquoise-star-graphic-tee-medium/detail-1.webp",
+          "full": "assets/products/gallery-details/aeropostale-turquoise-star-graphic-tee-medium/detail-1.webp",
+          "label": {
+            "es": "Etiqueta · recorte del collage",
+            "en": "Label · collage crop"
+          },
+          "crop": {
+            "source": "assets/products/dec04-final/aeropostale-turquoise-star-graphic-tee-medium/collage.webp",
+            "rect": [
+              0.568359,
+              0.603516,
+              0.923828,
+              0.800781
+            ]
+          }
+        },
+        {
+          "src": "assets/products/gallery-details/aeropostale-turquoise-star-graphic-tee-medium/detail-2.webp",
+          "full": "assets/products/gallery-details/aeropostale-turquoise-star-graphic-tee-medium/detail-2.webp",
+          "label": {
+            "es": "Detalle del estampado frontal",
+            "en": "Front graphic detail"
+          },
+          "crop": {
+            "source": "assets/products/dec04-final/aeropostale-turquoise-star-graphic-tee-medium/front.webp",
+            "rect": [
+              0.306641,
+              0.205078,
+              0.691406,
+              0.623047
+            ],
+            "catalogView": true
+          }
+        }
+      ]
+    }
+  };
+  function withRetailGallery(product) {
+    const original = product.images;
+    const baseCount = product.galleryViewCount ?? original.length;
+    const key = image => image.src.split('?')[0];
+    const isCollage = image => /(?:collage|\/trio\.webp)/i.test(key(image));
+    const detail = image => /(?:label|detalle|detail|close.up|original cuff|original black label|original size label|zipper|etiqueta)/i.test(key(image) + ' ' + (image.label?.en || '')) && !isCollage(image);
+    const required = new Set([product.primaryImageIndex, ...(product.variants || []).map(v => v.imageIndex)].filter(Number.isInteger));
+    let visible = original.slice(0, baseCount).filter((image,i) => !isCollage(image) || required.has(i));
+    if (!visible.length) visible = original.slice(0,1);
+    const extras = galleryDetailSources[product.id] || {};
+    const add = image => {if (!visible.some(v => key(v) === key(image))) visible.push(image);};
+    // Actual detail/label photos already linked from the product take precedence.
+    for (const image of original.slice(baseCount).filter(detail)) add(image);
+    for (const image of extras.extra || []) add(image);
+    let count = visible.filter(detail).length;
+    for (const image of extras.crops || []) {
+      if (count >= 2) break;
+      add(image); count++;
+    }
+    const evidence = original.filter(image => !visible.some(v => key(v) === key(image)));
+    const galleryIndexFor = index => Math.max(0,visible.findIndex(image => key(image) === key(original[index] || original[product.primaryImageIndex] || original[0])));
+    const primary = galleryIndexFor(product.primaryImageIndex);
+    return {...product, galleryImages: visible, galleryEvidence: evidence, galleryPrimaryIndex: primary,
+      galleryVariantIndices: Object.fromEntries((product.variants || []).map(v => [v.id, galleryIndexFor(v.imageIndex ?? product.primaryImageIndex)]))};
+  }
+
   window.BOW_CATALOG = [
     {
       "id": "ann-navy-pleated-v",
@@ -4191,7 +6786,7 @@
     // Variant listings use their first style's photo. Sets can specify their own group view.
     primaryImageIndex: product.variants?.[0]?.imageIndex ?? (product.images.length > 1 ? 1 : 0),
     ...product
-  }));
+  })).map(withRetailGallery);
 
   window.BOW_UNDERWEAR_OFFERS = [
     {id: 'classic', quantity: 3, unitPrice: 13, total: 35},

@@ -442,3 +442,18 @@ test('WhatsApp inquiries mark fixed-price and negotiable items without an unappr
 });
 
 console.log('\n' + passed + ' cart checks passed.');
+
+test('retail galleries preserve variant photos, keep collages as evidence, and show standalone details', () => {
+  for (const p of catalog) {
+    assert.ok(p.galleryImages.length >= 1, p.id);
+    assert.ok(p.galleryImages[p.galleryPrimaryIndex], p.id);
+    assert.equal(p.galleryImages[p.galleryPrimaryIndex].src, p.images[p.primaryImageIndex].src, p.id);
+    for (const variant of p.variants || []) {
+      assert.equal(p.galleryImages[p.galleryVariantIndices[variant.id]].src, p.images[variant.imageIndex ?? p.primaryImageIndex].src, p.id);
+    }
+    for (const view of p.galleryImages) {
+      assert.ok(fs.existsSync(path.join(__dirname, '..', view.src.split('?')[0])), view.src);
+    }
+    for (const view of p.galleryEvidence) assert.ok(p.images.some(image => image.src === view.src), view.src);
+  }
+});

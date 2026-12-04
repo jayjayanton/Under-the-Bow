@@ -36,6 +36,11 @@ jobs:
         uses: actions/checkout@v4
       - name: Setup Pages
         uses: actions/configure-pages@v5
+      - name: Build standalone product detail images
+        run: |
+          python3 -m pip install 'Pillow>=10,<13'
+          python3 scripts/build-gallery-details.py
+          node scripts/test-cart.cjs
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
