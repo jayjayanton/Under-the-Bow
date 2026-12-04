@@ -1771,17 +1771,17 @@
     },
     {
       id: 'pink-lilac-selfie-love-small', department: 'women', category: 'underwear', underwearStyle: 'print',
-      brand: "Victoria’s Secret PINK", name: {"es":"Panty lila PINK «selfie love» de borde ondulado","en":"PINK Pale-Lilac Selfie Love Scalloped Underwear"},
+      brand: "Victoria’s Secret PINK", name: {"es":"Panty hipster rosa lila PINK «selfie love» de borde festoneado","en":"PINK Pink-Lilac Selfie Love Scalloped Hipster"},
       price: 13, priceUnit: {es:'c/u',en:'each'}, size: 'S/P/CH',
-      color: {"es":"Lila claro","en":"Pale lilac"}, quantity: 1,
+      color: {"es":"Rosa lila claro","en":"Light pink-lilac"}, quantity: 1,
       stock: {es:'1 disponible · talla S/P/CH',en:'1 available · size S/P/CH'},
-      description: {"es":"Panty PINK de Victoria’s Secret en lila claro con estampado blanco «selfie love» y corazón atravesado por una flecha. Borde inferior ondulado, costura posterior central y etiqueta interior talla S/P/CH (170/68A). Una unidad a US$13.","en":"Pale-lilac Victoria’s Secret PINK underwear with white «selfie love» text and arrow-through-heart graphic, scalloped lower edge, center-back seam and interior size S/P/CH (170/68A) marking. One piece at US$13."},
+      description: {"es":"Panty hipster PINK de Victoria’s Secret en rosa lila claro, con estampado blanco «selfie love» y corazón atravesado por una flecha sobre la abertura de la pierna izquierda, en la parte delantera. Bordes festoneados, costura central posterior y etiqueta interior talla S/P/CH (170/68A). Una unidad a US$13.","en":"Light pink-lilac Victoria’s Secret PINK hipster underwear with white «selfie love» text and an arrow-through-heart graphic on the front above the wearer’s left leg opening. Scalloped leg edges, center-back seam and interior size S/P/CH (170/68A) marking. One piece at US$13."},
       photoNote: {es:"Vistas de catálogo en estilo maniquí invisible, generadas con IA a partir de referencias del artículo. Todas las vistas y los detalles del collage son ilustrativos. La marca y la talla se basan en las referencias del artículo. El ajuste, la textura y los ángulos reconstruidos pueden diferir de la prenda física.",en:"AI-assisted ghost-mannequin-style catalog views based on item references. All views and collage details are illustrative. Brand and size are based on the item references. Fit, texture and reconstructed angles may differ from the physical garment."},
       images: productImages('ghost-studio-dec03/pink-lilac-selfie-love-small', [
-        ['collage-no-price-dec03.png', 'Collage', 'Collage'],
-        ['front.webp', 'Frente ilustrativo', 'Illustrative front'],
-        ['back.webp', 'Espalda ilustrativa', 'Illustrative back'],
-        ['side.webp', 'Lateral ilustrativo', 'Illustrative side']
+        ['collage-selfie-love-v2.webp', 'Collage', 'Collage'],
+        ['front-selfie-love-v2.webp', 'Frente ilustrativo', 'Illustrative front'],
+        ['back-selfie-love-v2.webp', 'Espalda ilustrativa', 'Illustrative back'],
+        ['side-selfie-love-v2.webp', 'Lateral ilustrativo', 'Illustrative side']
       ])
     },
     {
