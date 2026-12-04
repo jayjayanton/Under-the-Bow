@@ -3368,6 +3368,210 @@
           }
         }
       ]
+    },
+    {
+      "id": "pink-black-logo-waist-lace-small",
+      "underwearStyle": "lace",
+      "name": {
+        "es": "Panty negro con pretina PINK y encaje",
+        "en": "Black PINK Logo-Waist Lace Panty"
+      },
+      "size": "S/P/CH",
+      "color": {
+        "es": "Negro",
+        "en": "Black"
+      },
+      "description": {
+        "es": "Panty negro PINK con pretina ancha de letras PINK tono sobre tono en el frente, panel frontal de encaje, banda posterior ancha de encaje con pequeña etiqueta rosa PINK y panel inferior trasero liso de cobertura amplia. Modelo distinto del panty negro con encaje floral en los bordes. Talla S/P/CH (170/68A) según etiqueta.",
+        "en": "Black PINK panty with a wide tonal PINK-lettered front waistband, lace front, broad rear lace band with a small pink PINK tab, and a smooth full-coverage lower rear panel. Distinct from the black floral lace-trim panty. Original label size S/P/CH (170/68A)."
+      },
+      "brand": "Victoria’s Secret PINK",
+      "department": "women",
+      "category": "underwear",
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible",
+        "en": "1 available"
+      },
+      "photoNote": {
+        "es": "Vistas de catálogo sobre maniquí invisible generadas con IA a partir de fotografías originales. Las proporciones, cobertura, motivos y ubicación de detalles pueden variar; el perfil lateral es aproximado y no se dispone de fotografía lateral original. La etiqueta original se incluye en el collage. Los detalles de tejido pueden ser ilustrativos.",
+        "en": "AI-generated ghost-mannequin catalog views based on original photographs. Proportions, coverage, pattern and detail placement may differ; the side profile is approximate and no original side photograph was supplied. The original garment label is included in the collage. Fabric details may be illustrative."
+      },
+      "images": [
+        {
+          "src": "assets/products/underwear-dec04-batch3/pink-black-logo-waist-lace-small/collage.svg",
+          "full": "assets/products/underwear-dec04-batch3/pink-black-logo-waist-lace-small/collage.svg",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-batch3/pink-black-logo-waist-lace-small/front.jpg",
+          "full": "assets/products/underwear-dec04-batch3/pink-black-logo-waist-lace-small/front.jpg",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-batch3/pink-black-logo-waist-lace-small/back.jpg",
+          "full": "assets/products/underwear-dec04-batch3/pink-black-logo-waist-lace-small/back.jpg",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-batch3/pink-black-logo-waist-lace-small/side.jpg",
+          "full": "assets/products/underwear-dec04-batch3/pink-black-logo-waist-lace-small/side.jpg",
+          "label": {
+            "es": "Lateral aproximado",
+            "en": "Approximate side"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pink-leopard-bows-cheekster-small",
+      "underwearStyle": "print",
+      "name": {
+        "es": "Cheekster leopardo con lazos rosas",
+        "en": "Leopard Cheekster with Pink Bows"
+      },
+      "size": "S/P",
+      "color": {
+        "es": "Beige, negro y rosa",
+        "en": "Beige, black and pink"
+      },
+      "description": {
+        "es": "Cheekster PINK de estampado leopardo en beige, negro y marrón, con detalles fucsia, letras PINK integradas en el estampado y dos lazos rosas en el frente. Espalda del mismo estampado sin lazos y etiqueta original Cheeksters. Talla S/P.",
+        "en": "PINK Cheekster in beige, black and brown leopard print with hot-pink accents, PINK lettering in the print, and two pink front bows. Matching printed back without bows and original Cheeksters label. Size S/P."
+      },
+      "brand": "Victoria’s Secret PINK",
+      "department": "women",
+      "category": "underwear",
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible",
+        "en": "1 available"
+      },
+      "photoNote": {
+        "es": "Vistas de catálogo sobre maniquí invisible generadas con IA a partir de fotografías originales. Las proporciones, cobertura, motivos y ubicación de detalles pueden variar; el perfil lateral es aproximado y no se dispone de fotografía lateral original. La etiqueta original se incluye en el collage. Los detalles de tejido pueden ser ilustrativos.",
+        "en": "AI-generated ghost-mannequin catalog views based on original photographs. Proportions, coverage, pattern and detail placement may differ; the side profile is approximate and no original side photograph was supplied. The original garment label is included in the collage. Fabric details may be illustrative."
+      },
+      "images": [
+        {
+          "src": "assets/products/underwear-dec04-batch3/pink-leopard-bows-cheekster-small/collage.svg",
+          "full": "assets/products/underwear-dec04-batch3/pink-leopard-bows-cheekster-small/collage.svg",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-batch3/pink-leopard-bows-cheekster-small/front.jpg",
+          "full": "assets/products/underwear-dec04-batch3/pink-leopard-bows-cheekster-small/front.jpg",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-batch3/pink-leopard-bows-cheekster-small/back.jpg",
+          "full": "assets/products/underwear-dec04-batch3/pink-leopard-bows-cheekster-small/back.jpg",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-batch3/pink-leopard-bows-cheekster-small/side.jpg",
+          "full": "assets/products/underwear-dec04-batch3/pink-leopard-bows-cheekster-small/side.jpg",
+          "label": {
+            "es": "Lateral aproximado",
+            "en": "Approximate side"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vs-pastel-striped-lace-hiphugger-small",
+      "underwearStyle": "lace",
+      "name": {
+        "es": "Hiphugger de rayas con encaje",
+        "en": "Striped Lace-Waist Hiphugger"
+      },
+      "size": "S/P/CH",
+      "color": {
+        "es": "Multicolor con encaje azul oscuro",
+        "en": "Multicolor with dark navy lace"
+      },
+      "description": {
+        "es": "Hiphugger Victoria’s Secret de tiro bajo con rayas horizontales en tonos pastel, gris y azul oscuro, pretina ancha de encaje floral azul oscuro y costuras oscuras en las aberturas de las piernas. Talla S/P/CH (170/68A), fabricado en India según etiqueta original.",
+        "en": "Victoria’s Secret low-rise hiphugger with horizontal pastel, gray and dark navy stripes, a wide dark navy floral lace waistband and dark stitching around the leg openings. Size S/P/CH (170/68A), made in India per original label."
+      },
+      "brand": "Victoria’s Secret",
+      "department": "women",
+      "category": "underwear",
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible",
+        "en": "1 available"
+      },
+      "photoNote": {
+        "es": "Vistas de catálogo sobre maniquí invisible generadas con IA a partir de fotografías originales. Las proporciones, cobertura, motivos y ubicación de detalles pueden variar; el perfil lateral es aproximado y no se dispone de fotografía lateral original. La etiqueta original se incluye en el collage. Los detalles de tejido pueden ser ilustrativos.",
+        "en": "AI-generated ghost-mannequin catalog views based on original photographs. Proportions, coverage, pattern and detail placement may differ; the side profile is approximate and no original side photograph was supplied. The original garment label is included in the collage. Fabric details may be illustrative."
+      },
+      "images": [
+        {
+          "src": "assets/products/underwear-dec04-batch3/vs-pastel-striped-lace-hiphugger-small/collage.svg",
+          "full": "assets/products/underwear-dec04-batch3/vs-pastel-striped-lace-hiphugger-small/collage.svg",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-batch3/vs-pastel-striped-lace-hiphugger-small/front.jpg",
+          "full": "assets/products/underwear-dec04-batch3/vs-pastel-striped-lace-hiphugger-small/front.jpg",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-batch3/vs-pastel-striped-lace-hiphugger-small/back.jpg",
+          "full": "assets/products/underwear-dec04-batch3/vs-pastel-striped-lace-hiphugger-small/back.jpg",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-batch3/vs-pastel-striped-lace-hiphugger-small/side.jpg",
+          "full": "assets/products/underwear-dec04-batch3/vs-pastel-striped-lace-hiphugger-small/side.jpg",
+          "label": {
+            "es": "Lateral aproximado",
+            "en": "Approximate side"
+          }
+        }
+      ]
     }
   ];
 
