@@ -3232,6 +3232,142 @@
           }
         }
       ]
+    },
+    {
+      "id": "pink-black-floral-lace-trim-small",
+      "underwearStyle": "lace",
+      "name": {
+        "es": "Panty negro con encaje floral",
+        "en": "Black Floral Lace-Trim Panty"
+      },
+      "size": "S/P",
+      "color": {
+        "es": "Negro",
+        "en": "Black"
+      },
+      "description": {
+        "es": "Panty negro con panel liso, pretina y bordes de encaje floral festoneado, costura central posterior y pequeña etiqueta PINK rosa. Talla S/P según etiqueta original.",
+        "en": "Black panty with smooth panel, scalloped floral lace waistband and leg edges, center-back seam and small pink PINK tab. Size S/P per original label."
+      },
+      "brand": "Victoria’s Secret PINK",
+      "department": "women",
+      "category": "underwear",
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible",
+        "en": "1 available"
+      },
+      "photoNote": {
+        "es": "Visualizaciones de catálogo sobre maniquí invisible generadas con IA a partir de fotografías originales. Ajuste, perfil, tono, cobertura y detalles de confección son ilustrativos. El collage incluye detalles de las fotografías originales. La orientación de la etiqueta posterior es aproximada.",
+        "en": "AI-generated ghost-mannequin catalog visualizations based on original photographs. Fit, profile, shade, coverage and construction details are illustrative. Collage details come from the original photographs. Rear tab orientation is approximate."
+      },
+      "images": [
+        {
+          "src": "assets/products/underwear-dec04-new/pink-black-floral-lace-trim-small/collage.svg",
+          "full": "assets/products/underwear-dec04-new/pink-black-floral-lace-trim-small/collage.svg",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-new/pink-black-floral-lace-trim-small/front.jpg",
+          "full": "assets/products/underwear-dec04-new/pink-black-floral-lace-trim-small/front.jpg",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-new/pink-black-floral-lace-trim-small/back.jpg",
+          "full": "assets/products/underwear-dec04-new/pink-black-floral-lace-trim-small/back.jpg",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-new/pink-black-floral-lace-trim-small/side.jpg",
+          "full": "assets/products/underwear-dec04-new/pink-black-floral-lace-trim-small/side.jpg",
+          "label": {
+            "es": "Lateral ilustrativo",
+            "en": "Illustrative side"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pink-do-you-girl-rose-small",
+      "underwearStyle": "print",
+      "name": {
+        "es": "Panty rosa Do You Girl",
+        "en": "Do You Girl Pink Panty"
+      },
+      "size": "S/P",
+      "color": {
+        "es": "Rosa empolvado",
+        "en": "Dusty pink"
+      },
+      "description": {
+        "es": "Panty de tejido liso rosa empolvado con bordes de acabado plano, inscripción blanca «do you girl» al frente y costura central posterior. Talla S/P según etiqueta original. Fabricado en Sri Lanka.",
+        "en": "Dusty pink smooth-fabric panty with flat-finished edges, white “do you girl” lettering on the front and center-back seam. Size S/P per original tag. Made in Sri Lanka."
+      },
+      "brand": "Victoria’s Secret PINK",
+      "department": "women",
+      "category": "underwear",
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible",
+        "en": "1 available"
+      },
+      "photoNote": {
+        "es": "Visualizaciones de catálogo sobre maniquí invisible generadas con IA a partir de fotografías originales. Ajuste, perfil, tono, cobertura y detalles de confección son ilustrativos. El collage incluye detalles de las fotografías originales.",
+        "en": "AI-generated ghost-mannequin catalog visualizations based on original photographs. Fit, profile, shade, coverage and construction details are illustrative. Collage details come from the original photographs."
+      },
+      "images": [
+        {
+          "src": "assets/products/underwear-dec04-new/pink-do-you-girl-rose-small/collage.svg",
+          "full": "assets/products/underwear-dec04-new/pink-do-you-girl-rose-small/collage.svg",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-new/pink-do-you-girl-rose-small/front.jpg",
+          "full": "assets/products/underwear-dec04-new/pink-do-you-girl-rose-small/front.jpg",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-new/pink-do-you-girl-rose-small/back.jpg",
+          "full": "assets/products/underwear-dec04-new/pink-do-you-girl-rose-small/back.jpg",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-new/pink-do-you-girl-rose-small/side.jpg",
+          "full": "assets/products/underwear-dec04-new/pink-do-you-girl-rose-small/side.jpg",
+          "label": {
+            "es": "Lateral ilustrativo",
+            "en": "Illustrative side"
+          }
+        }
+      ]
     }
   ];
 
