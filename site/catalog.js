@@ -2227,32 +2227,32 @@
       },
       "images": [
         {
-          "src": "assets/products/underwear-dec03-batch3/pink-blush-dog-cheekster-small/collage.webp",
-          "full": "assets/products/underwear-dec03-batch3/pink-blush-dog-cheekster-small/collage.webp",
+          "src": "assets/products/underwear-dec03-batch3/pink-blush-dog-cheekster-small/collage-ghost-v2.webp",
+          "full": "assets/products/underwear-dec03-batch3/pink-blush-dog-cheekster-small/collage-ghost-v2.webp",
           "label": {
             "es": "Collage",
             "en": "Collage"
           }
         },
         {
-          "src": "assets/products/underwear-dec03-batch3/pink-blush-dog-cheekster-small/front.webp",
-          "full": "assets/products/underwear-dec03-batch3/pink-blush-dog-cheekster-small/front.webp",
+          "src": "assets/products/underwear-dec03-batch3/pink-blush-dog-cheekster-small/front-ghost-v2.webp",
+          "full": "assets/products/underwear-dec03-batch3/pink-blush-dog-cheekster-small/front-ghost-v2.webp",
           "label": {
             "es": "Frente ilustrativo",
             "en": "Illustrative front"
           }
         },
         {
-          "src": "assets/products/underwear-dec03-batch3/pink-blush-dog-cheekster-small/back.webp",
-          "full": "assets/products/underwear-dec03-batch3/pink-blush-dog-cheekster-small/back.webp",
+          "src": "assets/products/underwear-dec03-batch3/pink-blush-dog-cheekster-small/back-ghost-v2.webp",
+          "full": "assets/products/underwear-dec03-batch3/pink-blush-dog-cheekster-small/back-ghost-v2.webp",
           "label": {
             "es": "Espalda ilustrativa",
             "en": "Illustrative back"
           }
         },
         {
-          "src": "assets/products/underwear-dec03-batch3/pink-blush-dog-cheekster-small/side.webp",
-          "full": "assets/products/underwear-dec03-batch3/pink-blush-dog-cheekster-small/side.webp",
+          "src": "assets/products/underwear-dec03-batch3/pink-blush-dog-cheekster-small/side-ghost-v2.webp",
+          "full": "assets/products/underwear-dec03-batch3/pink-blush-dog-cheekster-small/side-ghost-v2.webp",
           "label": {
             "es": "Lateral ilustrativo",
             "en": "Illustrative side"
