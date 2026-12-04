@@ -3844,6 +3844,141 @@
           }
         }
       ]
+    },
+    {
+      "id": "vs-mint-lace-waist-hiphugger-small",
+      "underwearStyle": "lace",
+      "name": {
+        "es": "Panty Hiphugger verde menta con pretina de encaje",
+        "en": "Victoria’s Secret Mint Lace-Waist Hiphugger"
+      },
+      "brand": "Victoria’s Secret",
+      "department": "women",
+      "category": "underwear",
+      "size": "S/P/CH",
+      "color": {
+        "es": "Verde menta claro",
+        "en": "Pale mint green"
+      },
+      "description": {
+        "es": "Panty Hiphugger de tiro bajo con pretina ancha de encaje floral, cuerpo liso verde menta y aberturas de pierna con bordes de tejido liso. Talla S/P/CH (170/68A) y fabricación en India según etiqueta original. Composición exacta no confirmada.",
+        "en": "Low-rise hiphugger with a wide floral lace waistband, smooth pale mint body and smooth bound leg openings. Original label indicates S/P/CH (170/68A), made in India. Exact fiber composition unconfirmed."
+      },
+      "photoNote": {
+        "es": "Visualizaciones de catálogo editadas con IA a partir de las fotografías originales, en estilo maniquí invisible. La forma, el ajuste y la vista lateral son ilustrativos. El collage incluye la etiqueta original.",
+        "en": "AI-edited ghost-mannequin-style catalog views based on the original garment photographs. Shape, fit and side view are illustrative. The collage includes the original label."
+      },
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible · talla S",
+        "en": "1 available · size S"
+      },
+      "images": [
+        {
+          "src": "assets/products/dec04-final/vs-mint-lace-waist-hiphugger-small/collage.webp",
+          "full": "assets/products/dec04-final/vs-mint-lace-waist-hiphugger-small/collage.webp",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/dec04-final/vs-mint-lace-waist-hiphugger-small/front.webp",
+          "full": "assets/products/dec04-final/vs-mint-lace-waist-hiphugger-small/front.webp",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/dec04-final/vs-mint-lace-waist-hiphugger-small/back.webp",
+          "full": "assets/products/dec04-final/vs-mint-lace-waist-hiphugger-small/back.webp",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        },
+        {
+          "src": "assets/products/dec04-final/vs-mint-lace-waist-hiphugger-small/side.webp",
+          "full": "assets/products/dec04-final/vs-mint-lace-waist-hiphugger-small/side.webp",
+          "label": {
+            "es": "Lateral ilustrativo",
+            "en": "Illustrative side"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ambiance-turquoise-sleeveless-top-small",
+      "name": {
+        "es": "Top turquesa sin mangas",
+        "en": "Turquoise Sleeveless Top"
+      },
+      "brand": "Ambiance Apparel",
+      "department": "women",
+      "category": "tops",
+      "size": "S",
+      "color": {
+        "es": "Turquesa",
+        "en": "Turquoise"
+      },
+      "description": {
+        "es": "Top turquesa sin mangas de Ambiance Apparel, con cuello ancho de tejido acanalado y silueta entallada. 95% algodón y 5% spandex según etiqueta original. Estilo 61201, fabricado en Camboya. Talla S.",
+        "en": "Turquoise Ambiance Apparel sleeveless top with a wide ribbed neckline and fitted silhouette. Original label: 95% cotton, 5% spandex, style 61201, made in Cambodia, size S."
+      },
+      "photoNote": {
+        "es": "Visualizaciones de catálogo editadas con IA a partir de las fotografías originales, en estilo maniquí invisible. La forma, el ajuste y la vista lateral son ilustrativos. El collage incluye la etiqueta original.",
+        "en": "AI-edited ghost-mannequin-style catalog views based on the original garment photographs. Shape, fit and side view are illustrative. The collage includes the original label."
+      },
+      "price": null,
+      "priceUnit": {
+        "es": "",
+        "en": ""
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible · talla S",
+        "en": "1 available · size S"
+      },
+      "images": [
+        {
+          "src": "assets/products/dec04-final/ambiance-turquoise-sleeveless-top-small/collage.webp",
+          "full": "assets/products/dec04-final/ambiance-turquoise-sleeveless-top-small/collage.webp",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/dec04-final/ambiance-turquoise-sleeveless-top-small/front.webp",
+          "full": "assets/products/dec04-final/ambiance-turquoise-sleeveless-top-small/front.webp",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/dec04-final/ambiance-turquoise-sleeveless-top-small/back.webp",
+          "full": "assets/products/dec04-final/ambiance-turquoise-sleeveless-top-small/back.webp",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        },
+        {
+          "src": "assets/products/dec04-final/ambiance-turquoise-sleeveless-top-small/side.webp",
+          "full": "assets/products/dec04-final/ambiance-turquoise-sleeveless-top-small/side.webp",
+          "label": {
+            "es": "Lateral ilustrativo",
+            "en": "Illustrative side"
+          }
+        }
+      ]
     }
   ];
 
