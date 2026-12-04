@@ -2395,6 +2395,210 @@
           }
         }
       ]
+    },
+    {
+      "id": "pink-red-love-pink-lace-small",
+      "underwearStyle": "lace",
+      "name": {
+        "es": "Panty rojo Love Pink con encaje",
+        "en": "PINK Red Love Pink Lace Panty"
+      },
+      "size": "S/P",
+      "color": {
+        "es": "Rojo intenso y plateado",
+        "en": "Bright red and silver"
+      },
+      "description": {
+        "es": "Panty PINK de Victoria’s Secret en rojo intenso con pretina ancha y bordes de encaje floral. Estampado cursivo plateado brillante «love pink» en la parte posterior, con pequeña etiqueta PINK centrada en la cintura. Talla S/P según la etiqueta original. Una unidad a US$13.",
+        "en": "Bright-red Victoria’s Secret PINK panty with a wide floral-lace waistband and lace-trimmed leg openings. Sparkling silver cursive “love pink” graphic across the back, with a small centered PINK waistband tab. Original label size S/P. One piece at US$13."
+      },
+      "photoNote": {
+        "es": "Vistas de catálogo generadas con IA en estilo maniquí invisible a partir de fotos de la prenda. La forma, el ajuste, la textura, los detalles del encaje y la vista lateral son ilustrativos. Marca y talla verificadas en las etiquetas originales.",
+        "en": "AI-generated ghost-mannequin-style catalog views based on original garment photographs. Shape, fit, texture, lace details and side view are illustrative. Brand and size verified from the original labels."
+      },
+      "brand": "Victoria’s Secret PINK",
+      "department": "women",
+      "category": "underwear",
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible · talla S/P",
+        "en": "1 available · size S/P"
+      },
+      "images": [
+        {
+          "src": "assets/products/underwear-dec03-batch4/pink-red-love-pink-lace-small/collage.webp",
+          "full": "assets/products/underwear-dec03-batch4/pink-red-love-pink-lace-small/collage.webp",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec03-batch4/pink-red-love-pink-lace-small/front.webp",
+          "full": "assets/products/underwear-dec03-batch4/pink-red-love-pink-lace-small/front.webp",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec03-batch4/pink-red-love-pink-lace-small/back.webp",
+          "full": "assets/products/underwear-dec03-batch4/pink-red-love-pink-lace-small/back.webp",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec03-batch4/pink-red-love-pink-lace-small/side.webp",
+          "full": "assets/products/underwear-dec03-batch4/pink-red-love-pink-lace-small/side.webp",
+          "label": {
+            "es": "Lateral ilustrativo",
+            "en": "Illustrative side"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pink-zebra-bow-lace-small",
+      "underwearStyle": "lace",
+      "name": {
+        "es": "Panty rosa cebra con encaje y lazos",
+        "en": "PINK Pink Zebra-Print Lace Bow Panty"
+      },
+      "size": "S/P",
+      "color": {
+        "es": "Rosa y blanco crema",
+        "en": "Pink and creamy white"
+      },
+      "description": {
+        "es": "Panty PINK de Victoria’s Secret con panel delantero de rayas de cebra en rosa y blanco crema, tiras elásticas laterales finas y pequeños lazos rosas. Espalda de encaje floral rosa semitransparente, costura central y pequeño detalle PINK centrado en la cintura. Talla S/P según la etiqueta original. Una unidad a US$13.",
+        "en": "Victoria’s Secret PINK panty with a pink and creamy-white zebra-print front panel, narrow elastic side straps and small pink bows. Sheer pink floral-lace back with a center seam and small centered PINK waistband tab. Original label size S/P. One piece at US$13."
+      },
+      "photoNote": {
+        "es": "Vistas de catálogo generadas con IA en estilo maniquí invisible a partir de fotos de la prenda. La forma, el ajuste, la textura, los detalles del encaje y la vista lateral son ilustrativos. Marca y talla verificadas en las etiquetas originales.",
+        "en": "AI-generated ghost-mannequin-style catalog views based on original garment photographs. Shape, fit, texture, lace details and side view are illustrative. Brand and size verified from the original labels."
+      },
+      "brand": "Victoria’s Secret PINK",
+      "department": "women",
+      "category": "underwear",
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible · talla S/P",
+        "en": "1 available · size S/P"
+      },
+      "images": [
+        {
+          "src": "assets/products/underwear-dec03-batch4/pink-zebra-bow-lace-small/collage.webp",
+          "full": "assets/products/underwear-dec03-batch4/pink-zebra-bow-lace-small/collage.webp",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec03-batch4/pink-zebra-bow-lace-small/front.webp",
+          "full": "assets/products/underwear-dec03-batch4/pink-zebra-bow-lace-small/front.webp",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec03-batch4/pink-zebra-bow-lace-small/back.webp",
+          "full": "assets/products/underwear-dec03-batch4/pink-zebra-bow-lace-small/back.webp",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec03-batch4/pink-zebra-bow-lace-small/side.webp",
+          "full": "assets/products/underwear-dec03-batch4/pink-zebra-bow-lace-small/side.webp",
+          "label": {
+            "es": "Lateral ilustrativo",
+            "en": "Illustrative side"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pink-red-dog-lace-cheekster-small",
+      "underwearStyle": "lace",
+      "name": {
+        "es": "Panty cheekster rojo con encaje lateral",
+        "en": "PINK Red Lace-Side Cheekster"
+      },
+      "size": "S/P/CH",
+      "color": {
+        "es": "Rojo brillante",
+        "en": "Bright red"
+      },
+      "description": {
+        "es": "Panty cheekster PINK de Victoria’s Secret en rojo brillante, con paneles de encaje floral en las caderas delanteras y pequeño logo blanco de perro junto al panel izquierdo. Espalda lisa con costura central. Talla S/P/CH (170/68A) según la etiqueta original. Una unidad a US$13.",
+        "en": "Bright-red Victoria’s Secret PINK cheekster with floral lace panels at the front hips and a small white dog emblem beside the wearer’s left panel. Smooth back with a center seam. Original label size S/P/CH (170/68A). One piece at US$13."
+      },
+      "photoNote": {
+        "es": "Vistas de catálogo generadas con IA en estilo maniquí invisible a partir de fotos de la prenda. La forma, el ajuste, la textura, los detalles del encaje y la vista lateral son ilustrativos. Marca y talla verificadas en las etiquetas originales. El dibujo floral de los paneles laterales y el acabado de la cintura en el collage son aproximados.",
+        "en": "AI-generated ghost-mannequin-style catalog views based on original garment photographs. Shape, fit, texture, lace details and side view are illustrative. Brand and size verified from the original labels. The floral motif of the side panels and waistband finish in the collage are approximate."
+      },
+      "brand": "Victoria’s Secret PINK",
+      "department": "women",
+      "category": "underwear",
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible · talla S/P/CH",
+        "en": "1 available · size S/P/CH"
+      },
+      "images": [
+        {
+          "src": "assets/products/underwear-dec03-batch4/pink-red-dog-lace-cheekster-small/collage.webp",
+          "full": "assets/products/underwear-dec03-batch4/pink-red-dog-lace-cheekster-small/collage.webp",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec03-batch4/pink-red-dog-lace-cheekster-small/front.webp",
+          "full": "assets/products/underwear-dec03-batch4/pink-red-dog-lace-cheekster-small/front.webp",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec03-batch4/pink-red-dog-lace-cheekster-small/back.webp",
+          "full": "assets/products/underwear-dec03-batch4/pink-red-dog-lace-cheekster-small/back.webp",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec03-batch4/pink-red-dog-lace-cheekster-small/side.webp",
+          "full": "assets/products/underwear-dec03-batch4/pink-red-dog-lace-cheekster-small/side.webp",
+          "label": {
+            "es": "Lateral ilustrativo",
+            "en": "Illustrative side"
+          }
+        }
+      ]
     }
   ];
 
