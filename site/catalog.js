@@ -3450,8 +3450,8 @@
         "en": "Black"
       },
       "description": {
-        "es": "Panty negro con pretina ancha de encaje floral, pequeña etiqueta rosa PINK y cuerpo de tejido liso opaco. No es el modelo de encaje integral con pretina de logo. Talla S/P/CH según etiqueta original; fabricado en India.",
-        "en": "Black panty with a wide floral lace waistband, small pink PINK label, and smooth opaque fabric body. Distinct from the all-over lace logo-waist style. Size S/P/CH per original label; made in India."
+        "es": "Panty negro con pretina ancha de encaje floral semitransparente, letras PINK repetidas en tono sobre tono y tejidas sutilmente en el encaje, pequeña etiqueta rosa PINK en el centro de la espalda y cuerpo de tejido liso opaco. Talla S/P/CH según etiqueta original; fabricado en India.",
+        "en": "Black panty with a wide semi-sheer floral lace waistband, faint repeated tonal PINK lettering woven into the lace, a small pink PINK tag at the center back, and a smooth opaque fabric body. Size S/P/CH per original label; made in India."
       },
       "brand": "Victoria’s Secret PINK",
       "department": "women",
@@ -3472,32 +3472,32 @@
       },
       "images": [
         {
-          "src": "assets/products/underwear-dec04-rebuilt/pink-black-floral-waistband-small/collage.jpg",
-          "full": "assets/products/underwear-dec04-rebuilt/pink-black-floral-waistband-small/collage.jpg",
+          "src": "assets/products/underwear-dec04-rebuilt/pink-black-floral-waistband-small-v2/collage.jpg",
+          "full": "assets/products/underwear-dec04-rebuilt/pink-black-floral-waistband-small-v2/collage.jpg",
           "label": {
             "es": "Collage",
             "en": "Collage"
           }
         },
         {
-          "src": "assets/products/underwear-dec04-rebuilt/pink-black-floral-waistband-small/front.jpg",
-          "full": "assets/products/underwear-dec04-rebuilt/pink-black-floral-waistband-small/front.jpg",
+          "src": "assets/products/underwear-dec04-rebuilt/pink-black-floral-waistband-small-v2/front.jpg",
+          "full": "assets/products/underwear-dec04-rebuilt/pink-black-floral-waistband-small-v2/front.jpg",
           "label": {
             "es": "Frente",
             "en": "Front"
           }
         },
         {
-          "src": "assets/products/underwear-dec04-rebuilt/pink-black-floral-waistband-small/back.jpg",
-          "full": "assets/products/underwear-dec04-rebuilt/pink-black-floral-waistband-small/back.jpg",
+          "src": "assets/products/underwear-dec04-rebuilt/pink-black-floral-waistband-small-v2/back.jpg",
+          "full": "assets/products/underwear-dec04-rebuilt/pink-black-floral-waistband-small-v2/back.jpg",
           "label": {
             "es": "Espalda",
             "en": "Back"
           }
         },
         {
-          "src": "assets/products/underwear-dec04-rebuilt/pink-black-floral-waistband-small/side.jpg",
-          "full": "assets/products/underwear-dec04-rebuilt/pink-black-floral-waistband-small/side.jpg",
+          "src": "assets/products/underwear-dec04-rebuilt/pink-black-floral-waistband-small-v2/side.jpg",
+          "full": "assets/products/underwear-dec04-rebuilt/pink-black-floral-waistband-small-v2/side.jpg",
           "label": {
             "es": "Lateral ilustrativo",
             "en": "Illustrative side"
