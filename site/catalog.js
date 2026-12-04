@@ -2742,8 +2742,8 @@
         "en": "1 available · S/P size to confirm"
       },
       "photoNote": {
-        "es": "Frente ilustrativo generado con IA; espalda: fotografía real con fondo aislado, conservando el panel delantero interior, el encaje, la tira y el refuerzo. Talla S/P aparente, pendiente de confirmación.",
-        "en": "AI-generated illustrative front; back: actual product photograph with background removed, preserving the interior front panel, lace, strap and gusset. Apparent S/P size, pending confirmation."
+        "es": "Vistas individuales ilustrativas generadas con IA. La espalda es la versión seleccionada por el propietario; muestra el panel delantero interior detrás del encaje y de la tira central. El collage conserva la imagen posterior anterior. Talla S/P aparente, pendiente de confirmación.",
+        "en": "AI-generated illustrative individual views. The rear is the owner-selected version, showing the interior front panel behind the lace and center strap. The collage retains the previous rear image. Apparent S/P size, pending confirmation."
       },
       "sizeVerification": "pending",
       "images": [
@@ -2764,11 +2764,11 @@
           }
         },
         {
-          "src": "assets/products/underwear-dec04-review/pink-multicolor-lace-vstring-small/back-construction-fix.jpg",
-          "full": "assets/products/underwear-dec04-review/pink-multicolor-lace-vstring-small/back-construction-fix.jpg",
+          "src": "assets/products/underwear-dec04-review/pink-multicolor-lace-vstring-small/back-owner-approved-v3.png",
+          "full": "assets/products/underwear-dec04-review/pink-multicolor-lace-vstring-small/back-owner-approved-v3.png",
           "label": {
-            "es": "Espalda · fotografía real",
-            "en": "Back · actual photograph"
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
           }
         }
       ]

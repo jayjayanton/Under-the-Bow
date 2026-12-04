@@ -425,3 +425,8 @@ These three source-checked garment-only gallery sets contain four separate image
 | `pink-black-white-tiedye-hipster-small` | S/P/CH | IMG_3657.jpeg / IMG_3658.jpeg / IMG_3659.jpeg |
 
 Assets: `assets/products/underwear-dec04-new/<product-id>/{collage,front,back,side}.jpg`. The pink/lilac Do You Girl, black floral lace-trim and terracotta hipster are held out of the live catalog until their complete gallery sets pass visual construction QA; rejected visible-mannequin composites must not be published. The original reference photographs remain the source of truth.
+
+
+## December 4 — owner-selected multicolor V-string rear view
+
+For `pink-multicolor-lace-vstring-small`, the owner selected the new studio illustration and explicitly requested replacing the individual back image. The unmodified selected PNG is `assets/products/underwear-dec04-review/pink-multicolor-lace-vstring-small/back-owner-approved-v3.png`. Both the thumbnail and enlarged image now use this asset. The existing front and collage are intentionally unchanged (the collage still contains the earlier rear depiction). The customer-facing photo note identifies the new rear as an illustration, not an actual photograph. Size S/P remains pending confirmation; price and stock are unchanged.
