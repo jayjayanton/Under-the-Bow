@@ -9,7 +9,7 @@ const {create, whatsappURL} = require('../site/cart-model.js');
 const catalogContext = {window: {}};
 vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../site/catalog.js'), 'utf8'), catalogContext);
 const catalog = JSON.parse(JSON.stringify(catalogContext.window.BOW_CATALOG));
-const offer = JSON.parse(JSON.stringify(catalogContext.window.BOW_UNDERWEAR_OFFER));
+const offers = JSON.parse(JSON.stringify(catalogContext.window.BOW_UNDERWEAR_OFFERS));
 const lipstickOffer = JSON.parse(JSON.stringify(catalogContext.window.BOW_LIPSTICK_OFFER));
 
 // Fixtures only add states the public catalog does not currently contain.
@@ -30,7 +30,7 @@ const fixture = [
   {id: 'cents-item', name: {es: 'Decimales', en: 'Decimals'}, price: 0.1, quantity: 3},
   {id: 'odd&id', name: {es: 'Tono ámbar & rosa', en: 'Amber & pink'}, price: 2, variants: [{id: 'a&b ?', name: {es: 'A & B', en: 'A & B'}, quantity: 1}]}
 ];
-const model = create([...catalog, ...fixture], offer, lipstickOffer);
+const model = create([...catalog, ...fixture], offers, lipstickOffer);
 let passed = 0;
 function test(label, run) { run(); passed += 1; console.log('PASS ' + label); }
 const selection = (productId, quantity = 1, variantId = '') => ({productId, variantId, quantity});
@@ -101,13 +101,77 @@ test('the actual underwear offer combines quantities across styles with remainde
   assert.equal(seven.discount, 8);
 });
 
-test('the underwear discount does not discount clothing, beauty, other sizes, or invalid offers', () => {
-  const lines = [selection('victorias-secret-white-lace-underwear', 3), selection('unique'), selection('red-case', 2)];
-  assert.equal(model.summarize(lines).subtotal, 101);
-  const other = create([{id: 'wrong-size', category: 'underwear', size: 'S', price: 13, quantity: 3}], offer);
-  assert.equal(other.summarize([selection('wrong-size', 3)]).subtotal, 39);
-  const invalidOffer = create(catalog, {...offer, total: 100});
-  assert.equal(invalidOffer.summarize([selection('victorias-secret-white-lace-underwear', 3)]).subtotal, 39);
+test('three stocked premium styles across sizes S and M qualify for US$40', () => {
+  const ids = ['pink-red-love-pink-cheeky-small', 'pink-turquoise-rhinestone-vstring-small', 'pink-blue-metallic-stars-medium'];
+  const lines = ids.map(id => selection(id));
+  const summary = model.summarize(lines);
+  assert.equal(summary.quantity, 3);
+  assert.equal(summary.regularSubtotal, 45);
+  assert.equal(summary.subtotal, 40);
+  assert.deepEqual(summary.underwearBundles.map(tier => [tier.id, tier.discount]), [['premium', 5]]);
+  // Two premium pairs plus one classic pair do not form a bundle.
+  assert.equal(model.summarize([lines[0], lines[1], selection('victorias-secret-heart-print-underwear')]).subtotal, 43);
+});
+
+test('each underwear tier mixes styles and sizes, prices remainders individually, and supports multiple bundles', () => {
+  const pieces = [
+    {id: 'classic-s', category: 'underwear', size: 'S', price: 13, quantity: 6},
+    {id: 'classic-xs', category: 'underwear', size: 'XS', price: 13, quantity: 1},
+    {id: 'premium-m', category: 'underwear', size: 'M', price: 15, quantity: 2},
+    {id: 'premium-xs', category: 'underwear', size: 'XS', price: 15, quantity: 2}
+  ];
+  const tiers = create(pieces, offers);
+  assert.deepEqual(tiers.underwearOffers, [
+    {id: 'classic', quantity: 3, unitPrice: 13, total: 35},
+    {id: 'premium', quantity: 3, unitPrice: 15, total: 40}
+  ]);
+  for (const p of pieces) assert.equal(tiers.underwearOfferFor(p).unitPrice, p.price);
+  const incomplete = tiers.summarize([selection('classic-xs'), selection('classic-s'), selection('premium-m')]);
+  assert.equal(incomplete.discount, 0);
+  assert.equal(incomplete.subtotal, 41);
+  assert.deepEqual(incomplete.underwearBundles, []);
+
+  const lines = [selection('classic-s', 6), selection('classic-xs'), selection('premium-m', 2), selection('premium-xs', 2)];
+  const mixed = tiers.summarize(lines);
+  assert.deepEqual(mixed.underwearBundles.map(tier => [tier.id, tier.bundles, tier.discount]), [
+    ['classic', 2, 8], ['premium', 1, 5]
+  ]);
+  assert.equal(mixed.offerBundles, 3);
+  assert.equal(mixed.regularSubtotal, 151);
+  assert.equal(mixed.underwearDiscount, 13);
+  assert.equal(mixed.subtotal, 138);
+  for (const language of ['en', 'es']) {
+    const message = tiers.message(lines, {language, baseURL});
+    const rows = language === 'es' ? [
+      'Clásica (2 × 3 pares por US$35): −US$8',
+      'Premium (1 × 3 pares por US$40): −US$5',
+      'Subtotal de productos: US$138.'
+    ] : [
+      'Classic (2 × 3 pairs for US$35): −US$8',
+      'Premium (1 × 3 pairs for US$40): −US$5',
+      'Product subtotal: US$138.'
+    ];
+    for (const row of rows) assert.ok(message.includes(row), row);
+  }
+});
+
+test('only underwear at the exact current price participates; invalid or duplicated offers cannot add a discount', () => {
+  const pieces = [
+    {id: 'shirt', category: 'tops', price: 13, quantity: 3},
+    {id: 'mask', category: 'skincare', price: 15, quantity: 3},
+    {id: 'off-price', category: 'underwear', price: 13.004, quantity: 3},
+    {id: 'unset', category: 'underwear', price: null, quantity: 3},
+    {id: 'repriced', category: 'underwear', price: 15, quantity: 3}
+  ];
+  const tiers = create(pieces, offers);
+  for (const item of pieces.slice(0, 4)) assert.equal(tiers.underwearOfferFor(item), null, item.id);
+  const lines = pieces.map(item => ({...selection(item.id, 3), price: 13}));
+  assert.equal(tiers.summarize(lines).discount, 5);
+  assert.equal(tiers.summarize(lines).underwearBundles[0].id, 'premium');
+  const premium = tiers.underwearOfferFor(pieces.at(-1));
+  const invalid = [null, {...premium, total: 0}, {...premium, total: 50}, {...premium, id: ''}, {...premium, quantity: 1}];
+  assert.equal(create(pieces, invalid).summarize(lines).discount, 0);
+  assert.equal(create(pieces, [premium, {...premium, id: 'duplicate-price'}]).summarize(lines).discount, 5);
 });
 
 test('null prices remain unknown and money totals use cents', () => {
@@ -138,7 +202,7 @@ test('English inquiries carry offer savings and omit cosmetics language for garm
   const message = model.message([selection('victorias-secret-navy-logo-underwear'), selection('victorias-secret-white-lace-underwear', 2)], {language: 'en', baseURL});
   assert.match(message, /Victoria's Secret/);
   assert.match(message, /Size: M/);
-  assert.match(message, /Underwear discount \(1 × 3 pairs for US\$35\): −US\$4/);
+  assert.match(message, /Underwear discount · Classic \(1 × 3 pairs for US\$35\): −US\$4/);
   assert.match(message, /Product subtotal: US\$35/);
   assert.match(message, /payment, and delivery/);
   assert.doesNotMatch(message, /shelf life/);
@@ -218,8 +282,8 @@ test('invalid lipstick bundle does not produce a discount', () => {
     {...lipstickOffer, variantIds: ['debut', 'debut', 'visionary']},
     {...lipstickOffer, variantIds: ['debut', 'sugared-maple', 'missing']},
     {...lipstickOffer, unitPrice: 5}
-  ]) assert.equal(create(catalog, offer, invalid).summarize(lines).discount, 0);
-  assert.equal(create(catalog, offer).summarize(lines).subtotal, 75);
+  ]) assert.equal(create(catalog, offers, invalid).summarize(lines).discount, 0);
+  assert.equal(create(catalog, offers).summarize(lines).subtotal, 75);
 });
 
 test('new skirts have $40 asking prices without an automatic markdown', () => {

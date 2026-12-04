@@ -3,7 +3,7 @@
 
   const catalog = window.BOW_CATALOG || [];
   const purchaseConfig = window.BOW_PURCHASE_CONFIG || {};
-  const underwearOffer = window.BOW_UNDERWEAR_OFFER;
+  const underwearOffers = window.BOW_UNDERWEAR_OFFERS;
   const lipstickOffer = window.BOW_LIPSTICK_OFFER;
   const page = document.body.dataset.page;
   const params = new URLSearchParams(window.location.search);
@@ -29,7 +29,7 @@
       close: 'Cerrar', requestMessage: 'Tu mensaje', copyRequest: 'Copiar solicitud', copied: 'Solicitud copiada. Compártela con la tienda para continuar.', copyFallback: 'Selecciona y copia el mensaje para compartirlo con la tienda.', dialogNote: 'Copia el mensaje y compártelo con la persona de la tienda que te dio este catálogo. Preparar esta solicitud no envía un pedido ni realiza un pago.', whatsapp: 'Enviar por WhatsApp', email: 'Enviar por correo',
       titleHome: 'Moda, belleza y regalos', titleWomen: 'Ropa de mujer', titleMen: 'Ropa de hombre', titleBeauty: 'Belleza y accesorios', titleShop: 'La colección', titleHelp: 'Cómo comprar', titleProduct: 'Detalle del producto',
       titleUnderwear: 'Ropa interior', underwearTitle: 'Ropa interior', underwearIntro: 'Explora los modelos de Victoria’s Secret y PINK. Encuentra tu talla entre prendas lisas, de encaje y estampadas.', plain: 'Lisos', lace: 'Encaje', print: 'Estampados', style: 'estilo', styles: 'estilos', pairAvailable: 'par disponible', pairsAvailable: 'pares disponibles',
-      comboEyebrow: 'Combina tus favoritos', comboRequest: 'Tu combo de ropa interior', comboPair: 'Par', comboStyle: 'Elige un estilo', comboSelectionHelp: 'Puedes repetir un estilo hasta su cantidad disponible.', comboAvailability: 'Disponibilidad y entrega por confirmar. La solicitud no reserva las prendas.'
+      classic: 'Selección clásica', premium: 'Selección premium', classicShort: 'Clásica', premiumShort: 'Premium', comboRequest: 'Tu combo de ropa interior', comboPair: 'Par', comboStyle: 'Elige un estilo', comboSelectionHelp: 'Puedes repetir un estilo hasta su cantidad disponible.', comboAvailability: 'Disponibilidad y entrega por confirmar. La solicitud no reserva las prendas.'
     },
     en: {
       skip: 'Skip to content', announcement: 'Little details. Lovely gifts.', searchLabel: 'Search products', searchPlaceholder: 'Find your next favorite', search: 'Search', departments: 'Departments', home: 'Home', women: 'Women', men: 'Men', kids: 'Kids', socks: 'Socks', apparel: 'Women’s apparel', sweaters: 'Sweaters', vests: 'Vests', beauty: 'Beauty', shopAll: 'Shop all', how: 'How to buy',
@@ -46,7 +46,7 @@
       close: 'Close', requestMessage: 'Your message', copyRequest: 'Copy inquiry', copied: 'Inquiry copied. Share it with the shop to continue.', copyFallback: 'Select and copy the message to share it with the shop.', dialogNote: 'Copy the message and share it with the person at the shop who gave you this catalog. Preparing this inquiry does not send an order or make a payment.', whatsapp: 'Send via WhatsApp', email: 'Send by email',
       titleHome: 'Fashion, beauty & gifts', titleWomen: 'Women’s clothing', titleMen: 'Men’s clothing', titleBeauty: 'Beauty & accessories', titleShop: 'The collection', titleHelp: 'How to buy', titleProduct: 'Product details',
       titleUnderwear: 'Underwear', underwearTitle: 'Underwear', underwearIntro: 'Explore Victoria’s Secret and PINK. Find your size in plain, lace and printed styles.', plain: 'Plain', lace: 'Lace trim', print: 'Prints', style: 'style', styles: 'styles', pairAvailable: 'pair available', pairsAvailable: 'pairs available',
-      comboEyebrow: 'Mix your favorites', comboRequest: 'Your underwear combo', comboPair: 'Pair', comboStyle: 'Choose a style', comboSelectionHelp: 'You can repeat a style up to the quantity available.', comboAvailability: 'Availability and delivery must be confirmed. An inquiry does not reserve the items.'
+      classic: 'Classic selection', premium: 'Premium selection', classicShort: 'Classic', premiumShort: 'Premium', comboRequest: 'Your underwear combo', comboPair: 'Pair', comboStyle: 'Choose a style', comboSelectionHelp: 'You can repeat a style up to the quantity available.', comboAvailability: 'Availability and delivery must be confirmed. An inquiry does not reserve the items.'
     }
   };
   // Keep purchase instructions and all cart interactions bilingual.
@@ -65,7 +65,7 @@
     chooseShadeHelp: 'Elige un tono para añadirlo al carrito o consultar su disponibilidad.',
     quantity: 'Cantidad', remove: 'Quitar', increase: 'Aumentar cantidad', decrease: 'Reducir cantidad',
     cartEmpty: 'Tu carrito está vacío', cartEmptyHelp: 'Añade tus favoritos para consultar su disponibilidad en un solo mensaje.',
-    continueShopping: 'Seguir comprando', subtotal: 'Subtotal de productos', bundleDiscount: 'Descuento de ropa interior',
+    continueShopping: 'Seguir comprando', subtotal: 'Subtotal de productos',
     beforeDiscount: 'Productos', pendingPrices: 'Hay precios por confirmar; el subtotal incluye solo los precios publicados.',
     cartNote: 'Los precios son negociables, excepto los artículos marcados como precio fijo. Disponibilidad y entrega por confirmar. El carrito no reserva productos ni realiza pagos.',
     messagePreview: 'Ver mensaje preparado', whatsapp: 'Consultar por WhatsApp',
@@ -77,7 +77,7 @@
     request: 'Consultar disponibilidad', copyRequest: 'Copiar mensaje',
     helpIntro: 'Consulta la disponibilidad de uno o varios productos y coordina tu compra con la tienda por WhatsApp.',
     stepChooseTitle: 'Elige tus productos', stepChooseText: 'Explora las colecciones, revisa las fotos, la talla o el tono y añade al carrito los artículos que te interesen.',
-    stepCartTitle: 'Revisa tu carrito', stepCartText: 'Reúne varios artículos en una sola consulta, ajusta las cantidades disponibles o elimina productos. También puedes consultar por un solo artículo desde su página.',
+    stepCartTitle: 'Revisa tu carrito', stepCartText: 'Reúne varios artículos en una sola consulta, ajusta las cantidades disponibles o elimina productos. También puedes consultar por un solo artículo desde su página. En ropa interior, el carrito aplica la promoción por cada tres pares de la misma línea, aunque sean de distintas tallas.',
     stepRequestTitle: 'Consulta por WhatsApp', stepRequestText: 'Al preparar una consulta o añadir productos, aparece el icono de WhatsApp en la esquina inferior derecha. Púlsalo para abrir el mensaje preparado, revísalo y toca «Enviar» en WhatsApp.',
     stepConfirmTitle: 'Confirma con la tienda', stepConfirmText: 'Confirma la disponibilidad, el precio final, la entrega y la forma de pago con la tienda antes de pagar. La tienda coordina contigo el enlace de pago de PayPhone.',
     helpNote: 'Añadir productos al carrito o enviar una consulta no reserva artículos ni realiza un pago. La mayoría de las piezas son únicas; revisa la cantidad disponible de cada producto. Esta web no procesa pagos.',
@@ -99,7 +99,7 @@
     chooseShadeHelp: 'Choose a shade to add it to your cart or ask about availability.',
     quantity: 'Quantity', remove: 'Remove', increase: 'Increase quantity', decrease: 'Decrease quantity',
     cartEmpty: 'Your cart is empty', cartEmptyHelp: 'Add your favorites to ask about their availability in one message.',
-    continueShopping: 'Keep shopping', subtotal: 'Product subtotal', bundleDiscount: 'Underwear offer savings',
+    continueShopping: 'Keep shopping', subtotal: 'Product subtotal',
     beforeDiscount: 'Products', pendingPrices: 'Some prices need confirmation; the subtotal includes only published prices.',
     cartNote: 'Prices are negotiable except for items marked fixed price. Availability and delivery need confirmation. Your cart does not reserve products or take payment.',
     messagePreview: 'View prepared message', whatsapp: 'Ask on WhatsApp',
@@ -111,7 +111,7 @@
     request: 'Ask about availability', copyRequest: 'Copy message',
     helpIntro: 'Ask about availability for one or several products and arrange your purchase with the shop on WhatsApp.',
     stepChooseTitle: 'Choose your products', stepChooseText: 'Browse the collections, check the photos, size or shade, and add the items you like to your cart.',
-    stepCartTitle: 'Review your cart', stepCartText: 'Ask about several items together, adjust the available quantities or remove products. You can also ask about a single item from its product page.',
+    stepCartTitle: 'Review your cart', stepCartText: 'Ask about several items together, adjust quantities or remove products. You can also ask about a single item from its page. For underwear, the cart applies the offer for every three pairs in the same price tier. You can mix sizes.',
     stepRequestTitle: 'Ask on WhatsApp', stepRequestText: 'After you prepare an inquiry or add products, the WhatsApp icon appears in the bottom-right corner. Tap it to open the prepared message, review it and tap “Send” in WhatsApp.',
     stepConfirmTitle: 'Confirm with the shop', stepConfirmText: 'Confirm availability, the final price, delivery and payment with the shop before paying. The shop will arrange a PayPhone payment link with you.',
     helpNote: 'Adding products to the cart or sending an inquiry does not reserve items or make a payment. Most pieces are unique; check each product’s available quantity. This website does not process payments.',
@@ -142,7 +142,7 @@
   const bagIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 7h14l1 14H4L5 7Z"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/></svg>';
   const whatsappIcon = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.87 11.87 0 0 0 12.04 0C5.47 0 .12 5.35.12 11.92c0 2.1.55 4.15 1.59 5.96L.02 24l6.26-1.64a11.9 11.9 0 0 0 5.76 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.45-8.43ZM12.04 21.82a9.9 9.9 0 0 1-5.04-1.38l-.36-.22-3.71.97.99-3.61-.24-.37a9.87 9.87 0 0 1-1.52-5.29c0-5.46 4.44-9.9 9.9-9.9a9.83 9.83 0 0 1 7 2.9 9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.9-9.92 9.9Zm5.44-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.18-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.28.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.08c.15.2 2.09 3.19 5.07 4.47.71.31 1.27.49 1.71.62.72.23 1.38.2 1.9.12.58-.09 1.76-.72 2.01-1.42.25-.69.25-1.29.18-1.41-.08-.12-.28-.2-.57-.34Z"/></svg>';
 
-  const cartModel = window.BowCartModel.create(catalog, underwearOffer, lipstickOffer);
+  const cartModel = window.BowCartModel.create(catalog, underwearOffers, lipstickOffer);
   const cartStorageKey = 'under-the-bow-cart-v1';
   let cart = [];
   let cartStorageAvailable = true;
@@ -156,19 +156,26 @@
   function selectedVariantFromURL() { return params.get('variant') || ''; }
 
   const money = amount => 'US$' + Number(amount).toLocaleString('en-US', {maximumFractionDigits: 2});
-  const validOffer = Boolean(underwearOffer && Number.isInteger(underwearOffer.quantity) && underwearOffer.quantity > 1 &&
-    Number.isFinite(underwearOffer.total) && underwearOffer.total > 0 && Number.isFinite(underwearOffer.unitPrice) &&
-    underwearOffer.unitPrice > 0 && underwearOffer.total < underwearOffer.quantity * underwearOffer.unitPrice && underwearOffer.size === 'M');
-  const offerEligible = product => validOffer && product.category === 'underwear' && product.size === underwearOffer.size &&
-    product.price === underwearOffer.unitPrice && Number.isInteger(product.quantity) && product.quantity > 0;
-  const offerProducts = () => catalog.filter(offerEligible);
-  const offerAvailable = () => validOffer && offerProducts().reduce((total, product) => total + product.quantity, 0) >= underwearOffer.quantity;
-  const offerSaving = () => underwearOffer.quantity * underwearOffer.unitPrice - underwearOffer.total;
-  const offerTitle = () => language === 'es' ? `${underwearOffer.quantity} pares por ${money(underwearOffer.total)}` : `${underwearOffer.quantity} pairs for ${money(underwearOffer.total)}`;
-  const offerAction = () => language === 'es' ? `Elige ${underwearOffer.quantity} pares` : `Choose ${underwearOffer.quantity} pairs`;
-  const offerDescription = () => language === 'es'
-    ? `Combina estilos y colores en talla ${underwearOffer.size}. ${money(underwearOffer.total / underwearOffer.quantity)} por par; ahorras ${money(offerSaving())}.`
-    : `Mix styles and colors in size ${underwearOffer.size}. ${money(underwearOffer.total / underwearOffer.quantity)} per pair; save ${money(offerSaving())}.`;
+  const activeUnderwearOffers = new Map();
+  for (const offer of cartModel.underwearOffers) {
+    const products = catalog.filter(product => cartModel.underwearOfferFor(product)?.id === offer.id &&
+      cartModel.resolve({productId: product.id})?.available > 0);
+    const available = products.reduce((sum, product) => sum + cartModel.resolve({productId: product.id}).available, 0);
+    if (available >= offer.quantity) activeUnderwearOffers.set(offer.id, {offer, products});
+  }
+  const underwearOfferFor = product => {
+    const tier = cartModel.underwearOfferFor(product);
+    return tier && activeUnderwearOffers.has(tier.id) && cartModel.resolve({productId: product.id})?.available > 0 ? tier : null;
+  };
+  const tierName = offer => t(offer.id);
+  const tierBadge = offer => t(offer.id + 'Short') + ' · ' + bundleLabel(offer);
+  const offerSaving = offer => offer.quantity * offer.unitPrice - offer.total;
+  const offerTitle = offer => language === 'es' ? `${offer.quantity} pares por ${money(offer.total)}` : `${offer.quantity} pairs for ${money(offer.total)}`;
+  const bundleLabel = offer => language === 'es' ? `${offer.quantity} por ${money(offer.total)}` : `${offer.quantity} for ${money(offer.total)}`;
+  const offerAction = offer => language === 'es' ? `Elige ${offer.quantity} pares` : `Choose ${offer.quantity} pairs`;
+  const offerDescription = offer => language === 'es'
+    ? `Combina estilos y tallas entre los pares de ${money(offer.unitPrice)}. Ahorras ${money(offerSaving(offer))} por combo.`
+    : `Mix styles and sizes among the ${money(offer.unitPrice)} pairs. Save ${money(offerSaving(offer))} per bundle.`;
   const lipstickTarget = lipstickOffer && catalog.find(product => product.id === lipstickOffer.productId);
   const lipstickAvailable = () => Boolean(lipstickTarget && lipstickOffer?.variantIds?.length === 3 &&
     lipstickOffer.variantIds.every(id => cartModel.resolve({productId: lipstickTarget.id, variantId: id})?.available >= 1));
@@ -189,20 +196,28 @@
     panel.innerHTML = lipstickPanelMarkup('lipstick-offer-title');
     panel.querySelector('[data-add-lipstick-trio]').addEventListener('click', addLipstickTrioToCart);
   }
-  const offerPanelMarkup = id => `<div class="offer-copy"><p class="eyebrow">${t('comboEyebrow')}</p><h2 id="${id}">${escape(offerTitle())}</h2><p>${escape(offerDescription())}</p></div><button class="button button-outline" type="button" data-choose-combo>${escape(offerAction())}</button>`;
-
   function renderUnderwearOffer() {
     if (page !== 'underwear') return;
-    let panel = $('#underwear-offer');
-    if (!offerAvailable()) {panel?.remove(); return;}
-    if (!panel) {
-      panel = document.createElement('section');
-      panel.id = 'underwear-offer'; panel.className = 'underwear-offer';
-      panel.setAttribute('aria-labelledby', 'underwear-offer-title');
-      $('.collection-intro')?.insertAdjacentElement('afterend', panel);
+    let panels = $('#underwear-offer');
+    if (!activeUnderwearOffers.size) {panels?.remove(); return;}
+    if (!panels) {
+      panels = document.createElement('div');
+      panels.id = 'underwear-offer';
+      panels.className = 'underwear-offers';
+      $('.collection-intro').insertAdjacentElement('afterend', panels);
+      panels.addEventListener('click', event => {
+        const button = event.target.closest('[data-choose-combo]');
+        if (button) openComboRequest(button.dataset.chooseCombo);
+      });
     }
-    panel.innerHTML = offerPanelMarkup('underwear-offer-title');
-    panel.querySelector('[data-choose-combo]').addEventListener('click', () => openComboRequest());
+    panels.innerHTML = [...activeUnderwearOffers.values()].map(({offer}) => {
+      const id = escape(offer.id);
+      return `<section class="underwear-offer" data-offer-tier="${id}" aria-labelledby="offer-${id}-title">
+        <div class="offer-copy"><p class="eyebrow">${escape(tierName(offer))}</p><h2 id="offer-${id}-title">${escape(offerTitle(offer))}</h2>
+        <p>${escape(offerDescription(offer))}</p></div>
+        <button class="button button-outline" type="button" data-choose-combo="${id}" aria-haspopup="dialog" aria-label="${escape(offerAction(offer) + ' · ' + tierName(offer))}">${escape(offerAction(offer))}</button>
+      </section>`;
+    }).join('');
   }
 
   // Old shared URLs continue to lead to the corresponding standalone document.
@@ -328,7 +343,7 @@
     // Keep action links, buttons and quantity inputs mounted while an input blurs.
     // Replacing the dialog here would detach a pending click's original target.
     if (!dialog.querySelector('.cart-header')) {
-      dialog.innerHTML = `<div class="cart-header"><div><p class="eyebrow">Under the Bow</p><h2 id="cart-title"></h2></div><button type="button" class="dialog-close">${closeIcon}</button></div><div class="cart-content"><ul class="cart-items"></ul><details class="cart-message"><summary></summary><label class="sr-only" for="cart-message-text"></label><textarea id="cart-message-text" rows="7" readonly></textarea></details><div class="cart-empty">${bagIcon}<h3></h3><p></p><a class="button button-primary" href="shop.html"></a></div></div><div class="cart-footer"><div class="cart-totals"><div class="cart-total-row" data-cart-regular><span></span><span></span></div><div class="cart-total-row cart-discount"><span></span><span></span></div><div class="cart-total-row cart-lipstick-discount"><span></span><span></span></div><div class="cart-total-row cart-subtotal"><span></span><strong></strong></div></div><p class="cart-fine-print" data-cart-pending></p><p class="cart-fine-print" data-cart-note></p><a id="cart-whatsapp" class="button button-whatsapp" target="_blank" rel="noopener noreferrer">${whatsappIcon}<span></span></a><button type="button" id="cart-copy-message" class="button button-primary"></button><button type="button" class="cart-continue"></button></div>`;
+      dialog.innerHTML = `<div class="cart-header"><div><p class="eyebrow">Under the Bow</p><h2 id="cart-title"></h2></div><button type="button" class="dialog-close">${closeIcon}</button></div><div class="cart-content"><ul class="cart-items"></ul><details class="cart-message"><summary></summary><label class="sr-only" for="cart-message-text"></label><textarea id="cart-message-text" rows="7" readonly></textarea></details><div class="cart-empty">${bagIcon}<h3></h3><p></p><a class="button button-primary" href="shop.html"></a></div></div><div class="cart-footer"><div class="cart-totals"><div class="cart-total-row" data-cart-regular><span></span><span></span></div><div class="cart-underwear-discounts" hidden></div><div class="cart-total-row cart-lipstick-discount"><span></span><span></span></div><div class="cart-total-row cart-subtotal"><span></span><strong></strong></div></div><p class="cart-fine-print" data-cart-pending></p><p class="cart-fine-print" data-cart-note></p><a id="cart-whatsapp" class="button button-whatsapp" target="_blank" rel="noopener noreferrer">${whatsappIcon}<span></span></a><button type="button" id="cart-copy-message" class="button button-primary"></button><button type="button" class="cart-continue"></button></div>`;
       dialog.addEventListener('click', async event => {
         const button = event.target.closest('button');
         if (!button || !dialog.contains(button) || button.disabled) return;
@@ -429,12 +444,14 @@
     setText('.cart-empty a', t('viewCollection'));
     dialog.querySelector('.cart-totals').hidden = !summary.quantity;
     dialog.querySelector('[data-cart-regular]').hidden = !summary.discount;
-    dialog.querySelector('.cart-discount').hidden = !summary.underwearDiscount;
+    const discounts = dialog.querySelector('.cart-underwear-discounts');
+    discounts.hidden = !summary.underwearBundles.length;
+    discounts.innerHTML = summary.underwearBundles.map(tier =>
+      `<div class="cart-total-row cart-discount" data-offer-tier="${escape(tier.id)}"><span>${escape(tierName(tier))} · ${tier.bundles} × ${escape(bundleLabel(tier))}</span><span>−${money(tier.discount)}</span></div>`
+    ).join('');
     dialog.querySelector('.cart-lipstick-discount').hidden = !summary.lipstickDiscount;
     setText('[data-cart-regular] > :first-child', t('beforeDiscount'));
     setText('[data-cart-regular] > :last-child', money(summary.regularSubtotal));
-    setText('.cart-discount > :first-child', t('bundleDiscount'));
-    setText('.cart-discount > :last-child', '−' + money(summary.underwearDiscount));
     setText('.cart-lipstick-discount > :first-child', t('lipstickBundleDiscount'));
     setText('.cart-lipstick-discount > :last-child', '−' + money(summary.lipstickDiscount));
     setText('.cart-subtotal > span', t('subtotal'));
@@ -505,21 +522,17 @@
   const underwearViews = ['viewCollage', 'viewFront', 'viewBack', 'viewSide'];
   const frontIndex = product => product.images[1] ? 1 : 0;
   const displaySize = product => local(product.sizeDisplay) || product.size;
-  const bundleLabel = () => language === 'es'
-    ? `${underwearOffer.quantity} por ${money(underwearOffer.total)}`
-    : `${underwearOffer.quantity} for ${money(underwearOffer.total)}`;
-
   function productCard(product) {
     const name = local(product.name);
     const underwear = product.category === 'underwear';
+    const tier = underwear ? underwearOfferFor(product) : null;
     const previewImage = product.images[underwear ? frontIndex(product) : 0];
     const metadata = [product.size ? t('size') + ' ' + displaySize(product) : '', local(product.color)].filter(Boolean).join(' · ');
     const cartAction = product.variants?.length
       ? `<a class="button button-outline cart-add" href="${productURL(product)}">${t(variantLabels(product).choose)}</a>`
       : `<button class="button button-outline cart-add" type="button" data-add-to-cart="${escape(product.id)}">${t('addCart')}</button>`;
     if (underwear && (page === 'underwear' || document.body.classList.contains('underwear-product'))) {
-      const offer = offerEligible(product) && offerAvailable()
-        ? `<a class="underwear-card-offer" href="${productURL(product)}#underwear-bundle">${escape(bundleLabel())}</a>` : '';
+      const offer = tier ? `<a class="underwear-card-offer" data-offer-tier="${escape(tier.id)}" href="${productURL(product)}#underwear-bundle">${escape(bundleLabel(tier))}</a>` : '';
       return `<article class="product-card underwear-card" data-product-id="${escape(product.id)}">
         <a class="product-image" href="${productURL(product)}" aria-label="${escape(name)}"><img src="${escape(previewImage.src)}" alt="${escape(name)}" loading="lazy" decoding="async" width="640" height="480"><span class="image-count" aria-label="${product.images.length} ${t('photos')}">${photoIcon}${product.images.length}</span></a>
         <div class="product-info">${productBrandMarkup(product)}<h3><a href="${productURL(product)}">${escape(name)}</a></h3><p class="product-meta">${escape(metadata)}</p>
@@ -527,13 +540,13 @@
         ${pricePolicyMarkup(product)}<p class="product-stock">${escape(local(product.stock))}</p><div class="product-card-actions">${cartAction}</div></div>
       </article>`;
     }
-    return `<article class="product-card" data-product-id="${escape(product.id)}"><a class="product-image" href="${productURL(product)}" aria-label="${escape(name)}"><img src="${escape(previewImage.src)}" alt="${escape(name)}" loading="lazy" decoding="async" width="640" height="800"><span class="image-count" aria-label="${product.images.length} ${t('photos')}">${photoIcon}${product.images.length}</span></a><div class="product-info">${productBrandMarkup(product)}<h3><a href="${productURL(product)}">${escape(name)}</a></h3>${metadata ? `<p class="product-meta">${escape(metadata)}</p>` : ''}<p class="product-price${product.price == null ? ' is-pending' : ''}">${priceMarkup(product)}</p>${pricePolicyMarkup(product)}${offerEligible(product) && offerAvailable() ? `<a class="product-offer" href="underwear.html">${escape(offerTitle())}</a>` : ''}${product.id === lipstickOffer?.productId && lipstickAvailable() ? `<a class="product-offer" href="${productURL(product)}">${escape(lipstickTitle())} · ${language === 'es' ? 'Ahorra US$15' : 'Save US$15'}</a>` : ''}<p class="product-stock">${escape(local(product.stock))}</p><div class="product-card-actions">${cartAction}</div></div></article>`;
+    return `<article class="product-card" data-product-id="${escape(product.id)}"><a class="product-image" href="${productURL(product)}" aria-label="${escape(name)}"><img src="${escape(previewImage.src)}" alt="${escape(name)}" loading="lazy" decoding="async" width="640" height="800"><span class="image-count" aria-label="${product.images.length} ${t('photos')}">${photoIcon}${product.images.length}</span></a><div class="product-info">${productBrandMarkup(product)}<h3><a href="${productURL(product)}">${escape(name)}</a></h3>${metadata ? `<p class="product-meta">${escape(metadata)}</p>` : ''}<p class="product-price${product.price == null ? ' is-pending' : ''}">${priceMarkup(product)}</p>${pricePolicyMarkup(product)}${tier ? `<a class="product-offer" data-offer-tier="${escape(tier.id)}" href="${productURL(product)}#underwear-bundle">${escape(offerTitle(tier))}</a>` : ''}${product.id === lipstickOffer?.productId && lipstickAvailable() ? `<a class="product-offer" href="${productURL(product)}">${escape(lipstickTitle())} · ${language === 'es' ? 'Ahorra US$15' : 'Save US$15'}</a>` : ''}<p class="product-stock">${escape(local(product.stock))}</p><div class="product-card-actions">${cartAction}</div></div></article>`;
   }
 
   let category = params.get('category') || 'all';
   let sort = ['featured', 'price-asc', 'price-desc', 'name'].includes(params.get('sort')) ? params.get('sort') : 'featured';
   let query = params.get('q') || '';
-  const categoryKeys = page === 'underwear' ? ['all', 'plain', 'lace', 'print'] : page === 'women' ? ['all', 'tshirts', 'tops', 'sweaters', 'skirts', 'trousers', 'swimwear', 'bras', 'underwear', 'socks'] : page === 'men' ? ['all', 'dressshirts', 'polos', 'trousers', 'sweaters', 'vests'] : page === 'kids' ? ['all', 'bodysuits', 'sleepers', 'skirts'] : page === 'beauty' ? ['all', 'cases', 'accessories', 'makeup', 'lips', 'skincare'] : ['all', 'women', 'men', 'kids', 'beauty'];
+  const categoryKeys = page === 'underwear' ? ['all', ...activeUnderwearOffers.keys(), 'plain', 'lace', 'print'] : page === 'women' ? ['all', 'tshirts', 'tops', 'sweaters', 'skirts', 'trousers', 'swimwear', 'bras', 'underwear', 'socks'] : page === 'men' ? ['all', 'dressshirts', 'polos', 'trousers', 'sweaters', 'vests'] : page === 'kids' ? ['all', 'bodysuits', 'sleepers', 'skirts'] : page === 'beauty' ? ['all', 'cases', 'accessories', 'makeup', 'lips', 'skincare'] : ['all', 'women', 'men', 'kids', 'beauty'];
   if (!categoryKeys.includes(category)) category = 'all';
 
   function syncListingURL() {
@@ -571,7 +584,7 @@
     }));
     let products = catalog.filter(product =>
       (page === 'shop' || (page === 'underwear' ? product.category === 'underwear' : product.department === page)) &&
-      (category === 'all' || (page === 'underwear' ? product.underwearStyle === category : product.category === category || product.department === category)) &&
+      (category === 'all' || (page === 'underwear' ? product.underwearStyle === category || cartModel.underwearOfferFor(product)?.id === category : product.category === category || product.department === category)) &&
       matchesSearch(product));
     if (sort.startsWith('price')) products.sort((a, b) => {
       // Unconfirmed prices always remain at the end, in both price directions.
@@ -671,8 +684,9 @@
     const factsMarkup = facts.filter(([, , value]) => value).map(([icon, label, value]) =>
       `<div><dt><span class="fact-icon fact-${icon}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${factIcons[icon]}</svg></span>${t(label)}</dt><dd>${escape(value)}</dd></div>`
     ).join('');
-    const offer = offerEligible(product) && offerAvailable()
-      ? `<button type="button" id="underwear-bundle" class="underwear-bundle" data-choose-combo aria-haspopup="dialog" aria-label="${escape(offerAction() + ' · ' + bundleLabel())}">${escape(bundleLabel())}</button>` : '';
+    const tier = underwearOfferFor(product);
+    const offer = tier
+      ? `<button type="button" id="underwear-bundle" class="underwear-bundle" data-offer-tier="${escape(tier.id)}" data-choose-combo="${escape(tier.id)}" aria-haspopup="dialog" aria-label="${escape(tierName(tier) + ' · ' + offerTitle(tier))}">${escape(tierBadge(tier))}</button>` : '';
     const inquiry = cartModel.whatsappURL(purchaseConfig.sellerWhatsApp, 'inquiry')
       ? `<a class="button button-outline detail-inquiry" id="request-purchase" target="_blank" rel="noopener noreferrer">${whatsappIcon}<span>${t('whatsapp')}</span></a>`
       : `<button type="button" class="button button-outline detail-inquiry" id="request-purchase">${t('availability')}</button>`;
@@ -783,7 +797,7 @@
       } else openPurchaseRequest(product, productVariant, productQuantity);
     });
     syncProductSelection();
-    container.querySelector('[data-choose-combo]')?.addEventListener('click', () => openComboRequest(product));
+    container.querySelector('[data-choose-combo]')?.addEventListener('click', event => openComboRequest(event.currentTarget.dataset.chooseCombo, product));
     if (product.id === lipstickOffer?.productId && lipstickAvailable()) {
       const panel = document.createElement('section');
       panel.className = 'underwear-offer detail-offer';
@@ -887,24 +901,31 @@
     updateFloatingWhatsApp();
   }
 
-  function openComboRequest(prefillProduct) {
-    if (!offerAvailable()) return;
+  function openComboRequest(tierId, prefillProduct) {
+    const promotion = activeUnderwearOffers.get(tierId);
+    if (!promotion) return;
+    const {offer, products} = promotion;
     const dialog = purchaseDialog();
     dialog.classList.add('combo-dialog');
-    const products = offerProducts();
     const productById = new Map(products.map(product => [product.id, product]));
-    const optionLabel = product => [local(product.color), t(product.underwearStyle)].filter(Boolean).join(' · ');
+    const optionLabel = product => local(product.name) + ' · ' + t('size') + ' ' + (displaySize(product) || t('unconfirmed'));
     const instruction = language === 'es'
-      ? `Elige los ${underwearOffer.quantity} pares para preparar tu solicitud.`
-      : `Choose all ${underwearOffer.quantity} pairs to prepare your inquiry.`;
-    const choices = Array.from({length: underwearOffer.quantity}, (_, index) => `<div class="combo-choice"><label for="combo-pair-${index}">${t('comboPair')} ${index + 1}</label><select id="combo-pair-${index}" required aria-describedby="combo-selection-help combo-selection-status"><option value="">${t('comboStyle')}</option>${products.map(product => `<option value="${escape(product.id)}"${index === 0 && product.id === prefillProduct?.id ? ' selected' : ''}>${escape(optionLabel(product))}</option>`).join('')}</select></div>`).join('');
-    dialog.innerHTML = `<div class="dialog-header"><h2 id="request-title">${t('comboRequest')}</h2><button type="button" class="dialog-close" aria-label="${t('close')}">${closeIcon}</button></div><p class="dialog-item">${escape(offerTitle())}</p><p class="dialog-note" id="request-note">${escape(offerDescription())}</p><fieldset class="combo-selections"><legend class="sr-only">${escape(offerAction())}</legend>${choices}</fieldset><p class="combo-help" id="combo-selection-help">${t('comboSelectionHelp')}</p><p class="combo-selection-status" id="combo-selection-status" role="status" aria-live="polite"></p><label for="request-message">${t('requestMessage')}</label><textarea id="request-message" rows="5" readonly placeholder="${escape(instruction)}"></textarea><p class="combo-availability">${t('comboAvailability')}</p><div class="dialog-actions"><button class="button button-primary" type="button" id="copy-request" disabled>${t('copyRequest')}</button><button class="button button-outline" type="button" id="combo-add-cart" disabled>${t('addCart')}</button></div><p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>`;
+      ? `Elige los ${offer.quantity} pares para preparar tu solicitud.`
+      : `Choose all ${offer.quantity} pairs to prepare your inquiry.`;
+    const choices = Array.from({length: offer.quantity}, (_, index) => `<div class="combo-choice"><label for="combo-pair-${index}">${t('comboPair')} ${index + 1}</label><select id="combo-pair-${index}" required aria-describedby="combo-selection-help combo-selection-status"><option value="">${t('comboStyle')}</option>${products.map(product => `<option value="${escape(product.id)}"${index === 0 && product.id === prefillProduct?.id ? ' selected' : ''}>${escape(optionLabel(product))}</option>`).join('')}</select></div>`).join('');
+    dialog.innerHTML = `<div class="dialog-header"><h2 id="request-title">${t('comboRequest')}</h2><button type="button" class="dialog-close" aria-label="${t('close')}">${closeIcon}</button></div><p class="dialog-item">${escape(tierName(offer))} · ${escape(offerTitle(offer))}</p><p class="dialog-note" id="request-note">${escape(offerDescription(offer))}</p><fieldset class="combo-selections"><legend class="sr-only">${escape(offerAction(offer))}</legend>${choices}</fieldset><p class="combo-help" id="combo-selection-help">${t('comboSelectionHelp')}</p><p class="combo-selection-status" id="combo-selection-status" role="status" aria-live="polite"></p><label for="request-message">${t('requestMessage')}</label><textarea id="request-message" rows="5" readonly placeholder="${escape(instruction)}"></textarea><p class="combo-availability">${t('comboAvailability')}</p><div class="dialog-actions"><button class="button button-primary" type="button" id="copy-request" disabled>${t('copyRequest')}</button><button class="button button-outline" type="button" id="combo-add-cart" disabled>${t('addCart')}</button></div><p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>`;
     const selects = [...dialog.querySelectorAll('.combo-choice select')];
     const field = dialog.querySelector('#request-message');
     const selectionStatus = dialog.querySelector('#combo-selection-status');
     let validSelection = false;
     let comboLines = [];
-    const refreshActions = wireInquiryActions(dialog, t('comboRequest') + ': ' + offerTitle(), () => validSelection);
+    const addButton = dialog.querySelector('#combo-add-cart');
+    const hasCartSpace = () => comboLines.every(line => {
+      const inCart = cart.find(item => item.productId === line.productId && !item.variantId)?.quantity || 0;
+      return line.quantity + inCart <= productById.get(line.productId).quantity;
+    });
+    const cartOverlapMessage = language === 'es' ? 'Ya tienes parte de estas unidades en el carrito. Puedes consultar por el combo o elegir otras prendas para añadirlo.' : 'Your cart already includes some of these pairs. You can ask about this bundle or choose other pairs to add.';
+    const refreshActions = wireInquiryActions(dialog, t('comboRequest') + ': ' + offerTitle(offer), () => validSelection);
 
     function updateSelection() {
       const counts = new Map();
@@ -923,7 +944,7 @@
       selectionStatus.classList.toggle('is-error', Boolean(overLimit));
       selectionStatus.textContent = overLimit
         ? (language === 'es' ? `Solo hay ${overLimit.quantity} de este estilo: ${optionLabel(overLimit)}. Ajusta tu selección.` : `Only ${overLimit.quantity} of this style ${overLimit.quantity === 1 ? 'is' : 'are'} available: ${optionLabel(overLimit)}. Adjust your selection.`)
-        : validSelection ? (language === 'es' ? `Total: ${money(underwearOffer.total)} · Ahorras ${money(offerSaving())}` : `Total: ${money(underwearOffer.total)} · You save ${money(offerSaving())}`) : instruction;
+        : validSelection ? (language === 'es' ? `Total: ${money(offer.total)} · Ahorras ${money(offerSaving(offer))}` : `Total: ${money(offer.total)} · You save ${money(offerSaving(offer))}`) : instruction;
       if (validSelection) {
         comboLines = cartModel.sanitize([...counts].map(([productId, quantity]) => ({productId, variantId: '', quantity})));
         field.value = inquiryMessage(comboLines);
@@ -933,20 +954,16 @@
         if (activeInquiry?.kind === 'combo') activeInquiry = null;
         updateFloatingWhatsApp();
       }
-      dialog.querySelector('#combo-add-cart').disabled = !validSelection;
+      const cartOverlap = validSelection && !hasCartSpace();
+      addButton.disabled = !validSelection || cartOverlap;
+      if (cartOverlap) selectionStatus.textContent += ' ' + cartOverlapMessage;
       dialog.querySelector('#copy-status').textContent = '';
       refreshActions();
     }
     selects.forEach(select => select.addEventListener('change', updateSelection));
-    dialog.querySelector('#combo-add-cart').addEventListener('click', () => {
-      if (!validSelection) return;
-      const next = cartModel.sanitize([...cart, ...comboLines]);
-      if (cartModel.summarize(next).quantity - cartModel.summarize(cart).quantity !== underwearOffer.quantity) {
-        selectionStatus.textContent = language === 'es' ? 'El carrito ya contiene parte de estas unidades. Revisa las cantidades antes de añadir el combo.' : 'Your cart already contains some of these units. Review the quantities before adding this combo.';
-        selectionStatus.classList.add('is-error');
-        return;
-      }
-      setCart(next, `${t('addedCart')} · ${underwearOffer.quantity}`);
+    addButton.addEventListener('click', () => {
+      if (!validSelection || !hasCartSpace()) {updateSelection(); return;}
+      setCart([...cart, ...comboLines], `${t('addedCart')} · ${offer.quantity}`);
       dialog.close();
     });
     updateSelection();

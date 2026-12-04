@@ -53,10 +53,34 @@
   :is(.underwear-product, [data-page="underwear"]) .header-utility { grid-column: 5; }
 }
 
-[data-page="underwear"] .underwear-offer {
-  background: #fff5f9;
-  border-color: #efd6e1;
+[data-page="underwear"] .underwear-offers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+.underwear-offers .underwear-offer {
+  flex-wrap: wrap;
+  align-content: start;
+  align-items: center;
+  gap: 1rem;
+  margin: 0;
+  padding: clamp(1rem, 2vw, 1.5rem);
+  border: 1px solid #e6dce1;
   border-radius: .65rem;
+  background: #fff;
+}
+.underwear-offers .offer-copy { flex: 1 1 16rem; }
+.underwear-offers .offer-copy h2 { margin-top: .25rem; }
+.underwear-offers .offer-copy > p:last-child { margin-top: .4rem; }
+.underwear-offers .button { color: var(--wine-dark); border-color: currentColor; border-radius: .4rem; background: #fff; }
+.underwear-offers .button:hover { color: #fff; background: var(--wine-dark); }
+.underwear-offers .underwear-offer[data-offer-tier="premium"] { border-color: #e6becf; background: #fff3f8; }
+@media (max-width: 48rem) {
+  [data-page="underwear"] .underwear-offers { grid-template-columns: 1fr; gap: .65rem; }
+  .underwear-offers .underwear-offer { flex-direction: row; }
+  .underwear-offers .offer-copy { flex-basis: 13rem; }
+  .underwear-offers .underwear-offer > .button { width: auto; }
 }
 [data-page="underwear"] .category-filters button { border-radius: 999px; }
 [data-page="underwear"] .sort-control select { border-radius: .4rem; }

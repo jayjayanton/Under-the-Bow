@@ -14,7 +14,7 @@ The St. John’s Bay Classic Sweater is listed at a suggested US$35. Comparable 
 | --- | --- |
 | `index.html` | Seasonal homepage and department links |
 | `women.html` | Women's clothing with category filters |
-| `underwear.html` | Six individually browsable underwear styles, with style filters and stock counts |
+| `underwear.html` | Underwear collection with style and price-tier filters, promotions and stock counts |
 | `men.html` | Men's dress shirts and polos, with separate category filters |
 | `beauty.html` | Beauty products and accessories |
 | `shop.html` | All products, search, and price/name sorting |
@@ -97,7 +97,7 @@ WhatsApp opens with a **prepared message** containing the selected products and 
 
 - Cart quantities are capped at the catalog's available stock. Unique garments allow one unit; products with multiple verified units use their own recorded limits.
 - Lip products with different shades require a shade selection. Each shade is a separate cart line with its own stock limit, so a group photograph does not imply several units of the same shade.
-- The existing Victoria's Secret size-M offer is applied automatically across eligible styles: **US$13 per pair or any 3 for US$35**. Complete groups of three use the bundle price and remaining pairs use the individual price. Stock is still tracked per style.
+- All underwear sizes participate. Classic styles are **US$13 each or 3 for US$35**. Premium styles are **US$15 each or 3 for US$40**. Shoppers can mix styles, colors and sizes within each price tier. The cart and WhatsApp inquiry apply each tier’s discount to complete groups of three and use the unit price for remaining pairs.
 - The seller confirms availability, the final price, payment and delivery before a purchase.
 - **Owner-defined pricing policy:** All shop prices are negotiable unless the listing is explicitly marked fixed-price. The only fixed-price items are the **2b bebe snakeskin/sequin mini skirt at US$45** (`bebe-snakeskin-skirt`) and the **Club Room tartan dress shirt at US$50** (`club-room-plaid-dress-shirt`). Listings and product detail pages label prices in Spanish and English; WhatsApp inquiry messages distinguish negotiable from fixed prices. Negotiation happens with the seller rather than as an automatic cart discount.
 
@@ -152,11 +152,11 @@ Present underwear fitted and gently stretched on an **invisible adult mannequin*
 - `bebe-abstract-print-skirt-m`: size M, **US$40 (negotiable)**.
 - The separate `bebe-snakeskin-skirt` remains **US$45 (fixed, not negotiable)**.
 
-### Current underwear inventory
+### Original size-M underwear inventory
 
 The owner's latest counts supersede the earlier plain-black count. All six styles below are **size M**, available at **US$13 each or any 3 pairs for US$35**, for **18 pairs total**. The three-pair offer works out to approximately **US$11.67 per pair**, saving **US$4** compared with three individual pairs. Customers may mix styles and colors, subject to each style's available stock. Front/back photographs are views of the same style and do not increase stock.
 
-`window.BOW_UNDERWEAR_OFFER` in `site/catalog.js` holds the shared offer configuration: `{quantity: 3, total: 35, unitPrice: 13, size: 'M'}`. The offer applies to catalog products in the `underwear` category with size `M` and an individual price of `13`. Stock remains tracked per style; the offer does not create separate inventory or reserve pairs.
+`window.BOW_UNDERWEAR_OFFERS` in `site/catalog.js` defines both bundles. The storefront uses each underwear item’s unit price to identify its offer and tracks stock by style.
 
 | Style | Units | Original front | Original back |
 | --- | ---: | --- | --- |
@@ -387,13 +387,13 @@ Aéropostale tote bags (the sage/yellow/gray color-variant item, cream Athletic 
 
 ## December 3: size-S underwear additions and men's photography QA
 
-New small-size Victoria’s Secret/PINK underwear are three distinct single-unit listings: navy logo boyshort (`S/P`), purple floral-lace panty (`S/P`), and pale lilac PINK “selfie love” scalloped panty (`S/P/CH`). They are displayed at US$13 each, from the shop's existing underwear unit-price convention. The existing three-for-US$35 pricing logic is restricted to size M; it does **not** automatically discount the new small-size items. Their gallery uses actual photographed garment cutouts on white, photographed original labels and no invented rear view for the navy garment.
+New small-size Victoria’s Secret/PINK underwear are three distinct single-unit listings: navy logo boyshort (`S/P`), purple floral-lace panty (`S/P`), and pale lilac PINK “selfie love” scalloped panty (`S/P/CH`). These styles follow the collection’s current Classic and Premium bundle prices. Their gallery uses actual photographed garment cutouts on white, photographed original labels and no invented rear view for the navy garment.
 
 **Open quality defect – men's listing photography:** The Croft & Barrow 36×32 trousers, Covington M quarter-zip, Tricots de Raphaël M sweater, Dockers S/C sweater and TUNNEL homme XL fleece vest were listed from flat-lay source photos instead of the agreed studio ghost-mannequin **collage → front → back → side** sequence. **They are not photo-QA-complete.** Do not describe them as compliant until all supported garment views are recreated with the actual silhouette, stitching, closure, labels and construction, an authentic original brand heading, a Spanish collage, and a customer-facing disclosure that inferred profile/fit are illustrative. Retain source photographs as verification assets; do not invent back closures or other unseen construction. Photo compliance and repository publication are separate states, and a successful GitHub Pages deployment does not imply photo compliance.
 
 ## Underwear gallery schema — December 3, 2026
 
-For underwear, the first customer image must be the branded Spanish collage with **front, back, logo/detail and original size-label inset**, followed by exactly three separate images in this order: product front, back, and side on white. Preserve exact real garment cuts, lace, waistband stitching, colors and original product text; do not fabricate brand details. When a back view was not provided, label any reconstruction **ilustrativa**. Preserve confirmed per-style stock and the existing size-M three-for-US$35 promotion without mixing size-S items into it.
+For underwear, the first customer image must be the branded Spanish collage with **front, back, logo/detail and original size-label inset**, followed by exactly three separate images in this order: product front, back, and side on white. Preserve exact real garment cuts, lace, waistband stitching, colors and original product text; do not fabricate brand details. When a back view was not provided, label any reconstruction **ilustrativa**. Preserve confirmed per-style stock and apply the bundle for each garment’s price tier.
 
 ## December 3 correction — visible apparel product galleries
 
@@ -416,7 +416,7 @@ The owner's rear reference `IMG_3650(4).jpeg` and storefront screenshot `IMG_375
 
 ## December 4 — first three of six additional PINK garments
 
-These three source-checked garment-only gallery sets contain four separate images (Spanish branded collage, front, back, side) and actual photographed detail insets. All are individually priced at US$13, with one unit assumed per style under the standing inventory convention. They are not eligible for the size-M offer. AI-rendered shape, fit, exact pattern placement and side profiles remain illustrative.
+These three source-checked garment-only gallery sets contain four separate images (Spanish branded collage, front, back, side) and actual photographed detail insets. Each has one unit under the standing inventory convention and participates in its price tier’s bundle. AI-rendered shape, fit, exact pattern placement and side profiles remain illustrative.
 
 | Product ID | Size | Original front / label / rear |
 | --- | --- | --- |
@@ -439,4 +439,4 @@ Added `pink-terracotta-hipster-small` (S/P/CH, one unit, US$13) from IMG_3660(1)
 
 ## December 4 — final three PINK garments
 
-The remaining terracotta hipster, black floral lace-trim and dusty pink Do You Girl styles are in the catalog: size S, US$13 each, one unit per style. Each gallery has exactly four images, including a Spanish branded collage, front, rear and side ghost-mannequin views, plus original photographed detail insets inside the collage. No tag photograph or price panel is included. The existing verified PINK artwork is reused. AI-generated fit, shade, coverage, construction and rear tab orientation remain illustrative. The existing size-M bundle rule is unchanged. The multicolor thong collage embeds the exact owner-uploaded WebP image 10; the approved individual rear remains unchanged.
+The remaining terracotta hipster, black floral lace-trim and dusty pink Do You Girl styles are in the catalog: size S, US$13 each, one unit per style. Each gallery has exactly four images, including a Spanish branded collage, front, rear and side ghost-mannequin views, plus original photographed detail insets inside the collage. No tag photograph or price panel is included. The existing verified PINK artwork is reused. AI-generated fit, shade, coverage, construction and rear tab orientation remain illustrative. The current all-size offers are documented under Quantities, variants and pricing. The multicolor thong collage embeds the exact owner-uploaded WebP image 10; the approved individual rear remains unchanged.
