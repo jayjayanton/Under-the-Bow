@@ -169,6 +169,29 @@ The owner's latest counts supersede the earlier plain-black count. All six style
 
 Keep the two black styles separate. The plain black logo-waistband style is corrected from four units to **two**; the black lace-trim style remains **four**. All underwear galleries follow collage, front, back, side order and live within one dedicated collection at `underwear.html`.
 
+### Mandatory construction gate — complete garment in every rear view (4 December 2026)
+
+**Non-negotiable: render the complete assembled garment, never an isolated back panel.** This applies to all underwear and swimwear, especially thongs and V-strings, and supersedes any earlier prompt or example that treats the rear as a detached silhouette. The invisible mannequin is an empty three-dimensional form: its absence must not erase the front fabric. From behind, show the inner/reverse surface of the front panel wherever it is visible through or beside the rear lace, central connector, leg openings or gusset, in accordance with the original rear photograph. Preserve the two distinct fabric layers, their depth and overlap, accurate outer edges, actual lace shape, center strap width and length, attachment points, seams, trim and complete waistband-to-gusset loop. Do not fill genuine open space, invent fabric, mirror exterior-only graphics or rhinestones onto the inside, or transform a thong into a brief.
+
+**Required generation and review procedure:**
+
+1. Inspect the original front and rear photographs together. Identify the exterior front panel, its interior/reverse surface, the rear panel, waistband, connector and gusset. Establish which layers are visible in each angle. Use the original garment and owner corrections as the authority; do not use an inaccurate earlier generated image as a structural reference.
+2. Include this explicit instruction in every applicable generation/edit prompt: "Rear view of the COMPLETE assembled garment on an invisible adult mannequin. The interior surface of the front fabric remains visible behind the rear lace and on both sides of the central strap wherever the reference shows it. Preserve its full continuous outline and the exact attachment to the gusset; distinguish front and rear layers with natural depth, edge stitching and subtle shadows. Do not replace the inner front fabric with a white void. Do not show the rear as a detached piece or invent exterior embellishments on its reverse."
+3. Compare the full-resolution rear image against the real rear photograph before composing the collage. Reject any render with a missing front panel, incorrect panel orientation, wrong connector, inaccurate lace extent, reversed front/back or unsupported features. A disclosure that the image is illustrative does not excuse a known structural defect.
+4. Use the same accepted rear image in the Spanish branded collage and the individual rear image. Thong/V-string galleries retain the owner's approved three-image order: collage, front, back (no extra side/tag image, no embedded price). Other styles retain their applicable gallery rules. Preserve verified size and authentic brand artwork; do not invent size or fiber content.
+5. Publication is blocked until a visual comparison of both the individual rear and collage passes the above construction check. Record the reference photographs, reviewer outcome and selected asset paths before committing replacement imagery. File existence, generation completion, or successful deployment alone is not visual approval.
+
+**Open image QA corrections (do not mark complete until the actual replacements pass):**
+
+| Product ID | Original front / rear reference | Specific mandatory check |
+| --- | --- | --- |
+| `pink-multicolor-lace-vstring-small` | `IMG_3641(1).jpeg` / `IMG_3644(2).jpeg` | Exterior front is the multicolor printed panel with small pink lace corner accents; rear is the broad triangular pink floral lace and short flat pink elastic connector to the printed gusset. Show the continuous reverse of the printed front panel behind the rear assembly, including both sides of the connector; preserve its actual printed appearance and overlap. Size S/P is still pending confirmation. |
+| `pink-turquoise-rhinestone-vstring-small` | `IMG_3645(1).jpeg` / `IMG_3647(2).jpeg` | Rhinestones are on the exterior front only. The rear has one broad triangular turquoise floral lace panel with center seam, short flat elastic connector and wider gusset attachment; show the smooth turquoise interior front fabric behind it and on both sides. Size S/P. |
+| `pink-peach-floral-lace-thong-small` | `IMG_3648(2).jpeg` / `IMG_3650(3).jpeg` | Preserve the wide peach/cream floral lace waistband, center rear fabric strip and actual PINK tab; show the smooth interior front panel on both sides of the center strip, joining at the gusset. Size S/P. |
+
+Original reference photographs are owner-supplied verification material, not automatically customer gallery images. All three existing product galleries require this visual correction. Preserve prices, inventory, product IDs, and other listings. Do not claim these images have been replaced until the replacement files are actually published and checked.
+
+
 ## Default product image
 
 For every product with a collage, put the collage first in `site/catalog.js`. Use that same first image for collection cards, homepage featured products, related products, and the initial product gallery view. Garments other than socks follow **collage, front, back, side** order. Sock galleries open with the design collage, followed by one shaped side view per design. Beauty sets lead with their collage or group view, followed by the existing individual views. Products without a collage keep their existing first image.
