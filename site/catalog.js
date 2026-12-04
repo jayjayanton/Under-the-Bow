@@ -2477,12 +2477,12 @@
         "en": "Pink and creamy white"
       },
       "description": {
-        "es": "Panty PINK de Victoria’s Secret con panel delantero de rayas de cebra en rosa y blanco crema, tiras elásticas laterales finas y pequeños lazos rosas. Espalda de encaje floral rosa semitransparente, costura central y pequeño detalle PINK centrado en la cintura. Talla S/P según la etiqueta original. Una unidad a US$13.",
-        "en": "Victoria’s Secret PINK panty with a pink and creamy-white zebra-print front panel, narrow elastic side straps and small pink bows. Sheer pink floral-lace back with a center seam and small centered PINK waistband tab. Original label size S/P. One piece at US$13."
+        "es": "Panty de tejido de punto con estampado de cebra rosa y crema, tiras elásticas finas y lazos rosas. Espalda amplia de encaje floral con borde ondulado y costura central; no es una tanga de hilo. Talla S/P. Composición de fibras no confirmada.",
+        "en": "Knit panty with pink and cream zebra print, thin elastic straps and pink bows. Broad scalloped floral lace back with center seam; not a string thong. Size S/P. Fiber composition unconfirmed."
       },
       "photoNote": {
-        "es": "Vistas de catálogo generadas con IA en estilo maniquí invisible a partir de fotos de la prenda. La forma, el ajuste, la textura, los detalles del encaje y la vista lateral son ilustrativos. Marca y talla verificadas en las etiquetas originales.",
-        "en": "AI-generated ghost-mannequin-style catalog views based on original garment photographs. Shape, fit, texture, lace details and side view are illustrative. Brand and size verified from the original labels."
+        "es": "Visualizaciones de catálogo generadas con IA a partir de fotos originales. El encaje posterior es amplio; no es una tanga de hilo. La forma, las tiras, el ajuste y el encaje son aproximados. Marca y talla verificadas.",
+        "en": "AI-generated catalog visualizations based on original photographs. The back has broad lace coverage; it is not a string thong. Shape, straps, fit and lace are approximate. Brand and size verified."
       },
       "brand": "Victoria’s Secret PINK",
       "department": "women",
@@ -2499,35 +2499,27 @@
       },
       "images": [
         {
-          "src": "assets/products/underwear-dec03-batch4/pink-zebra-bow-lace-small/collage.webp",
-          "full": "assets/products/underwear-dec03-batch4/pink-zebra-bow-lace-small/collage.webp",
+          "src": "assets/products/underwear-dec04-review/pink-zebra-bow-lace-small/collage.webp",
+          "full": "assets/products/underwear-dec04-review/pink-zebra-bow-lace-small/collage.webp",
           "label": {
             "es": "Collage",
             "en": "Collage"
           }
         },
         {
-          "src": "assets/products/underwear-dec03-batch4/pink-zebra-bow-lace-small/front.webp",
-          "full": "assets/products/underwear-dec03-batch4/pink-zebra-bow-lace-small/front.webp",
+          "src": "assets/products/underwear-dec04-review/pink-zebra-bow-lace-small/front.webp",
+          "full": "assets/products/underwear-dec04-review/pink-zebra-bow-lace-small/front.webp",
           "label": {
             "es": "Frente ilustrativo",
             "en": "Illustrative front"
           }
         },
         {
-          "src": "assets/products/underwear-dec03-batch4/pink-zebra-bow-lace-small/back.webp",
-          "full": "assets/products/underwear-dec03-batch4/pink-zebra-bow-lace-small/back.webp",
+          "src": "assets/products/underwear-dec04-review/pink-zebra-bow-lace-small/back.webp",
+          "full": "assets/products/underwear-dec04-review/pink-zebra-bow-lace-small/back.webp",
           "label": {
             "es": "Espalda ilustrativa",
             "en": "Illustrative back"
-          }
-        },
-        {
-          "src": "assets/products/underwear-dec03-batch4/pink-zebra-bow-lace-small/side.webp",
-          "full": "assets/products/underwear-dec03-batch4/pink-zebra-bow-lace-small/side.webp",
-          "label": {
-            "es": "Lateral ilustrativo",
-            "en": "Illustrative side"
           }
         }
       ]
@@ -2593,6 +2585,375 @@
         {
           "src": "assets/products/underwear-dec03-batch4/pink-red-dog-lace-cheekster-small/side.webp",
           "full": "assets/products/underwear-dec03-batch4/pink-red-dog-lace-cheekster-small/side.webp",
+          "label": {
+            "es": "Lateral ilustrativo",
+            "en": "Illustrative side"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pink-purple-love-pink-thong-small",
+      "underwearStyle": "lace",
+      "name": {
+        "es": "Tanga morada Love Pink con encaje",
+        "en": "PINK Purple Love Pink Lace Thong"
+      },
+      "size": "S/P",
+      "color": {
+        "es": "Morado intenso y dorado",
+        "en": "Deep purple and gold"
+      },
+      "description": {
+        "es": "Tanga de tiro extra bajo (Extra Low Rise Thong) con panel delantero de tejido de punto liso, estampado dorado brillante LOVE PINK y pretina elástica. Encaje floral semitransparente de borde ondulado, con mayor extensión en la parte posterior y una tira central estrecha. Refuerzo interior en contraste. La composición exacta de las fibras no está confirmada. Talla S/P según la etiqueta original.",
+        "en": "Extra-low-rise thong with a smooth knit front, sparkling gold LOVE PINK lettering and an elastic waistband. Sheer scalloped floral lace extends farther at the back, with a narrow center strap. Contrasting interior lining. Exact fiber composition is unconfirmed. Original label size S/P."
+      },
+      "photoNote": {
+        "es": "Visualizaciones de catálogo generadas con IA a partir de fotos originales. El ajuste, los detalles del encaje y la forma son ilustrativos. Marca, talla y corte verificados en las etiquetas originales.",
+        "en": "AI-generated catalog visualizations based on original photographs. Fit, lace details and shape are illustrative. Brand, size and cut verified from original labels."
+      },
+      "brand": "Victoria’s Secret PINK",
+      "department": "women",
+      "category": "underwear",
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible · talla S/P",
+        "en": "1 available · size S/P"
+      },
+      "images": [
+        {
+          "src": "assets/products/underwear-approved-thongs/pink-purple-love-pink-thong-small/collage.webp",
+          "full": "assets/products/underwear-approved-thongs/pink-purple-love-pink-thong-small/collage.webp",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-approved-thongs/pink-purple-love-pink-thong-small/front.webp",
+          "full": "assets/products/underwear-approved-thongs/pink-purple-love-pink-thong-small/front.webp",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-approved-thongs/pink-purple-love-pink-thong-small/back.webp",
+          "full": "assets/products/underwear-approved-thongs/pink-purple-love-pink-thong-small/back.webp",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pink-coral-too-much-fun-thong-small",
+      "underwearStyle": "lace",
+      "name": {
+        "es": "Tanga coral Too Much Fun con encaje",
+        "en": "PINK Coral Too Much Fun Lace V-String"
+      },
+      "size": "S/P",
+      "color": {
+        "es": "Coral intenso, crema y dorado",
+        "en": "Bright coral, cream and gold"
+      },
+      "description": {
+        "es": "Tanga tipo V-string con espalda de encaje (Lace Back V-String). Panel delantero de tejido de punto liso en coral, tiras elásticas laterales finas y bordes con remate delicado. Estampado TOO MUCH en tono claro y FUN en dorado brillante. Encaje floral semitransparente en la parte posterior y tira central estrecha. Refuerzo interior en contraste. La composición exacta de las fibras no está confirmada. Talla S/P según la etiqueta original.",
+        "en": "Lace-back V-string with a smooth coral knit front, thin elastic side straps and delicate edge trim. Light-colored TOO MUCH lettering with sparkling gold FUN. Sheer floral lace back and narrow center strap. Contrasting interior lining. Exact fiber composition is unconfirmed. Original label size S/P."
+      },
+      "photoNote": {
+        "es": "Visualizaciones de catálogo generadas con IA a partir de fotos originales. El ajuste, los detalles del encaje y la forma son ilustrativos. Marca, talla y corte verificados en las etiquetas originales.",
+        "en": "AI-generated catalog visualizations based on original photographs. Fit, lace details and shape are illustrative. Brand, size and cut verified from original labels."
+      },
+      "brand": "Victoria’s Secret PINK",
+      "department": "women",
+      "category": "underwear",
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible · talla S/P",
+        "en": "1 available · size S/P"
+      },
+      "images": [
+        {
+          "src": "assets/products/underwear-approved-thongs/pink-coral-too-much-fun-thong-small/collage.webp",
+          "full": "assets/products/underwear-approved-thongs/pink-coral-too-much-fun-thong-small/collage.webp",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-approved-thongs/pink-coral-too-much-fun-thong-small/front.webp",
+          "full": "assets/products/underwear-approved-thongs/pink-coral-too-much-fun-thong-small/front.webp",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-approved-thongs/pink-coral-too-much-fun-thong-small/back.webp",
+          "full": "assets/products/underwear-approved-thongs/pink-coral-too-much-fun-thong-small/back.webp",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pink-multicolor-lace-vstring-small",
+      "underwearStyle": "lace",
+      "name": {
+        "es": "Tanga multicolor con encaje rosa",
+        "en": "Multicolor Lace V-String"
+      },
+      "size": "S/P",
+      "color": {
+        "es": "Rosa, verde, morado y crema",
+        "en": "Pink, green, purple and cream"
+      },
+      "description": {
+        "es": "Panel delantero de tejido de punto con estampado multicolor de rayas irregulares, aplicaciones de encaje rosa en las esquinas y tiras elásticas laterales finas. Espalda con panel de encaje floral rosa y una tira central estrecha; pequeño remate estampado en la entrepierna. Talla S/P aparente; etiqueta tenue, por confirmar. Composición exacta de fibras no confirmada.",
+        "en": "Knit front with irregular multicolor stripes, pink lace corner accents and thin elastic side straps. Floral lace back with a narrow center strap and a small printed gusset section. Apparent S/P size; faint label requires confirmation. Exact fiber composition unconfirmed."
+      },
+      "brand": "Victoria’s Secret PINK",
+      "department": "women",
+      "category": "underwear",
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible · talla S/P por confirmar",
+        "en": "1 available · S/P size to confirm"
+      },
+      "photoNote": {
+        "es": "Visualizaciones de catálogo generadas con IA. La tira posterior estrecha, el encaje y la distribución del estampado son aproximados. Talla S/P aparente, pendiente de confirmación.",
+        "en": "AI-generated catalog visualizations. The narrow rear strap, lace and print placement are approximate. Apparent S/P size, pending confirmation."
+      },
+      "sizeVerification": "pending",
+      "images": [
+        {
+          "src": "assets/products/underwear-dec04-review/pink-multicolor-lace-vstring-small/collage.webp",
+          "full": "assets/products/underwear-dec04-review/pink-multicolor-lace-vstring-small/collage.webp",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-review/pink-multicolor-lace-vstring-small/front.webp",
+          "full": "assets/products/underwear-dec04-review/pink-multicolor-lace-vstring-small/front.webp",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-review/pink-multicolor-lace-vstring-small/back.webp",
+          "full": "assets/products/underwear-dec04-review/pink-multicolor-lace-vstring-small/back.webp",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pink-turquoise-rhinestone-vstring-small",
+      "underwearStyle": "lace",
+      "name": {
+        "es": "Tanga turquesa con encaje y pedrería",
+        "en": "Turquoise Rhinestone Lace V-String"
+      },
+      "size": "S/P",
+      "color": {
+        "es": "Turquesa",
+        "en": "Turquoise"
+      },
+      "description": {
+        "es": "Tanga de tiro extra bajo tipo V-string. Panel delantero de punto liso turquesa con pequeños adornos brillantes dispersos, aplicaciones de encaje floral a los lados y tiras elásticas. Espalda de encaje con costura central y una tira estrecha. Talla S/P según etiqueta original. Fabricada en India. Composición exacta de fibras no confirmada.",
+        "en": "Extra-low-rise V-string. Smooth turquoise knit front with scattered small sparkling embellishments, floral lace accents and elastic side straps. Lace back with center seam and narrow strap. Original label size S/P. Made in India. Exact fiber composition unconfirmed."
+      },
+      "brand": "Victoria’s Secret PINK",
+      "department": "women",
+      "category": "underwear",
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible",
+        "en": "1 available"
+      },
+      "photoNote": {
+        "es": "Visualizaciones de catálogo generadas con IA. La tira posterior estrecha, el encaje y la cantidad y ubicación de los adornos brillantes son aproximados.",
+        "en": "AI-generated catalog visualizations. The narrow rear strap, lace, and number and placement of sparkling embellishments are approximate."
+      },
+      "images": [
+        {
+          "src": "assets/products/underwear-dec04-review/pink-turquoise-rhinestone-vstring-small/collage.webp",
+          "full": "assets/products/underwear-dec04-review/pink-turquoise-rhinestone-vstring-small/collage.webp",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-review/pink-turquoise-rhinestone-vstring-small/front.webp",
+          "full": "assets/products/underwear-dec04-review/pink-turquoise-rhinestone-vstring-small/front.webp",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-review/pink-turquoise-rhinestone-vstring-small/back.webp",
+          "full": "assets/products/underwear-dec04-review/pink-turquoise-rhinestone-vstring-small/back.webp",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pink-peach-floral-lace-thong-small",
+      "underwearStyle": "lace",
+      "name": {
+        "es": "Tanga durazno con encaje floral",
+        "en": "Peach Floral Lace Thong"
+      },
+      "size": "S/P",
+      "color": {
+        "es": "Durazno y crema",
+        "en": "Peach and cream"
+      },
+      "description": {
+        "es": "Tanga de tiro extra bajo con panel delantero de punto liso durazno y pretina ancha de encaje floral semitransparente con detalles claros. Espalda de encaje con tira central estrecha y pequeña etiqueta PINK. Talla S/P según etiqueta original. Fabricada en India. Composición exacta de fibras no confirmada.",
+        "en": "Extra-low-rise thong with smooth peach knit front and wide sheer floral lace waistband with pale accents. Lace back with narrow center strap and small PINK tab. Original label size S/P. Made in India. Exact fiber composition unconfirmed."
+      },
+      "brand": "Victoria’s Secret PINK",
+      "department": "women",
+      "category": "underwear",
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible",
+        "en": "1 available"
+      },
+      "photoNote": {
+        "es": "Visualizaciones de catálogo generadas con IA. La forma, el ajuste y los detalles del encaje son aproximados.",
+        "en": "AI-generated catalog visualizations. Shape, fit and lace details are approximate."
+      },
+      "images": [
+        {
+          "src": "assets/products/underwear-dec04-review/pink-peach-floral-lace-thong-small/collage.webp",
+          "full": "assets/products/underwear-dec04-review/pink-peach-floral-lace-thong-small/collage.webp",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-review/pink-peach-floral-lace-thong-small/front.webp",
+          "full": "assets/products/underwear-dec04-review/pink-peach-floral-lace-thong-small/front.webp",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-review/pink-peach-floral-lace-thong-small/back.webp",
+          "full": "assets/products/underwear-dec04-review/pink-peach-floral-lace-thong-small/back.webp",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pink-lilac-white-striped-boyshort-small",
+      "underwearStyle": "print",
+      "name": {
+        "es": "Panty bóxer a rayas lila y blanco",
+        "en": "Lilac and White Striped Boyshort"
+      },
+      "size": "S/P",
+      "color": {
+        "es": "Lila y blanco crema",
+        "en": "Lilac and creamy white"
+      },
+      "description": {
+        "es": "Panty tipo bóxer de tejido de punto, con frente liso lila, pequeño emblema de perro dorado y espalda con rayas horizontales anchas lila y blanco crema. Bordes elásticos a tono, cobertura posterior amplia. Talla S/P según etiqueta original. Composición de fibras no confirmada.",
+        "en": "Boyshort-style knit panty with solid lilac front, small gold dog emblem and broad horizontal lilac and creamy-white stripes on the back. Matching elastic edging and broad rear coverage. Original label size S/P. Fiber composition unconfirmed."
+      },
+      "brand": "Victoria’s Secret PINK",
+      "department": "women",
+      "category": "underwear",
+      "price": 13,
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible",
+        "en": "1 available"
+      },
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "photoNote": {
+        "es": "Visualizaciones de catálogo generadas con IA. Ajuste y forma ilustrativos.",
+        "en": "AI-generated catalog visualizations. Shape and fit illustrative."
+      },
+      "images": [
+        {
+          "src": "assets/products/underwear-dec04-review/pink-lilac-white-striped-boyshort-small/collage.webp",
+          "full": "assets/products/underwear-dec04-review/pink-lilac-white-striped-boyshort-small/collage.webp",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-review/pink-lilac-white-striped-boyshort-small/front.webp",
+          "full": "assets/products/underwear-dec04-review/pink-lilac-white-striped-boyshort-small/front.webp",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-review/pink-lilac-white-striped-boyshort-small/back.webp",
+          "full": "assets/products/underwear-dec04-review/pink-lilac-white-striped-boyshort-small/back.webp",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-review/pink-lilac-white-striped-boyshort-small/side.webp",
+          "full": "assets/products/underwear-dec04-review/pink-lilac-white-striped-boyshort-small/side.webp",
           "label": {
             "es": "Lateral ilustrativo",
             "en": "Illustrative side"
