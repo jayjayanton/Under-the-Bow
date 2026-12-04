@@ -301,6 +301,40 @@ test('new skirts have $40 asking prices without an automatic markdown', () => {
   assert.equal(total.discount, 0);
 });
 
+test('product and variant previews point to visible gallery photos, and supplementary images remain available', () => {
+  for (const product of catalog) {
+    const count = product.galleryViewCount ?? product.images.length;
+    assert.ok(Number.isInteger(count) && count > 0 && count <= product.images.length, product.id);
+    const indices = [product.primaryImageIndex, ...(product.variants || []).map(variant => variant.imageIndex ?? product.primaryImageIndex)];
+    for (const index of indices) {
+      assert.ok(Number.isInteger(index) && index >= 0 && index < count, product.id + ' preview index ' + index);
+    }
+    for (const image of product.images) {
+      for (const url of [image.src, image.full]) {
+        assert.ok(fs.existsSync(path.join(__dirname, '..', url.split('?')[0])), url);
+      }
+    }
+  }
+});
+
+test('direct previews show the garment, sock design, tote color or full beauty product', () => {
+  const primaryFiles = [
+    ['bebe-leopard-side-zip-skirt', 'bebe_leopard_side_zip_skirt_S_front.webp'],
+    ['winter-knit-socks', 'charcoal-stripes.webp'],
+    ['aeropostale-canvas-tote-colors', 'aero-verde.webp'],
+    ['lancome-set-maquillaje', 'angle.webp'],
+    ['lancome-juicy-tubes', 'duo-front.webp'],
+    ['lancome-color-design', 'closed-cases.webp']
+  ];
+  for (const [id, filename] of primaryFiles) {
+    const product = catalog.find(item => item.id === id);
+    assert.ok(product, id);
+    assert.equal(path.basename(product.images[product.primaryImageIndex].src.split('?')[0]), filename, id);
+  }
+  const lipsticks = catalog.find(product => product.id === 'lancome-color-design');
+  for (const shade of lipsticks.variants) assert.equal(shade.imageIndex, lipsticks.primaryImageIndex, shade.id);
+});
+
 test('refreshed covers lead galleries with verified sizes, original photos and the side zipper', () => {
   const pieces = [
     ['bebe-leopard-side-zip-skirt', 'S', 7],
@@ -316,6 +350,7 @@ test('refreshed covers lead galleries with verified sizes, original photos and t
     assert.equal(p.images.length, imageCount);
     assert.equal(p.images[0].label.en, 'Collage');
     if (p.category === 'skirts') {
+      assert.equal(p.galleryViewCount, 4);
       const suffixes = p.images.map(image => path.basename(image.src.split('?')[0], '.webp').split('_').at(-1));
       assert.deepEqual(suffixes, ['collage', 'front', 'back', 'side', 'view1', 'view2', 'label']);
       assert.match(p.photoNote.en, /AI illustrations/);

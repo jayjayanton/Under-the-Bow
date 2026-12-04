@@ -34,8 +34,8 @@
   const noColor = {es: '', en: ''};
 
   const skirtPhotoNote = {
-    es: 'Las vistas sobre maniquí invisible son ilustraciones con IA basadas en fotos de esta falda. El ajuste y la caída son aproximados. Las tres últimas imágenes muestran la prenda y su etiqueta en las fotos originales.',
-    en: 'The ghost-mannequin views are AI illustrations based on photos of this skirt. Fit and drape are approximate. The final three images show the actual garment and its label in the original photos.'
+    es: 'Las vistas sobre maniquí invisible son ilustraciones con IA basadas en fotos de esta falda. El ajuste y la caída son aproximados. Las fotos originales enlazadas muestran la falda y su etiqueta.',
+    en: 'The ghost-mannequin views are AI illustrations based on photos of this skirt. Fit and drape are approximate. The linked original photos show the skirt and its label.'
   };
 
   function skirtImages(prefix, originalViews) {
@@ -137,6 +137,7 @@
   window.BOW_CATALOG = [
     {
       "id": "ann-navy-pleated-v",
+      galleryViewCount: 4,
       "department": "women",
       "category": "tops",
       "brand": "Ann Taylor",
@@ -164,6 +165,7 @@
     },
     {
       "id": "ann-petite-blue-tab-blouse",
+      galleryViewCount: 4,
       "department": "women",
       "category": "tops",
       "brand": "Ann Taylor",
@@ -191,6 +193,7 @@
     },
     {
       "id": "ann-plum-gold-brushstroke",
+      galleryViewCount: 4,
       "department": "women",
       "category": "tops",
       "brand": "Ann Taylor",
@@ -219,6 +222,7 @@
 
     {
       "id": "jones-collection-fuchsia-draped-top",
+      galleryViewCount: 4,
       "department": "women",
       "category": "tops",
       "brand": "Jones New York Collection",
@@ -246,6 +250,7 @@
     },
     {
       "id": "jones-collection-black-sequin-top",
+      galleryViewCount: 4,
       "department": "women",
       "category": "tops",
       "brand": "Jones New York Collection",
@@ -274,6 +279,7 @@
 
     {
       id: 'nyco-knit-cuff-blouse',
+      galleryViewCount: 4,
       department: 'women', category: 'tops', brand: 'New York & Company',
       name: {es: 'Blusa blanca con puños de punto cruzado', en: 'White Blouse with Crisscross Knit Cuffs'},
       price: 35, priceUnit: noUnit, size: 'M',
@@ -437,6 +443,7 @@
     },
     {
       id: 'princess-graphic-tee',
+      galleryViewCount: 4,
       department: 'women',
       category: 'tshirts',
       brand: '',
@@ -456,6 +463,7 @@
     },
     {
       id: 'circo-red-skirt',
+      galleryViewCount: 4,
       department: 'kids',
       category: 'skirts',
       brand: 'Circo',
@@ -505,6 +513,7 @@
     },
     {
       id: 'maidenform-lace-bra',
+      galleryViewCount: 4,
       department: 'women',
       category: 'bras',
       brand: 'Maidenform',
@@ -611,6 +620,7 @@
     },
     {
       "id": "bebe-leopard-side-zip-skirt",
+      galleryViewCount: 4,
       "department": "women",
       "category": "skirts",
       "brand": "2b bebe",
@@ -647,6 +657,7 @@
     },
     {
       "id": "bebe-abstract-print-skirt-m",
+      galleryViewCount: 4,
       "department": "women",
       "category": "skirts",
       "brand": "2b bebe",
@@ -1425,9 +1436,9 @@
       },
       confirmShelfLife: false,
       images: productImages('beauty/lancome-makeup-set', [
-        ['collage.webp?v=' + collageVersion, 'Set abierto', 'Open set'],
-        ['front.webp', 'Estuches cerrados', 'Closed cases'],
+        ['collage.webp?v=' + collageVersion, 'Collage del set', 'Makeup set collage'],
         ['angle.webp', 'Vista en ángulo', 'Angled view'],
+        ['front.webp', 'Estuches cerrados', 'Closed cases'],
         ['original.webp', 'Detalle original', 'Original close-up']
       ])
     },
@@ -1452,7 +1463,8 @@
       },
       confirmShelfLife: false,
       images: productImages('beauty/lancome-juicy-tubes', [
-        ['collage.webp?v=' + collageVersion, 'Ambos tonos', 'Both shades'],
+        ['collage.webp?v=' + collageVersion, 'Collage de ambos tonos', 'Both shades · collage'],
+        ['duo-front.webp', 'Dúo de brillos · vista frontal', 'Lip gloss duo · front view'],
         ['bolole.webp', 'Bolole', 'Bolole'],
         ['hallucination.webp', 'Hallucination', 'Hallucination'],
         ['bolole-label.webp', 'Etiqueta Bolole', 'Bolole label'],
@@ -1467,9 +1479,9 @@
       name: {es: 'Labiales Lancôme Color Design', en: 'Lancôme Color Design Lipsticks'},
       price: 25,
       variants: [
-        {id: 'debut', name: {es: 'Debut', en: 'Debut'}, quantity: 1},
-        {id: 'sugared-maple', name: {es: 'Sugared Maple', en: 'Sugared Maple'}, quantity: 1},
-        {id: 'visionary', name: {es: 'Visionary', en: 'Visionary'}, quantity: 1}
+        {id: 'debut', name: {es: 'Debut', en: 'Debut'}, quantity: 1, imageIndex: 1},
+        {id: 'sugared-maple', name: {es: 'Sugared Maple', en: 'Sugared Maple'}, quantity: 1, imageIndex: 1},
+        {id: 'visionary', name: {es: 'Visionary', en: 'Visionary'}, quantity: 1, imageIndex: 1}
       ],
       priceUnit: {es: 'c/u', en: 'each'},
       size: '',
@@ -1485,14 +1497,16 @@
       },
       confirmShelfLife: false,
       images: productImages('beauty/lancome-color-design', [
-        ['trio.webp?v=' + collageVersion, 'Los tres tonos', 'All three shades'],
-        ['debut-label.webp', 'Debut', 'Debut'],
-        ['sugared-maple-label.webp', 'Sugared Maple', 'Sugared Maple'],
-        ['visionary-label.webp', 'Visionary', 'Visionary']
+        ['trio.webp?v=' + collageVersion, 'Collage de los tres tonos', 'Three-shade collage'],
+        ['closed-cases.webp', 'Los tres estuches cerrados', 'All three closed lipstick cases'],
+        ['debut-label.webp', 'Etiqueta de tono · Debut', 'Shade label · Debut'],
+        ['sugared-maple-label.webp', 'Etiqueta de tono · Sugared Maple', 'Shade label · Sugared Maple'],
+        ['visionary-label.webp', 'Etiqueta de tono · Visionary', 'Shade label · Visionary']
       ])
     },
     {
       id: 'jones-collection-burgundy-satin-knit-top',
+      galleryViewCount: 4,
       department: 'women', category: 'tops', brand: 'Jones New York Collection',
       name: {es: 'Top rojo sin mangas de satén y punto', en: 'Burgundy Satin-and-Knit Sleeveless Top'},
       price: 45, priceUnit: noUnit, size: 'M',
@@ -1534,6 +1548,7 @@
     },
     {
       id: 'gerber-white-bodysuit-3-6m',
+      galleryViewCount: 4,
       department: 'kids', category: 'bodysuits', brand: 'Gerber',
       name: {es: 'Body blanco liso de manga corta', en: 'Plain White Short-Sleeve Onesie'},
       price: 9, priceUnit: {es: 'c/u', en: 'each'}, size: '3–6 M',
@@ -1558,6 +1573,7 @@
     },
     {
       id: '32-degrees-heat-thermal-shirts',
+      galleryViewCount: 4,
       department: 'women', category: 'tops', brand: '32 Degrees HEAT',
       name: {es: 'Camisetas térmicas de manga larga', en: 'Long-Sleeve Thermal Insulating Tops'},
       price: null, priceUnit: {es: 'por camiseta', en: 'per shirt'},
@@ -4170,7 +4186,12 @@
         }
       ]
     }
-  ];
+  ].map(product => ({
+    // Standard galleries store the collage first and the individual front next.
+    // Variant listings use their first style's photo. Sets can specify their own group view.
+    primaryImageIndex: product.variants?.[0]?.imageIndex ?? (product.images.length > 1 ? 1 : 0),
+    ...product
+  }));
 
   window.BOW_UNDERWEAR_OFFERS = [
     {id: 'classic', quantity: 3, unitPrice: 13, total: 35},

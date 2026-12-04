@@ -130,9 +130,9 @@
     ? `<p class="product-brand">${escape(product.brand)}</p>`
     : '';
 
-  function variantImageIndex(product, variant) {
+  function primaryImageIndex(product, variant) {
     const index = variant?.imageIndex;
-    return Number.isInteger(index) && product.images[index] ? index : 0;
+    return Number.isInteger(index) && product?.images[index] ? index : (product?.primaryImageIndex ?? 0);
   }
 
   const productURL = product => 'product.html?id=' + encodeURIComponent(product.id);
@@ -408,7 +408,7 @@
       }
       row.querySelectorAll('a').forEach(link => { link.href = href; });
       const image = row.querySelector('.cart-item-image');
-      const photo = product.images[variantImageIndex(product, variant)].src;
+      const photo = product.images[primaryImageIndex(product, variant)].src;
       if (image.getAttribute('src') !== photo) image.src = photo;
       row.querySelector('.cart-item-name').textContent = name;
       row.querySelector('.cart-item-meta').textContent = metadata;
@@ -520,13 +520,14 @@
 
   // Underwear galleries store the details collage first, followed by the approved garment views.
   const underwearViews = ['viewCollage', 'viewFront', 'viewBack', 'viewSide'];
-  const frontIndex = product => product.images[1] ? 1 : 0;
+  const gallerySize = product => product.galleryViewCount ?? product.images.length;
   const displaySize = product => local(product.sizeDisplay) || product.size;
   function productCard(product) {
     const name = local(product.name);
     const underwear = product.category === 'underwear';
     const tier = underwear ? underwearOfferFor(product) : null;
-    const previewImage = product.images[underwear ? frontIndex(product) : 0];
+    const previewImage = product.images[primaryImageIndex(product)];
+    const photoCount = gallerySize(product);
     const metadata = [product.size ? t('size') + ' ' + displaySize(product) : '', local(product.color)].filter(Boolean).join(' · ');
     const cartAction = product.variants?.length
       ? `<a class="button button-outline cart-add" href="${productURL(product)}">${t(variantLabels(product).choose)}</a>`
@@ -534,13 +535,13 @@
     if (underwear && (page === 'underwear' || document.body.classList.contains('underwear-product'))) {
       const offer = tier ? `<a class="underwear-card-offer" data-offer-tier="${escape(tier.id)}" href="${productURL(product)}#underwear-bundle">${escape(bundleLabel(tier))}</a>` : '';
       return `<article class="product-card underwear-card" data-product-id="${escape(product.id)}">
-        <a class="product-image" href="${productURL(product)}" aria-label="${escape(name)}"><img src="${escape(previewImage.src)}" alt="${escape(name)}" loading="lazy" decoding="async" width="640" height="480"><span class="image-count" aria-label="${product.images.length} ${t('photos')}">${photoIcon}${product.images.length}</span></a>
+        <a class="product-image" href="${productURL(product)}" aria-label="${escape(name)}"><img src="${escape(previewImage.src)}" alt="${escape(name)}" loading="lazy" decoding="async" width="640" height="480"><span class="image-count" aria-label="${photoCount} ${t('photos')}">${photoIcon}${photoCount}</span></a>
         <div class="product-info">${productBrandMarkup(product)}<h3><a href="${productURL(product)}">${escape(name)}</a></h3><p class="product-meta">${escape(metadata)}</p>
         <div class="underwear-card-price"><p class="product-price">${priceMarkup(product)}</p>${offer}</div>
         ${pricePolicyMarkup(product)}<p class="product-stock">${escape(local(product.stock))}</p><div class="product-card-actions">${cartAction}</div></div>
       </article>`;
     }
-    return `<article class="product-card" data-product-id="${escape(product.id)}"><a class="product-image" href="${productURL(product)}" aria-label="${escape(name)}"><img src="${escape(previewImage.src)}" alt="${escape(name)}" loading="lazy" decoding="async" width="640" height="800"><span class="image-count" aria-label="${product.images.length} ${t('photos')}">${photoIcon}${product.images.length}</span></a><div class="product-info">${productBrandMarkup(product)}<h3><a href="${productURL(product)}">${escape(name)}</a></h3>${metadata ? `<p class="product-meta">${escape(metadata)}</p>` : ''}<p class="product-price${product.price == null ? ' is-pending' : ''}">${priceMarkup(product)}</p>${pricePolicyMarkup(product)}${tier ? `<a class="product-offer" data-offer-tier="${escape(tier.id)}" href="${productURL(product)}#underwear-bundle">${escape(offerTitle(tier))}</a>` : ''}${product.id === lipstickOffer?.productId && lipstickAvailable() ? `<a class="product-offer" href="${productURL(product)}">${escape(lipstickTitle())} · ${language === 'es' ? 'Ahorra US$15' : 'Save US$15'}</a>` : ''}<p class="product-stock">${escape(local(product.stock))}</p><div class="product-card-actions">${cartAction}</div></div></article>`;
+    return `<article class="product-card" data-product-id="${escape(product.id)}"><a class="product-image" href="${productURL(product)}" aria-label="${escape(name)}"><img src="${escape(previewImage.src)}" alt="${escape(name)}" loading="lazy" decoding="async" width="640" height="800"><span class="image-count" aria-label="${photoCount} ${t('photos')}">${photoIcon}${photoCount}</span></a><div class="product-info">${productBrandMarkup(product)}<h3><a href="${productURL(product)}">${escape(name)}</a></h3>${metadata ? `<p class="product-meta">${escape(metadata)}</p>` : ''}<p class="product-price${product.price == null ? ' is-pending' : ''}">${priceMarkup(product)}</p>${pricePolicyMarkup(product)}${tier ? `<a class="product-offer" data-offer-tier="${escape(tier.id)}" href="${productURL(product)}#underwear-bundle">${escape(offerTitle(tier))}</a>` : ''}${product.id === lipstickOffer?.productId && lipstickAvailable() ? `<a class="product-offer" href="${productURL(product)}">${escape(lipstickTitle())} · ${language === 'es' ? 'Ahorra US$15' : 'Save US$15'}</a>` : ''}<p class="product-stock">${escape(local(product.stock))}</p><div class="product-card-actions">${cartAction}</div></div></article>`;
   }
 
   let category = params.get('category') || 'all';
@@ -612,7 +613,7 @@
   }
 
   const selectedProduct = catalog.find(product => product.id === params.get('id'));
-  let imageIndex = selectedProduct?.category === 'underwear' ? frontIndex(selectedProduct) : variantImageIndex(selectedProduct, selectedProduct?.variants?.find(variant => variant.id === productVariant));
+  let imageIndex = primaryImageIndex(selectedProduct, selectedProduct?.variants?.find(variant => variant.id === productVariant));
 
   function productSelectionMarkup(product) {
     const variants = product.variants || [];
@@ -700,13 +701,42 @@
       <p class="detail-request-note">${t('requestNote')}</p></section>`;
   }
 
-  function underwearBoard(product) {
-    const tiles = product.images.map((image, index) => {
-      const label = underwearViews[index] ? t(underwearViews[index]) : local(image.label);
-      return `<button type="button" class="underwear-view" data-image-index="${index}" aria-pressed="${index === imageIndex}">
+  function productGallery(product, views) {
+    const image = views[imageIndex];
+    const hasControls = views.length > 1;
+    const thumbnails = views.map((view, index) =>
+      `<button type="button" class="gallery-thumbnail" data-image-index="${index}" aria-pressed="${index === imageIndex}" aria-label="${escape(t('viewPhoto') + ': ' + local(view.label))}">
+        <img src="${escape(view.src)}" alt="" loading="lazy" width="72" height="78"></button>`
+    ).join('');
+    return `<section class="product-gallery" aria-label="${t('gallery')}">
+      <div class="gallery-stage" id="gallery-stage"${hasControls ? ` tabindex="0" aria-label="${t('gallery')}"` : ''}>
+        <img id="gallery-main-image" class="gallery-main-image" src="${escape(image.src)}" alt="${escape(local(product.name) + ' — ' + local(image.label))}" width="800" height="850">
+        ${hasControls ? `<button type="button" class="gallery-button prev" id="gallery-prev" aria-label="${t('previous')}">${chevron(-1)}</button>
+        <button type="button" class="gallery-button next" id="gallery-next" aria-label="${t('next')}">${chevron(1)}</button>
+        <span id="gallery-counter" class="gallery-counter" role="status" aria-live="polite"></span>` : ''}
+      </div>
+      ${hasControls ? `<div class="gallery-thumbnails" role="group" aria-label="${t('photos')}">${thumbnails}</div>` : ''}
+      <div class="gallery-caption"><span id="gallery-label"></span><a id="gallery-full-image" href="${escape(image.full)}" target="_blank" rel="noopener noreferrer">${t('enlarge')}</a></div>
+    </section>`;
+  }
+
+  function photoBoard(product, views) {
+    if (views.length === 1) return '';
+    const underwear = product.category === 'underwear';
+    const tiles = views.map((image, index) => {
+      const label = underwear && underwearViews[index] ? t(underwearViews[index]) : local(image.label);
+      return `<button type="button" class="product-view${underwear ? ' underwear-view' : ''}" data-image-index="${index}" aria-pressed="${index === imageIndex}">
         <img src="${escape(image.src)}" alt="" loading="lazy" decoding="async" width="360" height="260"><span>${index + 1}. ${escape(label)}</span></button>`;
     });
-    return `<section class="underwear-views" aria-label="${t('gallery')}"><div class="underwear-view-grid" style="--view-count:${tiles.length}">${tiles.join('')}</div></section>`;
+    return `<section class="product-views${underwear ? ' underwear-views' : ''}" aria-label="${t('photos')}">
+      <div class="product-view-grid${underwear ? ' underwear-view-grid' : ''}">${tiles.join('')}</div></section>`;
+  }
+
+  function photoDetails(product) {
+    const evidence = product.images.slice(gallerySize(product));
+    const links = evidence.map(image => `<li><a href="${escape(image.full)}" target="_blank" rel="noopener noreferrer">${escape(local(image.label))}</a></li>`).join('');
+    return `<details class="detail-disclosure"><summary>${t('photoDetails')}</summary><p>${escape(local(product.photoNote))}</p>
+      ${links ? `<ul class="photo-sources">${links}</ul>` : ''}</details>`;
   }
 
   function renderProduct() {
@@ -725,37 +755,37 @@
     $('meta[name="description"]').content = local(product.description);
     $(`[data-nav="${navKey}"]`)?.setAttribute('aria-current', 'page');
     const breadcrumb = `<nav class="breadcrumbs" aria-label="${t('breadcrumbs')}"><a href="./">${t('home')}</a><span aria-hidden="true">/</span><a href="${departmentURL}">${t(department)}</a><span aria-hidden="true">/</span>${product.category === 'underwear' ? `<a href="underwear.html">${t('underwear')}</a><span aria-hidden="true">/</span>` : ''}<span aria-current="page">${escape(name)}</span></nav>`;
-    const gallery = `<section class="product-gallery" aria-label="${t('gallery')}"><div class="gallery-stage" id="gallery-stage" tabindex="0" aria-label="${t('gallery')}"><img id="gallery-main-image" class="gallery-main-image" src="${escape(product.images[imageIndex].src)}" alt="${escape(name)}" width="800" height="850"><button type="button" class="gallery-button prev" id="gallery-prev" aria-label="${t('previous')}">${chevron(-1)}</button><button type="button" class="gallery-button next" id="gallery-next" aria-label="${t('next')}">${chevron(1)}</button><span id="gallery-counter" class="gallery-counter" role="status" aria-live="polite"></span></div><div class="gallery-thumbnails" role="group" aria-label="${t('photos')}">${product.images.map((image, index) => `<button type="button" class="gallery-thumbnail" data-image-index="${index}" aria-pressed="${index === imageIndex}" aria-label="${escape(t('viewPhoto') + ': ' + local(image.label))}"><img src="${escape(image.src)}" alt="" loading="lazy" width="72" height="78"></button>`).join('')}</div><div class="gallery-caption"><span id="gallery-label"></span><a id="gallery-full-image" href="${escape(product.images[imageIndex].full)}" target="_blank" rel="noopener noreferrer">${t('enlarge')}</a></div></section>`;
+    const views = product.images.slice(0, gallerySize(product));
+    const gallery = productGallery(product, views);
+    const board = photoBoard(product, views);
     const underwear = product.category === 'underwear';
     document.body.classList.toggle('underwear-product', underwear);
     if (underwear) {
-      container.innerHTML = `<div class="product-detail underwear-detail">${gallery}${underwearInfo(product, breadcrumb)}</div>
-        ${underwearBoard(product)}<div class="underwear-notes"><details class="detail-disclosure"><summary>${t('garmentDetails')}</summary><p>${escape(local(product.description))}</p></details>
-        <details class="detail-disclosure"><summary>${t('photoDetails')}</summary><p>${escape(local(product.photoNote))}</p></details>
+      container.innerHTML = `<div class="product-detail photo-detail underwear-detail">${gallery}${underwearInfo(product, breadcrumb)}</div>
+        ${board}<div class="underwear-notes"><details class="detail-disclosure"><summary>${t('garmentDetails')}</summary><p>${escape(local(product.description))}</p></details>
+        ${photoDetails(product)}
         <a class="detail-help" href="how-to-buy.html">${t('how')}</a></div>`;
     } else {
-      container.innerHTML = `${breadcrumb}<div class="product-detail">${gallery}<section class="detail-info" aria-labelledby="product-name">${productBrandMarkup(product)}<h1 id="product-name">${escape(name)}</h1><p class="detail-price${product.price == null ? ' is-pending' : ''}">${priceMarkup(product)}</p>${pricePolicyMarkup(product)}<p class="detail-stock">${escape(local(product.stock))}</p>${product.size || local(product.color) ? `<dl class="detail-meta">${product.size ? `<div><dt>${t('size')}</dt><dd><span class="size-tag">${escape(product.size)}</span></dd></div>` : ''}${local(product.color) ? `<div><dt>${t('color')}</dt><dd>${escape(local(product.color))}</dd></div>` : ''}</dl>` : ''}<p class="detail-description">${escape(local(product.description))}</p>${productSelectionMarkup(product)}<div class="detail-actions"><button class="button button-primary" id="detail-add-cart" type="button">${t('addCart')}</button><button class="button button-outline detail-inquiry" id="request-purchase" type="button">${t('availability')}</button></div><p class="detail-request-note">${t('requestNote')}</p><details class="detail-disclosure"><summary>${t('photoDetails')}</summary><p>${escape(local(product.photoNote))}</p></details><a class="detail-help" href="how-to-buy.html">${t('how')}</a></section></div>`;
+      container.innerHTML = `${breadcrumb}<div class="product-detail photo-detail">${gallery}<section class="detail-info" aria-labelledby="product-name">${productBrandMarkup(product)}<h1 id="product-name">${escape(name)}</h1><p class="detail-price${product.price == null ? ' is-pending' : ''}">${priceMarkup(product)}</p>${pricePolicyMarkup(product)}<p class="detail-stock">${escape(local(product.stock))}</p>${product.size || local(product.color) ? `<dl class="detail-meta">${product.size ? `<div><dt>${t('size')}</dt><dd><span class="size-tag">${escape(product.size)}</span></dd></div>` : ''}${local(product.color) ? `<div><dt>${t('color')}</dt><dd>${escape(local(product.color))}</dd></div>` : ''}</dl>` : ''}<p class="detail-description">${escape(local(product.description))}</p>${productSelectionMarkup(product)}<div class="detail-actions"><button class="button button-primary" id="detail-add-cart" type="button">${t('addCart')}</button><button class="button button-outline detail-inquiry" id="request-purchase" type="button">${t('availability')}</button></div><p class="detail-request-note">${t('requestNote')}</p>${photoDetails(product)}<a class="detail-help" href="how-to-buy.html">${t('how')}</a></section></div>${board}`;
     }
     const stage = $('#gallery-stage');
     function updateImage() {
-      const image = product.images[imageIndex];
+      const image = views[imageIndex];
       const mainImage = $('#gallery-main-image');
       mainImage.src = image.src;
       mainImage.alt = name + ' — ' + local(image.label);
       $('#gallery-full-image').href = image.full;
       $('#gallery-label').textContent = local(image.label);
-      $('#gallery-counter').textContent = `${imageIndex + 1} / ${product.images.length}`;
+      if (views.length > 1) $('#gallery-counter').textContent = `${imageIndex + 1} / ${views.length}`;
       container.querySelectorAll('[data-image-index]').forEach(button => button.setAttribute('aria-pressed', String(Number(button.dataset.imageIndex) === imageIndex)));
     }
-    function advanceImage(step) { imageIndex = (imageIndex + step + product.images.length) % product.images.length; updateImage(); }
-    $('#gallery-prev').hidden = product.images.length < 2;
-    $('#gallery-next').hidden = product.images.length < 2;
-    $('#gallery-prev').addEventListener('click', () => advanceImage(-1));
-    $('#gallery-next').addEventListener('click', () => advanceImage(1));
+    function advanceImage(step) { imageIndex = (imageIndex + step + views.length) % views.length; updateImage(); }
+    $('#gallery-prev')?.addEventListener('click', () => advanceImage(-1));
+    $('#gallery-next')?.addEventListener('click', () => advanceImage(1));
     container.querySelectorAll('[data-image-index]').forEach(button => button.addEventListener('click', () => {
       imageIndex = Number(button.dataset.imageIndex);
       updateImage();
-      if (button.classList.contains('underwear-view')) {
+      if (button.classList.contains('product-view')) {
         stage.focus({preventScroll: true});
         stage.scrollIntoView({block: 'nearest'});
       }
@@ -775,10 +805,8 @@
     });
     $('#product-variant')?.addEventListener('change', event => {
       productVariant = event.target.value; productQuantity = 1;
-      if (product.variants.some(variant => Number.isInteger(variant.imageIndex))) {
-        imageIndex = variantImageIndex(product, product.variants.find(variant => variant.id === productVariant));
-        updateImage();
-      }
+      imageIndex = primaryImageIndex(product, product.variants.find(variant => variant.id === productVariant));
+      updateImage();
       const url = new URL(window.location.href);
       if (productVariant) url.searchParams.set('variant', productVariant); else url.searchParams.delete('variant');
       window.history.replaceState(null, '', url);

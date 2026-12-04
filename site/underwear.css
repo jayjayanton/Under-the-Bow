@@ -122,45 +122,13 @@
   align-items: start;
   margin-top: clamp(1.25rem, 2vw, 2rem);
 }
-.underwear-detail .product-gallery { min-width: 0; }
-.underwear-detail .gallery-stage {
-  aspect-ratio: 1.55;
-  background: white;
-  border: 1px solid var(--line);
-  border-radius: .5rem;
-}
-.underwear-detail .gallery-main-image {
-  position: absolute;
-  inset: 0;
-  padding: .3rem;
-  mix-blend-mode: normal;
-}
-.underwear-detail .gallery-button { border-color: #dfd5da; color: var(--ink); width: 2.75rem; height: 2.75rem; }
-.underwear-detail .gallery-button:hover { color: var(--wine); border-color: var(--wine); }
-.underwear-detail .gallery-counter { border-radius: 1rem; bottom: .45rem; right: .5rem; }
-.underwear-detail .gallery-thumbnails {
-  justify-content: center;
-  gap: clamp(.35rem, .8vw, .75rem);
-  padding: .6rem .2rem .3rem;
-}
-.underwear-detail .gallery-thumbnail {
-  flex: 0 1 6.6rem;
-  width: auto;
-  height: auto;
-  min-width: 0;
-  aspect-ratio: 4/3;
-  padding: .18rem;
-  background: white;
-  border: 1px solid var(--line);
-  border-radius: .35rem;
-}
-.underwear-detail .gallery-thumbnail img { mix-blend-mode: normal; }
-.underwear-detail .gallery-thumbnail[aria-pressed="true"] {
-  border-color: var(--wine);
-  box-shadow: inset 0 0 0 1px var(--wine);
-}
+.underwear-detail .gallery-stage { aspect-ratio: 1.55; }
+.underwear-detail .gallery-main-image { padding: .3rem; }
+.underwear-detail .gallery-button { border-color: #dfd5da; }
+.underwear-detail .gallery-button:hover { border-color: var(--wine); }
+.underwear-detail .gallery-thumbnails { flex-wrap: nowrap; }
+.underwear-detail .gallery-thumbnail { flex-basis: 6.6rem; }
 .underwear-detail .gallery-caption { padding-top: .25rem; }
-.underwear-detail .gallery-caption a { color: var(--wine-dark); }
 .underwear-detail .detail-info { padding: 0; }
 .underwear-detail .breadcrumbs { padding-top: 0; gap: .4rem; font-size: .8125rem; line-height: 1.45; }
 .underwear-detail .breadcrumbs [aria-current] { color: var(--wine-dark); }
@@ -228,35 +196,8 @@
 .underwear-quantity .quantity-step:last-child { border-radius: 0 .4rem .4rem 0; }
 .underwear-quantity output { min-width: 1.75rem; text-align: center; font-weight: 700; font-variant-numeric: tabular-nums; }
 
-.underwear-views { margin-top: clamp(1.35rem, 2.5vw, 2.25rem); }
-.underwear-view-grid {
-  display: grid;
-  grid-template-columns: repeat(var(--view-count, 4), minmax(0, 1fr));
-  gap: clamp(.55rem, 1vw, 1rem);
-}
-.underwear-view {
-  min-width: 0;
-  display: flex;
-  flex-direction: column;
-  padding: 0;
-  border: 1px solid var(--line);
-  border-radius: .55rem;
-  color: var(--ink);
-  background: white;
-  overflow: hidden;
-}
-.underwear-view img { width: 100%; aspect-ratio: 4/3; height: auto; object-fit: contain; }
-.underwear-view span {
-  display: block;
-  width: 100%;
-  padding: .5rem .25rem;
-  margin-top: auto;
-  background: var(--blush);
-  font-size: .875rem;
-  font-weight: 650;
-  line-height: 1.3;
-}
-.underwear-view:hover, .underwear-view[aria-pressed="true"] { border-color: #ba517f; }
+.underwear-views .product-view img { aspect-ratio: 4/3; }
+.underwear-views .product-view:hover, .underwear-views .product-view[aria-pressed="true"] { border-color: #ba517f; }
 .underwear-notes { margin-top: 1.25rem; }
 .underwear-notes .detail-disclosure { padding: .65rem 0; margin: 0; }
 .underwear-notes .detail-disclosure p { max-width: 82ch; padding-top: .35rem; }
@@ -273,8 +214,6 @@
   .underwear-detail .gallery-stage { aspect-ratio: 1.5; }
   .underwear-detail .gallery-thumbnail { flex-basis: 5.2rem; }
   .underwear-detail .detail-info h1 { font-size: clamp(1.55rem, 5.5vw, 1.95rem); }
-  .underwear-view-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .underwear-views { margin-top: 1.5rem; }
 }
 @media (max-width: 23rem) {
   .underwear-purchase { grid-template-columns: minmax(0, 1fr); }

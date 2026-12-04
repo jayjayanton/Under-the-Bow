@@ -41,18 +41,18 @@ The Pages workflow continues to deploy static files from `main`. Product cards l
 | Levi’s Demi Curve jeans | 8/29 | Classic Rise, Straight, light-wash denim, arcuate stitching on the back pockets and attached paper hangtag. | US$60 |
 | Ann Taylor plum sleeveless top | M | Wide neckline, seamed front panels, plain back and attached paper hangtag. Made in Indonesia. | US$55 |
 
-The C9 and Levi’s prices are suggested asking prices. The owner set the Ann Taylor price. Inventory assumes one garment per listing. Each gallery opens with its Spanish collage, followed by the individual front, back and side views. The photographed garments and labels establish the details above. The side profiles and modeled fit are illustrative. See the [collage artwork sources](docs/collage-spanish-sources.md).
+The C9 and Levi’s prices are suggested asking prices. The owner set the Ann Taylor price. Inventory assumes one garment per listing. Each gallery lists the Spanish collage, front, back and side in that order and opens on the standalone front. The photographed garments and labels establish the details above. The side profiles and modeled fit are illustrative. See the [collage artwork sources](docs/collage-spanish-sources.md).
 
 ### Knit socks, Princess graphic tee and Circo skirt
 
-The sock listing opens with both designs on invisible foot-and-calf forms. Each selectable style has its own side view, price per pair and stock limit. The charcoal striped pair comes from `IMG_3518(1).jpeg` and the heathered mauve pair from `IMG_3523(1).jpeg`. These original photographs establish the designs and supply the knit detail insets. The owner confirmed shoe sizes 6–12 for both designs. Fiber and brand are unconfirmed.
+The sock listing leads with an individual side view on an invisible foot-and-calf form and includes a collage of both designs. Each selectable style has its own side view, price per pair and stock limit. The charcoal striped pair comes from `IMG_3518(1).jpeg` and the heathered mauve pair from `IMG_3523(1).jpeg`. These original photographs establish the designs and supply the knit detail insets. The owner confirmed shoe sizes 6–12 for both designs. Fiber and brand are unconfirmed.
 
 The orange tee uses a descriptive heading and preserves the original chest graphic from `IMG_3519.jpeg`–`IMG_3522.jpeg`. Its care label confirms M and 100% cotton. The Circo skirt uses `IMG_3524.jpeg`–`IMG_3526.jpeg`. Its original label confirms L, 80% cotton and 20% polyester.
 
 ### PINK sheet masks, Maidenform bra and Jenni lounge pants
 
-- PINK masks are sold individually at US$5. Each design has two packets available. `IMG_3506.jpeg` and `IMG_3507.jpeg` supply the two front photographs. The collage uses an independently sourced PINK wordmark. Each Unicorn Glow packet contains one 27 g mask and each Rose Water Biocellulose packet contains one 12 g mask. The group gallery opens with both packages. Selecting a mask displays its own photograph and tracks its quantity separately in the cart.
-- Maidenform style 7199 has a printed size of 38C / 85C. The original references are `IMG_3510(1).jpeg` through `IMG_3513(1).jpeg`. The Jenni by Jennifer Moore pants are size M and 100% polyester per the sewn label in `IMG_3516(1).jpeg`, with `IMG_3515(1).jpeg` and `IMG_3517(1).jpeg` showing front and back. Both galleries open with a collage followed by the front, back and side views. The Maidenform gallery also includes its photographed label. The Jenni gallery ends with the side view. Each garment is one inventory unit.
+- PINK masks are sold individually at US$5. Each design has two packets available. `IMG_3506.jpeg` and `IMG_3507.jpeg` supply the two front photographs. The collage uses an independently sourced PINK wordmark. Each Unicorn Glow packet contains one 27 g mask and each Rose Water Biocellulose packet contains one 12 g mask. The gallery includes both packages in the group collage. Selecting a mask displays its own photograph and tracks its quantity separately in the cart.
+- Maidenform style 7199 has a printed size of 38C / 85C. The original references are `IMG_3510(1).jpeg` through `IMG_3513(1).jpeg`. The Jenni by Jennifer Moore pants are size M and 100% polyester per the sewn label in `IMG_3516(1).jpeg`, with `IMG_3515(1).jpeg` and `IMG_3517(1).jpeg` showing front and back. Both galleries list the collage, front, back and side in order. The standalone front is the primary photo. The Maidenform gallery also includes its photographed label. The Jenni gallery ends with the side view. Each garment is one inventory unit.
 
 ### Swimwear arrivals — 3 December 2026
 
@@ -197,7 +197,9 @@ Original reference photographs are owner-supplied verification material, not aut
 
 ## Default product image
 
-For every product with a collage, put the collage first in `site/catalog.js`. Use that same first image for collection cards, homepage featured products, related products, and the initial product gallery view. Garments other than socks follow **collage, front, back, side** order. Sock galleries open with the design collage, followed by one shaped side view per design. Beauty sets lead with their collage or group view, followed by the existing individual views. Products without a collage keep their existing first image.
+For every product, including new additions, use a clean standalone product photo as the primary image on department and search cards, homepage features, related products, cart thumbnails and the opening product detail view. Lead with the complete item from the front. Socks use their side profile. A set can use a clean photograph of its pieces together. When a shopper selects a variant, show its own product photo where available. Use the actual item’s gallery and preserve its front/back orientation and photographed details.
+
+Keep the standard garment gallery ordered **Spanish branded collage, front, back, side** in `site/catalog.js`. The front is selected on entry even though the collage is the first thumbnail. Place supplemental evidence such as original tags, close-ups and source photos in the product details outside this strip. Thongs, V-strings and the designated pink zebra lace-and-bow panty retain their approved three-image strip of collage, front and back. Socks, bags and beauty products keep the angle and variant sets documented below. On a new listing, supply the primary image as a separate product photograph with the complete item visible.
 
 ## Collage photography and brand standard
 
@@ -209,8 +211,8 @@ Apply this standard to new uploads and to older covers being refreshed. Use the 
 - **Label and details.** Include a small inset of this item’s original tag or label when it helps the buyer see the size, origin or another useful detail. Place the inset to the side or below the views and keep it clear of the garment. On the BCX trousers, keep the original size-3 label and closure photo in the right column. The Jenni by Jennifer Moore gallery has exactly four images, with the small label detail inside the collage. A genuine close-up of a closure, knit, trim or other distinguishing feature may take its place. Source label and brand artwork directly, and composite these exact elements over the finished photography. Record the artwork source. [Current artwork sources](docs/collage-spanish-sources.md)
 - **Garments, swimwear and underwear.** Create front, back and side views on an invisible mannequin with a natural three-dimensional shape; standard clothing and boyshorts use one branded collage and those three separate views (four gallery images). Match color, cut, closures, seams, print and silhouette. For underwear, keep price and tags out of the collage and gallery; display pricing in the catalog.
 - **Thong / V-string exception.** Use exactly three gallery images: one branded Spanish collage with full front and back views, followed by individual front and back ghost-mannequin views. Follow the navy logo-waistband panty collage as the design reference: prominent verified brand logo, centered readable size, two or three garment-detail close-ups within the collage, and brief Spanish labels for cutouts, seams, lace, fabric, elastic, trim or print. Close-ups do not count as extra gallery images. Do not add a side-angle gallery image, tag photograph or price panel. Ensure the waistband and gusset form a complete loop; where the front panel is visible from the back or the rear lace extends beyond the front, preserve that overlap, not a disconnected silhouette. Preserve approved artwork. The pink zebra lace-and-bow panty follows the two-angle format as a specific exception but is not a string thong. Describe verified material appearance and construction without inventing fiber percentages or unconfirmed sizes. Disclose approximate AI-generated details.
-- **Socks.** Use one sock per design on an invisible foot and lower leg, in side profile with an open rounded cuff, shaped ankle, heel and toes. Keep the shaft length, colors, knit and pattern placement faithful to the original pair. For several designs, lead with a group cover and give each style one individually selectable side view. Use the original photographs for knit insets, state that fit is illustrative and display the price per pair.
-- **Accessories and beauty.** Use the views appropriate to the actual item, such as the front and reverse of a cardholder or the opened interior of a case. For a single bottle use its front photo. For multiple bottle, shade or mask variants, lead with a group cover and include a separate front photo of each variant. Keep the product’s original printed language and visible details.
+- **Socks.** Use one sock per design on an invisible foot and lower leg, in side profile with an open rounded cuff, shaped ankle, heel and toes. Keep the shaft length, colors, knit and pattern placement faithful to the original pair. For several designs, show a standalone side profile first and keep the group collage and individual styles available in the gallery. Use the original photographs for knit insets, state that fit is illustrative and display the price per pair.
+- **Accessories and beauty.** Use the views appropriate to the actual item, such as the front and reverse of a cardholder or the opened interior of a case. For a single bottle use its front photo. For multiple bottle, shade or mask variants, keep the group collage in the gallery and use a standalone product photo for the primary image. Keep the product’s original printed language and visible details.
 - **Check the published image paths.** Compare the cover with the white-trousers reference at card size and full size. Check that the heading, size, captions and margins are readable, the garments are visible from waist or neckline to hem, and the first gallery entry uses the same finished cover for both `src` and `full`. Refresh the image version when replacing a cover.
 
 The earlier brand refresh covered the six Victoria’s Secret underwear styles, the Planet Gold top, the four men’s garments and five beauty covers. Its original production records are available for [apparel](docs/collage-brand-refresh-prompts.md) and [beauty](docs/beauty-collage-brand-refresh-prompts.md).
@@ -224,7 +226,7 @@ The earlier brand refresh covered the six Victoria’s Secret underwear styles, 
 | PINK Nation V-neck tee, L | The header uses standalone PINK artwork. The original woven tag inset comes from `IMG_3113` and the print inset from `IMG_3127`. The cover uses the three existing studio views. |
 | Victoria’s Secret New York cardholder | `IMG_3396` and `IMG_3397` supply the front and reverse, printed wordmark, paper hangtag and close-ups of the clasp, slots and studs. |
 
-Each skirt gallery opens with the collage, followed by three individually selectable AI-assisted garment views and the original item and label photographs. The side view, fit and drape are illustrative.
+Each skirt gallery opens on the standalone front. Its main strip lists the collage and three garment views, with original item and label photos available separately as details. The side view, fit and drape are illustrative.
 
 ## First men's collection
 
@@ -271,7 +273,7 @@ Use the shared collage standard above for accessory and beauty group covers. A s
 2. Top view.
 3. Interior view when the item opens and the inside helps shoppers see its lining, pockets, compartments or capacity.
 
-For individual beauty bottles, use the front-facing product photo. For a group of bottle variants, lead with a group collage and include a separate front photo of each variant.
+For individual beauty bottles, use the front-facing product photo. For a group of bottle variants, include the group collage and the individual front photos in the gallery. Use a standalone product photo for the primary image.
 
 ### Beauty cover refresh
 
@@ -393,7 +395,7 @@ New small-size Victoria’s Secret/PINK underwear are three distinct single-unit
 
 ## Underwear gallery schema — December 3, 2026
 
-For underwear, the first customer image must be the branded Spanish collage with **front, back, logo/detail and original size-label inset**, followed by exactly three separate images in this order: product front, back, and side on white. Preserve exact real garment cuts, lace, waistband stitching, colors and original product text; do not fabricate brand details. When a back view was not provided, label any reconstruction **ilustrativa**. Preserve confirmed per-style stock and apply the bundle for each garment’s price tier.
+Underwear product pages open on the standalone front. The standard thumbnail strip begins with the branded Spanish collage and then shows separate front, back and side images on white. Use the documented three-image exceptions above for the applicable styles. Preserve exact real garment cuts, lace, waistband stitching, colors and original product text; do not fabricate brand details. When a back view was not provided, label any reconstruction **ilustrativa**. Preserve confirmed per-style stock and apply the bundle for each garment’s price tier.
 
 ## December 3 correction — visible apparel product galleries
 
