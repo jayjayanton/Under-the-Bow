@@ -101,8 +101,8 @@ test('the actual underwear offer combines quantities across styles with remainde
   assert.equal(seven.discount, 8);
 });
 
-test('three stocked premium styles across sizes S and M qualify for US$40', () => {
-  const ids = ['pink-red-love-pink-cheeky-small', 'pink-turquoise-rhinestone-vstring-small', 'pink-blue-metallic-stars-medium'];
+test('three stocked Premium designs qualify for US$40', () => {
+  const ids = ['pink-red-love-pink-cheeky-small', 'pink-turquoise-rhinestone-vstring-small', 'pink-black-logo-waist-lace-small'];
   const lines = ids.map(id => selection(id));
   const summary = model.summarize(lines);
   assert.equal(summary.quantity, 3);
@@ -110,7 +110,7 @@ test('three stocked premium styles across sizes S and M qualify for US$40', () =
   assert.equal(summary.subtotal, 40);
   assert.deepEqual(summary.underwearBundles.map(tier => [tier.id, tier.discount]), [['premium', 5]]);
   // Two premium pairs plus one classic pair do not form a bundle.
-  assert.equal(model.summarize([lines[0], lines[1], selection('victorias-secret-heart-print-underwear')]).subtotal, 43);
+  assert.equal(model.summarize([lines[0], lines[1], selection('pink-blue-metallic-stars-medium')]).subtotal, 43);
 });
 
 test('each underwear tier mixes styles and sizes, prices remainders individually, and supports multiple bundles', () => {

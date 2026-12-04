@@ -5,6 +5,7 @@ import {dirname, resolve} from 'node:path';
 // The generated HTML documents are published directly by GitHub Pages.
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const version = '20261204-underwear-offers-2';
+const catalogVersion = '20261204-premium-edit-1';
 const icon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>';
 const bag = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 7h14l1 14H4L5 7Z"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/></svg>';
 const gift = '<svg viewBox="0 0 160 160" fill="none" stroke="currentColor" aria-hidden="true"><path stroke-width="2" d="M29 72h102v60H29zM22 55h116v19H22zM71 55h18v77"/><path stroke-width="2.4" d="M80 55C34 56 35 20 53 24c16 4 27 31 27 31Zm0 0c46 1 45-35 27-31-16 4-27 31-27 31Z"/><path stroke-width="1.4" d="m74 54-15 25m27-25 15 25"/></svg>';
@@ -79,7 +80,7 @@ const pages = [
 
 for (const [filename, page, title, description, content] of pages) {
   const html = `<!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#711d2b"><meta name="description" content="${description}"><title>${title} | Under the Bow</title><link rel="stylesheet" href="site/storefront.css?v=${version}"><link rel="stylesheet" href="site/cart.css?v=${version}">${page === 'product' || page === 'underwear' ? `<link rel="stylesheet" href="site/underwear.css?v=${version}">` : ''}<script src="site/catalog.js?v=${version}" defer></script><script src="site/cart-model.js?v=${version}" defer></script><script src="site/storefront.js?v=${version}" defer></script></head>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#711d2b"><meta name="description" content="${description}"><title>${title} | Under the Bow</title><link rel="stylesheet" href="site/storefront.css?v=${version}"><link rel="stylesheet" href="site/cart.css?v=${version}">${page === 'product' || page === 'underwear' ? `<link rel="stylesheet" href="site/underwear.css?v=${version}">` : ''}<script src="site/catalog.js?v=${catalogVersion}" defer></script><script src="site/cart-model.js?v=${version}" defer></script><script src="site/storefront.js?v=${version}" defer></script></head>
 <body data-page="${page}">${header(page)}${content}<noscript><div class="wrap no-script">Activa JavaScript para ver los productos, sus fotografías y los detalles de compra. / Enable JavaScript to browse products and purchase details.</div></noscript>${footer()}</body></html>\n`;
   writeFileSync(resolve(root, filename), html);
 }

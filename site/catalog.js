@@ -1764,7 +1764,7 @@
       id: 'vs-purple-floral-lace-small', department: 'women', category: 'underwear', underwearStyle: 'lace',
       material: {es: "Punto liso con pretina de encaje floral", en: "Smooth knit with floral lace waistband"},
       brand: "Victoria’s Secret", name: {"es":"Panty morado con banda de encaje floral","en":"Purple Floral-Lace Waistband Underwear"},
-      price: 15, priceUnit: {es:'c/u',en:'each'}, size: 'S/P',
+      price: 13, priceUnit: {es:'c/u',en:'each'}, size: 'S/P',
       color: {"es":"Morado lavanda","en":"Lavender purple"}, quantity: 1,
       stock: {es:'1 disponible · talla S/P',en:'1 available · size S/P'},
       description: {"es":"Panty Victoria’s Secret de color morado con banda ancha de encaje floral y borde festoneado, panel inferior de punto liso y costuras visibles. Etiqueta talla S/P con etiqueta de cartón.","en":"Purple Victoria’s Secret underwear with a broad scalloped floral-lace waistband, smooth-knit lower panel and visible stitching. Size S/P with paper tag."},
@@ -1871,7 +1871,7 @@
         "es": "Panty azul con estrellas metálicas",
         "en": "Blue Metallic-Star Underwear"
       },
-      "price": 15,
+      "price": 13,
       "priceUnit": {
         "es": "c/u",
         "en": "each"
@@ -1941,7 +1941,7 @@
         "es": "Panty gris jaspeado con encaje lila",
         "en": "Heather Gray Cheekster with Lilac Lace"
       },
-      "price": 15,
+      "price": 13,
       "priceUnit": {
         "es": "c/u",
         "en": "each"
@@ -2089,7 +2089,7 @@
       },
       "department": "women",
       "category": "underwear",
-      "price": 15,
+      "price": 13,
       "priceUnit": {
         "es": "c/u",
         "en": "each"
@@ -2159,7 +2159,7 @@
       },
       "department": "women",
       "category": "underwear",
-      "price": 15,
+      "price": 13,
       "priceUnit": {
         "es": "c/u",
         "en": "each"
@@ -2370,7 +2370,7 @@
       "brand": "Victoria’s Secret PINK",
       "department": "women",
       "category": "underwear",
-      "price": 15,
+      "price": 13,
       "priceUnit": {
         "es": "c/u",
         "en": "each"
@@ -2570,7 +2570,7 @@
       "brand": "Victoria’s Secret PINK",
       "department": "women",
       "category": "underwear",
-      "price": 15,
+      "price": 13,
       "priceUnit": {
         "es": "c/u",
         "en": "each"
@@ -2702,7 +2702,7 @@
       "brand": "Victoria’s Secret PINK",
       "department": "women",
       "category": "underwear",
-      "price": 15,
+      "price": 13,
       "priceUnit": {
         "es": "c/u",
         "en": "each"
@@ -2761,7 +2761,7 @@
       "brand": "Victoria’s Secret PINK",
       "department": "women",
       "category": "underwear",
-      "price": 15,
+      "price": 13,
       "priceUnit": {
         "es": "c/u",
         "en": "each"
@@ -2886,7 +2886,7 @@
       "brand": "Victoria’s Secret PINK",
       "department": "women",
       "category": "underwear",
-      "price": 15,
+      "price": 13,
       "priceUnit": {
         "es": "c/u",
         "en": "each"
@@ -3018,7 +3018,7 @@
       "brand": "Victoria’s Secret PINK",
       "department": "women",
       "category": "underwear",
-      "price": 15,
+      "price": 13,
       "priceUnit": {
         "es": "c/u",
         "en": "each"
@@ -3087,7 +3087,7 @@
       "brand": "Victoria’s Secret PINK",
       "department": "women",
       "category": "underwear",
-      "price": 15,
+      "price": 13,
       "priceUnit": {
         "es": "c/u",
         "en": "each"
@@ -3296,7 +3296,7 @@
       "brand": "Victoria’s Secret PINK",
       "department": "women",
       "category": "underwear",
-      "price": 15,
+      "price": 13,
       "priceUnit": {
         "es": "c/u",
         "en": "each"
@@ -3502,7 +3502,7 @@
       "brand": "Victoria’s Secret PINK",
       "department": "women",
       "category": "underwear",
-      "price": 15,
+      "price": 13,
       "priceUnit": {
         "es": "c/u",
         "en": "each"
@@ -3641,7 +3641,7 @@
       },
       "department": "women",
       "category": "underwear",
-      "price": 15,
+      "price": 13,
       "priceUnit": {
         "es": "c/u",
         "en": "each"
@@ -3781,7 +3781,7 @@
       },
       "department": "women",
       "category": "underwear",
-      "price": 15,
+      "price": 13,
       "priceUnit": {
         "es": "c/u",
         "en": "each"
@@ -3924,7 +3924,7 @@
         "es": "Visualizaciones de catálogo editadas con IA a partir de las fotografías originales, en estilo maniquí invisible. La forma, el ajuste y la vista lateral son ilustrativos. El collage incluye la etiqueta original.",
         "en": "AI-edited ghost-mannequin-style catalog views based on the original garment photographs. Shape, fit and side view are illustrative. The collage includes the original label."
       },
-      "price": 15,
+      "price": 13,
       "priceUnit": {
         "es": "c/u",
         "en": "each"
