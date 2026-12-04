@@ -1987,6 +1987,210 @@
           }
         }
       ]
+    },
+    {
+      "id": "vs-raspberry-shortie-medium",
+      "brand": "Victoria’s Secret",
+      "underwearStyle": "plain",
+      "name": {
+        "es": "Shortie rojo frambuesa con logo en la cintura",
+        "en": "Raspberry Logo-Waistband Shortie"
+      },
+      "size": "M",
+      "color": {
+        "es": "Rojo frambuesa",
+        "en": "Raspberry red"
+      },
+      "description": {
+        "es": "Panty tipo shortie de Victoria’s Secret en rojo frambuesa, con piernas cortas, pretina elástica ancha y logotipo cursivo repetido en rosa claro. Tejido del cuerpo: 57% algodón, 38% modal y 5% elastano. Etiqueta M (170/72A). Una unidad a US$13; participa en la promoción de 3 por US$35 en talla M.",
+        "en": "Raspberry-red Victoria’s Secret shortie with short legs, a wide elastic waistband and repeating pale-pink script logo. Body fabric: 57% cotton, 38% modal and 5% elastane. Size M (170/72A). One piece at US$13; eligible for the size-M 3-for-US$35 offer."
+      },
+      "department": "women",
+      "category": "underwear",
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible · talla M",
+        "en": "1 available · size M"
+      },
+      "photoNote": {
+        "es": "Vistas de catálogo sobre maniquí invisible generadas con IA a partir de las fotos de la prenda. Las proporciones, textura, forma y vista lateral son ilustrativas. Marca y talla verificadas en las etiquetas originales.",
+        "en": "AI-generated ghost-mannequin catalog views based on the original garment photographs. Proportions, texture, shape and side view are illustrative. Brand and size verified from original labels."
+      },
+      "images": [
+        {
+          "src": "assets/products/underwear-dec03-batch2/vs-raspberry-shortie-medium/collage.webp",
+          "full": "assets/products/underwear-dec03-batch2/vs-raspberry-shortie-medium/collage.webp",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec03-batch2/vs-raspberry-shortie-medium/front.webp",
+          "full": "assets/products/underwear-dec03-batch2/vs-raspberry-shortie-medium/front.webp",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec03-batch2/vs-raspberry-shortie-medium/back.webp",
+          "full": "assets/products/underwear-dec03-batch2/vs-raspberry-shortie-medium/back.webp",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec03-batch2/vs-raspberry-shortie-medium/side.webp",
+          "full": "assets/products/underwear-dec03-batch2/vs-raspberry-shortie-medium/side.webp",
+          "label": {
+            "es": "Lateral ilustrativo",
+            "en": "Illustrative side"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vs-mauve-floral-lace-small",
+      "brand": "Victoria’s Secret",
+      "underwearStyle": "lace",
+      "name": {
+        "es": "Panty malva con encaje floral",
+        "en": "Mauve Floral-Lace Panty"
+      },
+      "size": "S/P",
+      "color": {
+        "es": "Malva apagado",
+        "en": "Dusty mauve"
+      },
+      "description": {
+        "es": "Panty Victoria’s Secret de color malva, con banda de encaje floral en la cintura y encaje festoneado en las aberturas de las piernas. Panel central de tejido liso y costura central posterior. Etiqueta original talla S/P, estilo 11150609, color 17P6. Una unidad a US$13.",
+        "en": "Dusty-mauve Victoria’s Secret panty with a floral lace waistband and scalloped lace at the leg openings, a smooth-knit center panel and center-back seam. Original size S/P label, style 11150609, color 17P6. One piece at US$13."
+      },
+      "department": "women",
+      "category": "underwear",
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible · talla S/P",
+        "en": "1 available · size S/P"
+      },
+      "photoNote": {
+        "es": "Vistas de catálogo sobre maniquí invisible generadas con IA a partir de las fotos de la prenda. Las proporciones, textura, forma y vista lateral son ilustrativas. Marca y talla verificadas en las etiquetas originales.",
+        "en": "AI-generated ghost-mannequin catalog views based on the original garment photographs. Proportions, texture, shape and side view are illustrative. Brand and size verified from original labels."
+      },
+      "images": [
+        {
+          "src": "assets/products/underwear-dec03-batch2/vs-mauve-floral-lace-small/collage.webp",
+          "full": "assets/products/underwear-dec03-batch2/vs-mauve-floral-lace-small/collage.webp",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec03-batch2/vs-mauve-floral-lace-small/front.webp",
+          "full": "assets/products/underwear-dec03-batch2/vs-mauve-floral-lace-small/front.webp",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec03-batch2/vs-mauve-floral-lace-small/back.webp",
+          "full": "assets/products/underwear-dec03-batch2/vs-mauve-floral-lace-small/back.webp",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec03-batch2/vs-mauve-floral-lace-small/side.webp",
+          "full": "assets/products/underwear-dec03-batch2/vs-mauve-floral-lace-small/side.webp",
+          "label": {
+            "es": "Lateral ilustrativo",
+            "en": "Illustrative side"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pink-powder-blue-lace-hipster-small",
+      "brand": "Victoria’s Secret PINK",
+      "underwearStyle": "lace",
+      "name": {
+        "es": "Panty hipster azul celeste con paneles de encaje",
+        "en": "PINK Powder-Blue Lace-Panel Hipster"
+      },
+      "size": "S/P/CH",
+      "color": {
+        "es": "Azul celeste",
+        "en": "Powder blue"
+      },
+      "description": {
+        "es": "Panty hipster PINK de Victoria’s Secret en azul celeste, con dos paneles verticales delanteros de encaje floral con motivo de rosas. Pequeño logo blanco de perro en la cadera izquierda, espalda lisa y costura central posterior. Etiqueta S/P/CH (170/68A). Una unidad a US$13.",
+        "en": "Powder-blue Victoria’s Secret PINK hipster with two vertical front floral lace panels featuring a rose motif, a small white dog logo at the wearer's left hip, and a smooth back with center seam. Size S/P/CH (170/68A). One piece at US$13."
+      },
+      "department": "women",
+      "category": "underwear",
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible · talla S/P/CH",
+        "en": "1 available · size S/P/CH"
+      },
+      "photoNote": {
+        "es": "Vistas de catálogo sobre maniquí invisible generadas con IA a partir de las fotos de la prenda. Las proporciones, textura, forma y vista lateral son ilustrativas. Marca y talla verificadas en las etiquetas originales.",
+        "en": "AI-generated ghost-mannequin catalog views based on the original garment photographs. Proportions, texture, shape and side view are illustrative. Brand and size verified from original labels."
+      },
+      "images": [
+        {
+          "src": "assets/products/underwear-dec03-batch2/pink-powder-blue-lace-hipster-small/collage.webp",
+          "full": "assets/products/underwear-dec03-batch2/pink-powder-blue-lace-hipster-small/collage.webp",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec03-batch2/pink-powder-blue-lace-hipster-small/front.webp",
+          "full": "assets/products/underwear-dec03-batch2/pink-powder-blue-lace-hipster-small/front.webp",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec03-batch2/pink-powder-blue-lace-hipster-small/back.webp",
+          "full": "assets/products/underwear-dec03-batch2/pink-powder-blue-lace-hipster-small/back.webp",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec03-batch2/pink-powder-blue-lace-hipster-small/side.webp",
+          "full": "assets/products/underwear-dec03-batch2/pink-powder-blue-lace-hipster-small/side.webp",
+          "label": {
+            "es": "Lateral ilustrativo",
+            "en": "Illustrative side"
+          }
+        }
+      ]
     }
   ];
 
