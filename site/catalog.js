@@ -1675,8 +1675,13 @@
       color: {"es":"Gris","en":"Gray"}, quantity: 1,
       stock: {es:'1 disponible · precio por confirmar', en:'1 available · price to be confirmed'},
       description: {"es":"Pantalón de vestir masculino Croft & Barrow Classic Fit talla 36×32, con pliegues frontales, trabillas, cierre delantero y bajos doblados. Conserva etiqueta colgante original. Fotografías del frente y las etiquetas; la espalda no fue documentada.","en":"Men's Croft & Barrow Classic Fit gray dress trousers, size 36×32, with front pleats, belt loops, front closure and turned-up hems. Original hang tag remains. Front and label photographs supplied; back was not documented."},
-      photoNote: {es:'Collage de fotografías originales de la prenda real. No se han inventado vistas no fotografiadas.', en:'Collage of actual item photographs. Unphotographed angles have not been invented.'},
-      images: productImages('accessories-batch/croft-barrow-classic-fit-grey-trousers-36x32', [['collage.webp?v=20261203-batch-2', "Collage", "Collage"], ['original-1.webp', "Frente original", "Frente original"], ['original-2.webp', "Etiqueta de marca", "Etiqueta de marca"], ['original-3.webp', "Talla original", "Talla original"]])
+      photoNote: {es: 'Collage y vistas con fondo blanco preparados a partir de fotografías del producto real. La vista posterior y la lateral son reconstrucciones ilustrativas, no fotografías del reverso. Los detalles deben cotejarse con la prenda original.', en: 'White-background catalog reconstruction based on photographs of the actual item. Back and side views are illustrative reconstructions, not photographed rear views. Refer to the original garment for exact construction.'},
+      images: productImages('ghost-dec03/croft-barrow-classic-fit-grey-trousers-36x32', [
+        ['collage.webp?v=20261203-ghost-fix-1', 'Collage · frente, espalda y lateral', 'Collage · front, back and side'],
+        ['front.webp', 'Frente', 'Front'],
+        ['back.webp', 'Espalda ilustrativa', 'Back (illustrative)'],
+        ['side.webp', 'Lateral ilustrativo', 'Illustrative side']
+      ])
     },
     {
       id: 'covington-beige-ribbed-halfzip-sweater-m', department: 'men', category: 'sweaters', brand: "Covington",
@@ -1684,8 +1689,13 @@
       color: {"es":"Beige tostado","en":"Tan beige"}, quantity: 1,
       stock: {es:'1 disponible · precio por confirmar', en:'1 available · price to be confirmed'},
       description: {"es":"Suéter masculino Covington talla M, de punto acanalado con franjas horizontales en relieve, cuello alto con cierre medio y puños y bajo tejidos. Etiqueta interior indica fabricación en Bangladesh. Se incluyen fotos del frente, etiqueta y espalda.","en":"Men's Covington size M tan ribbed sweater with horizontal raised knit bands, stand collar with half zipper, ribbed cuffs and hem. Interior label states made in Bangladesh. Front, tag and back photos included."},
-      photoNote: {es:'Collage de fotografías originales de la prenda real. No se han inventado vistas no fotografiadas.', en:'Collage of actual item photographs. Unphotographed angles have not been invented.'},
-      images: productImages('accessories-batch/covington-beige-ribbed-halfzip-sweater-m', [['collage.webp?v=20261203-batch-2', "Collage", "Collage"], ['original-1.webp', "Frente original", "Frente original"], ['original-2.webp', "Etiqueta original", "Etiqueta original"], ['original-3.webp', "Espalda original", "Espalda original"]])
+      photoNote: {es: 'Collage y vistas con fondo blanco preparados a partir de fotografías del producto real. La vista lateral es una reconstrucción ilustrativa. Las demás vistas se basan en las fotografías suministradas. Los detalles deben cotejarse con la prenda original.', en: 'White-background catalog reconstruction based on photographs of the actual item. The side view is illustrative. Other views are based on the supplied garment photographs. Refer to the original garment for exact construction.'},
+      images: productImages('ghost-dec03/covington-beige-ribbed-halfzip-sweater-m', [
+        ['collage.webp?v=20261203-ghost-fix-1', 'Collage · frente, espalda y lateral', 'Collage · front, back and side'],
+        ['front.webp', 'Frente', 'Front'],
+        ['back.webp', 'Espalda', 'Back'],
+        ['side.webp', 'Lateral ilustrativo', 'Illustrative side']
+      ])
     },
     {
       id: 'tricots-raphael-charcoal-sweater-m', department: 'men', category: 'sweaters', brand: "Tricots de Raphaël",
@@ -1693,8 +1703,13 @@
       color: {"es":"Gris carbón","en":"Charcoal"}, quantity: 1,
       stock: {es: '1 disponible · precio por confirmar', en: '1 available · price to be confirmed'},
       description: {"es":"Suéter masculino Tricots de Raphaël talla M, de manga larga y cuello redondo con ribetes acanalados. Presenta líneas tejidas discretas y puños y cintura ajustados. La etiqueta indica fabricación en China.","en":"Men's Tricots de Raphaël size M long-sleeve crewneck sweater with ribbed neckline, cuffs and hem, and subtle knitted lines. Label indicates made in China."},
-      photoNote: {es: 'Collage y fotografías originales del artículo. La vista sobre maniquí invisible todavía no está disponible; no se han inventado detalles de construcción.', en:'Collage and actual item photographs. A ghost-mannequin visualization is not yet available; no unseen details were invented.'},
-      images: productImages('mens-dec03/tricots-raphael-charcoal-sweater-m', [['collage.webp?v=20261203-men-knit-1', "Collage", "Collage"], ['original-1.webp', "Frente original", "Frente original"], ['original-2.webp', "Etiqueta de talla", "Etiqueta de talla"]])
+      photoNote: {es: 'Collage y vistas con fondo blanco preparados a partir de fotografías del producto real. La vista posterior y la lateral son reconstrucciones ilustrativas, no fotografías del reverso. Los detalles deben cotejarse con la prenda original.', en: 'White-background catalog reconstruction based on photographs of the actual item. Back and side views are illustrative reconstructions, not photographed rear views. Refer to the original garment for exact construction.'},
+      images: productImages('ghost-dec03/tricots-raphael-charcoal-sweater-m', [
+        ['collage.webp?v=20261203-ghost-fix-1', 'Collage · frente, espalda y lateral', 'Collage · front, back and side'],
+        ['front.webp', 'Frente', 'Front'],
+        ['back.webp', 'Espalda ilustrativa', 'Back (illustrative)'],
+        ['side.webp', 'Lateral ilustrativo', 'Illustrative side']
+      ])
     },
     {
       id: 'dockers-colorblock-sweater-sc', department: 'men', category: 'sweaters', brand: "Dockers",
@@ -1702,8 +1717,13 @@
       color: {"es":"Gris, vino y camel","en":"Gray, burgundy and camel"}, quantity: 1,
       stock: {es: '1 disponible · precio por confirmar', en: '1 available · price to be confirmed'},
       description: {"es":"Suéter masculino Dockers con frente en bloques de gris, vino, marrón y camel, cuello redondo y mangas largas grises. Espalda gris lisa. La etiqueta indica talla S/C, composición 100 % acrílico y fabricación en China.","en":"Men's Dockers colorblock crewneck sweater, with gray, burgundy, brown and camel front panels and long gray sleeves. Plain gray back. Label reads S/C, 100% acrylic, made in China."},
-      photoNote: {es: 'Collage y fotografías originales del artículo. La vista sobre maniquí invisible todavía no está disponible; no se han inventado detalles de construcción.', en:'Collage and actual item photographs. A ghost-mannequin visualization is not yet available; no unseen details were invented.'},
-      images: productImages('mens-dec03/dockers-colorblock-sweater-sc', [['collage.webp?v=20261203-men-knit-1', "Collage", "Collage"], ['original-1.webp', "Frente original", "Frente original"], ['original-3.webp', "Espalda original", "Espalda original"], ['original-2.webp', "Etiqueta original", "Etiqueta original"]])
+      photoNote: {es: 'Collage y vistas con fondo blanco preparados a partir de fotografías del producto real. La vista lateral es una reconstrucción ilustrativa. Las demás vistas se basan en las fotografías suministradas. Los detalles deben cotejarse con la prenda original.', en: 'White-background catalog reconstruction based on photographs of the actual item. The side view is illustrative. Other views are based on the supplied garment photographs. Refer to the original garment for exact construction.'},
+      images: productImages('ghost-dec03/dockers-colorblock-sweater-sc', [
+        ['collage.webp?v=20261203-ghost-fix-1', 'Collage · frente, espalda y lateral', 'Collage · front, back and side'],
+        ['front.webp', 'Frente', 'Front'],
+        ['back.webp', 'Espalda', 'Back'],
+        ['side.webp', 'Lateral ilustrativo', 'Illustrative side']
+      ])
     },
     {
       id: 'tunnel-homme-fleece-vest-xl', department: 'men', category: 'vests', brand: "TUNNEL homme",
@@ -1711,8 +1731,13 @@
       color: {"es":"Negro","en":"Black"}, quantity: 1,
       stock: {es: '1 disponible · precio por confirmar', en: '1 available · price to be confirmed'},
       description: {"es":"Chaleco polar masculino TUNNEL homme talla XL, sin mangas, con cuello alto, cierre frontal completo, dos bolsillos delanteros verticales y cordón de ajuste en la parte inferior. Conserva etiqueta colgante; espalda lisa.","en":"Men's TUNNEL homme size XL sleeveless fleece vest, with stand collar, full-length zip, two vertical front pockets and adjustable drawcord at hem. Original hang tag attached; plain back."},
-      photoNote: {es: 'Collage y fotografías originales del artículo. La vista sobre maniquí invisible todavía no está disponible; no se han inventado detalles de construcción.', en:'Collage and actual item photographs. A ghost-mannequin visualization is not yet available; no unseen details were invented.'},
-      images: productImages('mens-dec03/tunnel-homme-fleece-vest-xl', [['collage.webp?v=20261203-men-knit-1', "Collage", "Collage"], ['original-1.webp', "Frente original", "Frente original"], ['original-3.webp', "Espalda original", "Espalda original"], ['original-2.webp', "Etiqueta original", "Etiqueta original"]])
+      photoNote: {es: 'Collage y vistas con fondo blanco preparados a partir de fotografías del producto real. La vista lateral es una reconstrucción ilustrativa. Las demás vistas se basan en las fotografías suministradas. Los detalles deben cotejarse con la prenda original.', en: 'White-background catalog reconstruction based on photographs of the actual item. The side view is illustrative. Other views are based on the supplied garment photographs. Refer to the original garment for exact construction.'},
+      images: productImages('ghost-dec03/tunnel-homme-fleece-vest-xl', [
+        ['collage.webp?v=20261203-ghost-fix-1', 'Collage · frente, espalda y lateral', 'Collage · front, back and side'],
+        ['front.webp', 'Frente', 'Front'],
+        ['back.webp', 'Espalda', 'Back'],
+        ['side.webp', 'Lateral ilustrativo', 'Illustrative side']
+      ])
     },
     {
       id: 'vs-navy-boyshort-small', department: 'women', category: 'underwear', underwearStyle: 'plain',
@@ -1721,13 +1746,12 @@
       color: {"es":"Azul marino oscuro","en":"Dark navy"}, quantity: 1,
       stock: {es:'1 disponible · talla S/P',en:'1 available · size S/P'},
       description: {"es":"Panty tipo bóxer Victoria’s Secret de color azul marino oscuro, con pretina ancha y bordado cursivo azul turquesa «Victoria’s Secret». Etiqueta original talla S/P con etiqueta de cartón. Una unidad; precio individual US$13.","en":"Dark-navy Victoria’s Secret boyshort-cut underwear, with wide waistband and teal embroidered cursive Victoria’s Secret lettering. Original size S/P label and paper hangtag. One piece, individual price US$13."},
-      photoNote: {es:'Collage con frente, espalda, detalles de logo y etiqueta original, preparado desde las fotografías del producto. Fondo blanco en las vistas de prenda. La espalda es una reconstrucción ilustrativa mediante IA, ya que no se facilitó fotografía posterior. Conservamos las fotos originales para verificar talla, logotipo y confección.', en:'Front, back, branding and original label are organized in a white-background collage and gallery. Back view is an illustrative AI reconstruction because no actual rear photograph was supplied. Original source photos are retained for verification.'},
-      images: productImages('clothes/underwear-new-small/vs-navy-small', [
-        ['collage.webp?v=20261203-vs-underwear-collages-2', 'Collage completo', 'Complete collage'],
+      photoNote: {es: 'Collage y vistas con fondo blanco preparados a partir de fotografías del producto real. La vista posterior y la lateral son reconstrucciones ilustrativas, no fotografías del reverso. Los detalles deben cotejarse con la prenda original.', en: 'White-background catalog reconstruction based on photographs of the actual item. Back and side views are illustrative reconstructions, not photographed rear views. Refer to the original garment for exact construction.'},
+      images: productImages('ghost-dec03/vs-navy-boyshort-small', [
+        ['collage.webp?v=20261203-ghost-fix-1', 'Collage · frente, espalda y lateral', 'Collage · front, back and side'],
         ['front.webp', 'Frente', 'Front'],
-        ['back.webp', 'Espalda ilustrativa', 'Illustrative back'],
-        ['detalle.webp', 'Logo y detalle del tejido', 'Logo and fabric detail'],
-        ['label.webp', 'Etiqueta original y talla', 'Original label and size']
+        ['back.webp', 'Espalda ilustrativa', 'Back (illustrative)'],
+        ['side.webp', 'Lateral ilustrativo', 'Illustrative side']
       ])
     },
     {
@@ -1737,13 +1761,12 @@
       color: {"es":"Morado lavanda","en":"Lavender purple"}, quantity: 1,
       stock: {es:'1 disponible · talla S/P',en:'1 available · size S/P'},
       description: {"es":"Panty Victoria’s Secret de color morado con banda ancha de encaje floral y borde festoneado, panel inferior de punto liso y costuras visibles. Etiqueta talla S/P con etiqueta de cartón. Una unidad a US$13.","en":"Purple Victoria’s Secret underwear with a broad scalloped floral-lace waistband, smooth-knit lower panel and visible stitching. Size S/P with paper tag. One piece at US$13."},
-      photoNote: {es:'Collage con frente, espalda, detalles de logo y etiqueta original, preparado desde las fotografías del producto. Fondo blanco en las vistas de prenda. La espalda procede de la fotografía original. Conservamos las fotos originales para verificar talla, logotipo y confección.', en:'Front, back, branding and original label are organized in a white-background collage and gallery. The back view is based on the original photographed garment. Original source photos are retained for verification.'},
-      images: productImages('clothes/underwear-new-small/vs-purple-lace-small', [
-        ['collage.webp?v=20261203-vs-underwear-collages-2', 'Collage completo', 'Complete collage'],
+      photoNote: {es: 'Collage y vistas con fondo blanco preparados a partir de fotografías del producto real. La vista lateral es una reconstrucción ilustrativa. Las demás vistas se basan en las fotografías suministradas. Los detalles deben cotejarse con la prenda original.', en: 'White-background catalog reconstruction based on photographs of the actual item. The side view is illustrative. Other views are based on the supplied garment photographs. Refer to the original garment for exact construction.'},
+      images: productImages('ghost-dec03/vs-purple-floral-lace-small', [
+        ['collage.webp?v=20261203-ghost-fix-1', 'Collage · frente, espalda y lateral', 'Collage · front, back and side'],
         ['front.webp', 'Frente', 'Front'],
         ['back.webp', 'Espalda', 'Back'],
-        ['detalle.webp', 'Logo y detalle del tejido', 'Logo and fabric detail'],
-        ['label.webp', 'Etiqueta original y talla', 'Original label and size']
+        ['side.webp', 'Lateral ilustrativo', 'Illustrative side']
       ])
     },
     {
@@ -1753,13 +1776,12 @@
       color: {"es":"Lila claro","en":"Pale lilac"}, quantity: 1,
       stock: {es:'1 disponible · talla S/P/CH',en:'1 available · size S/P/CH'},
       description: {"es":"Panty PINK de Victoria’s Secret en lila claro con estampado blanco «selfie love» y corazón atravesado por una flecha. Borde inferior ondulado, costura posterior central y etiqueta interior talla S/P/CH (170/68A). Una unidad a US$13.","en":"Pale-lilac Victoria’s Secret PINK underwear with white «selfie love» text and arrow-through-heart graphic, scalloped lower edge, center-back seam and interior size S/P/CH (170/68A) marking. One piece at US$13."},
-      photoNote: {es:'Collage con frente, espalda, detalles de logo y etiqueta original, preparado desde las fotografías del producto. Fondo blanco en las vistas de prenda. La espalda procede de la fotografía original. Conservamos las fotos originales para verificar talla, logotipo y confección.', en:'Front, back, branding and original label are organized in a white-background collage and gallery. The back view is based on the original photographed garment. Original source photos are retained for verification.'},
-      images: productImages('clothes/underwear-new-small/pink-selfie-love-small', [
-        ['collage.webp?v=20261203-vs-underwear-collages-2', 'Collage completo', 'Complete collage'],
+      photoNote: {es: 'Collage y vistas con fondo blanco preparados a partir de fotografías del producto real. La vista lateral es una reconstrucción ilustrativa. Las demás vistas se basan en las fotografías suministradas. Los detalles deben cotejarse con la prenda original.', en: 'White-background catalog reconstruction based on photographs of the actual item. The side view is illustrative. Other views are based on the supplied garment photographs. Refer to the original garment for exact construction.'},
+      images: productImages('ghost-dec03/pink-lilac-selfie-love-small', [
+        ['collage.webp?v=20261203-ghost-fix-1', 'Collage · frente, espalda y lateral', 'Collage · front, back and side'],
         ['front.webp', 'Frente', 'Front'],
         ['back.webp', 'Espalda', 'Back'],
-        ['detalle.webp', 'Logo y detalle del tejido', 'Logo and fabric detail'],
-        ['label.webp', 'Etiqueta original y talla', 'Original label and size']
+        ['side.webp', 'Lateral ilustrativo', 'Illustrative side']
       ])
     }
   ];
