@@ -2897,8 +2897,8 @@
       "id": "pink-lilac-white-striped-boyshort-small",
       "underwearStyle": "print",
       "name": {
-        "es": "Panty bóxer a rayas lila y blanco",
-        "en": "Lilac and White Striped Boyshort"
+        "es": "Panty a rayas lila y blanco",
+        "en": "Lilac and White Striped Brief"
       },
       "size": "S/P",
       "color": {
@@ -2906,8 +2906,8 @@
         "en": "Lilac and creamy white"
       },
       "description": {
-        "es": "Panty tipo bóxer de tejido de punto, con frente liso lila, pequeño emblema de perro dorado y espalda con rayas horizontales anchas lila y blanco crema. Bordes elásticos a tono, cobertura posterior amplia. Talla S/P según etiqueta original. Composición de fibras no confirmada.",
-        "en": "Boyshort-style knit panty with solid lilac front, small gold dog emblem and broad horizontal lilac and creamy-white stripes on the back. Matching elastic edging and broad rear coverage. Original label size S/P. Fiber composition unconfirmed."
+        "es": "Panty de corte clásico de tejido de punto, con frente liso lila, pequeño emblema de perro dorado y espalda con rayas horizontales anchas lila y blanco crema. Bordes elásticos a tono, aberturas curvas para las piernas y cobertura posterior amplia, sin perneras de bóxer. Talla S/P según etiqueta original. Composición de fibras no confirmada.",
+        "en": "Classic-cut knit brief with solid lilac front, small gold dog emblem and broad horizontal lilac and creamy-white stripes on the back. Matching elastic edging, curved leg openings and broad rear coverage, without boyshort legs. Original label size S/P. Fiber composition unconfirmed."
       },
       "brand": "Victoria’s Secret PINK",
       "department": "women",
@@ -2936,24 +2936,24 @@
           }
         },
         {
-          "src": "assets/products/underwear-dec04-review/pink-lilac-white-striped-boyshort-small/front.webp",
-          "full": "assets/products/underwear-dec04-review/pink-lilac-white-striped-boyshort-small/front.webp",
+          "src": "assets/products/underwear-dec04-review/pink-lilac-white-striped-boyshort-small/front-brief-corrected.png",
+          "full": "assets/products/underwear-dec04-review/pink-lilac-white-striped-boyshort-small/front-brief-corrected.png",
           "label": {
             "es": "Frente ilustrativo",
             "en": "Illustrative front"
           }
         },
         {
-          "src": "assets/products/underwear-dec04-review/pink-lilac-white-striped-boyshort-small/back.webp",
-          "full": "assets/products/underwear-dec04-review/pink-lilac-white-striped-boyshort-small/back.webp",
+          "src": "assets/products/underwear-dec04-review/pink-lilac-white-striped-boyshort-small/back-brief-corrected.png",
+          "full": "assets/products/underwear-dec04-review/pink-lilac-white-striped-boyshort-small/back-brief-corrected.png",
           "label": {
             "es": "Espalda ilustrativa",
             "en": "Illustrative back"
           }
         },
         {
-          "src": "assets/products/underwear-dec04-review/pink-lilac-white-striped-boyshort-small/side.webp",
-          "full": "assets/products/underwear-dec04-review/pink-lilac-white-striped-boyshort-small/side.webp",
+          "src": "assets/products/underwear-dec04-review/pink-lilac-white-striped-boyshort-small/side-brief-corrected.png",
+          "full": "assets/products/underwear-dec04-review/pink-lilac-white-striped-boyshort-small/side-brief-corrected.png",
           "label": {
             "es": "Lateral ilustrativo",
             "en": "Illustrative side"
