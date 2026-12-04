@@ -3572,6 +3572,210 @@
           }
         }
       ]
+    },
+    {
+      "id": "vs-pastel-striped-lace-hiphugger-small",
+      "brand": "Victoria’s Secret",
+      "underwearStyle": "lace",
+      "name": {
+        "es": "Hiphugger de rayas con encaje",
+        "en": "Striped Lace-Waist Hiphugger"
+      },
+      "size": "S/P/CH",
+      "color": {
+        "es": "Multicolor con encaje azul marino",
+        "en": "Multicolor with navy lace"
+      },
+      "description": {
+        "es": "Panty Hiphugger de tiro bajo con rayas horizontales de distintos anchos en tonos pastel, gris, verde y azul oscuro, pretina ancha de encaje floral azul marino y costuras oscuras en las aberturas. Talla S/P/CH (170/68A) según etiqueta; fabricado en India.",
+        "en": "Low-rise Hiphugger panty with horizontal stripes of varying widths in pastel shades, gray, green and dark navy, a wide navy floral lace waistband and dark stitching at the leg openings. Size S/P/CH (170/68A) per label; made in India."
+      },
+      "department": "women",
+      "category": "underwear",
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible",
+        "en": "1 available"
+      },
+      "photoNote": {
+        "es": "Visualizaciones de catálogo generadas con IA a partir de fotografías originales, con maniquí invisible. El perfil lateral, el ajuste y la ubicación exacta de algunos detalles del tejido, estampado y encaje son ilustrativos.",
+        "en": "AI-generated ghost-mannequin catalog visualizations based on original photographs. The side profile, fit and exact placement of certain fabric, print and lace details are illustrative."
+      },
+      "images": [
+        {
+          "src": "assets/products/underwear-dec04-batch4/vs-pastel-striped-lace-hiphugger-small/collage.jpg",
+          "full": "assets/products/underwear-dec04-batch4/vs-pastel-striped-lace-hiphugger-small/collage.jpg",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-batch4/vs-pastel-striped-lace-hiphugger-small/front.jpg",
+          "full": "assets/products/underwear-dec04-batch4/vs-pastel-striped-lace-hiphugger-small/front.jpg",
+          "label": {
+            "es": "Frente",
+            "en": "Front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-batch4/vs-pastel-striped-lace-hiphugger-small/back.jpg",
+          "full": "assets/products/underwear-dec04-batch4/vs-pastel-striped-lace-hiphugger-small/back.jpg",
+          "label": {
+            "es": "Espalda",
+            "en": "Back"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-batch4/vs-pastel-striped-lace-hiphugger-small/side.jpg",
+          "full": "assets/products/underwear-dec04-batch4/vs-pastel-striped-lace-hiphugger-small/side.jpg",
+          "label": {
+            "es": "Lateral ilustrativo",
+            "en": "Illustrative side"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vs-heather-gray-logo-waist-shortie",
+      "brand": "Victoria’s Secret",
+      "underwearStyle": "plain",
+      "name": {
+        "es": "Shortie gris con logo en la cintura",
+        "en": "Heather Gray Logo-Waist Shortie"
+      },
+      "size": "Por confirmar / To confirm",
+      "color": {
+        "es": "Gris jaspeado",
+        "en": "Heather gray"
+      },
+      "description": {
+        "es": "Panty tipo shortie de piernas cortas, tejido gris jaspeado y pretina clara con bordes negros y letras VICTORIA’S SECRET repetidas. Talla pendiente de confirmar por etiqueta poco legible.",
+        "en": "Shortie-style panty with short legs, heather-gray fabric and a light waistband edged in black with repeating VICTORIA’S SECRET lettering. Size pending confirmation due to faded label."
+      },
+      "department": "women",
+      "category": "underwear",
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible",
+        "en": "1 available"
+      },
+      "photoNote": {
+        "es": "Visualizaciones de catálogo generadas con IA a partir de fotografías originales, con maniquí invisible. El perfil lateral, el ajuste y la ubicación exacta de algunos detalles del tejido, estampado y encaje son ilustrativos.",
+        "en": "AI-generated ghost-mannequin catalog visualizations based on original photographs. The side profile, fit and exact placement of certain fabric, print and lace details are illustrative."
+      },
+      "images": [
+        {
+          "src": "assets/products/underwear-dec04-batch4/vs-heather-gray-logo-waist-shortie/collage.jpg",
+          "full": "assets/products/underwear-dec04-batch4/vs-heather-gray-logo-waist-shortie/collage.jpg",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-batch4/vs-heather-gray-logo-waist-shortie/front.jpg",
+          "full": "assets/products/underwear-dec04-batch4/vs-heather-gray-logo-waist-shortie/front.jpg",
+          "label": {
+            "es": "Frente",
+            "en": "Front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-batch4/vs-heather-gray-logo-waist-shortie/back.jpg",
+          "full": "assets/products/underwear-dec04-batch4/vs-heather-gray-logo-waist-shortie/back.jpg",
+          "label": {
+            "es": "Espalda",
+            "en": "Back"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-batch4/vs-heather-gray-logo-waist-shortie/side.jpg",
+          "full": "assets/products/underwear-dec04-batch4/vs-heather-gray-logo-waist-shortie/side.jpg",
+          "label": {
+            "es": "Lateral ilustrativo",
+            "en": "Illustrative side"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pink-turquoise-leopard-lace-cheekster-small",
+      "brand": "Victoria’s Secret PINK",
+      "underwearStyle": "lace",
+      "name": {
+        "es": "Cheekster turquesa de encaje con motivo leopardo",
+        "en": "Turquoise Leopard-Lace Cheekster"
+      },
+      "size": "S/P",
+      "color": {
+        "es": "Verde turquesa",
+        "en": "Turquoise green"
+      },
+      "description": {
+        "es": "Cheekster PINK de tiro extrabajo con encaje semitransparente de motivo leopardo tono sobre tono, bordes de encaje floral y pequeña etiqueta rosa PINK en el centro de la espalda. Talla S/P según etiqueta; fabricado en Sri Lanka.",
+        "en": "Extra-low-rise PINK Cheekster with semi-sheer tonal leopard-pattern lace, floral lace trim and a small pink PINK tab at the center back. Size S/P per label; made in Sri Lanka."
+      },
+      "department": "women",
+      "category": "underwear",
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible",
+        "en": "1 available"
+      },
+      "photoNote": {
+        "es": "Visualizaciones de catálogo generadas con IA a partir de fotografías originales, con maniquí invisible. El perfil lateral, el ajuste y la ubicación exacta de algunos detalles del tejido, estampado y encaje son ilustrativos.",
+        "en": "AI-generated ghost-mannequin catalog visualizations based on original photographs. The side profile, fit and exact placement of certain fabric, print and lace details are illustrative."
+      },
+      "images": [
+        {
+          "src": "assets/products/underwear-dec04-batch4/pink-turquoise-leopard-lace-cheekster-small/collage.jpg",
+          "full": "assets/products/underwear-dec04-batch4/pink-turquoise-leopard-lace-cheekster-small/collage.jpg",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-batch4/pink-turquoise-leopard-lace-cheekster-small/front.jpg",
+          "full": "assets/products/underwear-dec04-batch4/pink-turquoise-leopard-lace-cheekster-small/front.jpg",
+          "label": {
+            "es": "Frente",
+            "en": "Front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-batch4/pink-turquoise-leopard-lace-cheekster-small/back.jpg",
+          "full": "assets/products/underwear-dec04-batch4/pink-turquoise-leopard-lace-cheekster-small/back.jpg",
+          "label": {
+            "es": "Espalda",
+            "en": "Back"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-batch4/pink-turquoise-leopard-lace-cheekster-small/side.jpg",
+          "full": "assets/products/underwear-dec04-batch4/pink-turquoise-leopard-lace-cheekster-small/side.jpg",
+          "label": {
+            "es": "Lateral ilustrativo",
+            "en": "Illustrative side"
+          }
+        }
+      ]
     }
   ];
 
