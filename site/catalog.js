@@ -2499,8 +2499,8 @@
       },
       "images": [
         {
-          "src": "assets/products/underwear-dec04-review/pink-zebra-bow-lace-small/collage.webp",
-          "full": "assets/products/underwear-dec04-review/pink-zebra-bow-lace-small/collage.webp",
+          "src": "assets/products/underwear-dec04-review/pink-zebra-bow-lace-small/collage-details.webp",
+          "full": "assets/products/underwear-dec04-review/pink-zebra-bow-lace-small/collage-details.webp",
           "label": {
             "es": "Collage",
             "en": "Collage"
@@ -2627,8 +2627,8 @@
       },
       "images": [
         {
-          "src": "assets/products/underwear-approved-thongs/pink-purple-love-pink-thong-small/collage.webp",
-          "full": "assets/products/underwear-approved-thongs/pink-purple-love-pink-thong-small/collage.webp",
+          "src": "assets/products/underwear-approved-thongs/pink-purple-love-pink-thong-small/collage-details.webp",
+          "full": "assets/products/underwear-approved-thongs/pink-purple-love-pink-thong-small/collage-details.webp",
           "label": {
             "es": "Collage",
             "en": "Collage"
@@ -2687,8 +2687,8 @@
       },
       "images": [
         {
-          "src": "assets/products/underwear-approved-thongs/pink-coral-too-much-fun-thong-small/collage.webp",
-          "full": "assets/products/underwear-approved-thongs/pink-coral-too-much-fun-thong-small/collage.webp",
+          "src": "assets/products/underwear-approved-thongs/pink-coral-too-much-fun-thong-small/collage-details.webp",
+          "full": "assets/products/underwear-approved-thongs/pink-coral-too-much-fun-thong-small/collage-details.webp",
           "label": {
             "es": "Collage",
             "en": "Collage"
@@ -2748,8 +2748,8 @@
       "sizeVerification": "pending",
       "images": [
         {
-          "src": "assets/products/underwear-dec04-review/pink-multicolor-lace-vstring-small/collage.webp",
-          "full": "assets/products/underwear-dec04-review/pink-multicolor-lace-vstring-small/collage.webp",
+          "src": "assets/products/underwear-dec04-review/pink-multicolor-lace-vstring-small/collage-details.webp",
+          "full": "assets/products/underwear-dec04-review/pink-multicolor-lace-vstring-small/collage-details.webp",
           "label": {
             "es": "Collage",
             "en": "Collage"
@@ -2808,8 +2808,8 @@
       },
       "images": [
         {
-          "src": "assets/products/underwear-dec04-review/pink-turquoise-rhinestone-vstring-small/collage.webp",
-          "full": "assets/products/underwear-dec04-review/pink-turquoise-rhinestone-vstring-small/collage.webp",
+          "src": "assets/products/underwear-dec04-review/pink-turquoise-rhinestone-vstring-small/collage-details.webp",
+          "full": "assets/products/underwear-dec04-review/pink-turquoise-rhinestone-vstring-small/collage-details.webp",
           "label": {
             "es": "Collage",
             "en": "Collage"
@@ -2846,8 +2846,8 @@
         "en": "Peach and cream"
       },
       "description": {
-        "es": "Tanga de tiro extra bajo con panel delantero de punto liso durazno y pretina ancha de encaje floral semitransparente con detalles claros. Espalda de encaje con tira central estrecha y pequeña etiqueta PINK. Talla S/P según etiqueta original. Fabricada en India. Composición exacta de fibras no confirmada.",
-        "en": "Extra-low-rise thong with smooth peach knit front and wide sheer floral lace waistband with pale accents. Lace back with narrow center strap and small PINK tab. Original label size S/P. Made in India. Exact fiber composition unconfirmed."
+        "es": "Tanga de tiro extra bajo con panel delantero de punto liso durazno y pretina ancha de encaje floral semitransparente con detalles claros. Espalda de encaje con tira central estrecha y pequeña etiqueta PINK. Desde atrás se aprecia también el panel delantero a ambos lados de la tira central. Talla S/P según etiqueta original. Fabricada en India. Composición exacta de fibras no confirmada.",
+        "en": "Extra-low-rise thong with smooth peach knit front and wide sheer floral lace waistband with pale accents. Lace back with narrow center strap and small PINK tab. From the back, the front panel is also visible on both sides of the central strap. Original label size S/P. Made in India. Exact fiber composition unconfirmed."
       },
       "brand": "Victoria’s Secret PINK",
       "department": "women",
@@ -2863,8 +2863,8 @@
         "en": "1 available"
       },
       "photoNote": {
-        "es": "Visualizaciones de catálogo generadas con IA. La forma, el ajuste y los detalles del encaje son aproximados.",
-        "en": "AI-generated catalog visualizations. Shape, fit and lace details are approximate."
+        "es": "Visualizaciones de catálogo generadas con IA. La forma, el ajuste y los detalles del encaje son aproximados. La vista trasera ilustrativa no representa completamente el panel delantero visible detrás de la tira central.",
+        "en": "AI-generated catalog visualizations. Shape, fit and lace details are approximate. The illustrative rear view does not fully show the front panel visible behind the center strap."
       },
       "images": [
         {
@@ -2928,8 +2928,8 @@
       },
       "images": [
         {
-          "src": "assets/products/underwear-dec04-review/pink-lilac-white-striped-boyshort-small/collage.webp",
-          "full": "assets/products/underwear-dec04-review/pink-lilac-white-striped-boyshort-small/collage.webp",
+          "src": "assets/products/underwear-dec04-review/pink-lilac-white-striped-boyshort-small/collage-details.webp",
+          "full": "assets/products/underwear-dec04-review/pink-lilac-white-striped-boyshort-small/collage-details.webp",
           "label": {
             "es": "Collage",
             "en": "Collage"
