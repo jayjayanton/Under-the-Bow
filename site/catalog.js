@@ -3195,13 +3195,13 @@
         "en": "1 available"
       },
       "photoNote": {
-        "es": "Vistas de catálogo sobre maniquí invisible generadas con IA a partir de fotografías originales. Ajuste, color bajo iluminación de estudio y perfil son ilustrativos; detalles inferiores de fotos originales.",
-        "en": "Ghost-mannequin catalog views generated with AI from original photos. Fit, studio-lit color and side profile are illustrative; lower detail insets are from original photos."
+        "es": "Vistas de catálogo sobre maniquí invisible generadas con IA a partir de fotografías originales. Ajuste, color bajo iluminación de estudio y perfil son ilustrativos; detalles inferiores de fotos originales con corrección de color y nitidez.",
+        "en": "Ghost-mannequin catalog views generated with AI from original photos. Fit, studio-lit color and side profile are illustrative; lower detail insets are original photos with color and sharpness corrections."
       },
       "images": [
         {
-          "src": "assets/products/underwear-dec04-new/pink-terracotta-hipster-small/collage-emblem-v2.svg",
-          "full": "assets/products/underwear-dec04-new/pink-terracotta-hipster-small/collage-emblem-v2.svg",
+          "src": "assets/products/underwear-dec04-new/pink-terracotta-hipster-small/collage-details-clean-v3.svg",
+          "full": "assets/products/underwear-dec04-new/pink-terracotta-hipster-small/collage-details-clean-v3.svg",
           "label": {
             "es": "Collage",
             "en": "Collage"
@@ -3263,13 +3263,13 @@
         "en": "1 available"
       },
       "photoNote": {
-        "es": "Visualizaciones de catálogo sobre maniquí invisible generadas con IA a partir de fotografías originales. Ajuste, perfil, tono, cobertura y detalles de confección son ilustrativos. El collage incluye detalles de las fotografías originales. La orientación de la etiqueta posterior es aproximada.",
-        "en": "AI-generated ghost-mannequin catalog visualizations based on original photographs. Fit, profile, shade, coverage and construction details are illustrative. Collage details come from the original photographs. Rear tab orientation is approximate."
+        "es": "Visualizaciones de catálogo sobre maniquí invisible generadas con IA a partir de fotografías originales. Ajuste, perfil, tono, cobertura y detalles de confección son ilustrativos. Los tres detalles inferiores del collage son recreaciones ilustrativas con IA. La orientación de la etiqueta posterior es aproximada.",
+        "en": "AI-generated ghost-mannequin catalog visualizations based on original photographs. Fit, profile, shade, coverage and construction details are illustrative. The three lower collage details are AI-assisted illustrative recreations. Rear tab orientation is approximate."
       },
       "images": [
         {
-          "src": "assets/products/underwear-dec04-new/pink-black-floral-lace-trim-small/collage.svg",
-          "full": "assets/products/underwear-dec04-new/pink-black-floral-lace-trim-small/collage.svg",
+          "src": "assets/products/underwear-dec04-new/pink-black-floral-lace-trim-small/collage-details-clean-v3.svg",
+          "full": "assets/products/underwear-dec04-new/pink-black-floral-lace-trim-small/collage-details-clean-v3.svg",
           "label": {
             "es": "Collage",
             "en": "Collage"
