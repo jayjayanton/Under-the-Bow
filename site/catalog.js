@@ -3368,6 +3368,210 @@
           }
         }
       ]
+    },
+    {
+      "id": "pink-black-logo-waist-lace-small",
+      "underwearStyle": "lace",
+      "name": {
+        "es": "Panty negro de encaje con logo PINK",
+        "en": "Black Floral Lace PINK Logo-Waist Panty"
+      },
+      "size": "S/P/CH",
+      "color": {
+        "es": "Negro",
+        "en": "Black"
+      },
+      "description": {
+        "es": "Panty negro de encaje floral con pretina elástica ancha de letras PINK tono sobre tono y bordes de encaje. Talla S/P/CH según etiqueta original.",
+        "en": "Black floral lace panty with a wide elastic waistband featuring tonal PINK lettering and lace edges. Size S/P/CH per original label."
+      },
+      "brand": "Victoria’s Secret PINK",
+      "department": "women",
+      "category": "underwear",
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible",
+        "en": "1 available"
+      },
+      "photoNote": {
+        "es": "Visualizaciones de catálogo generadas con IA a partir de fotografías originales. Las vistas muestran una prenda continua con maniquí invisible; el perfil lateral, el ajuste y la ubicación exacta de algunos detalles del estampado y del encaje son ilustrativos.",
+        "en": "AI-generated catalog visualizations based on original photographs. Views depict a continuous garment on a ghost mannequin; side profile, fit and exact placement of certain print and lace details are illustrative."
+      },
+      "images": [
+        {
+          "src": "assets/products/underwear-dec04-rebuilt/pink-black-logo-waist-lace-small/collage.jpg",
+          "full": "assets/products/underwear-dec04-rebuilt/pink-black-logo-waist-lace-small/collage.jpg",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-rebuilt/pink-black-logo-waist-lace-small/front.jpg",
+          "full": "assets/products/underwear-dec04-rebuilt/pink-black-logo-waist-lace-small/front.jpg",
+          "label": {
+            "es": "Frente",
+            "en": "Front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-rebuilt/pink-black-logo-waist-lace-small/back.jpg",
+          "full": "assets/products/underwear-dec04-rebuilt/pink-black-logo-waist-lace-small/back.jpg",
+          "label": {
+            "es": "Espalda",
+            "en": "Back"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-rebuilt/pink-black-logo-waist-lace-small/side.jpg",
+          "full": "assets/products/underwear-dec04-rebuilt/pink-black-logo-waist-lace-small/side.jpg",
+          "label": {
+            "es": "Lateral ilustrativo",
+            "en": "Illustrative side"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pink-black-floral-waistband-small",
+      "underwearStyle": "lace",
+      "name": {
+        "es": "Panty negro con pretina de encaje floral",
+        "en": "Black Floral Lace-Waist Panty"
+      },
+      "size": "S/P/CH",
+      "color": {
+        "es": "Negro",
+        "en": "Black"
+      },
+      "description": {
+        "es": "Panty negro con pretina ancha de encaje floral, pequeña etiqueta rosa PINK y cuerpo de tejido liso opaco. No es el modelo de encaje integral con pretina de logo. Talla S/P/CH según etiqueta original; fabricado en India.",
+        "en": "Black panty with a wide floral lace waistband, small pink PINK label, and smooth opaque fabric body. Distinct from the all-over lace logo-waist style. Size S/P/CH per original label; made in India."
+      },
+      "brand": "Victoria’s Secret PINK",
+      "department": "women",
+      "category": "underwear",
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible",
+        "en": "1 available"
+      },
+      "photoNote": {
+        "es": "Visualizaciones de catálogo generadas con IA a partir de fotografías originales. Las vistas muestran una prenda continua con maniquí invisible; el perfil lateral, el ajuste y la ubicación exacta de algunos detalles del estampado y del encaje son ilustrativos.",
+        "en": "AI-generated catalog visualizations based on original photographs. Views depict a continuous garment on a ghost mannequin; side profile, fit and exact placement of certain print and lace details are illustrative."
+      },
+      "images": [
+        {
+          "src": "assets/products/underwear-dec04-rebuilt/pink-black-floral-waistband-small/collage.jpg",
+          "full": "assets/products/underwear-dec04-rebuilt/pink-black-floral-waistband-small/collage.jpg",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-rebuilt/pink-black-floral-waistband-small/front.jpg",
+          "full": "assets/products/underwear-dec04-rebuilt/pink-black-floral-waistband-small/front.jpg",
+          "label": {
+            "es": "Frente",
+            "en": "Front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-rebuilt/pink-black-floral-waistband-small/back.jpg",
+          "full": "assets/products/underwear-dec04-rebuilt/pink-black-floral-waistband-small/back.jpg",
+          "label": {
+            "es": "Espalda",
+            "en": "Back"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-rebuilt/pink-black-floral-waistband-small/side.jpg",
+          "full": "assets/products/underwear-dec04-rebuilt/pink-black-floral-waistband-small/side.jpg",
+          "label": {
+            "es": "Lateral ilustrativo",
+            "en": "Illustrative side"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pink-leopard-bows-cheekster-small",
+      "underwearStyle": "print",
+      "name": {
+        "es": "Cheekster leopardo con lazos rosas",
+        "en": "Leopard Cheekster with Pink Bows"
+      },
+      "size": "S/P",
+      "color": {
+        "es": "Beige, negro y rosa",
+        "en": "Beige, black and pink"
+      },
+      "description": {
+        "es": "Cheekster PINK de estampado leopardo con detalles fucsia, letras PINK integradas en el estampado y dos lazos rosas al frente. Espalda estampada sin lazos. Talla S/P según etiqueta Cheeksters; fabricado en Sri Lanka.",
+        "en": "PINK leopard-print Cheekster with hot-pink accents, PINK lettering within the print, and two pink front bows. Printed back without bows. Size S/P per original Cheeksters label; made in Sri Lanka."
+      },
+      "brand": "Victoria’s Secret PINK",
+      "department": "women",
+      "category": "underwear",
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible",
+        "en": "1 available"
+      },
+      "photoNote": {
+        "es": "Visualizaciones de catálogo generadas con IA a partir de fotografías originales. Las vistas muestran una prenda continua con maniquí invisible; el perfil lateral, el ajuste y la ubicación exacta de algunos detalles del estampado y del encaje son ilustrativos.",
+        "en": "AI-generated catalog visualizations based on original photographs. Views depict a continuous garment on a ghost mannequin; side profile, fit and exact placement of certain print and lace details are illustrative."
+      },
+      "images": [
+        {
+          "src": "assets/products/underwear-dec04-rebuilt/pink-leopard-bows-cheekster-small/collage.jpg",
+          "full": "assets/products/underwear-dec04-rebuilt/pink-leopard-bows-cheekster-small/collage.jpg",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-rebuilt/pink-leopard-bows-cheekster-small/front.jpg",
+          "full": "assets/products/underwear-dec04-rebuilt/pink-leopard-bows-cheekster-small/front.jpg",
+          "label": {
+            "es": "Frente",
+            "en": "Front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-rebuilt/pink-leopard-bows-cheekster-small/back.jpg",
+          "full": "assets/products/underwear-dec04-rebuilt/pink-leopard-bows-cheekster-small/back.jpg",
+          "label": {
+            "es": "Espalda",
+            "en": "Back"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-rebuilt/pink-leopard-bows-cheekster-small/side.jpg",
+          "full": "assets/products/underwear-dec04-rebuilt/pink-leopard-bows-cheekster-small/side.jpg",
+          "label": {
+            "es": "Lateral ilustrativo",
+            "en": "Illustrative side"
+          }
+        }
+      ]
     }
   ];
 
