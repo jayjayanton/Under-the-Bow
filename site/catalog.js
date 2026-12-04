@@ -2191,6 +2191,210 @@
           }
         }
       ]
+    },
+    {
+      "id": "pink-blush-dog-cheekster-small",
+      "underwearStyle": "plain",
+      "name": {
+        "es": "Panty cheekster rosa pálido con logo blanco",
+        "en": "PINK Pale Blush Dog-Logo Cheekster"
+      },
+      "size": "S/P/CH",
+      "color": {
+        "es": "Rosa pálido",
+        "en": "Pale blush pink"
+      },
+      "description": {
+        "es": "Panty cheekster PINK de Victoria’s Secret en rosa muy claro, con bordes de corte limpio, pequeño logo blanco de perro en la cadera izquierda delantera y costura central posterior. Etiqueta original S/P/CH (170/68A). Una unidad a US$13.",
+        "en": "Very pale blush-pink PINK by Victoria’s Secret cheekster with clean-cut edges, a small white dog emblem on the wearer’s front left hip and a center-back seam. Original size S/P/CH (170/68A) label. One piece at US$13."
+      },
+      "photoNote": {
+        "es": "Vistas de catálogo generadas con IA en estilo maniquí invisible a partir de fotos de la prenda. La forma, el ajuste, la textura y la vista lateral son ilustrativos. Marca y talla verificadas en las etiquetas originales.",
+        "en": "AI-generated ghost-mannequin-style catalog views based on original garment photographs. Shape, fit, texture and side view are illustrative. Brand and size verified from the original labels."
+      },
+      "brand": "Victoria’s Secret PINK",
+      "department": "women",
+      "category": "underwear",
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible · talla S/P/CH",
+        "en": "1 available · size S/P/CH"
+      },
+      "images": [
+        {
+          "src": "assets/products/underwear-dec03-batch3/pink-blush-dog-cheekster-small/collage.webp",
+          "full": "assets/products/underwear-dec03-batch3/pink-blush-dog-cheekster-small/collage.webp",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec03-batch3/pink-blush-dog-cheekster-small/front.webp",
+          "full": "assets/products/underwear-dec03-batch3/pink-blush-dog-cheekster-small/front.webp",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec03-batch3/pink-blush-dog-cheekster-small/back.webp",
+          "full": "assets/products/underwear-dec03-batch3/pink-blush-dog-cheekster-small/back.webp",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec03-batch3/pink-blush-dog-cheekster-small/side.webp",
+          "full": "assets/products/underwear-dec03-batch3/pink-blush-dog-cheekster-small/side.webp",
+          "label": {
+            "es": "Lateral ilustrativo",
+            "en": "Illustrative side"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pink-cocoa-gold-stars-lace-small",
+      "underwearStyle": "lace",
+      "name": {
+        "es": "Panty café con encaje PINK y estrellas doradas",
+        "en": "PINK Cocoa Lace-Waistband Panty with Gold Stars"
+      },
+      "size": "S/P",
+      "color": {
+        "es": "Café cacao y rosa pálido",
+        "en": "Cocoa brown and pale pink"
+      },
+      "description": {
+        "es": "Panty PINK de Victoria’s Secret en café cacao, con pretina ancha de encaje rosa pálido de letras PINK en diagonal y pequeñas estrellas doradas brillantes en el frente. Espalda sin estrellas, con pequeña etiqueta PINK centrada en la cintura. Etiqueta original talla S/P. Una unidad a US$13.",
+        "en": "Cocoa-brown PINK by Victoria’s Secret panty with a wide pale-pink lace waistband featuring diagonal PINK lettering and small sparkling gold stars on the front. No stars on the back, with a small PINK tab centered on the waistband. Original size S/P label. One piece at US$13."
+      },
+      "photoNote": {
+        "es": "Vistas de catálogo generadas con IA en estilo maniquí invisible a partir de fotos de la prenda. La forma, el ajuste, la textura y la vista lateral son ilustrativos. Marca y talla verificadas en las etiquetas originales. En la prenda real, la pequeña etiqueta PINK está centrada en la parte posterior de la pretina; su posición en el collage es aproximada.",
+        "en": "AI-generated ghost-mannequin-style catalog views based on original garment photographs. Shape, fit, texture and side view are illustrative. Brand and size verified from the original labels. On the actual garment, the small PINK tab is centered on the back waistband; its position in the collage is approximate."
+      },
+      "brand": "Victoria’s Secret PINK",
+      "department": "women",
+      "category": "underwear",
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible · talla S/P",
+        "en": "1 available · size S/P"
+      },
+      "images": [
+        {
+          "src": "assets/products/underwear-dec03-batch3/pink-cocoa-gold-stars-lace-small/collage.webp",
+          "full": "assets/products/underwear-dec03-batch3/pink-cocoa-gold-stars-lace-small/collage.webp",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec03-batch3/pink-cocoa-gold-stars-lace-small/front.webp",
+          "full": "assets/products/underwear-dec03-batch3/pink-cocoa-gold-stars-lace-small/front.webp",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec03-batch3/pink-cocoa-gold-stars-lace-small/back.webp",
+          "full": "assets/products/underwear-dec03-batch3/pink-cocoa-gold-stars-lace-small/back.webp",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec03-batch3/pink-cocoa-gold-stars-lace-small/side.webp",
+          "full": "assets/products/underwear-dec03-batch3/pink-cocoa-gold-stars-lace-small/side.webp",
+          "label": {
+            "es": "Lateral ilustrativo",
+            "en": "Illustrative side"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pink-pastel-tie-dye-lace-small",
+      "underwearStyle": "lace",
+      "name": {
+        "es": "Panty tie-dye pastel con encaje PINK",
+        "en": "PINK Pastel Tie-Dye Lace-Waistband Panty"
+      },
+      "size": "S/P",
+      "color": {
+        "es": "Lila pastel, crema y rosa suave",
+        "en": "Pastel lilac, cream and soft pink"
+      },
+      "description": {
+        "es": "Panty PINK de Victoria’s Secret con estampado tie-dye en tonos lila pastel, crema y rosa suave. Pretina ancha de encaje con letras PINK diagonales, sin estrellas, y pequeña etiqueta PINK centrada en la parte posterior de la cintura. Etiqueta original talla S/P. Una unidad a US$13.",
+        "en": "PINK by Victoria’s Secret panty with a pastel lilac, cream and soft-pink tie-dye pattern. Wide lace waistband with diagonal PINK lettering, no stars, and a small PINK tab centered on the back waistband. Original size S/P label. One piece at US$13."
+      },
+      "photoNote": {
+        "es": "Vistas de catálogo generadas con IA en estilo maniquí invisible a partir de fotos de la prenda. La forma, el ajuste, la textura y la vista lateral son ilustrativos. Marca y talla verificadas en las etiquetas originales. En la prenda real, la pequeña etiqueta PINK está centrada en la parte posterior de la pretina; su posición en el collage es aproximada.",
+        "en": "AI-generated ghost-mannequin-style catalog views based on original garment photographs. Shape, fit, texture and side view are illustrative. Brand and size verified from the original labels. On the actual garment, the small PINK tab is centered on the back waistband; its position in the collage is approximate."
+      },
+      "brand": "Victoria’s Secret PINK",
+      "department": "women",
+      "category": "underwear",
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible · talla S/P",
+        "en": "1 available · size S/P"
+      },
+      "images": [
+        {
+          "src": "assets/products/underwear-dec03-batch3/pink-pastel-tie-dye-lace-small/collage.webp",
+          "full": "assets/products/underwear-dec03-batch3/pink-pastel-tie-dye-lace-small/collage.webp",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec03-batch3/pink-pastel-tie-dye-lace-small/front.webp",
+          "full": "assets/products/underwear-dec03-batch3/pink-pastel-tie-dye-lace-small/front.webp",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec03-batch3/pink-pastel-tie-dye-lace-small/back.webp",
+          "full": "assets/products/underwear-dec03-batch3/pink-pastel-tie-dye-lace-small/back.webp",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec03-batch3/pink-pastel-tie-dye-lace-small/side.webp",
+          "full": "assets/products/underwear-dec03-batch3/pink-pastel-tie-dye-lace-small/side.webp",
+          "label": {
+            "es": "Lateral ilustrativo",
+            "en": "Illustrative side"
+          }
+        }
+      ]
     }
   ];
 
