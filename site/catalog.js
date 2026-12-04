@@ -3164,6 +3164,74 @@
           }
         }
       ]
+    },
+    {
+      "id": "pink-terracotta-hipster-small",
+      "underwearStyle": "plain",
+      "name": {
+        "es": "Panty hipster terracota",
+        "en": "Terracotta Hipster Panty"
+      },
+      "size": "S/P/CH",
+      "color": {
+        "es": "Terracota",
+        "en": "Terracotta"
+      },
+      "description": {
+        "es": "Panty hipster PINK en tono terracota, de tejido liso con bordes de acabado plano, pequeño emblema claro de perro en el frente y costura central posterior. Talla S/P/CH (170/68A) según etiqueta interior impresa; fabricado en Sri Lanka. Cuerpo de 74% poliamida según etiqueta.",
+        "en": "Terracotta PINK hipster with smooth fabric, flat-finished edges, small light-colored dog emblem on the front and center back seam. Printed label size S/P/CH (170/68A); made in Sri Lanka. Body is 74% polyamide per original label."
+      },
+      "brand": "Victoria’s Secret PINK",
+      "department": "women",
+      "category": "underwear",
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible",
+        "en": "1 available"
+      },
+      "photoNote": {
+        "es": "Vistas de catálogo sobre maniquí invisible generadas con IA a partir de fotografías originales. Ajuste, color bajo iluminación de estudio y perfil son ilustrativos; detalles inferiores de fotos originales.",
+        "en": "Ghost-mannequin catalog views generated with AI from original photos. Fit, studio-lit color and side profile are illustrative; lower detail insets are from original photos."
+      },
+      "images": [
+        {
+          "src": "assets/products/underwear-dec04-new/pink-terracotta-hipster-small/collage.svg",
+          "full": "assets/products/underwear-dec04-new/pink-terracotta-hipster-small/collage.svg",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-new/pink-terracotta-hipster-small/front.jpg",
+          "full": "assets/products/underwear-dec04-new/pink-terracotta-hipster-small/front.jpg",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-new/pink-terracotta-hipster-small/back.jpg",
+          "full": "assets/products/underwear-dec04-new/pink-terracotta-hipster-small/back.jpg",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-new/pink-terracotta-hipster-small/side.jpg",
+          "full": "assets/products/underwear-dec04-new/pink-terracotta-hipster-small/side.jpg",
+          "label": {
+            "es": "Lateral ilustrativo",
+            "en": "Illustrative side"
+          }
+        }
+      ]
     }
   ];
 
