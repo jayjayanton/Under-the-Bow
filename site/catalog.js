@@ -3200,8 +3200,8 @@
       },
       "images": [
         {
-          "src": "assets/products/underwear-dec04-new/pink-terracotta-hipster-small/collage.svg",
-          "full": "assets/products/underwear-dec04-new/pink-terracotta-hipster-small/collage.svg",
+          "src": "assets/products/underwear-dec04-new/pink-terracotta-hipster-small/collage-emblem-v2.svg",
+          "full": "assets/products/underwear-dec04-new/pink-terracotta-hipster-small/collage-emblem-v2.svg",
           "label": {
             "es": "Collage",
             "en": "Collage"
