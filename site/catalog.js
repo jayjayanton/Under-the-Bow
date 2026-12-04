@@ -3776,6 +3776,74 @@
           }
         }
       ]
+    },
+    {
+      "id": "pink-red-love-pink-cheeky-small",
+      "underwearStyle": "print",
+      "name": {
+        "es": "Panty rojo Love Pink de corte cheeky",
+        "en": "PINK Red Love Pink Cheeky Panty"
+      },
+      "size": "S/P",
+      "color": {
+        "es": "Rojo intenso y plateado",
+        "en": "Bright red and silver"
+      },
+      "description": {
+        "es": "Panty de tiro bajo PINK de Victoria’s Secret con corte cheeky, aberturas curvas y bordes de tejido liso sin encaje. Estampado cursivo brillante «Love Pink» en la espalda: «Love» a la izquierda y «Pink» a la derecha. Frente liso con pequeño lazo y detalle fruncido; etiqueta PINK centrada en la cintura posterior. Talla S/P según la etiqueta original. Composición exacta no confirmada.",
+        "en": "Low-rise Victoria’s Secret PINK cheeky panty with curved leg openings and smooth stitched edges, without lace. Glitter script “Love Pink” across the back: “Love” on the left and “Pink” on the right. Plain red front with a small bow and gathered detail; centered PINK tab at the back waist. Original label size S/P. Exact fiber composition is unconfirmed."
+      },
+      "photoNote": {
+        "es": "Visualizaciones de catálogo editadas con IA a partir de las fotografías originales, en estilo maniquí invisible. La forma, el ajuste y el perfil lateral son ilustrativos. El collage incluye la etiqueta original.",
+        "en": "AI-edited ghost-mannequin-style catalog visualizations based on original photographs. Shape, fit and side profile are illustrative. The collage includes the original label."
+      },
+      "brand": "Victoria’s Secret PINK",
+      "department": "women",
+      "category": "underwear",
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible · talla S/P",
+        "en": "1 available · size S/P"
+      },
+      "images": [
+        {
+          "src": "assets/products/underwear-dec04-love-pink/pink-red-love-pink-cheeky-small/collage.webp",
+          "full": "assets/products/underwear-dec04-love-pink/pink-red-love-pink-cheeky-small/collage.webp",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-love-pink/pink-red-love-pink-cheeky-small/front.webp",
+          "full": "assets/products/underwear-dec04-love-pink/pink-red-love-pink-cheeky-small/front.webp",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-love-pink/pink-red-love-pink-cheeky-small/back.png",
+          "full": "assets/products/underwear-dec04-love-pink/pink-red-love-pink-cheeky-small/back.png",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-love-pink/pink-red-love-pink-cheeky-small/side.webp",
+          "full": "assets/products/underwear-dec04-love-pink/pink-red-love-pink-cheeky-small/side.webp",
+          "label": {
+            "es": "Lateral ilustrativo",
+            "en": "Illustrative side"
+          }
+        }
+      ]
     }
   ];
 
