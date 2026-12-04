@@ -2960,6 +2960,210 @@
           }
         }
       ]
+    },
+    {
+      "id": "pink-green-gimme-more-boyshort-xs",
+      "underwearStyle": "print",
+      "name": {
+        "es": "Panty bóxer verde «Gimme More»",
+        "en": "Green Gimme More Boyshort"
+      },
+      "size": "XS/TP",
+      "color": {
+        "es": "Verde y rosa",
+        "en": "Green and pink"
+      },
+      "description": {
+        "es": "Panty tipo bóxer de tiro bajo, tejido de punto verde, estampado iridiscente GIMME MORE en el frente y dos pequeños moños rosas sobre zonas fruncidas cerca de las aberturas de las piernas. Espalda verde lisa con costura central y pequeña etiqueta PINK vertical. Talla XS/TP según etiqueta original. Fabricado en Sri Lanka. Composición exacta no confirmada.",
+        "en": "Low-rise green knit boyshort with iridescent GIMME MORE lettering on the front and two small pink bows over gathered areas near the leg openings. Plain green back with center seam and small vertical PINK tab. Original label size XS/TP. Made in Sri Lanka. Exact fiber composition unconfirmed."
+      },
+      "brand": "Victoria’s Secret PINK",
+      "department": "women",
+      "category": "underwear",
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible",
+        "en": "1 available"
+      },
+      "photoNote": {
+        "es": "Visualizaciones ilustrativas de catálogo con IA; detalles de fotografías originales en el collage. Ajuste, perfil y distribución exacta del estampado o encaje son aproximados.",
+        "en": "Illustrative AI catalog views; collage details from original photographs. Fit, profile and exact print or lace placement are approximate."
+      },
+      "images": [
+        {
+          "src": "assets/products/underwear-dec04-new/pink-green-gimme-more-boyshort-xs/collage.jpg",
+          "full": "assets/products/underwear-dec04-new/pink-green-gimme-more-boyshort-xs/collage.jpg",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-new/pink-green-gimme-more-boyshort-xs/front.jpg",
+          "full": "assets/products/underwear-dec04-new/pink-green-gimme-more-boyshort-xs/front.jpg",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-new/pink-green-gimme-more-boyshort-xs/back.jpg",
+          "full": "assets/products/underwear-dec04-new/pink-green-gimme-more-boyshort-xs/back.jpg",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-new/pink-green-gimme-more-boyshort-xs/side.jpg",
+          "full": "assets/products/underwear-dec04-new/pink-green-gimme-more-boyshort-xs/side.jpg",
+          "label": {
+            "es": "Lateral ilustrativo",
+            "en": "Illustrative side"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pink-orange-heather-lace-back-small",
+      "underwearStyle": "lace",
+      "name": {
+        "es": "Panty naranja jaspeado con espalda de encaje",
+        "en": "Orange Heathered Lace-Back Panty"
+      },
+      "size": "S/P",
+      "color": {
+        "es": "Naranja",
+        "en": "Orange"
+      },
+      "description": {
+        "es": "Panty de tejido de punto naranja jaspeado en el frente y espalda de encaje floral semitransparente con costura central y bordes festoneados. Pequeña etiqueta PINK en la cintura posterior. Talla S/P según etiqueta original. Composición exacta no confirmada.",
+        "en": "Panty with orange heathered knit front and sheer floral lace back with center seam and scalloped edges. Small PINK tab at the rear waist. Original label size S/P. Exact fiber composition unconfirmed."
+      },
+      "brand": "Victoria’s Secret PINK",
+      "department": "women",
+      "category": "underwear",
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible",
+        "en": "1 available"
+      },
+      "photoNote": {
+        "es": "Visualizaciones ilustrativas de catálogo con IA; detalles de fotografías originales en el collage. Ajuste, perfil y distribución exacta del estampado o encaje son aproximados.",
+        "en": "Illustrative AI catalog views; collage details from original photographs. Fit, profile and exact print or lace placement are approximate."
+      },
+      "images": [
+        {
+          "src": "assets/products/underwear-dec04-new/pink-orange-heather-lace-back-small/collage.jpg",
+          "full": "assets/products/underwear-dec04-new/pink-orange-heather-lace-back-small/collage.jpg",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-new/pink-orange-heather-lace-back-small/front.jpg",
+          "full": "assets/products/underwear-dec04-new/pink-orange-heather-lace-back-small/front.jpg",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-new/pink-orange-heather-lace-back-small/back.jpg",
+          "full": "assets/products/underwear-dec04-new/pink-orange-heather-lace-back-small/back.jpg",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-new/pink-orange-heather-lace-back-small/side.jpg",
+          "full": "assets/products/underwear-dec04-new/pink-orange-heather-lace-back-small/side.jpg",
+          "label": {
+            "es": "Lateral ilustrativo",
+            "en": "Illustrative side"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pink-black-white-tiedye-hipster-small",
+      "underwearStyle": "print",
+      "name": {
+        "es": "Panty hipster tie-dye blanco y negro",
+        "en": "Black and White Tie-Dye Hipster"
+      },
+      "size": "S/P/CH",
+      "color": {
+        "es": "Blanco y negro",
+        "en": "White and black"
+      },
+      "description": {
+        "es": "Panty de corte hipster con estampado irregular tie-dye blanco y negro, pequeño logo PINK blanco en un extremo de la cintura estampada, y costuras oscuras en las aberturas curvas de las piernas. Talla S/P/CH (170/68A), según etiqueta interior impresa. Cuerpo de 90% poliamida según etiqueta; fabricado en China.",
+        "en": "Hipster panty with irregular black-and-white tie-dye print, small white PINK logo near one end of the patterned waistband, and dark stitching along curved leg openings. Printed interior label size S/P/CH (170/68A). Body 90% polyamide per label; made in China."
+      },
+      "brand": "Victoria’s Secret PINK",
+      "department": "women",
+      "category": "underwear",
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible",
+        "en": "1 available"
+      },
+      "photoNote": {
+        "es": "Visualizaciones ilustrativas de catálogo con IA; detalles de fotografías originales en el collage. Ajuste, perfil y distribución exacta del estampado o encaje son aproximados.",
+        "en": "Illustrative AI catalog views; collage details from original photographs. Fit, profile and exact print or lace placement are approximate."
+      },
+      "images": [
+        {
+          "src": "assets/products/underwear-dec04-new/pink-black-white-tiedye-hipster-small/collage.jpg",
+          "full": "assets/products/underwear-dec04-new/pink-black-white-tiedye-hipster-small/collage.jpg",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-new/pink-black-white-tiedye-hipster-small/front.jpg",
+          "full": "assets/products/underwear-dec04-new/pink-black-white-tiedye-hipster-small/front.jpg",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-new/pink-black-white-tiedye-hipster-small/back.jpg",
+          "full": "assets/products/underwear-dec04-new/pink-black-white-tiedye-hipster-small/back.jpg",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec04-new/pink-black-white-tiedye-hipster-small/side.jpg",
+          "full": "assets/products/underwear-dec04-new/pink-black-white-tiedye-hipster-small/side.jpg",
+          "label": {
+            "es": "Lateral ilustrativo",
+            "en": "Illustrative side"
+          }
+        }
+      ]
     }
   ];
 

@@ -412,3 +412,16 @@ The item with stable product ID `pink-lilac-white-striped-boyshort-small` is a r
 ## Peach floral lace thong — waistband and label correction (4 December 2026)
 
 The owner's rear reference `IMG_3650(4).jpeg` and storefront screenshot `IMG_3757.png` establish two additional construction details: the floral lace waistband continues across the center back without a thick vertical knit strip covering it; the small cream PINK tab has vertically oriented lettering. The rear knit connector begins below the lace and overlays the visible interior front panel. The selected illustrative rear was compared against the reference and the logo orientation corrected. The updated collage uses that same rear and its vertical label detail, preserving the existing front, verified S/P size, price and stock. The new assets are `back-lace-vertical-v2.jpg` and `collage-lace-vertical-v2.jpg` in the peach product directory; the front asset remains unchanged. AI-rendered texture and fit remain illustrative.
+
+
+## December 4 — first three of six additional PINK garments
+
+These three source-checked garment-only gallery sets contain four separate images (Spanish branded collage, front, back, side) and actual photographed detail insets. All are individually priced at US$13, with one unit assumed per style under the standing inventory convention. They are not eligible for the size-M offer. AI-rendered shape, fit, exact pattern placement and side profiles remain illustrative.
+
+| Product ID | Size | Original front / label / rear |
+| --- | --- | --- |
+| `pink-green-gimme-more-boyshort-xs` | XS/TP | IMG_3652.jpeg / IMG_3653.jpeg / IMG_3651.jpeg |
+| `pink-orange-heather-lace-back-small` | S/P | IMG_3663.jpeg / IMG_3664.jpeg / IMG_3665.jpeg |
+| `pink-black-white-tiedye-hipster-small` | S/P/CH | IMG_3657.jpeg / IMG_3658.jpeg / IMG_3659.jpeg |
+
+Assets: `assets/products/underwear-dec04-new/<product-id>/{collage,front,back,side}.jpg`. The pink/lilac Do You Girl, black floral lace-trim and terracotta hipster are held out of the live catalog until their complete gallery sets pass visual construction QA; rejected visible-mannequin composites must not be published. The original reference photographs remain the source of truth.
