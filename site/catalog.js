@@ -3979,6 +3979,140 @@
           }
         }
       ]
+    },
+    {
+      "id": "aeropostale-turquoise-zip-hoodie-large",
+      "name": {
+        "es": "Sudadera turquesa AERO con capucha y cierre",
+        "en": "AERO Turquoise Full-Zip Hoodie"
+      },
+      "brand": "Aéropostale",
+      "department": "women",
+      "category": "sweaters",
+      "size": "L/G",
+      "color": {
+        "es": "Turquesa intenso",
+        "en": "Bright turquoise"
+      },
+      "description": {
+        "es": "Sudadera Aéropostale con capucha, cierre frontal completo, cordones color crema, bolsillos frontales divididos y puños y bajo acanalados. Aplicaciones AERO color crema con contorno verde claro y texto NYC ATH. EST. 1987 Reg. Tmk. Espalda lisa e interior afelpado. Talla L/G, fabricada en China según la etiqueta; composición no confirmada.",
+        "en": "Aéropostale hooded sweatshirt with full front zipper, cream drawstrings, split front pockets, ribbed cuffs and hem. Cream AERO appliqué with pale green outlines and NYC ATH. EST. 1987 Reg. Tmk. lettering. Plain back and brushed interior. Label size L/G, made in China; exact fiber composition unconfirmed."
+      },
+      "photoNote": {
+        "es": "Vistas de catálogo en estilo maniquí invisible, creadas con IA a partir de las fotos de la prenda. El ajuste, la textura, los detalles gráficos y la vista lateral son ilustrativos. El collage incluye la etiqueta original.",
+        "en": "AI-created ghost-mannequin-style catalog views based on the garment photographs. Fit, texture, graphic details and side view are illustrative. The collage includes the original label."
+      },
+      "price": null,
+      "priceUnit": {
+        "es": "",
+        "en": ""
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible · precio por confirmar",
+        "en": "1 available · price to be confirmed"
+      },
+      "images": [
+        {
+          "src": "assets/products/dec04-final/aeropostale-turquoise-zip-hoodie-large/collage.webp",
+          "full": "assets/products/dec04-final/aeropostale-turquoise-zip-hoodie-large/collage.webp",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/dec04-final/aeropostale-turquoise-zip-hoodie-large/front.webp",
+          "full": "assets/products/dec04-final/aeropostale-turquoise-zip-hoodie-large/front.webp",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/dec04-final/aeropostale-turquoise-zip-hoodie-large/back.webp",
+          "full": "assets/products/dec04-final/aeropostale-turquoise-zip-hoodie-large/back.webp",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        },
+        {
+          "src": "assets/products/dec04-final/aeropostale-turquoise-zip-hoodie-large/side.webp",
+          "full": "assets/products/dec04-final/aeropostale-turquoise-zip-hoodie-large/side.webp",
+          "label": {
+            "es": "Lateral ilustrativo",
+            "en": "Illustrative side"
+          }
+        }
+      ]
+    },
+    {
+      "id": "aeropostale-turquoise-star-graphic-tee-medium",
+      "name": {
+        "es": "Camiseta turquesa Aéropostale con estrellas",
+        "en": "Aéropostale Turquoise Star Graphic T-Shirt"
+      },
+      "brand": "Aéropostale",
+      "department": "women",
+      "category": "tshirts",
+      "size": "M/M",
+      "color": {
+        "es": "Turquesa claro",
+        "en": "Light turquoise"
+      },
+      "description": {
+        "es": "Camiseta Aéropostale de manga corta, cuello redondo y silueta entallada, con letras metálicas cursivas y estrellas brillantes en el frente. Espalda lisa. Etiqueta original: talla M/M, 100% algodón, fabricada en Guatemala.",
+        "en": "Aéropostale fitted short-sleeve crewneck T-shirt with metallic cursive lettering and sparkling stars on the front. Plain back. Original label: size M/M, 100% cotton, made in Guatemala."
+      },
+      "photoNote": {
+        "es": "Vistas de catálogo en estilo maniquí invisible, creadas con IA a partir de las fotos de la prenda. El ajuste, la textura, los detalles gráficos y la vista lateral son ilustrativos. El collage incluye la etiqueta original.",
+        "en": "AI-created ghost-mannequin-style catalog views based on the garment photographs. Fit, texture, graphic details and side view are illustrative. The collage includes the original label."
+      },
+      "price": null,
+      "priceUnit": {
+        "es": "",
+        "en": ""
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible · precio por confirmar",
+        "en": "1 available · price to be confirmed"
+      },
+      "images": [
+        {
+          "src": "assets/products/dec04-final/aeropostale-turquoise-star-graphic-tee-medium/collage.webp",
+          "full": "assets/products/dec04-final/aeropostale-turquoise-star-graphic-tee-medium/collage.webp",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/dec04-final/aeropostale-turquoise-star-graphic-tee-medium/front.webp",
+          "full": "assets/products/dec04-final/aeropostale-turquoise-star-graphic-tee-medium/front.webp",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/dec04-final/aeropostale-turquoise-star-graphic-tee-medium/back.webp",
+          "full": "assets/products/dec04-final/aeropostale-turquoise-star-graphic-tee-medium/back.webp",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        },
+        {
+          "src": "assets/products/dec04-final/aeropostale-turquoise-star-graphic-tee-medium/side.webp",
+          "full": "assets/products/dec04-final/aeropostale-turquoise-star-graphic-tee-medium/side.webp",
+          "label": {
+            "es": "Lateral ilustrativo",
+            "en": "Illustrative side"
+          }
+        }
+      ]
     }
   ];
 
