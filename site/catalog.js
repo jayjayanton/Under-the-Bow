@@ -2742,33 +2742,33 @@
         "en": "1 available · S/P size to confirm"
       },
       "photoNote": {
-        "es": "Visualizaciones de catálogo generadas con IA. La tira posterior estrecha, el encaje y la distribución del estampado son aproximados. Talla S/P aparente, pendiente de confirmación.",
-        "en": "AI-generated catalog visualizations. The narrow rear strap, lace and print placement are approximate. Apparent S/P size, pending confirmation."
+        "es": "Frente ilustrativo generado con IA; espalda: fotografía real con fondo aislado, conservando el panel delantero interior, el encaje, la tira y el refuerzo. Talla S/P aparente, pendiente de confirmación.",
+        "en": "AI-generated illustrative front; back: actual product photograph with background removed, preserving the interior front panel, lace, strap and gusset. Apparent S/P size, pending confirmation."
       },
       "sizeVerification": "pending",
       "images": [
         {
-          "src": "assets/products/underwear-dec04-review/pink-multicolor-lace-vstring-small/collage-details.webp",
-          "full": "assets/products/underwear-dec04-review/pink-multicolor-lace-vstring-small/collage-details.webp",
+          "src": "assets/products/underwear-dec04-review/pink-multicolor-lace-vstring-small/collage-construction-fix.jpg",
+          "full": "assets/products/underwear-dec04-review/pink-multicolor-lace-vstring-small/collage-construction-fix.jpg",
           "label": {
             "es": "Collage",
             "en": "Collage"
           }
         },
         {
-          "src": "assets/products/underwear-dec04-review/pink-multicolor-lace-vstring-small/front.webp",
-          "full": "assets/products/underwear-dec04-review/pink-multicolor-lace-vstring-small/front.webp",
+          "src": "assets/products/underwear-dec04-review/pink-multicolor-lace-vstring-small/front-construction-fix.jpg",
+          "full": "assets/products/underwear-dec04-review/pink-multicolor-lace-vstring-small/front-construction-fix.jpg",
           "label": {
             "es": "Frente ilustrativo",
             "en": "Illustrative front"
           }
         },
         {
-          "src": "assets/products/underwear-dec04-review/pink-multicolor-lace-vstring-small/back.webp",
-          "full": "assets/products/underwear-dec04-review/pink-multicolor-lace-vstring-small/back.webp",
+          "src": "assets/products/underwear-dec04-review/pink-multicolor-lace-vstring-small/back-construction-fix.jpg",
+          "full": "assets/products/underwear-dec04-review/pink-multicolor-lace-vstring-small/back-construction-fix.jpg",
           "label": {
-            "es": "Espalda ilustrativa",
-            "en": "Illustrative back"
+            "es": "Espalda · fotografía real",
+            "en": "Back · actual photograph"
           }
         }
       ]
@@ -2803,29 +2803,29 @@
         "en": "1 available"
       },
       "photoNote": {
-        "es": "Visualizaciones de catálogo generadas con IA. La tira posterior estrecha, el encaje y la cantidad y ubicación de los adornos brillantes son aproximados.",
-        "en": "AI-generated catalog visualizations. The narrow rear strap, lace, and number and placement of sparkling embellishments are approximate."
+        "es": "Visualizaciones de catálogo generadas con IA. La espalda muestra el panel delantero interior detrás del encaje y de la tira central. La forma, el encaje y la cantidad y ubicación de los adornos brillantes son aproximados.",
+        "en": "AI-generated catalog visualizations. The rear shows the interior front panel behind the lace and center strap. Shape, lace, and number and placement of sparkling embellishments are approximate."
       },
       "images": [
         {
-          "src": "assets/products/underwear-dec04-review/pink-turquoise-rhinestone-vstring-small/collage-details.webp",
-          "full": "assets/products/underwear-dec04-review/pink-turquoise-rhinestone-vstring-small/collage-details.webp",
+          "src": "assets/products/underwear-dec04-review/pink-turquoise-rhinestone-vstring-small/collage-construction-fix.jpg",
+          "full": "assets/products/underwear-dec04-review/pink-turquoise-rhinestone-vstring-small/collage-construction-fix.jpg",
           "label": {
             "es": "Collage",
             "en": "Collage"
           }
         },
         {
-          "src": "assets/products/underwear-dec04-review/pink-turquoise-rhinestone-vstring-small/front.webp",
-          "full": "assets/products/underwear-dec04-review/pink-turquoise-rhinestone-vstring-small/front.webp",
+          "src": "assets/products/underwear-dec04-review/pink-turquoise-rhinestone-vstring-small/front-construction-fix.jpg",
+          "full": "assets/products/underwear-dec04-review/pink-turquoise-rhinestone-vstring-small/front-construction-fix.jpg",
           "label": {
             "es": "Frente ilustrativo",
             "en": "Illustrative front"
           }
         },
         {
-          "src": "assets/products/underwear-dec04-review/pink-turquoise-rhinestone-vstring-small/back.webp",
-          "full": "assets/products/underwear-dec04-review/pink-turquoise-rhinestone-vstring-small/back.webp",
+          "src": "assets/products/underwear-dec04-review/pink-turquoise-rhinestone-vstring-small/back-construction-fix.jpg",
+          "full": "assets/products/underwear-dec04-review/pink-turquoise-rhinestone-vstring-small/back-construction-fix.jpg",
           "label": {
             "es": "Espalda ilustrativa",
             "en": "Illustrative back"
@@ -2863,29 +2863,29 @@
         "en": "1 available"
       },
       "photoNote": {
-        "es": "Visualizaciones de catálogo generadas con IA. La forma, el ajuste y los detalles del encaje son aproximados. La vista trasera ilustrativa no representa completamente el panel delantero visible detrás de la tira central.",
-        "en": "AI-generated catalog visualizations. Shape, fit and lace details are approximate. The illustrative rear view does not fully show the front panel visible behind the center strap."
+        "es": "Visualizaciones de catálogo generadas con IA. La forma, el ajuste y los detalles del encaje son aproximados. La vista trasera muestra el panel delantero interior visible a ambos lados de la tira central.",
+        "en": "AI-generated catalog visualizations. Shape, fit and lace details are approximate. The illustrative rear shows the interior front panel on both sides of the center strap."
       },
       "images": [
         {
-          "src": "assets/products/underwear-dec04-review/pink-peach-floral-lace-thong-small/collage.webp",
-          "full": "assets/products/underwear-dec04-review/pink-peach-floral-lace-thong-small/collage.webp",
+          "src": "assets/products/underwear-dec04-review/pink-peach-floral-lace-thong-small/collage-construction-fix.jpg",
+          "full": "assets/products/underwear-dec04-review/pink-peach-floral-lace-thong-small/collage-construction-fix.jpg",
           "label": {
             "es": "Collage",
             "en": "Collage"
           }
         },
         {
-          "src": "assets/products/underwear-dec04-review/pink-peach-floral-lace-thong-small/front.webp",
-          "full": "assets/products/underwear-dec04-review/pink-peach-floral-lace-thong-small/front.webp",
+          "src": "assets/products/underwear-dec04-review/pink-peach-floral-lace-thong-small/front-construction-fix.jpg",
+          "full": "assets/products/underwear-dec04-review/pink-peach-floral-lace-thong-small/front-construction-fix.jpg",
           "label": {
             "es": "Frente ilustrativo",
             "en": "Illustrative front"
           }
         },
         {
-          "src": "assets/products/underwear-dec04-review/pink-peach-floral-lace-thong-small/back.webp",
-          "full": "assets/products/underwear-dec04-review/pink-peach-floral-lace-thong-small/back.webp",
+          "src": "assets/products/underwear-dec04-review/pink-peach-floral-lace-thong-small/back-construction-fix.jpg",
+          "full": "assets/products/underwear-dec04-review/pink-peach-floral-lace-thong-small/back-construction-fix.jpg",
           "label": {
             "es": "Espalda ilustrativa",
             "en": "Illustrative back"

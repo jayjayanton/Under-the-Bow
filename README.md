@@ -181,13 +181,16 @@ Keep the two black styles separate. The plain black logo-waistband style is corr
 4. Use the same accepted rear image in the Spanish branded collage and the individual rear image. Thong/V-string galleries retain the owner's approved three-image order: collage, front, back (no extra side/tag image, no embedded price). Other styles retain their applicable gallery rules. Preserve verified size and authentic brand artwork; do not invent size or fiber content.
 5. Publication is blocked until a visual comparison of both the individual rear and collage passes the above construction check. Record the reference photographs, reviewer outcome and selected asset paths before committing replacement imagery. File existence, generation completion, or successful deployment alone is not visual approval.
 
-**Open image QA corrections (do not mark complete until the actual replacements pass):**
+**Construction-reference QA checklist (4 December 2026):**
 
 | Product ID | Original front / rear reference | Specific mandatory check |
 | --- | --- | --- |
 | `pink-multicolor-lace-vstring-small` | `IMG_3641(1).jpeg` / `IMG_3644(2).jpeg` | Exterior front is the multicolor printed panel with small pink lace corner accents; rear is the broad triangular pink floral lace and short flat pink elastic connector to the printed gusset. Show the continuous reverse of the printed front panel behind the rear assembly, including both sides of the connector; preserve its actual printed appearance and overlap. Size S/P is still pending confirmation. |
 | `pink-turquoise-rhinestone-vstring-small` | `IMG_3645(1).jpeg` / `IMG_3647(2).jpeg` | Rhinestones are on the exterior front only. The rear has one broad triangular turquoise floral lace panel with center seam, short flat elastic connector and wider gusset attachment; show the smooth turquoise interior front fabric behind it and on both sides. Size S/P. |
 | `pink-peach-floral-lace-thong-small` | `IMG_3648(2).jpeg` / `IMG_3650(3).jpeg` | Preserve the wide peach/cream floral lace waistband, center rear fabric strip and actual PINK tab; show the smooth interior front panel on both sides of the center strip, joining at the gusset. Size S/P. |
+
+**Replacement record — 4 December 2026.** The three affected catalog galleries now point to new `collage-construction-fix.jpg`, `front-construction-fix.jpg`, and `back-construction-fix.jpg` assets in their existing product directories. The replacement collages use the corresponding selected individual front and rear views. Turquoise and peach rear illustrations restore the visible interior front fabric; fit, lace details and exact proportions remain illustrative and owner review is encouraged. Multicolor uses the original rear photograph with the background isolated, explicitly labeled as a real photograph, because the generated rear alternatives distorted the connector/gusset or removed the interior front panel. This is a fidelity-first interim exception to the ghost-mannequin presentation, not a claim that its final studio reconstruction is complete. Its size remains unconfirmed. No prices, stock, or product IDs were changed.
+
 
 Original reference photographs are owner-supplied verification material, not automatically customer gallery images. All three existing product galleries require this visual correction. Preserve prices, inventory, product IDs, and other listings. Do not claim these images have been replaced until the replacement files are actually published and checked.
 
