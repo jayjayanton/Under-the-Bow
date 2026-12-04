@@ -3935,7 +3935,7 @@
         "es": "Visualizaciones de catálogo editadas con IA a partir de las fotografías originales, en estilo maniquí invisible. La forma, el ajuste y la vista lateral son ilustrativos. El collage incluye la etiqueta original.",
         "en": "AI-edited ghost-mannequin-style catalog views based on the original garment photographs. Shape, fit and side view are illustrative. The collage includes the original label."
       },
-      "price": null,
+      "price": 20,
       "priceUnit": {
         "es": "",
         "en": ""
