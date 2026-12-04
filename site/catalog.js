@@ -1748,7 +1748,7 @@
       description: {"es":"Panty tipo bóxer Victoria’s Secret de color azul marino oscuro, con pretina ancha y bordado cursivo azul turquesa «Victoria’s Secret». Etiqueta original talla S/P con etiqueta de cartón. Una unidad; precio individual US$13.","en":"Dark-navy Victoria’s Secret boyshort-cut underwear, with wide waistband and teal embroidered cursive Victoria’s Secret lettering. Original size S/P label and paper hangtag. One piece, individual price US$13."},
       photoNote: {es:"Vistas de catálogo en estilo maniquí invisible, generadas con IA a partir de referencias del artículo. Todas las vistas y los detalles del collage son ilustrativos. La marca y la talla se basan en las referencias del artículo. El ajuste, la textura y los ángulos reconstruidos pueden diferir de la prenda física.",en:"AI-assisted ghost-mannequin-style catalog views based on item references. All views and collage details are illustrative. Brand and size are based on the item references. Fit, texture and reconstructed angles may differ from the physical garment."},
       images: productImages('ghost-studio-dec03/vs-navy-boyshort-small', [
-        ['collage-approved-dec03.png', 'Collage', 'Collage'],
+        ['collage-no-price-dec03.png', 'Collage', 'Collage'],
         ['front.webp', 'Frente ilustrativo', 'Illustrative front'],
         ['back.webp', 'Espalda ilustrativa', 'Illustrative back'],
         ['side.webp', 'Lateral ilustrativo', 'Illustrative side']
@@ -1763,7 +1763,7 @@
       description: {"es":"Panty Victoria’s Secret de color morado con banda ancha de encaje floral y borde festoneado, panel inferior de punto liso y costuras visibles. Etiqueta talla S/P con etiqueta de cartón. Una unidad a US$13.","en":"Purple Victoria’s Secret underwear with a broad scalloped floral-lace waistband, smooth-knit lower panel and visible stitching. Size S/P with paper tag. One piece at US$13."},
       photoNote: {es:"Vistas de catálogo en estilo maniquí invisible, generadas con IA a partir de referencias del artículo. Todas las vistas y los detalles del collage son ilustrativos. El encaje de la prenda real está en la cintura; algunas vistas anteriores pueden representar el borde de las piernas de forma imprecisa.",en:"AI-assisted ghost-mannequin-style catalog views based on item references. All views and collage details are illustrative. The actual garment has a wide lace waistband; some earlier views may depict the leg openings inaccurately."},
       images: productImages('ghost-studio-dec03/vs-purple-floral-lace-small', [
-        ['collage-approved-dec03.png', 'Collage', 'Collage'],
+        ['collage-no-price-dec03.png', 'Collage', 'Collage'],
         ['front.webp', 'Frente ilustrativo', 'Illustrative front'],
         ['back.webp', 'Espalda ilustrativa', 'Illustrative back'],
         ['side.webp', 'Lateral ilustrativo', 'Illustrative side']
@@ -1778,7 +1778,7 @@
       description: {"es":"Panty PINK de Victoria’s Secret en lila claro con estampado blanco «selfie love» y corazón atravesado por una flecha. Borde inferior ondulado, costura posterior central y etiqueta interior talla S/P/CH (170/68A). Una unidad a US$13.","en":"Pale-lilac Victoria’s Secret PINK underwear with white «selfie love» text and arrow-through-heart graphic, scalloped lower edge, center-back seam and interior size S/P/CH (170/68A) marking. One piece at US$13."},
       photoNote: {es:"Vistas de catálogo en estilo maniquí invisible, generadas con IA a partir de referencias del artículo. Todas las vistas y los detalles del collage son ilustrativos. La marca y la talla se basan en las referencias del artículo. El ajuste, la textura y los ángulos reconstruidos pueden diferir de la prenda física.",en:"AI-assisted ghost-mannequin-style catalog views based on item references. All views and collage details are illustrative. Brand and size are based on the item references. Fit, texture and reconstructed angles may differ from the physical garment."},
       images: productImages('ghost-studio-dec03/pink-lilac-selfie-love-small', [
-        ['collage-approved-dec03.png', 'Collage', 'Collage'],
+        ['collage-no-price-dec03.png', 'Collage', 'Collage'],
         ['front.webp', 'Frente ilustrativo', 'Illustrative front'],
         ['back.webp', 'Espalda ilustrativa', 'Illustrative back'],
         ['side.webp', 'Lateral ilustrativo', 'Illustrative side']
@@ -1819,8 +1819,8 @@
       },
       "images": [
         {
-          "src": "assets/products/underwear-dec03-new/pink-silver-dots-small/collage.png",
-          "full": "assets/products/underwear-dec03-new/pink-silver-dots-small/collage.png",
+          "src": "assets/products/underwear-dec03-new/pink-silver-dots-small/collage-no-price-dec03.png",
+          "full": "assets/products/underwear-dec03-new/pink-silver-dots-small/collage-no-price-dec03.png",
           "label": {
             "es": "Collage",
             "en": "Collage"
@@ -1887,8 +1887,8 @@
       },
       "images": [
         {
-          "src": "assets/products/underwear-dec03-new/pink-blue-metallic-stars-medium/collage.png",
-          "full": "assets/products/underwear-dec03-new/pink-blue-metallic-stars-medium/collage.png",
+          "src": "assets/products/underwear-dec03-new/pink-blue-metallic-stars-medium/collage-no-price-dec03.png",
+          "full": "assets/products/underwear-dec03-new/pink-blue-metallic-stars-medium/collage-no-price-dec03.png",
           "label": {
             "es": "Collage",
             "en": "Collage"
@@ -1955,8 +1955,8 @@
       },
       "images": [
         {
-          "src": "assets/products/underwear-dec03-new/pink-gray-lilac-lace-medium/collage.png",
-          "full": "assets/products/underwear-dec03-new/pink-gray-lilac-lace-medium/collage.png",
+          "src": "assets/products/underwear-dec03-new/pink-gray-lilac-lace-medium/collage-no-price-dec03.png",
+          "full": "assets/products/underwear-dec03-new/pink-gray-lilac-lace-medium/collage-no-price-dec03.png",
           "label": {
             "es": "Collage",
             "en": "Collage"
