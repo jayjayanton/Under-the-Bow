@@ -28,7 +28,7 @@
       request: 'Solicitar compra', availability: 'Consultar disponibilidad', requestNote: 'Confirma precio, disponibilidad y entrega con la tienda. La solicitud no reserva el artículo.', photoDetails: 'Acerca de estas fotografías', previous: 'Foto anterior', next: 'Foto siguiente', enlarge: 'Ampliar foto', gallery: 'Galería del producto', viewPhoto: 'Ver foto', notFound: 'No encontramos esta pieza.', notFoundHelp: 'Puedes seguir explorando la colección disponible.',
       close: 'Cerrar', requestMessage: 'Tu mensaje', copyRequest: 'Copiar solicitud', copied: 'Solicitud copiada. Compártela con la tienda para continuar.', copyFallback: 'Selecciona y copia el mensaje para compartirlo con la tienda.', dialogNote: 'Copia el mensaje y compártelo con la persona de la tienda que te dio este catálogo. Preparar esta solicitud no envía un pedido ni realiza un pago.', whatsapp: 'Enviar por WhatsApp', email: 'Enviar por correo',
       titleHome: 'Moda, belleza y regalos', titleWomen: 'Ropa de mujer', titleMen: 'Ropa de hombre', titleBeauty: 'Belleza y accesorios', titleShop: 'La colección', titleHelp: 'Cómo comprar', titleProduct: 'Detalle del producto',
-      titleUnderwear: 'Ropa interior', underwearTitle: 'Ropa interior', underwearIntro: 'Victoria’s Secret y PINK, tallas M y S/P. Elige entre lisos, encaje y estampados. Promoción 3 por US$35 exclusiva de talla M.', plain: 'Lisos', lace: 'Encaje', print: 'Estampados', style: 'estilo', styles: 'estilos', pairAvailable: 'par disponible', pairsAvailable: 'pares disponibles',
+      titleUnderwear: 'Ropa interior', underwearTitle: 'Ropa interior', underwearIntro: 'Explora los modelos de Victoria’s Secret y PINK. Encuentra tu talla entre prendas lisas, de encaje y estampadas.', plain: 'Lisos', lace: 'Encaje', print: 'Estampados', style: 'estilo', styles: 'estilos', pairAvailable: 'par disponible', pairsAvailable: 'pares disponibles',
       comboEyebrow: 'Combina tus favoritos', comboRequest: 'Tu combo de ropa interior', comboPair: 'Par', comboStyle: 'Elige un estilo', comboSelectionHelp: 'Puedes repetir un estilo hasta su cantidad disponible.', comboAvailability: 'Disponibilidad y entrega por confirmar. La solicitud no reserva las prendas.'
     },
     en: {
@@ -45,12 +45,15 @@
       request: 'Request to buy', availability: 'Ask about availability', requestNote: 'Confirm price, availability, and delivery with the shop. An inquiry does not reserve the item.', photoDetails: 'About these photographs', previous: 'Previous photo', next: 'Next photo', enlarge: 'Enlarge photo', gallery: 'Product gallery', viewPhoto: 'View photo', notFound: 'We could not find this piece.', notFoundHelp: 'You can keep exploring the available collection.',
       close: 'Close', requestMessage: 'Your message', copyRequest: 'Copy inquiry', copied: 'Inquiry copied. Share it with the shop to continue.', copyFallback: 'Select and copy the message to share it with the shop.', dialogNote: 'Copy the message and share it with the person at the shop who gave you this catalog. Preparing this inquiry does not send an order or make a payment.', whatsapp: 'Send via WhatsApp', email: 'Send by email',
       titleHome: 'Fashion, beauty & gifts', titleWomen: 'Women’s clothing', titleMen: 'Men’s clothing', titleBeauty: 'Beauty & accessories', titleShop: 'The collection', titleHelp: 'How to buy', titleProduct: 'Product details',
-      titleUnderwear: 'Underwear', underwearTitle: 'Underwear', underwearIntro: 'Victoria’s Secret and PINK, sizes M and S/P. Choose plain, lace and printed styles. The 3-for-US$35 offer applies only to size M.', plain: 'Plain', lace: 'Lace trim', print: 'Prints', style: 'style', styles: 'styles', pairAvailable: 'pair available', pairsAvailable: 'pairs available',
+      titleUnderwear: 'Underwear', underwearTitle: 'Underwear', underwearIntro: 'Explore Victoria’s Secret and PINK. Find your size in plain, lace and printed styles.', plain: 'Plain', lace: 'Lace trim', print: 'Prints', style: 'style', styles: 'styles', pairAvailable: 'pair available', pairsAvailable: 'pairs available',
       comboEyebrow: 'Mix your favorites', comboRequest: 'Your underwear combo', comboPair: 'Pair', comboStyle: 'Choose a style', comboSelectionHelp: 'You can repeat a style up to the quantity available.', comboAvailability: 'Availability and delivery must be confirmed. An inquiry does not reserve the items.'
     }
   };
   // Keep purchase instructions and all cart interactions bilingual.
   Object.assign(copy.es, {
+    brandLabel: 'Marca', materialLabel: 'Material', stockLabel: 'Disponibilidad', unconfirmed: 'Por confirmar',
+    viewCollage: 'Collage con detalles', viewFront: 'Vista frontal', viewBack: 'Vista posterior', viewSide: 'Vista lateral',
+    garmentDetails: 'Detalles de la prenda',
     lipstickBundleDiscount: 'Oferta labiales Lancôme · 3 por US$60',
     priceNegotiable: 'Precio negociable',
     priceFixed: 'Precio fijo · no negociable',
@@ -82,6 +85,9 @@
     footerHelp: 'Consulta por uno o varios artículos en WhatsApp. Confirmamos disponibilidad, precio y entrega antes del pago.'
   });
   Object.assign(copy.en, {
+    brandLabel: 'Brand', materialLabel: 'Material', stockLabel: 'Availability', unconfirmed: 'To confirm',
+    viewCollage: 'Detail collage', viewFront: 'Front view', viewBack: 'Back view', viewSide: 'Side view',
+    garmentDetails: 'Garment details',
     lipstickBundleDiscount: 'Lancôme lipstick trio · 3 for US$60',
     priceNegotiable: 'Price negotiable',
     priceFixed: 'Fixed price · not negotiable',
@@ -377,7 +383,7 @@
       const {product, variant, key, quantity, available} = line;
       const name = local(product.name);
       const itemLabel = name + (variant ? ' · ' + local(variant.name) : '');
-      const metadata = [product.size ? `${t('size')} ${product.size}` : '', local(product.color), variant ? `${t(variantLabels(product).name)}: ${local(variant.name)}` : ''].filter(Boolean).join(' · ');
+      const metadata = [product.size ? `${t('size')} ${displaySize(product)}` : '', local(product.color), variant ? `${t(variantLabels(product).name)}: ${local(variant.name)}` : ''].filter(Boolean).join(' · ');
       const href = productURL(product) + (variant ? '&variant=' + encodeURIComponent(variant.id) : '');
       const linePrice = line.unitPrice == null ? t('pricePending') : `${money(line.unitPrice)} × ${quantity} = ${money(line.lineSubtotal)}`;
       let row = rows.get(key);
@@ -495,14 +501,33 @@
     });
   }
 
+  // Underwear galleries store the details collage first, followed by the approved garment views.
+  const underwearViews = ['viewCollage', 'viewFront', 'viewBack', 'viewSide'];
+  const frontIndex = product => product.images[1] ? 1 : 0;
+  const displaySize = product => local(product.sizeDisplay) || product.size;
+  const bundleLabel = () => language === 'es'
+    ? `${underwearOffer.quantity} por ${money(underwearOffer.total)}`
+    : `${underwearOffer.quantity} for ${money(underwearOffer.total)}`;
+
   function productCard(product) {
     const name = local(product.name);
-    const previewImage = product.images[0];
-    const metadata = [product.size ? t('size') + ' ' + product.size : '', local(product.color)].filter(Boolean).join(' · ');
+    const underwear = product.category === 'underwear';
+    const previewImage = product.images[underwear ? frontIndex(product) : 0];
+    const metadata = [product.size ? t('size') + ' ' + displaySize(product) : '', local(product.color)].filter(Boolean).join(' · ');
     const cartAction = product.variants?.length
       ? `<a class="button button-outline cart-add" href="${productURL(product)}">${t(variantLabels(product).choose)}</a>`
       : `<button class="button button-outline cart-add" type="button" data-add-to-cart="${escape(product.id)}">${t('addCart')}</button>`;
-    return `<article class="product-card" data-product-id="${escape(product.id)}"><a class="product-image" href="${productURL(product)}" aria-label="${escape(name)}"><img src="${escape(previewImage.src)}" alt="${escape(name)}" loading="lazy" decoding="async" width="640" height="800"><span class="image-count" aria-label="${product.images.length} ${t('photos')}">${photoIcon}${product.images.length}</span></a><div class="product-info">${productBrandMarkup(product)}<h3><a href="${productURL(product)}">${escape(name)}</a></h3>${metadata ? `<p class="product-meta">${escape(metadata)}</p>` : ''}<p class="product-price${product.price == null ? ' is-pending' : ''}">${priceMarkup(product)}</p>${pricePolicyMarkup(product)}${offerEligible(product) && offerAvailable() ? `<a class="product-offer" href="underwear.html">${language === 'es' ? 'O ' : 'Or '}${escape(offerTitle())}</a>` : ''}${product.id === lipstickOffer?.productId && lipstickAvailable() ? `<a class="product-offer" href="${productURL(product)}">${escape(lipstickTitle())} · ${language === 'es' ? 'Ahorra US$15' : 'Save US$15'}</a>` : ''}<p class="product-stock">${escape(local(product.stock))}</p><div class="product-card-actions">${cartAction}</div></div></article>`;
+    if (underwear && (page === 'underwear' || document.body.classList.contains('underwear-product'))) {
+      const offer = offerEligible(product) && offerAvailable()
+        ? `<a class="underwear-card-offer" href="${productURL(product)}#underwear-bundle">${escape(bundleLabel())}</a>` : '';
+      return `<article class="product-card underwear-card" data-product-id="${escape(product.id)}">
+        <a class="product-image" href="${productURL(product)}" aria-label="${escape(name)}"><img src="${escape(previewImage.src)}" alt="${escape(name)}" loading="lazy" decoding="async" width="640" height="480"><span class="image-count" aria-label="${product.images.length} ${t('photos')}">${photoIcon}${product.images.length}</span></a>
+        <div class="product-info">${productBrandMarkup(product)}<h3><a href="${productURL(product)}">${escape(name)}</a></h3><p class="product-meta">${escape(metadata)}</p>
+        <div class="underwear-card-price"><p class="product-price">${priceMarkup(product)}</p>${offer}</div>
+        ${pricePolicyMarkup(product)}<p class="product-stock">${escape(local(product.stock))}</p><div class="product-card-actions">${cartAction}</div></div>
+      </article>`;
+    }
+    return `<article class="product-card" data-product-id="${escape(product.id)}"><a class="product-image" href="${productURL(product)}" aria-label="${escape(name)}"><img src="${escape(previewImage.src)}" alt="${escape(name)}" loading="lazy" decoding="async" width="640" height="800"><span class="image-count" aria-label="${product.images.length} ${t('photos')}">${photoIcon}${product.images.length}</span></a><div class="product-info">${productBrandMarkup(product)}<h3><a href="${productURL(product)}">${escape(name)}</a></h3>${metadata ? `<p class="product-meta">${escape(metadata)}</p>` : ''}<p class="product-price${product.price == null ? ' is-pending' : ''}">${priceMarkup(product)}</p>${pricePolicyMarkup(product)}${offerEligible(product) && offerAvailable() ? `<a class="product-offer" href="underwear.html">${escape(offerTitle())}</a>` : ''}${product.id === lipstickOffer?.productId && lipstickAvailable() ? `<a class="product-offer" href="${productURL(product)}">${escape(lipstickTitle())} · ${language === 'es' ? 'Ahorra US$15' : 'Save US$15'}</a>` : ''}<p class="product-stock">${escape(local(product.stock))}</p><div class="product-card-actions">${cartAction}</div></div></article>`;
   }
 
   let category = params.get('category') || 'all';
@@ -560,7 +585,7 @@
     $('#product-grid').innerHTML = products.map(productCard).join('');
     const pairCount = products.reduce((total, product) => total + (product.quantity || 0), 0);
     $('#product-count').textContent = page === 'underwear'
-      ? `${products.length} ${t(products.length === 1 ? 'style' : 'styles')} · ${pairCount} ${t(pairCount === 1 ? 'pairAvailable' : 'pairsAvailable')} · ${t('size')} M / S/P`
+      ? `${products.length} ${t(products.length === 1 ? 'style' : 'styles')} · ${pairCount} ${t(pairCount === 1 ? 'pairAvailable' : 'pairsAvailable')}`
       : `${products.length} ${t(products.length === 1 ? 'result' : 'results')}`;
     $('#empty-results').hidden = products.length !== 0;
     const summary = $('#search-summary');
@@ -574,16 +599,19 @@
   }
 
   const selectedProduct = catalog.find(product => product.id === params.get('id'));
-  let imageIndex = variantImageIndex(selectedProduct, selectedProduct?.variants?.find(variant => variant.id === productVariant));
+  let imageIndex = selectedProduct?.category === 'underwear' ? frontIndex(selectedProduct) : variantImageIndex(selectedProduct, selectedProduct?.variants?.find(variant => variant.id === productVariant));
 
   function productSelectionMarkup(product) {
     const variants = product.variants || [];
     const labels = variantLabels(product);
     if (variants.length && !variants.some(variant => variant.id === productVariant)) productVariant = '';
+    const quantityControl = product.category === 'underwear'
+      ? `<div class="cart-quantity underwear-quantity" role="group" aria-label="${t('quantity')}"><button type="button" class="quantity-step" data-quantity-step="-1" aria-label="${t('decrease')}">−</button><output id="product-quantity" aria-label="${t('quantity')}">1</output><button type="button" class="quantity-step" data-quantity-step="1" aria-label="${t('increase')}">+</button></div>`
+      : `<div class="quantity-control"><label for="product-quantity">${t('quantity')}</label><select id="product-quantity"><option value="1">1</option></select></div>`;
     return `<div class="detail-purchase-options">${variants.length ? `<div class="variant-control"><label for="product-variant">${t(labels.name)}</label><select id="product-variant" required aria-describedby="product-selection-hint"><option value="">${t(labels.choose)}</option>${variants.map(variant => {
       const available = cartModel.resolve({productId: product.id, variantId: variant.id})?.available || 0;
       return `<option value="${escape(variant.id)}"${productVariant === variant.id ? ' selected' : ''}${!available ? ' disabled' : ''}>${escape(local(variant.name))}${!available ? ' — ' + t('soldOut') : ''}</option>`;
-    }).join('')}</select></div>` : ''}<div class="quantity-control"><label for="product-quantity">${t('quantity')}</label><select id="product-quantity"><option value="1">1</option></select></div></div><p id="product-selection-hint" class="selection-hint" role="status"${variants.length && !productVariant ? '' : ' hidden'}>${t(labels.help)}</p>`;
+    }).join('')}</select></div>` : ''}${quantityControl}</div><p id="product-selection-hint" class="selection-hint" role="status"${variants.length && !productVariant ? '' : ' hidden'}>${t(labels.help)}</p>`;
   }
 
   function syncProductSelection() {
@@ -593,13 +621,78 @@
     const available = resolved?.available || 0;
     const inCart = cart.find(line => cartModel.key(line.productId, line.variantId) === resolved?.key)?.quantity || 0;
     productQuantity = Math.min(Math.max(1, productQuantity), Math.max(1, available));
-    const quantitySelect = $('#product-quantity');
-    quantitySelect.innerHTML = Array.from({length: Math.max(1, available)}, (_, index) => `<option value="${index + 1}"${index + 1 === productQuantity ? ' selected' : ''}>${index + 1}</option>`).join('');
-    quantitySelect.disabled = available <= 1;
-    addButton.disabled = !available || inCart >= available;
-    addButton.textContent = t(!resolved && selectedProduct.variants?.length ? 'addCart' : !available ? 'soldOut' : inCart >= available ? 'inCart' : 'addCart');
-    $('#request-purchase').disabled = !available;
+    const quantityControl = $('#product-quantity');
+    const isUnderwear = selectedProduct.category === 'underwear';
+    if (isUnderwear) {
+      quantityControl.value = available ? productQuantity : 0;
+      $('[data-quantity-step="-1"]').disabled = !available || productQuantity <= 1;
+      $('[data-quantity-step="1"]').disabled = productQuantity >= available;
+    } else {
+      quantityControl.innerHTML = Array.from({length: Math.max(1, available)}, (_, index) => `<option value="${index + 1}"${index + 1 === productQuantity ? ' selected' : ''}>${index + 1}</option>`).join('');
+      quantityControl.disabled = available <= 1;
+    }
+    const remaining = available - inCart;
+    const exceedsRemaining = isUnderwear && remaining > 0 && productQuantity > remaining;
+    addButton.disabled = !remaining || exceedsRemaining;
+    const label = addButton.querySelector('span') || addButton;
+    label.textContent = exceedsRemaining
+      ? (language === 'es' ? `Puedes agregar hasta ${remaining}` : `You can add up to ${remaining}`)
+      : t(!resolved && selectedProduct.variants?.length ? 'addCart' : !available ? 'soldOut' : !remaining ? 'inCart' : 'addCart');
+    const inquiry = $('#request-purchase');
+    if (inquiry.tagName === 'A') {
+      const lines = cartModel.add([], selectedProduct.id, productVariant, productQuantity);
+      const href = cartModel.whatsappURL(purchaseConfig.sellerWhatsApp, inquiryMessage(lines));
+      if (href) inquiry.href = href;
+      else inquiry.removeAttribute('href');
+      inquiry.setAttribute('aria-disabled', String(!href));
+    } else {
+      inquiry.disabled = !available;
+    }
     $('#product-selection-hint').hidden = !selectedProduct.variants?.length || Boolean(resolved);
+  }
+
+  function underwearInfo(product, breadcrumb) {
+    const factIcons = {
+      brand: '<path d="M4 4h7l9 9-7 7-9-9Z"/><circle cx="8" cy="8" r="1.2"/>',
+      size: '<path d="m8 3-5 3 2 5 3-1v10h8V10l3 1 2-5-5-3a4 4 0 0 1-8 0Z"/>',
+      material: '<path d="m3 8 9-5 9 5-9 5Zm0 4 9 5 9-5M3 16l9 5 9-5"/>',
+      cut: '<path d="M3 7h18v3c-4 0-6 3-7 7h-4c-1-4-3-7-7-7Z"/>',
+      color: '<circle cx="12" cy="12" r="8"/><path d="M12 4v16" />',
+      stock: '<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>'
+    };
+    const facts = [
+      ['brand', 'brandLabel', product.brand],
+      ['size', 'size', displaySize(product) || t('unconfirmed')],
+      ['material', 'materialLabel', local(product.material) || t('unconfirmed')],
+      ['cut', 'styleLabel', local(product.cut) || (product.underwearStyle && t(product.underwearStyle))],
+      ['color', 'color', local(product.color)],
+      ['stock', 'stockLabel', local(product.stock)]
+    ];
+    const factsMarkup = facts.filter(([, , value]) => value).map(([icon, label, value]) =>
+      `<div><dt><span class="fact-icon fact-${icon}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${factIcons[icon]}</svg></span>${t(label)}</dt><dd>${escape(value)}</dd></div>`
+    ).join('');
+    const offer = offerEligible(product) && offerAvailable()
+      ? `<button type="button" id="underwear-bundle" class="underwear-bundle" data-choose-combo aria-haspopup="dialog" aria-label="${escape(offerAction() + ' · ' + bundleLabel())}">${escape(bundleLabel())}</button>` : '';
+    const inquiry = cartModel.whatsappURL(purchaseConfig.sellerWhatsApp, 'inquiry')
+      ? `<a class="button button-outline detail-inquiry" id="request-purchase" target="_blank" rel="noopener noreferrer">${whatsappIcon}<span>${t('whatsapp')}</span></a>`
+      : `<button type="button" class="button button-outline detail-inquiry" id="request-purchase">${t('availability')}</button>`;
+    return `<section class="detail-info" aria-labelledby="product-name">${breadcrumb}
+      <h1 id="product-name">${escape(local(product.name))}</h1>
+      <div class="underwear-price-row"><p class="detail-price">${priceMarkup(product)}</p>${offer}</div>
+      ${pricePolicyMarkup(product)}
+      <dl class="underwear-facts">${factsMarkup}</dl>
+      <div class="underwear-purchase">${productSelectionMarkup(product)}<div class="detail-actions">
+        <button class="button button-primary" id="detail-add-cart" type="button">${bagIcon}<span>${t('addCart')}</span></button>${inquiry}</div></div>
+      <p class="detail-request-note">${t('requestNote')}</p></section>`;
+  }
+
+  function underwearBoard(product) {
+    const tiles = product.images.map((image, index) => {
+      const label = underwearViews[index] ? t(underwearViews[index]) : local(image.label);
+      return `<button type="button" class="underwear-view" data-image-index="${index}" aria-pressed="${index === imageIndex}">
+        <img src="${escape(image.src)}" alt="" loading="lazy" decoding="async" width="360" height="260"><span>${index + 1}. ${escape(label)}</span></button>`;
+    });
+    return `<section class="underwear-views" aria-label="${t('gallery')}"><div class="underwear-view-grid" style="--view-count:${tiles.length}">${tiles.join('')}</div></section>`;
   }
 
   function renderProduct() {
@@ -617,9 +710,18 @@
     document.title = name + ' | Under the Bow';
     $('meta[name="description"]').content = local(product.description);
     $(`[data-nav="${navKey}"]`)?.setAttribute('aria-current', 'page');
-    container.innerHTML = `<nav class="breadcrumbs" aria-label="${t('breadcrumbs')}"><a href="./">${t('home')}</a><span aria-hidden="true">/</span><a href="${departmentURL}">${t(department)}</a><span aria-hidden="true">/</span>${product.category === 'underwear' ? `<a href="underwear.html">${t('underwear')}</a><span aria-hidden="true">/</span>` : ''}<span aria-current="page">${escape(name)}</span></nav>
-      <div class="product-detail"><section class="product-gallery" aria-label="${t('gallery')}"><div class="gallery-stage" id="gallery-stage" tabindex="0" aria-label="${t('gallery')}"><img id="gallery-main-image" class="gallery-main-image" src="${escape(product.images[imageIndex].src)}" alt="${escape(name)}" width="800" height="850"><button type="button" class="gallery-button prev" id="gallery-prev" aria-label="${t('previous')}">${chevron(-1)}</button><button type="button" class="gallery-button next" id="gallery-next" aria-label="${t('next')}">${chevron(1)}</button><span id="gallery-counter" class="gallery-counter" role="status" aria-live="polite"></span></div><div class="gallery-thumbnails" role="group" aria-label="${t('photos')}">${product.images.map((image, index) => `<button type="button" class="gallery-thumbnail" data-image-index="${index}" aria-pressed="${index === imageIndex}" aria-label="${escape(t('viewPhoto') + ': ' + local(image.label))}"><img src="${escape(image.src)}" alt="" loading="lazy" width="72" height="78"></button>`).join('')}</div><div class="gallery-caption"><span id="gallery-label"></span><a id="gallery-full-image" href="${escape(product.images[imageIndex].full)}" target="_blank" rel="noopener noreferrer">${t('enlarge')}</a></div></section>
-      <section class="detail-info" aria-labelledby="product-name">${productBrandMarkup(product)}<h1 id="product-name">${escape(name)}</h1><p class="detail-price${product.price == null ? ' is-pending' : ''}">${priceMarkup(product)}</p>${pricePolicyMarkup(product)}<p class="detail-stock">${escape(local(product.stock))}</p>${product.size || local(product.color) ? `<dl class="detail-meta">${product.size ? `<div><dt>${t('size')}</dt><dd><span class="size-tag">${escape(product.size)}</span></dd></div>` : ''}${local(product.color) ? `<div><dt>${t('color')}</dt><dd>${escape(local(product.color))}</dd></div>` : ''}</dl>` : ''}<p class="detail-description">${escape(local(product.description))}</p>${productSelectionMarkup(product)}<div class="detail-actions"><button class="button button-primary" id="detail-add-cart" type="button">${t('addCart')}</button><button class="button button-outline detail-inquiry" id="request-purchase" type="button">${t('availability')}</button></div><p class="detail-request-note">${t('requestNote')}</p><details class="detail-disclosure"><summary>${t('photoDetails')}</summary><p>${escape(local(product.photoNote))}</p></details><a class="detail-help" href="how-to-buy.html">${t('how')}</a></section></div>`;
+    const breadcrumb = `<nav class="breadcrumbs" aria-label="${t('breadcrumbs')}"><a href="./">${t('home')}</a><span aria-hidden="true">/</span><a href="${departmentURL}">${t(department)}</a><span aria-hidden="true">/</span>${product.category === 'underwear' ? `<a href="underwear.html">${t('underwear')}</a><span aria-hidden="true">/</span>` : ''}<span aria-current="page">${escape(name)}</span></nav>`;
+    const gallery = `<section class="product-gallery" aria-label="${t('gallery')}"><div class="gallery-stage" id="gallery-stage" tabindex="0" aria-label="${t('gallery')}"><img id="gallery-main-image" class="gallery-main-image" src="${escape(product.images[imageIndex].src)}" alt="${escape(name)}" width="800" height="850"><button type="button" class="gallery-button prev" id="gallery-prev" aria-label="${t('previous')}">${chevron(-1)}</button><button type="button" class="gallery-button next" id="gallery-next" aria-label="${t('next')}">${chevron(1)}</button><span id="gallery-counter" class="gallery-counter" role="status" aria-live="polite"></span></div><div class="gallery-thumbnails" role="group" aria-label="${t('photos')}">${product.images.map((image, index) => `<button type="button" class="gallery-thumbnail" data-image-index="${index}" aria-pressed="${index === imageIndex}" aria-label="${escape(t('viewPhoto') + ': ' + local(image.label))}"><img src="${escape(image.src)}" alt="" loading="lazy" width="72" height="78"></button>`).join('')}</div><div class="gallery-caption"><span id="gallery-label"></span><a id="gallery-full-image" href="${escape(product.images[imageIndex].full)}" target="_blank" rel="noopener noreferrer">${t('enlarge')}</a></div></section>`;
+    const underwear = product.category === 'underwear';
+    document.body.classList.toggle('underwear-product', underwear);
+    if (underwear) {
+      container.innerHTML = `<div class="product-detail underwear-detail">${gallery}${underwearInfo(product, breadcrumb)}</div>
+        ${underwearBoard(product)}<div class="underwear-notes"><details class="detail-disclosure"><summary>${t('garmentDetails')}</summary><p>${escape(local(product.description))}</p></details>
+        <details class="detail-disclosure"><summary>${t('photoDetails')}</summary><p>${escape(local(product.photoNote))}</p></details>
+        <a class="detail-help" href="how-to-buy.html">${t('how')}</a></div>`;
+    } else {
+      container.innerHTML = `${breadcrumb}<div class="product-detail">${gallery}<section class="detail-info" aria-labelledby="product-name">${productBrandMarkup(product)}<h1 id="product-name">${escape(name)}</h1><p class="detail-price${product.price == null ? ' is-pending' : ''}">${priceMarkup(product)}</p>${pricePolicyMarkup(product)}<p class="detail-stock">${escape(local(product.stock))}</p>${product.size || local(product.color) ? `<dl class="detail-meta">${product.size ? `<div><dt>${t('size')}</dt><dd><span class="size-tag">${escape(product.size)}</span></dd></div>` : ''}${local(product.color) ? `<div><dt>${t('color')}</dt><dd>${escape(local(product.color))}</dd></div>` : ''}</dl>` : ''}<p class="detail-description">${escape(local(product.description))}</p>${productSelectionMarkup(product)}<div class="detail-actions"><button class="button button-primary" id="detail-add-cart" type="button">${t('addCart')}</button><button class="button button-outline detail-inquiry" id="request-purchase" type="button">${t('availability')}</button></div><p class="detail-request-note">${t('requestNote')}</p><details class="detail-disclosure"><summary>${t('photoDetails')}</summary><p>${escape(local(product.photoNote))}</p></details><a class="detail-help" href="how-to-buy.html">${t('how')}</a></section></div>`;
+    }
     const stage = $('#gallery-stage');
     function updateImage() {
       const image = product.images[imageIndex];
@@ -636,7 +738,14 @@
     $('#gallery-next').hidden = product.images.length < 2;
     $('#gallery-prev').addEventListener('click', () => advanceImage(-1));
     $('#gallery-next').addEventListener('click', () => advanceImage(1));
-    container.querySelectorAll('[data-image-index]').forEach(button => button.addEventListener('click', () => {imageIndex = Number(button.dataset.imageIndex); updateImage();}));
+    container.querySelectorAll('[data-image-index]').forEach(button => button.addEventListener('click', () => {
+      imageIndex = Number(button.dataset.imageIndex);
+      updateImage();
+      if (button.classList.contains('underwear-view')) {
+        stage.focus({preventScroll: true});
+        stage.scrollIntoView({block: 'nearest'});
+      }
+    }));
     stage.addEventListener('keydown', event => {
       if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {event.preventDefault(); advanceImage(event.key === 'ArrowLeft' ? -1 : 1);}
     });
@@ -662,17 +771,19 @@
       syncProductSelection();
     });
     $('#product-quantity').addEventListener('change', event => {productQuantity = Number(event.target.value);});
+    container.querySelectorAll('[data-quantity-step]').forEach(button => button.addEventListener('click', () => {
+      productQuantity += Number(button.dataset.quantityStep);
+      syncProductSelection();
+    }));
     $('#detail-add-cart').addEventListener('click', () => addToCart(product.id, productVariant, productQuantity));
-    $('#request-purchase').addEventListener('click', () => openPurchaseRequest(product, productVariant, productQuantity));
+    const inquiry = $('#request-purchase');
+    inquiry.addEventListener('click', () => {
+      if (inquiry.tagName === 'A') {
+        if (inquiry.hasAttribute('href')) setActiveInquiry(cartModel.add([], product.id, productVariant, productQuantity));
+      } else openPurchaseRequest(product, productVariant, productQuantity);
+    });
     syncProductSelection();
-    if (offerEligible(product) && offerAvailable()) {
-      const panel = document.createElement('section');
-      panel.className = 'underwear-offer detail-offer';
-      panel.setAttribute('aria-labelledby', 'detail-offer-title');
-      panel.innerHTML = offerPanelMarkup('detail-offer-title');
-      container.querySelector('.detail-request-note').insertAdjacentElement('afterend', panel);
-      panel.querySelector('[data-choose-combo]').addEventListener('click', () => openComboRequest(product));
-    }
+    container.querySelector('[data-choose-combo]')?.addEventListener('click', () => openComboRequest(product));
     if (product.id === lipstickOffer?.productId && lipstickAvailable()) {
       const panel = document.createElement('section');
       panel.className = 'underwear-offer detail-offer';
@@ -767,7 +878,7 @@
     const name = local(product.name);
     const brand = normalize(name).includes(normalize(product.brand)) ? '' : product.brand;
     const variant = cartModel.resolve(lines[0]).variant;
-    const item = [brand, name, product.size ? t('size') + ' ' + product.size : '', local(product.color), variant ? local(variant.name) : '', `${t('quantity')}: ${lines[0].quantity}`].filter(Boolean).join(' · ');
+    const item = [brand, name, product.size ? t('size') + ' ' + displaySize(product) : '', local(product.color), variant ? local(variant.name) : '', `${t('quantity')}: ${lines[0].quantity}`].filter(Boolean).join(' · ');
     const message = inquiryMessage(lines);
     setActiveInquiry(lines);
     dialog.innerHTML = `<div class="dialog-header"><h2 id="request-title">${t(product.confirmShelfLife ? 'availability' : 'request')}</h2><button type="button" class="dialog-close" aria-label="${t('close')}">${closeIcon}</button></div><p class="dialog-item">${escape(item)}</p><p class="dialog-note" id="request-note">${t('dialogNote')}</p><label for="request-message">${t('requestMessage')}</label><textarea id="request-message" rows="5">${escape(message)}</textarea><div class="dialog-actions"><button class="button button-primary" type="button" id="copy-request">${t('copyRequest')}</button></div><p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>`;

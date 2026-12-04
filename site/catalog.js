@@ -1110,6 +1110,7 @@
     },
     {
       id: 'victorias-secret-navy-logo-underwear',
+      cut: {es: "Panty clásico", en: "Brief"},
       department: 'women',
       category: 'underwear',
       underwearStyle: 'plain',
@@ -1131,6 +1132,8 @@
     },
     {
       id: 'victorias-secret-white-lace-underwear',
+      cut: {es: "Panty clásico", en: "Brief"},
+      material: {es: "Ribetes de encaje en cintura y piernas", en: "Lace trim at waist and leg openings"},
       department: 'women',
       category: 'underwear',
       underwearStyle: 'lace',
@@ -1152,6 +1155,7 @@
     },
     {
       id: 'victorias-secret-heart-print-underwear',
+      cut: {es: "Panty clásico", en: "Brief"},
       department: 'women',
       category: 'underwear',
       underwearStyle: 'print',
@@ -1194,6 +1198,7 @@
     },
     {
       id: 'victorias-secret-black-lace-underwear',
+      material: {es: "Ribetes de encaje en cintura y piernas", en: "Lace trim at waist and leg openings"},
       department: 'women',
       category: 'underwear',
       underwearStyle: 'lace',
@@ -1741,6 +1746,7 @@
     },
     {
       id: 'vs-navy-boyshort-small', department: 'women', category: 'underwear', underwearStyle: 'plain',
+      cut: {es: "Bóxer", en: "Boyshort"},
       brand: "Victoria’s Secret", name: {"es":"Panty tipo bóxer azul marino con bordado","en":"Navy Logo-Waistband Boyshort Underwear"},
       price: 13, priceUnit: {es:'c/u',en:'each'}, size: 'S/P',
       color: {"es":"Azul marino oscuro","en":"Dark navy"}, quantity: 1,
@@ -1756,6 +1762,7 @@
     },
     {
       id: 'vs-purple-floral-lace-small', department: 'women', category: 'underwear', underwearStyle: 'lace',
+      material: {es: "Punto liso con pretina de encaje floral", en: "Smooth knit with floral lace waistband"},
       brand: "Victoria’s Secret", name: {"es":"Panty morado con banda de encaje floral","en":"Purple Floral-Lace Waistband Underwear"},
       price: 13, priceUnit: {es:'c/u',en:'each'}, size: 'S/P',
       color: {"es":"Morado lavanda","en":"Lavender purple"}, quantity: 1,
@@ -1771,6 +1778,7 @@
     },
     {
       id: 'pink-lilac-selfie-love-small', department: 'women', category: 'underwear', underwearStyle: 'print',
+      cut: {es: "Hipster", en: "Hipster"},
       brand: "Victoria’s Secret PINK", name: {"es":"Panty hipster rosa lila PINK «selfie love» de borde festoneado","en":"PINK Pink-Lilac Selfie Love Scalloped Hipster"},
       price: 13, priceUnit: {es:'c/u',en:'each'}, size: 'S/P/CH',
       color: {"es":"Rosa lila claro","en":"Light pink-lilac"}, quantity: 1,
@@ -1786,6 +1794,7 @@
     },
     {
       "id": "pink-silver-dots-small",
+      "cut": {"es": "Cheekster", "en": "Cheekster"},
       "department": "women",
       "category": "underwear",
       "underwearStyle": "print",
@@ -1922,6 +1931,8 @@
     },
     {
       "id": "pink-gray-lilac-lace-medium",
+      "cut": {"es": "Cheekster", "en": "Cheekster"},
+      "material": {"es": "Paneles delanteros de encaje floral", "en": "Floral lace front panels"},
       "department": "women",
       "category": "underwear",
       "underwearStyle": "lace",
@@ -1990,6 +2001,8 @@
     },
     {
       "id": "vs-raspberry-shortie-medium",
+      "cut": {"es": "Shortie", "en": "Shortie"},
+      "material": {"es": "Cuerpo: 57 % algodón, 38 % modal y 5 % elastano", "en": "Body: 57% cotton, 38% modal, 5% elastane"},
       "brand": "Victoria’s Secret",
       "underwearStyle": "plain",
       "name": {
@@ -2058,6 +2071,7 @@
     },
     {
       "id": "vs-mauve-floral-lace-small",
+      "material": {"es": "Panel central de punto liso con ribetes de encaje floral", "en": "Smooth knit center panel with floral lace trim"},
       "brand": "Victoria’s Secret",
       "underwearStyle": "lace",
       "name": {
@@ -2126,6 +2140,8 @@
     },
     {
       "id": "pink-powder-blue-lace-hipster-small",
+      "cut": {"es": "Hipster", "en": "Hipster"},
+      "material": {"es": "Paneles delanteros de encaje floral", "en": "Floral lace front panels"},
       "brand": "Victoria’s Secret PINK",
       "underwearStyle": "lace",
       "name": {
@@ -2194,6 +2210,7 @@
     },
     {
       "id": "pink-blush-dog-cheekster-small",
+      "cut": {"es": "Cheekster", "en": "Cheekster"},
       "underwearStyle": "plain",
       "name": {
         "es": "Panty cheekster rosa pálido con logo blanco",
@@ -2262,6 +2279,7 @@
     },
     {
       "id": "pink-cocoa-gold-stars-lace-small",
+      "material": {"es": "Pretina de encaje", "en": "Lace waistband"},
       "underwearStyle": "lace",
       "name": {
         "es": "Panty café con encaje PINK y estrellas doradas",
@@ -2330,6 +2348,7 @@
     },
     {
       "id": "pink-pastel-tie-dye-lace-small",
+      "material": {"es": "Pretina de encaje", "en": "Lace waistband"},
       "underwearStyle": "lace",
       "name": {
         "es": "Panty tie-dye pastel con encaje PINK",
@@ -2398,6 +2417,7 @@
     },
     {
       "id": "pink-red-love-pink-lace-small",
+      "material": {"es": "Pretina de encaje floral y ribetes de encaje en las piernas", "en": "Floral lace waistband and lace leg trim"},
       "underwearStyle": "lace",
       "name": {
         "es": "Panty rojo Love Pink con encaje",
@@ -2466,6 +2486,7 @@
     },
     {
       "id": "pink-zebra-bow-lace-small",
+      "material": {"es": "Frente de punto y espalda de encaje floral", "en": "Knit front and floral lace back"},
       "underwearStyle": "lace",
       "name": {
         "es": "Panty rosa cebra con encaje y lazos",
@@ -2526,6 +2547,8 @@
     },
     {
       "id": "pink-red-dog-lace-cheekster-small",
+      "cut": {"es": "Cheekster", "en": "Cheekster"},
+      "material": {"es": "Paneles delanteros de encaje floral", "en": "Floral lace front panels"},
       "underwearStyle": "lace",
       "name": {
         "es": "Panty cheekster rojo con encaje lateral",
@@ -2594,6 +2617,8 @@
     },
     {
       "id": "pink-purple-love-pink-thong-small",
+      "cut": {"es": "Tanga de tiro extra bajo", "en": "Extra-low-rise thong"},
+      "material": {"es": "Frente de punto y espalda de encaje floral", "en": "Knit front and floral lace back"},
       "underwearStyle": "lace",
       "name": {
         "es": "Tanga morada Love Pink con encaje",
@@ -2654,6 +2679,8 @@
     },
     {
       "id": "pink-coral-too-much-fun-thong-small",
+      "cut": {"es": "Tanga V-string", "en": "V-string"},
+      "material": {"es": "Frente de punto y espalda de encaje floral", "en": "Knit front and floral lace back"},
       "underwearStyle": "lace",
       "name": {
         "es": "Tanga coral Too Much Fun con encaje",
@@ -2714,6 +2741,9 @@
     },
     {
       "id": "pink-multicolor-lace-vstring-small",
+      "sizeDisplay": {"es": "S/P · por confirmar", "en": "S/P · to confirm"},
+      "cut": {"es": "Tanga V-string", "en": "V-string"},
+      "material": {"es": "Frente de punto y espalda de encaje floral", "en": "Knit front and floral lace back"},
       "underwearStyle": "lace",
       "name": {
         "es": "Tanga multicolor con encaje rosa",
@@ -2775,6 +2805,8 @@
     },
     {
       "id": "pink-turquoise-rhinestone-vstring-small",
+      "cut": {"es": "Tanga V-string de tiro extra bajo", "en": "Extra-low-rise V-string"},
+      "material": {"es": "Frente de punto y espalda de encaje floral", "en": "Knit front and floral lace back"},
       "underwearStyle": "lace",
       "name": {
         "es": "Tanga turquesa con encaje y pedrería",
@@ -2835,6 +2867,8 @@
     },
     {
       "id": "pink-peach-floral-lace-thong-small",
+      "cut": {"es": "Tanga de tiro extra bajo", "en": "Extra-low-rise thong"},
+      "material": {"es": "Punto liso con pretina de encaje floral", "en": "Smooth knit with floral lace waistband"},
       "underwearStyle": "lace",
       "name": {
         "es": "Tanga durazno con encaje floral",
@@ -2895,6 +2929,8 @@
     },
     {
       "id": "pink-lilac-white-striped-boyshort-small",
+      "cut": {"es": "Panty clásico", "en": "Brief"},
+      "material": {"es": "Tejido de punto", "en": "Knit fabric"},
       "underwearStyle": "print",
       "name": {
         "es": "Panty a rayas lila y blanco",
@@ -2963,6 +2999,8 @@
     },
     {
       "id": "pink-green-gimme-more-boyshort-xs",
+      "cut": {"es": "Bóxer de tiro bajo", "en": "Low-rise boyshort"},
+      "material": {"es": "Tejido de punto", "en": "Knit fabric"},
       "underwearStyle": "print",
       "name": {
         "es": "Panty bóxer verde «Gimme More»",
@@ -3031,6 +3069,7 @@
     },
     {
       "id": "pink-orange-heather-lace-back-small",
+      "material": {"es": "Frente de punto y espalda de encaje floral", "en": "Knit front and floral lace back"},
       "underwearStyle": "lace",
       "name": {
         "es": "Panty naranja jaspeado con espalda de encaje",
@@ -3099,6 +3138,8 @@
     },
     {
       "id": "pink-black-white-tiedye-hipster-small",
+      "cut": {"es": "Hipster", "en": "Hipster"},
+      "material": {"es": "Cuerpo: 90 % poliamida", "en": "Body: 90% polyamide"},
       "underwearStyle": "print",
       "name": {
         "es": "Panty hipster tie-dye blanco y negro",
@@ -3167,6 +3208,8 @@
     },
     {
       "id": "pink-terracotta-hipster-small",
+      "cut": {"es": "Hipster", "en": "Hipster"},
+      "material": {"es": "Cuerpo: 74 % poliamida", "en": "Body: 74% polyamide"},
       "underwearStyle": "plain",
       "name": {
         "es": "Panty hipster terracota",
@@ -3235,6 +3278,7 @@
     },
     {
       "id": "pink-black-floral-lace-trim-small",
+      "material": {"es": "Pretina de encaje floral y ribetes de encaje en las piernas", "en": "Floral lace waistband and lace leg trim"},
       "underwearStyle": "lace",
       "name": {
         "es": "Panty negro con encaje floral",
@@ -3371,6 +3415,7 @@
     },
     {
       "id": "pink-black-logo-waist-lace-small",
+      "material": {"es": "Encaje floral con pretina elástica", "en": "Floral lace with elastic waistband"},
       "underwearStyle": "lace",
       "name": {
         "es": "Panty negro de encaje con logo PINK",
@@ -3439,6 +3484,7 @@
     },
     {
       "id": "pink-black-floral-waistband-small",
+      "material": {"es": "Cuerpo de tejido liso con pretina de encaje floral", "en": "Smooth fabric body with floral lace waistband"},
       "underwearStyle": "lace",
       "name": {
         "es": "Panty negro con pretina de encaje floral",
@@ -3507,6 +3553,7 @@
     },
     {
       "id": "pink-leopard-bows-cheekster-small",
+      "cut": {"es": "Cheekster", "en": "Cheekster"},
       "underwearStyle": "print",
       "name": {
         "es": "Cheekster leopardo con lazos rosas",
@@ -3575,6 +3622,8 @@
     },
     {
       "id": "vs-pastel-striped-lace-hiphugger-small",
+      "cut": {"es": "Hiphugger de tiro bajo", "en": "Low-rise Hiphugger"},
+      "material": {"es": "Pretina de encaje floral", "en": "Floral lace waistband"},
       "brand": "Victoria’s Secret",
       "underwearStyle": "lace",
       "name": {
@@ -3643,6 +3692,8 @@
     },
     {
       "id": "vs-heather-gray-logo-waist-shortie",
+      "sizeDisplay": {"es": "Por confirmar", "en": "To confirm"},
+      "cut": {"es": "Shortie", "en": "Shortie"},
       "brand": "Victoria’s Secret",
       "underwearStyle": "plain",
       "name": {
@@ -3711,6 +3762,8 @@
     },
     {
       "id": "pink-turquoise-leopard-lace-cheekster-small",
+      "cut": {"es": "Cheekster de tiro extra bajo", "en": "Extra-low-rise Cheekster"},
+      "material": {"es": "Encaje semitransparente de leopardo con ribete de encaje floral", "en": "Semi-sheer leopard-pattern lace with floral lace trim"},
       "brand": "Victoria’s Secret PINK",
       "underwearStyle": "lace",
       "name": {
@@ -3779,6 +3832,7 @@
     },
     {
       "id": "pink-red-love-pink-cheeky-small",
+      "cut": {"es": "Cheeky de tiro bajo", "en": "Low-rise cheeky"},
       "underwearStyle": "print",
       "name": {
         "es": "Panty rojo Love Pink de corte cheeky",
@@ -3847,6 +3901,8 @@
     },
     {
       "id": "vs-mint-lace-waist-hiphugger-small",
+      "cut": {"es": "Hiphugger de tiro bajo", "en": "Low-rise Hiphugger"},
+      "material": {"es": "Cuerpo de tejido liso con pretina de encaje floral", "en": "Smooth fabric body with floral lace waistband"},
       "underwearStyle": "lace",
       "name": {
         "es": "Panty Hiphugger verde menta con pretina de encaje",

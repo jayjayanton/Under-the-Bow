@@ -1,0 +1,258 @@
+/* Underwear collection and product display */
+:is(.underwear-product, [data-page="underwear"]) {
+  --wine: #aa0e52;
+  --wine-dark: #84053e;
+  --blush: #fce8f0;
+  --line: #e9e2e5;
+  --soft: #fcf8fa;
+  --ink: #231a1f;
+  --muted: #665c62;
+}
+
+:is(.underwear-product, [data-page="underwear"]) .site-header {
+  position: relative;
+  isolation: isolate;
+  background: #fff;
+}
+:is(.underwear-product, [data-page="underwear"]) .site-header::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 auto auto;
+  width: min(25rem, 45%);
+  height: min(100%, 6rem);
+  background: url("../assets/under-the-bow-holiday.jpeg") right 72% / 100% auto no-repeat;
+  opacity: .2;
+  mask-image: linear-gradient(to right, transparent, #000 75%);
+  pointer-events: none;
+}
+:is(.underwear-product, [data-page="underwear"]) :is(.header-search, .cart-toggle, .language-toggle) {
+  border-radius: 999px;
+  background-color: white;
+}
+:is(.underwear-product, [data-page="underwear"]) .language-toggle {
+  color: var(--wine);
+  border-color: #d4a7b9;
+}
+@media (min-width: 74rem) {
+  :is(.underwear-product, [data-page="underwear"]) .site-header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) clamp(10rem, 14vw, 12rem) auto minmax(9rem, 13rem) auto minmax(0, 1fr);
+    align-items: center;
+    column-gap: clamp(1rem, 1.65vw, 1.75rem);
+    border-bottom: 1px solid var(--line);
+    min-height: 5.7rem;
+  }
+  :is(.underwear-product, [data-page="underwear"]) .header-main { display: contents; }
+  :is(.underwear-product, [data-page="underwear"]) .header-main > * { grid-row: 1; }
+  :is(.underwear-product, [data-page="underwear"]) .brand { grid-column: 2; width: 100%; }
+  :is(.underwear-product, [data-page="underwear"]) .main-nav { grid-area: 1 / 3; border: 0; }
+  :is(.underwear-product, [data-page="underwear"]) .nav-inner { width: auto; gap: clamp(.2rem, .7vw, .8rem); }
+  :is(.underwear-product, [data-page="underwear"]) .main-nav a { font-size: .875rem; min-height: 2.75rem; }
+  :is(.underwear-product, [data-page="underwear"]) .header-search { grid-column: 4; }
+  :is(.underwear-product, [data-page="underwear"]) .header-utility { grid-column: 5; }
+}
+
+[data-page="underwear"] .underwear-offer {
+  background: #fff5f9;
+  border-color: #efd6e1;
+  border-radius: .65rem;
+}
+[data-page="underwear"] .category-filters button { border-radius: 999px; }
+[data-page="underwear"] .sort-control select { border-radius: .4rem; }
+:is(.underwear-product, [data-page="underwear"]) .underwear-card .product-image {
+  aspect-ratio: 4/3;
+  border: 1px solid var(--line);
+  border-radius: .5rem;
+  background: white;
+}
+:is(.underwear-product, [data-page="underwear"]) .underwear-card .product-image img {
+  padding: .35rem;
+  mix-blend-mode: normal;
+}
+:is(.underwear-product, [data-page="underwear"]) .underwear-card .product-brand { color: var(--wine-dark); }
+:is(.underwear-product, [data-page="underwear"]) .underwear-card-price {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .25rem .6rem;
+}
+:is(.underwear-product, [data-page="underwear"]) .underwear-card-offer {
+  display: inline-block;
+  font-size: .8125rem;
+  font-weight: 600;
+  line-height: 1.35;
+  padding: .25rem .6rem;
+  background: var(--blush);
+  color: var(--wine-dark);
+  border-radius: 999px;
+  text-decoration: none;
+}
+:is(.underwear-product, [data-page="underwear"]) a.underwear-card-offer:hover { text-decoration: underline; }
+:is(.underwear-product, [data-page="underwear"]) .underwear-card .cart-add { border-radius: .4rem; }
+
+.underwear-product .product-main { max-width: 76rem; }
+.underwear-detail {
+  grid-template-columns: minmax(0, 1.03fr) minmax(0, 1fr);
+  gap: clamp(1.5rem, 3.2vw, 3.4rem);
+  align-items: start;
+  margin-top: clamp(1.25rem, 2vw, 2rem);
+}
+.underwear-detail .product-gallery { min-width: 0; }
+.underwear-detail .gallery-stage {
+  aspect-ratio: 1.55;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: .5rem;
+}
+.underwear-detail .gallery-main-image {
+  position: absolute;
+  inset: 0;
+  padding: .3rem;
+  mix-blend-mode: normal;
+}
+.underwear-detail .gallery-button { border-color: #dfd5da; color: var(--ink); width: 2.75rem; height: 2.75rem; }
+.underwear-detail .gallery-button:hover { color: var(--wine); border-color: var(--wine); }
+.underwear-detail .gallery-counter { border-radius: 1rem; bottom: .45rem; right: .5rem; }
+.underwear-detail .gallery-thumbnails {
+  justify-content: center;
+  gap: clamp(.35rem, .8vw, .75rem);
+  padding: .6rem .2rem .3rem;
+}
+.underwear-detail .gallery-thumbnail {
+  flex: 0 1 6.6rem;
+  width: auto;
+  height: auto;
+  min-width: 0;
+  aspect-ratio: 4/3;
+  padding: .18rem;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: .35rem;
+}
+.underwear-detail .gallery-thumbnail img { mix-blend-mode: normal; }
+.underwear-detail .gallery-thumbnail[aria-pressed="true"] {
+  border-color: var(--wine);
+  box-shadow: inset 0 0 0 1px var(--wine);
+}
+.underwear-detail .gallery-caption { padding-top: .25rem; }
+.underwear-detail .gallery-caption a { color: var(--wine-dark); }
+.underwear-detail .detail-info { padding: 0; }
+.underwear-detail .breadcrumbs { padding-top: 0; gap: .4rem; font-size: .8125rem; line-height: 1.45; }
+.underwear-detail .breadcrumbs [aria-current] { color: var(--wine-dark); }
+.underwear-detail .detail-info h1 {
+  font: 700 clamp(1.5rem, 2.45vw, 2.2rem)/1.13 var(--sans);
+  letter-spacing: -.035em;
+  margin: .7rem 0 .45rem;
+  text-wrap: balance;
+}
+.underwear-price-row { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .95rem; margin: 1.05rem 0 .85rem; }
+.underwear-price-row .detail-price {
+  margin: 0;
+  font-size: clamp(1.45rem, 2.2vw, 1.95rem);
+  line-height: 1.12;
+  font-weight: 700;
+  letter-spacing: -.035em;
+  font-variant-numeric: tabular-nums;
+}
+.underwear-price-row .price-unit { letter-spacing: 0; }
+.underwear-bundle {
+  border: 1px solid var(--wine);
+  border-radius: 999px;
+  padding: .5rem .9rem;
+  background: var(--wine);
+  color: white;
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1.3;
+}
+.underwear-bundle:hover { background: var(--wine-dark); }
+.underwear-facts { display: grid; gap: .35rem; margin: 1rem 0 1.3rem; }
+.underwear-facts > div { display: flex; align-items: baseline; gap: .4rem; }
+.underwear-facts dt { display: inline-flex; align-items: center; gap: .55rem; font-weight: 650; }
+.underwear-facts dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.underwear-facts .fact-icon {
+  flex: 0 0 1.6rem;
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: .35rem;
+  display: grid;
+  place-items: center;
+  align-self: center;
+  color: var(--wine);
+  background: var(--blush);
+}
+.underwear-facts .fact-icon svg { width: 1.05rem; height: 1.05rem; }
+.underwear-facts .fact-icon.fact-stock { color: #236248; background: #e9f4ed; }
+
+.underwear-purchase {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: .65rem clamp(.75rem, 2vw, 1.75rem);
+}
+.underwear-purchase .detail-purchase-options,
+.underwear-purchase .detail-actions { margin: 0; }
+.underwear-purchase .detail-actions .button { min-height: 2.95rem; border-radius: .4rem; gap: .6rem; padding-inline: .8rem; }
+.underwear-purchase .detail-actions svg { width: 1.2rem; height: 1.2rem; flex: none; }
+.underwear-purchase .detail-inquiry { border-color: var(--wine); color: var(--wine); background: white; }
+.underwear-purchase .detail-inquiry:hover { background: var(--blush); }
+.underwear-purchase .detail-inquiry[aria-disabled="true"] { color: var(--muted); border-color: var(--line); background: var(--soft); }
+.underwear-quantity { align-items: center; border-radius: .4rem; }
+.underwear-quantity .quantity-step { width: 2.75rem; height: 2.85rem; }
+.underwear-quantity .quantity-step:first-child { border-radius: .4rem 0 0 .4rem; }
+.underwear-quantity .quantity-step:last-child { border-radius: 0 .4rem .4rem 0; }
+.underwear-quantity output { min-width: 1.75rem; text-align: center; font-weight: 700; font-variant-numeric: tabular-nums; }
+
+.underwear-views { margin-top: clamp(1.35rem, 2.5vw, 2.25rem); }
+.underwear-view-grid {
+  display: grid;
+  grid-template-columns: repeat(var(--view-count, 4), minmax(0, 1fr));
+  gap: clamp(.55rem, 1vw, 1rem);
+}
+.underwear-view {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: .55rem;
+  color: var(--ink);
+  background: white;
+  overflow: hidden;
+}
+.underwear-view img { width: 100%; aspect-ratio: 4/3; height: auto; object-fit: contain; }
+.underwear-view span {
+  display: block;
+  width: 100%;
+  padding: .5rem .25rem;
+  margin-top: auto;
+  background: var(--blush);
+  font-size: .875rem;
+  font-weight: 650;
+  line-height: 1.3;
+}
+.underwear-view:hover, .underwear-view[aria-pressed="true"] { border-color: #ba517f; }
+.underwear-notes { margin-top: 1.25rem; }
+.underwear-notes .detail-disclosure { padding: .65rem 0; margin: 0; }
+.underwear-notes .detail-disclosure p { max-width: 82ch; padding-top: .35rem; }
+.underwear-notes .detail-help { margin-top: .65rem; }
+.underwear-product .related-section { padding-top: 2.9rem; }
+
+@media (max-width: 55rem) {
+  .underwear-detail { gap: 1.35rem; }
+  .underwear-purchase { gap: .7rem; }
+  .underwear-detail .gallery-stage { aspect-ratio: 1.28; }
+}
+@media (max-width: 45rem) {
+  .underwear-detail { grid-template-columns: minmax(0, 1fr); gap: 1.3rem; }
+  .underwear-detail .gallery-stage { aspect-ratio: 1.5; }
+  .underwear-detail .gallery-thumbnail { flex-basis: 5.2rem; }
+  .underwear-detail .detail-info h1 { font-size: clamp(1.55rem, 5.5vw, 1.95rem); }
+  .underwear-view-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .underwear-views { margin-top: 1.5rem; }
+}
+@media (max-width: 23rem) {
+  .underwear-purchase { grid-template-columns: minmax(0, 1fr); }
+  .underwear-detail .gallery-button { width: 2.5rem; height: 2.5rem; }
+}

@@ -149,7 +149,8 @@
         const brand = localized(product.brand, language);
         const fullName = brand && !name.toLocaleLowerCase().includes(brand.toLocaleLowerCase()) ? brand + ' · ' + name : name;
         const details = [fullName];
-        if (product.size) details.push((spanish ? 'Talla: ' : 'Size: ') + product.size);
+        const sizeLabel = localized(product.sizeDisplay, language) || product.size;
+        if (sizeLabel) details.push((spanish ? 'Talla: ' : 'Size: ') + sizeLabel);
         const color = localized(product.color, language);
         if (color) details.push((spanish ? 'Color: ' : 'Color: ') + color);
         if (line.variant) {

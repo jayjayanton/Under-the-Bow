@@ -72,6 +72,9 @@ body.has-whatsapp .site-footer { padding-bottom: calc(84px + env(safe-area-inset
 .cart-quantity button:disabled { color: #807873; background: #faf9f8; }
 .cart-quantity input { width: 42px; min-width: 0; padding: 8px 2px; text-align: center; font-size: 1rem; font-variant-numeric: tabular-nums; border: 0; border-inline: 1px solid var(--line); border-radius: 0; background: #fff; appearance: textfield; -moz-appearance: textfield; }
 .cart-quantity input::-webkit-inner-spin-button, .cart-quantity input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+.underwear-quantity { border-radius: 8px; }
+.underwear-quantity .quantity-step { border-radius: inherit; }
+.underwear-quantity output { display: grid; place-items: center; min-width: 2rem; padding-inline: 4px; font-size: 1rem; font-variant-numeric: tabular-nums; }
 .cart-quantity :focus-visible { position: relative; z-index: 1; outline-offset: 1px; }
 .cart-remove { min-height: 44px; min-width: 44px; padding: 8px 6px; border: 0; background: transparent; font-size: .875rem; color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
 .cart-remove:hover { color: var(--wine); }
