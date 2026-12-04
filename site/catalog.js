@@ -2846,8 +2846,8 @@
         "en": "Peach and cream"
       },
       "description": {
-        "es": "Tanga de tiro extra bajo con panel delantero de punto liso durazno y pretina ancha de encaje floral semitransparente con detalles claros. Espalda de encaje con tira central estrecha y pequeña etiqueta PINK. Desde atrás se aprecia también el panel delantero a ambos lados de la tira central. Talla S/P según etiqueta original. Fabricada en India. Composición exacta de fibras no confirmada.",
-        "en": "Extra-low-rise thong with smooth peach knit front and wide sheer floral lace waistband with pale accents. Lace back with narrow center strap and small PINK tab. From the back, the front panel is also visible on both sides of the central strap. Original label size S/P. Made in India. Exact fiber composition unconfirmed."
+        "es": "Tanga de tiro extra bajo con panel delantero de punto liso durazno y pretina ancha de encaje floral semitransparente con detalles claros. Pretina de encaje continua en la espalda, con pequeña etiqueta PINK vertical y tira central estrecha que comienza debajo del encaje. Desde atrás se aprecia también el panel delantero a ambos lados de la tira central. Talla S/P según etiqueta original. Fabricada en India. Composición exacta de fibras no confirmada.",
+        "en": "Extra-low-rise thong with smooth peach knit front and wide sheer floral lace waistband with pale accents. Continuous lace waistband at the back, with a small vertical PINK tab and narrow center strap beginning beneath the lace. From the back, the front panel is also visible on both sides of the central strap. Original label size S/P. Made in India. Exact fiber composition unconfirmed."
       },
       "brand": "Victoria’s Secret PINK",
       "department": "women",
@@ -2868,8 +2868,8 @@
       },
       "images": [
         {
-          "src": "assets/products/underwear-dec04-review/pink-peach-floral-lace-thong-small/collage-construction-fix.jpg",
-          "full": "assets/products/underwear-dec04-review/pink-peach-floral-lace-thong-small/collage-construction-fix.jpg",
+          "src": "assets/products/underwear-dec04-review/pink-peach-floral-lace-thong-small/collage-lace-vertical-v2.jpg",
+          "full": "assets/products/underwear-dec04-review/pink-peach-floral-lace-thong-small/collage-lace-vertical-v2.jpg",
           "label": {
             "es": "Collage",
             "en": "Collage"
@@ -2884,8 +2884,8 @@
           }
         },
         {
-          "src": "assets/products/underwear-dec04-review/pink-peach-floral-lace-thong-small/back-construction-fix.jpg",
-          "full": "assets/products/underwear-dec04-review/pink-peach-floral-lace-thong-small/back-construction-fix.jpg",
+          "src": "assets/products/underwear-dec04-review/pink-peach-floral-lace-thong-small/back-lace-vertical-v2.jpg",
+          "full": "assets/products/underwear-dec04-review/pink-peach-floral-lace-thong-small/back-lace-vertical-v2.jpg",
           "label": {
             "es": "Espalda ilustrativa",
             "en": "Illustrative back"
