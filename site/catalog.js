@@ -2825,7 +2825,7 @@
     const evidence = original.filter(image => !visible.some(v => key(v) === key(image)));
     const galleryIndexFor = index => Math.max(0,visible.findIndex(image => key(image) === key(original[index] || original[product.primaryImageIndex] || original[0])));
     const primary = galleryIndexFor(product.primaryImageIndex);
-    return {...product, galleryImages: visible.map(image => studioDisplayImage(frameDetail(product, image))), galleryEvidence: evidence.map(studioDisplayImage), galleryPrimaryIndex: primary,
+    return {...product, images: original.map(studioDisplayImage), galleryImages: visible.map(image => studioDisplayImage(frameDetail(product, image))), galleryEvidence: evidence.map(studioDisplayImage), galleryPrimaryIndex: primary,
       galleryVariantIndices: Object.fromEntries((product.variants || []).map(v => [v.id, galleryIndexFor(v.imageIndex ?? product.primaryImageIndex)]))};
   }
 
