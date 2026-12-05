@@ -575,8 +575,8 @@
           "src": "assets/products/gallery-details/victorias-secret-new-york-heart-cardholder/detail-1.webp",
           "full": "assets/products/gallery-details/victorias-secret-new-york-heart-cardholder/detail-1.webp",
           "label": {
-            "es": "Etiqueta · recorte del collage",
-            "en": "Label · collage crop"
+            "es": "Etiqueta original",
+            "en": "Original tag"
           },
           "crop": {
             "source": "assets/products/accessories/vs_pink_cardholder_collage.webp",
@@ -1487,14 +1487,6 @@
     "aeropostale-athletic-cream-brown-tote": {
       "extra": [
         {
-          "src": "assets/products/accessories/aero-athletic/back.webp",
-          "full": "assets/products/accessories/aero-athletic/back.webp",
-          "label": {
-            "es": "Vista posterior",
-            "en": "Back view"
-          }
-        },
-        {
           "src": "assets/products/accessories/aero-athletic/detail.webp",
           "full": "assets/products/accessories/aero-athletic/detail.webp",
           "label": {
@@ -1518,8 +1510,8 @@
           "src": "assets/products/accessories/pink-beach/back.webp",
           "full": "assets/products/accessories/pink-beach/back.webp",
           "label": {
-            "es": "Vista posterior",
-            "en": "Back view"
+            "es": "Estampado del bolso · foto original",
+            "en": "Printed panel · original photo"
           }
         },
         {
@@ -2760,6 +2752,57 @@
     return {...image, src, full: src, frameSource: image.src, frame};
   }
 
+  // Display approved studio versions everywhere the gallery supplies a customer photo.
+  const studioDisplayPhotos = new Map([
+    ["assets/products/accessories/vs_pink_cardholder_front.webp", "assets/products/studio-display/accessories/vs_pink_cardholder_front.webp"],
+    ["assets/products/accessories/vs_pink_cardholder_back.webp", "assets/products/studio-display/accessories/vs_pink_cardholder_back.webp"],
+    ["assets/products/gallery-details/victorias-secret-new-york-heart-cardholder/detail-1.webp", "assets/products/studio-display/gallery-details/victorias-secret-new-york-heart-cardholder/detail-1.webp"],
+    ["assets/products/gallery-details/ann-taylor-plum-top/detail-1.webp", "assets/products/studio-display/gallery-details/ann-taylor-plum-top/detail-1.webp"],
+    ["assets/products/gallery-details/victorias-secret-white-lace-underwear/detail-1.webp", "assets/products/studio-display/gallery-details/victorias-secret-white-lace-underwear/detail-1.webp"],
+    ["assets/products/gallery-details/victorias-secret-heart-print-underwear/detail-1.webp", "assets/products/studio-display/gallery-details/victorias-secret-heart-print-underwear/detail-1.webp"],
+    ["assets/products/gallery-details/pink-do-you-girl-rose-small/detail-1.webp", "assets/products/studio-display/gallery-details/pink-do-you-girl-rose-small/detail-1.webp"],
+    ["assets/products/clothes/bebe_leopard_side_zip_skirt_S_view1.webp", "assets/products/studio-display/clothes/bebe_leopard_side_zip_skirt_S_view1.webp"],
+    ["assets/products/clothes/bebe_leopard_side_zip_skirt_S_view2.webp", "assets/products/studio-display/clothes/bebe_leopard_side_zip_skirt_S_view2.webp"],
+    ["assets/products/clothes/bebe_abstract_print_skirt_M_view1.webp", "assets/products/studio-display/clothes/bebe_abstract_print_skirt_M_view1.webp"],
+    ["assets/products/clothes/bebe_abstract_print_skirt_M_view2.webp", "assets/products/studio-display/clothes/bebe_abstract_print_skirt_M_view2.webp"],
+    ["assets/products/accessories/pink-beach/back.webp", "assets/products/studio-display/accessories/pink-beach/back.webp"],
+    ["assets/products/accessories/pink-leopard/back.webp", "assets/products/studio-display/accessories/pink-leopard/back.webp"],
+    ["assets/products/clothes/ann-petite-blue-tab-blouse/collage.webp", "assets/products/studio-display/clothes/ann-petite-blue-tab-blouse/collage.webp"],
+    ["assets/products/clothes/jones-collection-fuchsia-draped-top/collage.webp", "assets/products/studio-display/clothes/jones-collection-fuchsia-draped-top/collage.webp"],
+    ["assets/products/clothes/nyco-knit-cuff-blouse/collage.webp", "assets/products/studio-display/clothes/nyco-knit-cuff-blouse/collage.webp"],
+    ["assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_collage.webp", "assets/products/studio-display/clothes/bcx_black_pinstripe_flared_trousers_3_collage.webp"],
+    ["assets/products/clothes/decree_floral_bikini_red_brown_S_collage.webp", "assets/products/studio-display/clothes/decree_floral_bikini_red_brown_S_collage.webp"],
+    ["assets/products/clothes/old_navy_string_bikini_brown_XS_collage.webp", "assets/products/studio-display/clothes/old_navy_string_bikini_brown_XS_collage.webp"],
+    ["assets/products/clothes/american_eagle_striped_racerback_coral_gray_S_collage.webp", "assets/products/studio-display/clothes/american_eagle_striped_racerback_coral_gray_S_collage.webp"],
+    ["assets/products/clothes/southpole_lace_up_top_red_L_collage.webp", "assets/products/studio-display/clothes/southpole_lace_up_top_red_L_collage.webp"],
+    ["assets/products/beauty/lancome-makeup-set/collage.webp", "assets/products/studio-display/beauty/lancome-makeup-set/collage.webp"],
+    ["assets/products/beauty/lancome-juicy-tubes/collage.webp", "assets/products/studio-display/beauty/lancome-juicy-tubes/collage.webp"],
+    ["assets/products/beauty/lancome-color-design/trio.webp", "assets/products/studio-display/beauty/lancome-color-design/trio.webp"],
+    ["assets/products/kids/carters-whale-2way-zip-sleeper-9m/collage.webp", "assets/products/studio-display/kids/carters-whale-2way-zip-sleeper-9m/collage.webp"],
+    ["assets/products/clothes/ann-taylor-plum-top/collage.webp", "assets/products/studio-display/clothes/ann-taylor-plum-top/collage.webp"],
+    ["assets/products/accessories/vs_pink_cardholder_collage.webp", "assets/products/studio-display/accessories/vs_pink_cardholder_collage.webp"],
+    ["assets/products/clothes/victorias_secret_heart_print_underwear_blush_M_collage.webp", "assets/products/studio-display/clothes/victorias_secret_heart_print_underwear_blush_M_collage.webp"],
+    ["assets/products/clothes/jones-new-york-signature-black-white/collage.webp", "assets/products/studio-display/clothes/jones-new-york-signature-black-white/collage.webp"],
+    ["assets/products/clothes/2b_bebe_slashed_back_top_red_L_collage.webp", "assets/products/studio-display/clothes/2b_bebe_slashed_back_top_red_L_collage.webp"],
+    ["assets/products/clothes/2b_bebe_slashed_back_top_white_L_collage.webp", "assets/products/studio-display/clothes/2b_bebe_slashed_back_top_white_L_collage.webp"],
+    ["assets/products/clothes/2b_bebe_studded_cutout_top_white_S_collage.webp", "assets/products/studio-display/clothes/2b_bebe_studded_cutout_top_white_S_collage.webp"],
+    ["assets/products/clothes/2b_bebe_studded_cutout_top_black_M_collage.webp", "assets/products/studio-display/clothes/2b_bebe_studded_cutout_top_black_M_collage.webp"],
+    ["assets/products/clothes/papaya_peplum_top_coral_red_S_collage.webp", "assets/products/studio-display/clothes/papaya_peplum_top_coral_red_S_collage.webp"],
+    ["assets/products/clothes/xoxo_animal_print_top_red_black_M_collage.webp", "assets/products/studio-display/clothes/xoxo_animal_print_top_red_black_M_collage.webp"],
+    ["assets/products/clothes/kirkland_signature_gingham_shirt_navy_white_16_5_34_collage.webp", "assets/products/studio-display/clothes/kirkland_signature_gingham_shirt_navy_white_16_5_34_collage.webp"],
+    ["assets/products/clothes/van_heusen_windowpane_shirt_blue_M_collage.webp", "assets/products/studio-display/clothes/van_heusen_windowpane_shirt_blue_M_collage.webp"],
+    ["assets/products/underwear-dec03-batch2/vs-mauve-floral-lace-small/collage.webp", "assets/products/studio-display/underwear-dec03-batch2/vs-mauve-floral-lace-small/collage.webp"],
+    ["assets/products/clothes/victorias_secret_lace_trim_underwear_white_M_collage.webp", "assets/products/studio-display/clothes/victorias_secret_lace_trim_underwear_white_M_collage.webp"],
+    ["assets/products/underwear-dec04-new/pink-do-you-girl-rose-small/collage.svg", "assets/products/studio-display/underwear-dec04-new/pink-do-you-girl-rose-small/collage.svg"],
+  ]);
+  function studioDisplayImage(image) {
+    const src = studioDisplayPhotos.get(image.src.split('?')[0]);
+    const full = studioDisplayPhotos.get(image.full.split('?')[0]);
+    if (!src && !full) return image;
+    const {crop, frame, frameSource, ...view} = image;
+    return {...view, src: src || image.src, full: full || image.full};
+  }
+
   function withRetailGallery(product) {
     const original = product.images;
     const baseCount = product.galleryViewCount ?? original.length;
@@ -2782,7 +2825,7 @@
     const evidence = original.filter(image => !visible.some(v => key(v) === key(image)));
     const galleryIndexFor = index => Math.max(0,visible.findIndex(image => key(image) === key(original[index] || original[product.primaryImageIndex] || original[0])));
     const primary = galleryIndexFor(product.primaryImageIndex);
-    return {...product, galleryImages: visible.map(image => frameDetail(product, image)), galleryEvidence: evidence, galleryPrimaryIndex: primary,
+    return {...product, galleryImages: visible.map(image => studioDisplayImage(frameDetail(product, image))), galleryEvidence: evidence.map(studioDisplayImage), galleryPrimaryIndex: primary,
       galleryVariantIndices: Object.fromEntries((product.variants || []).map(v => [v.id, galleryIndexFor(v.imageIndex ?? product.primaryImageIndex)]))};
   }
 
