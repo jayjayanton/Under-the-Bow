@@ -2703,6 +2703,63 @@
       ]
     }
   };
+  // Source-specific frames keep label lettering and garment details in their original pixels.
+  const studioFrames = {
+    "assets/products/clothes/ann-petite-blue-tab-blouse/detail.webp": ["polygon", 138, 178, [[13, 98], [48, 60], [67, 71], [46, 123], [25, 145], [9, 121]]],
+    "assets/products/clothes/jones-collection-fuchsia-draped-top/neckline-detail.webp": ["polygon", 215, 104, [[19, 13], [146, 13], [159, 24], [191, 25], [206, 97], [10, 97]]],
+    "assets/products/clothes/nyco-knit-cuff-blouse/cuff-detail.webp": ["polygon", 95, 178, [[21, 37], [71, 37], [75, 113], [78, 154], [38, 165], [15, 156]]],
+    "assets/products/gallery-details/jones-new-york-signature-black-white/detail-1.webp": ["polygon", 180, 178, [[23, 43], [163, 47], [165, 99], [115, 101], [107, 141], [76, 139], [79, 99], [22, 94]]],
+    "assets/products/clothes/bcx_black_pinstripe_flared_trousers_3_label.jpeg": ["polygon", 133, 178, [[29, 85], [107, 91], [102, 145], [31, 138]]],
+    "assets/products/clothes/bebe_leopard_side_zip_skirt_S_label.webp": ["polygon", 133, 178, [[23, 86], [117, 91], [115, 134], [23, 132]]],
+    "assets/products/clothes/bebe_abstract_print_skirt_M_label.webp": ["polygon", 133, 178, [[48, 82], [85, 82], [85, 130], [48, 130]]],
+    "assets/products/source-details/decree-bikini-original-label-upright.png": ["polygon", 178, 178, [[38, 80], [137, 67], [145, 106], [48, 122]]],
+    "assets/products/source-details/old-navy-brown-bikini-original-label.png": ["polygon", 178, 178, [[80, 17], [139, 48], [129, 62], [119, 75], [70, 164], [17, 116], [73, 39]]],
+    "assets/products/source-details/american-eagle-racerback-label.png": ["polygon", 178, 178, [[19, 48], [159, 47], [159, 98], [111, 99], [109, 133], [67, 131], [64, 102], [21, 94]]],
+    "assets/products/source-details/southpole-original-chest-print.png": ["polygon", 215, 157, [[20, 35], [70, 12], [154, 11], [197, 38], [199, 117], [17, 114]]],
+    "assets/products/gallery-details/bebe-red-slashed-back-top/detail-2.webp": ["polygon", 85, 133, [[8, 9], [78, 12], [76, 80], [56, 82], [53, 123], [18, 121], [18, 86], [4, 84]]],
+    "assets/products/gallery-details/bebe-white-slashed-back-top/detail-2.webp": ["polygon", 96, 133, [[14, 11], [82, 5], [85, 73], [68, 77], [69, 120], [34, 124], [31, 80], [12, 83]]],
+    "assets/products/gallery-details/bebe-white-studded-cutout-top/detail-2.webp": ["polygon", 98, 133, [[10, 17], [80, 12], [82, 79], [62, 80], [62, 121], [29, 120], [27, 81], [12, 81]]],
+    "assets/products/gallery-details/bebe-black-studded-cutout-top/detail-2.webp": ["polygon", 98, 133, [[10, 16], [79, 11], [80, 77], [65, 80], [68, 111], [31, 117], [29, 81], [14, 82]]],
+    "assets/products/gallery-details/papaya-peplum-top/detail-1.webp": ["polygon", 215, 92, [[8, 12], [65, 33], [119, 48], [201, 29], [201, 58], [120, 78], [61, 64], [8, 38]]],
+    "assets/products/gallery-details/xoxo-animal-print-top/detail-1.webp": ["polygon", 175, 153, [[7, 25], [158, 37], [156, 71], [94, 70], [84, 129], [53, 125], [53, 70], [8, 64]]],
+    "assets/products/gallery-details/kirkland-gingham-dress-shirt/detail-2.webp": ["polygon", 167, 133, [[9, 11], [144, 12], [152, 120], [10, 119]]],
+    "assets/products/gallery-details/van-heusen-windowpane-dress-shirt/detail-2.webp": ["polygon", 120, 133, [[26, 28], [107, 28], [107, 61], [82, 61], [77, 110], [68, 110], [50, 65], [40, 61]]],
+    "assets/products/beauty/lancome-makeup-set/original.webp": ["polygon", 192, 178, [[16, 19], [82, 16], [143, 17], [179, 21], [177, 33], [169, 48], [155, 61], [141, 64], [156, 69], [162, 99], [162, 147], [160, 150], [97, 156], [37, 149], [34, 141], [35, 107], [42, 69], [54, 64], [43, 60], [28, 46], [18, 30]]],
+    "assets/products/beauty/lancome-juicy-tubes/bolole-label.webp": ["polygon", 69, 178, [[11, 23], [61, 24], [55, 166], [15, 166]]],
+    "assets/products/beauty/lancome-juicy-tubes/hallucination-label.webp": ["polygon", 71, 178, [[10, 25], [61, 25], [56, 168], [15, 168]]],
+    "assets/products/beauty/lancome-color-design/debut-label.webp": ["ellipse", 178, 178, [[19, 26], [155, 160]]],
+    "assets/products/beauty/lancome-color-design/sugared-maple-label.webp": ["ellipse", 178, 178, [[21, 22], [153, 155]]],
+    "assets/products/beauty/lancome-color-design/visionary-label.webp": ["ellipse", 178, 178, [[23, 25], [154, 154]]],
+    "assets/products/kids/carters-whale-2way-zip-sleeper-9m/zip-detail.webp": ["polygon", 142, 178, [[28, 31], [111, 31], [111, 149], [28, 149]]],
+    "assets/products/kids/carters-whale-2way-zip-sleeper-9m/label.webp": ["polygon", 142, 178, [[17, 65], [75, 67], [80, 75], [68, 108], [17, 109]]],
+    "assets/products/kids/gerber-white-onesie-3-6m/label.webp": ["polygon", 142, 178, [[29, 63], [65, 63], [76, 81], [68, 100], [27, 99]]],
+    "assets/products/accessories/aeropostale-canvas-totes/verde-detail.webp": ["polygon", 141, 178, [[39, 87], [93, 82], [103, 122], [43, 134]]],
+    "assets/products/accessories/aeropostale-canvas-totes/amarillo-detail.webp": ["polygon", 141, 178, [[43, 75], [99, 76], [96, 106], [43, 106]]],
+    "assets/products/accessories/aeropostale-canvas-totes/gris-detail.webp": ["polygon", 141, 178, [[31, 84], [95, 87], [92, 115], [31, 115]]],
+    "assets/products/accessories/pink-leopard/detail.webp": ["polygon", 160, 178, [[44, 48], [113, 49], [112, 118], [44, 119]]],
+    "assets/products/accessories/aero-athletic/label.webp": ["polygon", 160, 178, [[32, 78], [101, 73], [105, 111], [33, 122]]],
+    "assets/products/accessories/pink-beach/detail.webp": ["polygon", 160, 178, [[51, 56], [110, 56], [110, 120], [51, 120]]],
+    "assets/products/clothes/underwear-new-small/vs-navy-small/label.webp": ["polygon", 215, 161, [[36, 39], [76, 37], [112, 60], [112, 90], [79, 97], [34, 80]]],
+    "assets/products/clothes/underwear-new-small/vs-purple-lace-small/label.webp": ["polygon", 215, 161, [[95, 45], [111, 46], [101, 102], [83, 99]]],
+    "assets/products/clothes/underwear-new-small/pink-selfie-love-small/label.webp": ["polygon", 215, 161, [[14, 59], [197, 53], [198, 115], [14, 116]]],
+    "assets/products/underwear-dec03-batch2/vs-raspberry-shortie-medium/reference-label.webp": ["polygon", 215, 161, [[12, 31], [124, 30], [123, 96], [12, 96]]],
+    "assets/products/underwear-dec03-batch2/vs-mauve-floral-lace-small/reference-label.webp": ["polygon", 215, 161, [[71, 37], [85, 40], [57, 109], [38, 101], [67, 37], [73, 39], [72, 30], [94, 29], [103, 112], [82, 117]]],
+    "assets/products/gallery-details/vs-mauve-floral-lace-small/detail-1.webp": ["polygon", 160, 125, [[6, 34], [150, 36], [150, 102], [6, 102]]],
+    "assets/products/underwear-dec03-batch2/pink-powder-blue-lace-hipster-small/reference-label.webp": ["polygon", 215, 161, [[55, 36], [154, 32], [196, 44], [202, 89], [56, 89]]],
+    "assets/products/underwear-dec03-batch3/pink-blush-dog-cheekster-small/reference-label.webp": ["polygon", 133, 178, [[29, 29], [94, 29], [107, 122], [27, 125]]],
+    "assets/products/underwear-dec03-batch3/pink-cocoa-gold-stars-lace-small/reference-label.webp": ["polygon", 133, 178, [[41, 77], [89, 78], [88, 117], [40, 116]]],
+    "assets/products/underwear-dec03-batch3/pink-pastel-tie-dye-lace-small/reference-label.webp": ["polygon", 133, 178, [[17, 83], [75, 68], [75, 118], [17, 125]]],
+    "assets/products/underwear-dec03-batch4/pink-red-love-pink-lace-small/reference-label.webp": ["polygon", 133, 178, [[9, 90], [119, 90], [119, 150], [9, 150]]],
+    "assets/products/underwear-dec03-batch4/pink-red-dog-lace-cheekster-small/reference-label.webp": ["polygon", 133, 178, [[37, 7], [63, 7], [53, 122], [23, 122]]],
+  };
+  function frameDetail(product, image) {
+    const frame = studioFrames[image.src];
+    if (!frame) return image;
+    const filename = image.src.split('/').pop().replace(/\.[^.]+$/, '.webp');
+    const src = `assets/products/studio-details/${product.id}/${filename}`;
+    return {...image, src, full: src, frameSource: image.src, frame};
+  }
+
   function withRetailGallery(product) {
     const original = product.images;
     const baseCount = product.galleryViewCount ?? original.length;
@@ -2725,7 +2782,7 @@
     const evidence = original.filter(image => !visible.some(v => key(v) === key(image)));
     const galleryIndexFor = index => Math.max(0,visible.findIndex(image => key(image) === key(original[index] || original[product.primaryImageIndex] || original[0])));
     const primary = galleryIndexFor(product.primaryImageIndex);
-    return {...product, galleryImages: visible, galleryEvidence: evidence, galleryPrimaryIndex: primary,
+    return {...product, galleryImages: visible.map(image => frameDetail(product, image)), galleryEvidence: evidence, galleryPrimaryIndex: primary,
       galleryVariantIndices: Object.fromEntries((product.variants || []).map(v => [v.id, galleryIndexFor(v.imageIndex ?? product.primaryImageIndex)]))};
   }
 

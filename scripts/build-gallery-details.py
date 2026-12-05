@@ -6,7 +6,7 @@ import json
 import re
 import subprocess
 from pathlib import Path
-from PIL import Image, ImageOps
+from PIL import Image, ImageDraw, ImageOps
 
 ROOT = Path(__file__).resolve().parents[1]
 catalogue = json.loads(subprocess.check_output(
@@ -19,7 +19,7 @@ for product in catalogue:
         spec = view.get("crop")
         if not spec:
             continue
-        dest = ROOT / view["src"]
+        dest = ROOT / view.get("frameSource", view["src"])
         if dest in seen:
             raise ValueError(f"Duplicate detail output: {dest}")
         seen.add(dest)
@@ -46,6 +46,30 @@ for product in catalogue:
             dest.parent.mkdir(parents=True,exist_ok=True)
             im.save(dest,"WEBP",quality=90,method=6)
         count += 1
+# Render the selected photographic regions on white for thumbnails and enlarged views.
+for product in catalogue:
+    for view in product["galleryImages"]:
+        if "frame" not in view:
+            continue
+        source = ROOT / view["frameSource"]
+        dest = ROOT / view["src"]
+        kind, reference_width, reference_height, outline = view["frame"]
+        with Image.open(source) as original:
+            photo = original.convert("RGB")
+        points = [(round(x * photo.width / reference_width), round(y * photo.height / reference_height)) for x, y in outline]
+        mask = Image.new("L", photo.size, 0)
+        draw = ImageDraw.Draw(mask)
+        if kind == "ellipse":
+            draw.ellipse(points, fill=255)
+        else:
+            draw.polygon(points, fill=255)
+        bounds = mask.getbbox()
+        cropped = Image.composite(photo, Image.new("RGB", photo.size, "white"), mask).crop(bounds)
+        margin = max(3, round(max(cropped.size) * 0.06))
+        studio = ImageOps.expand(cropped, border=margin, fill="white")
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        studio.save(dest, "WEBP", quality=94, method=6)
+
 print(f"Built {count} standalone detail photographs.")
 for product in catalogue:
     for view in product["galleryImages"] + product["galleryEvidence"]:
