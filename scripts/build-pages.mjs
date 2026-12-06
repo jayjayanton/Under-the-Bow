@@ -20,7 +20,7 @@ const nav = page => [
 
 function header(page) {
   return `<a class="skip-link" href="#main" data-i18n="skip">Ir al contenido</a>
-  <div class="announcement"><span data-i18n="announcement">Pequeños detalles, grandes regalos.</span><span class="announcement-location">Quito, Ecuador</span></div>
+  <div class="announcement"><span data-i18n="announcement">Trajimos toda la colección de EE. UU. Ya está en Ecuador, empacada y lista para enviar.</span></div>
   <header class="site-header">
     <div class="header-main wrap">
       <a class="brand" href="./" aria-label="Under the Bow — Inicio"><img src="assets/under-the-bow-logo.png" alt="Under the Bow — The Holiday Gift Shop" width="2172" height="724" fetchpriority="high"></a>
@@ -79,7 +79,7 @@ const pages = [
 
 for (const [filename, page, title, description, content] of pages) {
   const html = `<!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#711d2b"><meta name="description" content="${description}"><title>${title} | Under the Bow</title><link rel="stylesheet" href="site/storefront.css?v=${version}"><link rel="stylesheet" href="site/cart.css?v=${version}">${page === 'product' || page === 'underwear' ? `<link rel="stylesheet" href="site/underwear.css?v=${version}">` : ''}<script src="site/catalog.js?v=${version}" defer></script><script src="site/cart-model.js?v=${version}" defer></script><script src="site/storefront.js?v=${version}" defer></script></head>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#711d2b"><meta name="description" content="${description}"><title>${title} | Under the Bow</title><link rel="stylesheet" href="site/storefront.css?v=${version}"><link rel="stylesheet" href="site/cart.css?v=${version}">${page === 'product' || page === 'underwear' ? `<link rel="stylesheet" href="site/underwear.css?v=${version}">` : ''}<script src="site/catalog.js?v=${version}" defer></script><script src="site/cart-model.js?v=${version}" defer></script><script src="site/storefront.js?v=20261206-local-stock" defer></script></head>
 <body data-page="${page}">${header(page)}${content}<noscript><div class="wrap no-script">Activa JavaScript para ver los productos, sus fotografías y los detalles de compra. / Enable JavaScript to browse products and purchase details.</div></noscript>${footer()}</body></html>\n`;
   writeFileSync(resolve(root, filename), html);
 }
