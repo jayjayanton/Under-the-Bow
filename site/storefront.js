@@ -148,8 +148,28 @@
   const cartStorageKey = 'under-the-bow-cart-v1';
   let cart = [];
   let cartStorageAvailable = true;
-  try { cart = cartModel.sanitize(JSON.parse(localStorage.getItem(cartStorageKey) || '[]')); }
-  catch (_) { cartStorageAvailable = false; }
+  const activityKey = cartStorageKey + '-last-active';
+  const idleLimit = 30 * 60 * 1000;
+  let lastActivity = Date.now();
+  let idleTimer;
+
+  function storedActivity() {
+    try { return Number(localStorage.getItem(activityKey)) || 0; }
+    catch (_) { return lastActivity; }
+  }
+
+  function readCart() {
+    try { return cartModel.sanitize(JSON.parse(localStorage.getItem(cartStorageKey) || '[]')); }
+    catch (_) { return []; }
+  }
+
+  function clearStoredCart() {
+    try { localStorage.removeItem(cartStorageKey); } catch (_) {}
+  }
+
+  const previousActivity = storedActivity();
+  if (previousActivity > 0 && Date.now() - previousActivity < idleLimit) cart = readCart();
+  else clearStoredCart();
   let activeInquiry = null;
   let cartNoticeTimer;
   let productVariant = selectedVariantFromURL();
@@ -511,9 +531,54 @@
       const button = event.target.closest('[data-add-to-cart]');
       if (button && !button.disabled) addToCart(button.dataset.addToCart, button.dataset.variantId || '');
     });
+    function refreshCart() {
+      syncCartControls();
+      syncProductSelection();
+      if (dialog.open) renderCartDialog();
+    }
+
+    function checkIdle() {
+      const deadline = Math.max(lastActivity, storedActivity()) + idleLimit;
+      clearTimeout(idleTimer);
+      if (Date.now() < deadline) {
+        idleTimer = setTimeout(checkIdle, deadline - Date.now());
+        return;
+      }
+      idleTimer = undefined;
+      clearStoredCart();
+      cart = [];
+      activeInquiry = null;
+      productQuantity = 1;
+      document.querySelectorAll('dialog[open]').forEach(openDialog => openDialog.close());
+      refreshCart();
+    }
+
+    function recordActivity() {
+      if (document.hidden) return;
+      const now = Date.now();
+      if (now - lastActivity >= idleLimit) checkIdle();
+      lastActivity = now;
+      try { localStorage.setItem(activityKey, String(now)); } catch (_) {}
+      if (!idleTimer) idleTimer = setTimeout(checkIdle, idleLimit);
+    }
+
+    function resumeVisit() {
+      if (document.hidden) return;
+      checkIdle();
+      if (cartStorageAvailable) cart = readCart();
+      recordActivity();
+      refreshCart();
+    }
+
+    ['pointerdown', 'keydown', 'click', 'touchmove', 'wheel'].forEach(type => {
+      document.addEventListener(type, recordActivity, {capture: true, passive: true});
+    });
+    document.addEventListener('visibilitychange', resumeVisit);
+    window.addEventListener('pageshow', resumeVisit);
+    recordActivity();
     window.addEventListener('storage', event => {
       if (event.key !== cartStorageKey && event.key !== null) return;
-      try { cart = cartModel.sanitize(JSON.parse(event.newValue || '[]')); } catch (_) {cart = [];}
+      cart = readCart();
       activeInquiry = {kind: 'cart', lines: cart};
       syncCartControls(); syncProductSelection();
       if (dialog.open) renderCartDialog();
