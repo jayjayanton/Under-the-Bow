@@ -308,9 +308,10 @@
     const summary = cartModel.summarize(cart);
     if ($('#cart-count')) $('#cart-count').textContent = summary.quantity;
     $('#cart-toggle')?.setAttribute('aria-label', `${t('openCart')} (${summary.quantity})`);
+    const quantities = new Map(summary.lines.map(line => [line.key, line.quantity]));
     document.querySelectorAll('[data-add-to-cart]').forEach(button => {
       const resolved = cartModel.resolve({productId: button.dataset.addToCart, variantId: button.dataset.variantId || ''});
-      const count = cart.find(line => cartModel.key(line.productId, line.variantId) === resolved?.key)?.quantity || 0;
+      const count = quantities.get(resolved?.key) || 0;
       const available = resolved?.available || 0;
       button.disabled = !available || count >= available;
       button.textContent = t(!available ? 'soldOut' : count >= available ? 'inCart' : 'addCart');
@@ -633,11 +634,12 @@
     $('#site-search').focus();
   }
 
-  function matchesSearch(product) {
+  function matchesSearch(product, terms) {
+    if (!terms.length) return true;
     const variantNames = (product.variants || []).flatMap(variant => [variant.name.es, variant.name.en]);
     const searchable = normalize([...variantNames, product.brand, product.name.es, product.name.en, product.size, product.color.es, product.color.en, product.description.es, product.description.en, product.category, copy.es[product.category], copy.en[product.category], product.underwearStyle, copy.es[product.underwearStyle], copy.en[product.underwearStyle]].join(' '));
     const tokens = searchable.split(/[^a-z0-9]+/).filter(Boolean);
-    return normalize(query.trim()).split(/\s+/).filter(Boolean).every(term => term.length <= 2 ? tokens.includes(term) : searchable.includes(term));
+    return terms.every(term => term.length <= 2 ? tokens.includes(term) : searchable.includes(term));
   }
 
   function renderListing() {
@@ -649,10 +651,11 @@
       syncListingURL(); renderListing();
       $(`#category-filters [data-category="${category}"]`).focus({preventScroll: true});
     }));
+    const terms = normalize(query.trim()).split(/\s+/).filter(Boolean);
     let products = catalog.filter(product =>
       (page === 'shop' || (page === 'underwear' ? product.category === 'underwear' : product.department === page)) &&
       (category === 'all' || (page === 'underwear' ? product.underwearStyle === category || cartModel.underwearOfferFor(product)?.id === category : product.category === category || product.department === category)) &&
-      matchesSearch(product));
+      matchesSearch(product, terms));
     if (sort.startsWith('price')) products.sort((a, b) => {
       // Unconfirmed prices always remain at the end, in both price directions.
       if (a.price == null && b.price == null) return 0;
