@@ -1,3 +1,4 @@
+from contextlib import ExitStack
 from pathlib import Path
 from uuid import uuid4
 import io
@@ -8,7 +9,7 @@ from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 from sqlalchemy import create_engine, ForeignKey, String, Integer, Float, Boolean, select
-from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, relationship, sessionmaker, Session
+from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, relationship, selectinload, sessionmaker, Session
 from PIL import Image, UnidentifiedImageError
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -75,7 +76,8 @@ def admin():
 
 @app.get("/api/products")
 def products(session: Session = Depends(db)):
-    return [serialize(p) for p in session.scalars(select(Product).order_by(Product.id.desc())).all()]
+    query = select(Product).options(selectinload(Product.images)).order_by(Product.id.desc())
+    return [serialize(product) for product in session.scalars(query)]
 
 @app.post("/api/products", status_code=201)
 def create_product(data: ProductInput, session: Session = Depends(db)):
@@ -101,30 +103,37 @@ def update_product(product_id: int, data: ProductInput, session: Session = Depen
     session.refresh(p)
     return serialize(p)
 
+def read_product_image(file: UploadFile) -> Image.Image:
+    raw = file.file.read(10_000_001)
+    if len(raw) > 10_000_000:
+        raise HTTPException(413, "Image exceeds 10MB")
+    try:
+        with Image.open(io.BytesIO(raw)) as original:
+            original.verify()
+        with Image.open(io.BytesIO(raw)) as original:
+            img = original.convert("RGB")
+        img.thumbnail((1800, 1800))
+        return img
+    except (UnidentifiedImageError, OSError, ValueError, Image.DecompressionBombError) as error:
+        raise HTTPException(415, "Invalid image") from error
+
 @app.post("/api/products/{product_id}/images")
-async def add_images(product_id: int, files: list[UploadFile] = File(...), session: Session = Depends(db)):
+def add_images(product_id: int, files: list[UploadFile] = File(...), session: Session = Depends(db)):
     p = session.get(Product, product_id)
     if not p:
         raise HTTPException(404, "Product not found")
     if len(files) > 12:
         raise HTTPException(400, "Maximum 12 images per upload")
-    position = len(p.images)
-    for file in files:
-        raw = await file.read(10_000_001)
-        if len(raw) > 10_000_000:
-            raise HTTPException(413, "Image exceeds 10MB")
-        try:
-            img = Image.open(io.BytesIO(raw))
-            img.verify()
-            img = Image.open(io.BytesIO(raw)).convert("RGB")
-            img.thumbnail((1800, 1800))
-        except (UnidentifiedImageError, OSError, ValueError):
-            raise HTTPException(415, "Invalid image")
-        filename = f"{uuid4().hex}.jpg"
-        img.save(UPLOADS / filename, "JPEG", quality=85)
-        session.add(ProductImage(product_id=p.id, filename=filename, position=position))
-        position += 1
-    session.commit()
+    position = p.images[-1].position + 1 if p.images else 0
+    with ExitStack() as cleanup:
+        for offset, file in enumerate(files):
+            path = UPLOADS / f"{uuid4().hex}.jpg"
+            with read_product_image(file) as img:
+                cleanup.callback(path.unlink, missing_ok=True)
+                img.save(path, "JPEG", quality=85)
+            session.add(ProductImage(product_id=p.id, filename=path.name, position=position + offset))
+        session.commit()
+        cleanup.pop_all()
     session.refresh(p)
     return serialize(p)
 
