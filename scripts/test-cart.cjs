@@ -10,7 +10,7 @@ const catalogContext = {window: {}};
 vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../site/catalog.js'), 'utf8'), catalogContext);
 const catalog = JSON.parse(JSON.stringify(catalogContext.window.BOW_CATALOG));
 const offers = JSON.parse(JSON.stringify(catalogContext.window.BOW_UNDERWEAR_OFFERS));
-const lipstickOffer = JSON.parse(JSON.stringify(catalogContext.window.BOW_LIPSTICK_OFFER));
+const liveLipstickOffer = catalogContext.window.BOW_LIPSTICK_OFFER;
 
 // Fixtures only add states the public catalog does not currently contain.
 const fixture = [
@@ -30,7 +30,7 @@ const fixture = [
   {id: 'cents-item', name: {es: 'Decimales', en: 'Decimals'}, price: 0.1, quantity: 3},
   {id: 'odd&id', name: {es: 'Tono ámbar & rosa', en: 'Amber & pink'}, price: 2, variants: [{id: 'a&b ?', name: {es: 'A & B', en: 'A & B'}, quantity: 1}]}
 ];
-const model = create([...catalog, ...fixture], offers, lipstickOffer);
+const model = create([...catalog, ...fixture], offers, liveLipstickOffer);
 let passed = 0;
 function test(label, run) { run(); passed += 1; console.log('PASS ' + label); }
 const selection = (productId, quantity = 1, variantId = '') => ({productId, variantId, quantity});
@@ -243,11 +243,26 @@ test('the browser export and CommonJS entry expose the same public API', () => {
 });
 
 
+test('retired Lancôme makeup and its offer are absent from the catalog and saved carts', () => {
+  const retired = ['lancome-set-maquillaje', 'lancome-juicy-tubes', 'lancome-color-design'];
+  for (const id of retired) assert.ok(!catalog.some(product => product.id === id), id);
+  assert.equal(liveLipstickOffer ?? null, null);
+  assert.deepEqual(model.sanitize([selection(retired[0]), selection(retired[1]), selection(retired[2], 1, 'debut')]), []);
+});
+
+const shadeIds = ['debut', 'sugared-maple', 'visionary'];
+const lipstickOffer = {productId: 'test-lipstick-trio', variantIds: shadeIds, unitPrice: 25, quantity: 3, total: 60};
+const bundleCatalog = [...catalog, {
+  id: lipstickOffer.productId, category: 'lips', price: 25,
+  variants: shadeIds.map(id => ({id, quantity: 1}))
+}];
+const bundleModel = create(bundleCatalog, offers, lipstickOffer);
+
 test('Lancôme discount requires all three distinct shades and prices the trio at US$60', () => {
-  const shade = id => selection('lancome-color-design', 1, id);
-  const one = model.summarize([shade('debut')]);
-  const two = model.summarize([shade('debut'), shade('visionary')]);
-  const three = model.summarize([shade('debut'), shade('sugared-maple'), shade('visionary')]);
+  const shade = id => selection('test-lipstick-trio', 1, id);
+  const one = bundleModel.summarize([shade('debut')]);
+  const two = bundleModel.summarize([shade('debut'), shade('visionary')]);
+  const three = bundleModel.summarize([shade('debut'), shade('sugared-maple'), shade('visionary')]);
   assert.equal(one.subtotal, 25);
   assert.equal(two.subtotal, 50);
   assert.equal(two.lipstickDiscount, 0);
@@ -255,22 +270,22 @@ test('Lancôme discount requires all three distinct shades and prices the trio a
   assert.equal(three.lipstickDiscount, 15);
   assert.equal(three.lipstickBundles, 1);
   assert.equal(three.subtotal, 60);
-  assert.equal(model.summarize([shade('debut'), shade('debut'), shade('sugared-maple')]).discount, 0);
-  assert.equal(model.summarize(model.remove(three.lines, model.key('lancome-color-design', 'debut'))).lipstickDiscount, 0);
+  assert.equal(bundleModel.summarize([shade('debut'), shade('debut'), shade('sugared-maple')]).discount, 0);
+  assert.equal(bundleModel.summarize(bundleModel.remove(three.lines, bundleModel.key('test-lipstick-trio', 'debut'))).lipstickDiscount, 0);
 });
 
 test('underwear and lipstick discounts accumulate without miscounting or mislabeling', () => {
-  const lines = [selection('lancome-color-design', 1, 'debut'),
-    selection('lancome-color-design', 1, 'sugared-maple'),
-    selection('lancome-color-design', 1, 'visionary'),
+  const lines = [selection('test-lipstick-trio', 1, 'debut'),
+    selection('test-lipstick-trio', 1, 'sugared-maple'),
+    selection('test-lipstick-trio', 1, 'visionary'),
     selection('victorias-secret-white-lace-underwear', 3)];
-  const summary = model.summarize(lines);
+  const summary = bundleModel.summarize(lines);
   assert.equal(summary.regularSubtotal, 114);
   assert.equal(summary.lipstickDiscount, 15);
   assert.equal(summary.underwearDiscount, 4);
   assert.equal(summary.discount, 19);
   assert.equal(summary.subtotal, 95);
-  const message = model.message(lines, {language: 'en', baseURL});
+  const message = bundleModel.message(lines, {language: 'en', baseURL});
   assert.match(message, /Lancôme lipstick trio/);
   assert.match(message, /Underwear discount/);
   assert.match(message, /Product subtotal: US\$95/);
@@ -279,14 +294,14 @@ test('underwear and lipstick discounts accumulate without miscounting or mislabe
 });
 
 test('invalid lipstick bundle does not produce a discount', () => {
-  const lines = ['debut', 'sugared-maple', 'visionary'].map(id => selection('lancome-color-design', 1, id));
+  const lines = ['debut', 'sugared-maple', 'visionary'].map(id => selection('test-lipstick-trio', 1, id));
   for (const invalid of [
     {...lipstickOffer, total: 90},
     {...lipstickOffer, variantIds: ['debut', 'debut', 'visionary']},
     {...lipstickOffer, variantIds: ['debut', 'sugared-maple', 'missing']},
     {...lipstickOffer, unitPrice: 5}
-  ]) assert.equal(create(catalog, offers, invalid).summarize(lines).discount, 0);
-  assert.equal(create(catalog, offers).summarize(lines).subtotal, 75);
+  ]) assert.equal(create(bundleCatalog, offers, invalid).summarize(lines).discount, 0);
+  assert.equal(create(bundleCatalog, offers).summarize(lines).subtotal, 75);
 });
 
 test('new skirts have $40 asking prices without an automatic markdown', () => {
@@ -320,22 +335,17 @@ test('product and variant previews point to visible gallery photos, and suppleme
   }
 });
 
-test('direct previews show the garment, sock design, tote color or full beauty product', () => {
+test('direct previews show the garment, sock design, or tote color', () => {
   const primaryFiles = [
     ['bebe-leopard-side-zip-skirt', 'bebe_leopard_side_zip_skirt_S_front.webp'],
     ['winter-knit-socks', 'charcoal-stripes.webp'],
-    ['aeropostale-canvas-tote-colors', 'aero-verde.webp'],
-    ['lancome-set-maquillaje', 'angle.webp'],
-    ['lancome-juicy-tubes', 'duo-front.webp'],
-    ['lancome-color-design', 'closed-cases.webp']
+    ['aeropostale-canvas-tote-colors', 'aero-verde.webp']
   ];
   for (const [id, filename] of primaryFiles) {
     const product = catalog.find(item => item.id === id);
     assert.ok(product, id);
     assert.equal(path.basename(product.images[product.primaryImageIndex].src.split('?')[0]), filename, id);
   }
-  const lipsticks = catalog.find(product => product.id === 'lancome-color-design');
-  for (const shade of lipsticks.variants) assert.equal(shade.imageIndex, lipsticks.primaryImageIndex, shade.id);
 });
 
 test('refreshed covers lead galleries with verified sizes, original photos and the side zipper', () => {
