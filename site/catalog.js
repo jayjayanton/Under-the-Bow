@@ -4250,11 +4250,11 @@
       color: {es: 'Verde salvia, amarillo y gris pizarra', en: 'Sage green, yellow and slate gray'},
       variantKind: 'style',
       variants: [
-        {id: 'verde', name: {es: 'Verde salvia · bordado azul marino', en: 'Sage green · navy embroidery'}, quantity: 1, imageIndex: 0},
-        {id: 'amarillo', name: {es: 'Amarillo · bordado rosado', en: 'Yellow · pink embroidery'}, quantity: 1, imageIndex: 1},
-        {id: 'gris', name: {es: 'Gris pizarra · bordado turquesa', en: 'Slate gray · turquoise embroidery'}, quantity: 1, imageIndex: 2}
+        {id: 'verde', name: {es: 'Verde salvia · bordado azul marino', en: 'Sage green · navy embroidery'}, quantity: 1, status: 'held', imageIndex: 0},
+        {id: 'amarillo', name: {es: 'Amarillo · bordado rosado', en: 'Yellow · pink embroidery'}, quantity: 1, status: 'held', imageIndex: 1},
+        {id: 'gris', name: {es: 'Gris pizarra · bordado turquesa', en: 'Slate gray · turquoise embroidery'}, quantity: 0, status: 'sold', imageIndex: 2}
       ],
-      stock: {es: '3 bolsos disponibles · 1 por color', en: '3 totes available · 1 per color'},
+      stock: {es: 'Gris vendido · Verde y amarillo temporalmente no disponibles', en: 'Gray sold · Green and yellow temporarily unavailable'},
       description: {
         es: 'Bolso de tela Aéropostale con asas de cinta color crema, costuras reforzadas, base redondeada, estampado frontal desgastado con «Est. 1987» y bordado «Aero». Tres unidades distintas: verde salvia con bordado azul marino, amarillo con bordado rosado y gris pizarra con bordado turquesa. El reverso es liso. El interior muestra forro floral y etiqueta original Aéropostale; las etiquetas legibles en los bolsos amarillo y gris indican 100 % algodón. Precio por bolso: US$25.',
         en: 'Aéropostale canvas-style tote with cream webbing handles, reinforced stitching, rounded bottom, distressed «Est. 1987» front graphic and embroidered «Aero» script. Three distinct pieces: sage green with navy embroidery, yellow with pink embroidery, and slate gray with turquoise embroidery. Plain reverse. Floral lining and original Aéropostale labels are visible; the readable yellow and gray labels indicate 100% cotton. Price per tote: US$25.'
