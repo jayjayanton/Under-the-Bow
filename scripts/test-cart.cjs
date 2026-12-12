@@ -329,9 +329,10 @@ test('newly priced products use the posted prices in the cart, including each th
     selection('aeropostale-turquoise-star-graphic-tee-medium')
   ];
   const summary = model.summarize(lines);
-  assert.deepEqual(summary.lines.map(line => line.unitPrice), [20, 20, 20, 20, 45, 35, 25]);
+  assert.deepEqual(summary.lines.map(line => line.unitPrice), [20, 20, 20, 45, 35, 25]);
   assert.equal(summary.unknownPriceCount, 0);
-  assert.equal(summary.subtotal, 205);
+  assert.equal(summary.subtotal, 185);
+  assert.deepEqual(model.sanitize([selection("32-degrees-heat-thermal-shirts", 1, "morado")]), []);
 });
 
 test('product and variant previews point to visible gallery photos, and supplementary images remain available', () => {

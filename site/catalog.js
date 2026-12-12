@@ -4214,19 +4214,19 @@
       department: 'women', category: 'tops', brand: '32 Degrees HEAT',
       name: {es: 'Camisetas térmicas de manga larga', en: 'Long-Sleeve Thermal Insulating Tops'},
       price: 20, priceUnit: {es: 'por camiseta', en: 'per shirt'},
-      size: 'M (negro y morado; blanco por confirmar)',
-      sizeDisplay: {es: 'M en negro y morado, blanco por confirmar', en: 'M in black and purple, white size unconfirmed'},
-      color: {es: 'Negro, blanco y morado jaspeado', en: 'Black, white and heather purple'},
+      size: 'M (negro; blanco por confirmar)',
+      sizeDisplay: {es: 'M en negro, blanco por confirmar', en: 'M in black, white size unconfirmed'},
+      color: {es: "Negro y blanco", en: "Black and white"},
       variantKind: 'style',
       variants: [
         {id: 'negro', name: {es: 'Negro · talla M', en: 'Black · size M'}, quantity: 2, imageIndex: 1},
         {id: 'blanco', name: {es: 'Blanco · talla por confirmar', en: 'White · size unconfirmed'}, quantity: 1, imageIndex: 2},
-        {id: 'morado', name: {es: 'Morado jaspeado · talla M', en: 'Heather purple · size M'}, quantity: 1, imageIndex: 3}
+        {id: 'morado', name: {es: 'Morado jaspeado · talla M', en: 'Heather purple · size M'}, quantity: 0, status: "sold", imageIndex: 3}
       ],
-      stock: {es: '4 disponibles: 2 negras, 1 blanca y 1 morada', en: '4 available: 2 black, 1 white, 1 purple'},
+      stock: {es: "3 disponibles · 2 negras y 1 blanca", en: "3 available · 2 black and 1 white"},
       description: {
-        es: 'Camisetas térmicas 32 Degrees HEAT de manga larga y cuello redondo. Tres colores, cuatro prendas en total. Las etiquetas visibles de las versiones negra y morada indican talla M; la talla blanca queda pendiente de verificación.',
-        en: '32 Degrees HEAT thermal tops with long sleeves and crew neckline. Three colors, four pieces total. Visible black and purple shirt labels show size M; the white shirt size still needs verification.'
+        es: "Camisetas térmicas 32 Degrees HEAT de manga larga y cuello redondo. Las negras son talla M. La talla de la blanca está por confirmar.",
+        en: "32 Degrees HEAT long-sleeve thermal crewnecks. The black shirts are size M. The white shirt size is unconfirmed."
       },
       photoNote: {
         es: 'Collage y vistas por color con maniquí invisible, ilustrativas y creadas con IA a partir de fotografías originales. El acercamiento de la etiqueta negra proviene de la foto original. La composición textil, el ajuste exacto y la talla blanca no están verificados.',
@@ -4236,7 +4236,7 @@
         ['collage.webp?v=20261203-thermal-1', 'Collage de los tres colores', 'Three-color collage'],
         ['negro.webp', 'Negro', 'Black'],
         ['blanco.webp', 'Blanco', 'White'],
-        ['morado.webp', 'Morado jaspeado', 'Heather purple'],
+        ['morado.webp', 'Morado jaspeado · agotado', 'Heather purple · sold out'],
         ['etiqueta-original.webp', 'Etiqueta original negra', 'Original black label']
       ])
     },
