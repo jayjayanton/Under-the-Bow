@@ -82,6 +82,15 @@
   .underwear-offers .offer-copy { flex-basis: 13rem; }
   .underwear-offers .underwear-offer > .button { width: auto; }
 }
+@media (max-width: 40rem) {
+  [data-page="underwear"] .underwear-offers { margin-bottom: .75rem; }
+  .underwear-offers .underwear-offer { padding: .75rem; gap: .5rem; background: var(--soft); }
+  .underwear-offers .offer-copy { flex-basis: 9rem; }
+  .underwear-offers .offer-copy .eyebrow { display: none; }
+  .underwear-offers .offer-copy h2 { margin: 0; font-size: 1.25rem; }
+  .underwear-offers .offer-copy > p:last-child { margin-top: .25rem; font-size: .8125rem; line-height: 1.4; }
+  .underwear-offers .underwear-offer > .button { padding: .5rem .625rem; font-size: .8125rem; }
+}
 [data-page="underwear"] .category-filters button { border-radius: 999px; }
 [data-page="underwear"] .sort-control select { border-radius: .4rem; }
 :is(.underwear-product, [data-page="underwear"]) .underwear-card .product-image {

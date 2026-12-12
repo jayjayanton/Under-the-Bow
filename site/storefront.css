@@ -118,10 +118,6 @@ h1, h2, h3, p { margin: 0; }
 /* Quiet, consistent price policy on every card and product detail. */
 .product-price-policy { margin-top: 2px; color: var(--muted); font-size: .8rem; font-weight: 400; line-height: 1.45; }
 .product-price-policy.is-fixed { color: var(--ink); font-weight: 600; }
-.pricing-policy-note { margin: 16px 0 25px; font-size: .9375rem; line-height: 1.7; color: var(--muted); }
-.pricing-policy-note.wrap { margin: 21px auto 0; }
-.collection-intro + .pricing-policy-note { margin-top: 0; }
-.help-intro + .pricing-policy-note { margin-top: 18px; }
 
 .price-unit { font-size: .8125rem; font-weight: 400; margin-left: 4px; }
 .product-stock { font-size: .8125rem; color: var(--muted); margin-top: 5px; line-height: 1.5; }
@@ -296,6 +292,7 @@ h1, h2, h3, p { margin: 0; }
 .help-note { background: var(--soft); padding: 30px; margin: 20px 0 30px; }
 .help-note h2 { font-size: 1rem; margin-bottom: 12px; }
 .help-note p { color: var(--muted); font-size: 1rem; max-width: 950px; }
+.help-note p + p { margin-top: 12px; }
 .purchase-dialog { border: 0; padding: 36px; max-width: 560px; width: calc(100% - 32px); max-height: calc(100dvh - 40px); box-shadow: 0 20px 90px #0003; overflow: auto; }
 .purchase-dialog::backdrop { background: #20171488; }
 .dialog-header { display: flex; align-items: flex-start; gap: 20px; justify-content: space-between; }
@@ -378,36 +375,35 @@ h1, h2, h3, p { margin: 0; }
   .header-main { grid-template-columns: 1fr auto; gap: 11px; padding-block: 10px; }
   .brand { width: 192px; }
   .header-utility { gap: 0; }
-  .how-link { display: none; }
+  .how-link { display: flex; align-items: center; min-height: 44px; max-width: 4.5rem; white-space: normal; text-align: center; line-height: 1.25; font-size: .8125rem; }
   .language-toggle { min-width: 44px; min-height: 44px; }
   .header-search { min-height: 44px; margin-bottom: 1px; }
   .header-search input { font-size: 1rem; padding: 9px 12px; }
-  .nav-inner { gap: 0; justify-content: space-between; width: calc(100% - 24px); min-height: 48px; overflow-x: auto; }
-  .main-nav a { flex: 0 0 auto; white-space: nowrap; font-size: .875rem; min-height: 48px; padding-inline: 8px; }
+  .nav-inner { gap: 0; justify-content: space-between; width: calc(100% - 16px); min-height: 44px; overflow-x: auto; }
+  .main-nav a { flex: 0 0 auto; white-space: nowrap; font-size: clamp(.75rem, 3.4vw, .875rem); min-height: 44px; padding-inline: 4px; }
   .hero { grid-template-columns: 1fr; margin-top: 16px; min-height: 0; }
-  .hero-copy { padding: 30px 25px 28px; }
+  .hero-copy { padding: 22px 20px; }
   .hero .eyebrow { font-size: .75rem; }
-  .hero h1 { font-size: 2.6rem; margin: 14px 0; }
+  .hero h1 { font-size: clamp(2rem, 10vw, 2.6rem); margin: 10px 0; }
   .hero h1 em { margin-top: 1px; }
-  .hero-intro { max-width: 330px; line-height: 1.65; }
-  .hero-actions { margin-top: 20px; gap: 10px; }
+  .hero-intro { max-width: 330px; line-height: 1.45; }
+  .hero-actions { margin-top: 14px; gap: 10px; }
   .hero-actions .button { min-width: 126px; min-height: 44px; }
-  .hero-footnote { margin-top: 17px; font-size: .75rem; }
-  .hero-visual { height: 240px; }
+  .hero-footnote { margin-top: 12px; font-size: .75rem; }
+  .hero-visual { height: clamp(185px, 56vw, 260px); }
   .hero-visual img { object-position: 50% 54%; }
-  .departments-section, .featured-section { padding-top: 40px; }
+  .departments-section, .featured-section { padding-top: 26px; }
   .section-heading { align-items: flex-start; gap: 14px; margin-bottom: 22px; }
   .section-heading h2 { font-size: 1.75rem; margin-top: 7px; max-width: 260px; }
   .section-heading .eyebrow { font-size: .75rem; }
   .section-heading > .text-link { font-size: .875rem; align-self: flex-end; white-space: normal; text-align: right; min-width: 61px; max-width: 95px; line-height: 1.6; margin-bottom: 0; }
-  .department-tiles { grid-template-columns: 1fr; gap: 14px; }
-  .department-tile { display: grid; grid-template-columns: 43% 57%; min-height: 190px; }
-  .tile-visual { height: 100%; min-height: 190px; }
-  .tile-visual img { padding: 10px !important; object-fit: contain !important; object-position: center !important; }
-  .tile-caption { padding: 22px 18px; align-self: center; }
-  .tile-overline { font-size: .8125rem; }
-  .tile-caption h3 { font-size: 1.6rem; margin: 6px 0 14px; }
-  .tile-link { font-size: .875rem; }
+  .departments-section .eyebrow, .featured-section .eyebrow { display: none; }
+  .department-tiles { gap: 8px; }
+  .tile-visual { height: min(30vw, 160px); }
+  .department-tile .tile-visual img { padding: 10px 6px 4px; object-position: center; }
+  .tile-caption { padding: 6px 4px 12px; text-align: center; }
+  .tile-caption h3 { font-size: clamp(.9375rem, 4.4vw, 1.25rem); margin: 0; text-wrap: balance; }
+  .tile-overline, .tile-link { display: none; }
   .product-grid, .featured-section .product-grid, .related-section .product-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 28px 14px; }
   .product-image { aspect-ratio: 4/5; }
   .product-info { padding-top: 12px; }
@@ -427,22 +423,29 @@ h1, h2, h3, p { margin: 0; }
   .footer-main > div > a:not(:first-child) { font-size: .875rem; }
   .footer-bottom { flex-direction: column; gap: 9px; padding-block: 20px; font-size: .75rem; }
   .breadcrumbs { padding-top: 20px; font-size: .875rem; gap: 9px; }
-  .collection-intro { padding: 27px 0; }
-  .collection-intro .eyebrow { font-size: .75rem; }
-  .collection-intro > div { display: block; margin-top: 10px; }
-  .collection-intro h1 { font-size: 2.7rem; }
-  .collection-intro > div > p { margin-top: 15px; max-width: none; }
+  .collection-main > .breadcrumbs, .collection-intro .eyebrow, .collection-intro > div > p { display: none; }
+  .collection-intro { padding: 16px 0 12px; }
+  .collection-intro > div { margin-top: 0; }
+  .collection-intro h1 { font-size: 2rem; }
   .underwear-offer { flex-direction: column; align-items: stretch; gap: 18px; padding: 21px; margin-bottom: 24px; }
   .offer-copy h2 { font-size: 1.7rem; }
   .underwear-offer > .button { width: 100%; }
   .detail-offer { margin-bottom: 0; }
   .detail-offer h2 { font-size: 1.6rem; }
-  .catalog-toolbar { padding: 15px 0; gap: 15px; }
-  .category-filters { gap: 6px; }
-  .category-filters button { min-height: 44px; font-size: .875rem; padding: 8px 12px; }
-  .sort-control { width: 100%; justify-content: space-between; font-size: .875rem; }
-  .sort-control select { max-width: 235px; font-size: .875rem; flex: 0 1 235px; min-width: 0; }
-  .product-count { margin: 17px 0; font-size: .8125rem; }
+  /* Share one row for the result count and sorting, keeping filters directly accessible. */
+  .collection-main > [data-aria="catalog"] { display: grid; grid-template-columns: minmax(0, 1fr) auto; }
+  .collection-main > [data-aria="catalog"] > :not(.product-count) { grid-column: 1/-1; min-width: 0; }
+  .search-summary { grid-row: 1; }
+  .catalog-toolbar { display: contents; }
+  .category-filters { grid-column: 1/-1; grid-row: 2; gap: 5px; }
+  .category-filters button { min-height: 44px; font-size: .875rem; padding: 7px 10px; }
+  .sort-control { grid-column: 2; grid-row: 3; align-self: center; margin: 8px 0 12px; }
+  .sort-control label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .sort-control select { max-width: 58vw; font-size: .8125rem; padding-inline: 10px 28px; background-position: right 9px center; }
+  .product-count { grid-column: 1; grid-row: 3; align-self: center; margin: 8px 8px 12px 0; }
+  .collection-main .product-grid { grid-row: 4; }
+  .collection-main .empty-results { grid-row: 5; }
+  .catalog-note { grid-row: 6; }
   .catalog-note { font-size: .75rem; line-height: 1.7; padding-top: 26px; }
   .collection-crosslink { display: block; margin-top: 30px; padding-top: 22px; }
   .collection-crosslink p { margin-bottom: 12px; }
@@ -479,11 +482,10 @@ h1, h2, h3, p { margin: 0; }
   .empty-results h2 { font-size: 1.75rem; }
 }
 @media (max-width: 360px) {
-  .hero-copy { padding-inline: 21px; }
-  .hero h1 { font-size: 2.3rem; }
+  .main-nav a { padding-inline: 2px; }
+  .how-link { max-width: 3.5rem; font-size: .75rem; }
+  .hero-copy { padding-inline: 16px; }
   .hero-actions .button { min-width: 112px; }
-  .tile-caption { padding-inline: 14px; }
-  .tile-caption h3 { font-size: 1.4rem; }
   .product-grid { gap-inline: 12px; }
   .brand { width: 180px; }
   .category-filters button { padding-inline: 10px; }

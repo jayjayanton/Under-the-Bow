@@ -313,10 +313,25 @@ test('new skirts have $40 asking prices without an automatic markdown', () => {
     assert.match(product.description.es, /Precio negociable/);
   }
   assert.equal(catalog.find(p => p.id === 'bebe-snakeskin-skirt').price, 45);
-  assert.equal(catalog.find(p => p.id === 'victorias-secret-new-york-heart-cardholder').price, null);
   const total = model.summarize(ids.map(productId => selection(productId)));
   assert.equal(total.subtotal, 80);
   assert.equal(total.discount, 0);
+});
+
+test('newly priced products use the posted prices in the cart, including each thermal shirt', () => {
+  const lines = [
+    selection('victorias-secret-new-york-heart-cardholder'),
+    selection('32-degrees-heat-thermal-shirts', 2, 'negro'),
+    selection('32-degrees-heat-thermal-shirts', 1, 'blanco'),
+    selection('32-degrees-heat-thermal-shirts', 1, 'morado'),
+    selection('croft-barrow-classic-fit-grey-trousers-36x32'),
+    selection('tunnel-homme-fleece-vest-xl'),
+    selection('aeropostale-turquoise-star-graphic-tee-medium')
+  ];
+  const summary = model.summarize(lines);
+  assert.deepEqual(summary.lines.map(line => line.unitPrice), [20, 20, 20, 20, 45, 35, 25]);
+  assert.equal(summary.unknownPriceCount, 0);
+  assert.equal(summary.subtotal, 205);
 });
 
 test('product and variant previews point to visible gallery photos, and supplementary images remain available', () => {
@@ -358,7 +373,7 @@ test('refreshed covers lead galleries with verified sizes, original photos and t
     const p = catalog.find(product => product.id === id);
     assert.ok(p, id);
     assert.equal(p.size, size);
-    assert.equal(p.price, id === 'victorias-secret-new-york-heart-cardholder' ? null : 40);
+    assert.equal(p.price, id === 'victorias-secret-new-york-heart-cardholder' ? 20 : 40);
     assert.equal(p.quantity, 1);
     assert.equal(p.images.length, imageCount);
     assert.equal(p.images[0].label.en, 'Collage');

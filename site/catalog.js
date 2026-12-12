@@ -21,6 +21,10 @@
     es: 'Imágenes de catálogo editadas con IA a partir de las fotos originales, sobre maniquí invisible. La vista lateral y el ajuste son ilustrativos.',
     en: 'Ghost-mannequin catalog images edited with AI from the original photographs. The side view and displayed fit are illustrative.'
   };
+  const fabricPhotoNote = {
+    es: 'La foto de detalle muestra el tejido de la prenda real. Las vistas de frente, espalda y perfil son ilustraciones con maniquí invisible creadas con IA. El ajuste y el color pueden variar.',
+    en: 'The close-up shows the actual fabric. The front, back and side views are AI-generated ghost-mannequin illustrations. Fit and color may vary.'
+  };
   const underwearNote = {
     es: 'Visualización de catálogo sobre maniquí invisible, creada con IA a partir de las fotos originales. La forma y el ajuste mostrados son ilustrativos.',
     en: 'Ghost-mannequin catalog visualization created with AI from the original photographs. The displayed shape and fit are illustrative.'
@@ -1507,6 +1511,23 @@
     "croft-barrow-classic-fit-grey-trousers-36x32": {
       "crops": [
         {
+          "src": "assets/products/gallery-details/croft-barrow-classic-fit-grey-trousers-36x32/fabric.webp",
+          "full": "assets/products/gallery-details/croft-barrow-classic-fit-grey-trousers-36x32/fabric.webp",
+          "label": {
+            "es": "Tela y pliegues delanteros · foto real",
+            "en": "Fabric and front pleats · actual photo"
+          },
+          "crop": {
+            "source": "assets/products/accessories-batch/croft-barrow-classic-fit-grey-trousers-36x32/original-1.webp",
+            "rect": [
+              0.3255,
+              0.08333,
+              0.6858,
+              0.3711
+            ]
+          }
+        },
+        {
           "src": "assets/products/gallery-details/croft-barrow-classic-fit-grey-trousers-36x32/detail-1.webp",
           "full": "assets/products/gallery-details/croft-barrow-classic-fit-grey-trousers-36x32/detail-1.webp",
           "label": {
@@ -1528,19 +1549,19 @@
     "covington-beige-ribbed-halfzip-sweater-m": {
       "crops": [
         {
-          "src": "assets/products/gallery-details/covington-beige-ribbed-halfzip-sweater-m/detail-1.webp",
-          "full": "assets/products/gallery-details/covington-beige-ribbed-halfzip-sweater-m/detail-1.webp",
+          "src": "assets/products/gallery-details/covington-beige-ribbed-halfzip-sweater-m/fabric.webp",
+          "full": "assets/products/gallery-details/covington-beige-ribbed-halfzip-sweater-m/fabric.webp",
           "label": {
-            "es": "Etiqueta · recorte del collage",
-            "en": "Label · collage crop"
+            "es": "Punto acanalado y cierre · foto real",
+            "en": "Ribbed knit and zipper · actual photo"
           },
           "crop": {
-            "source": "assets/products/ghost-studio-dec03/covington-beige-ribbed-halfzip-sweater-m/collage.webp",
+            "source": "assets/products/accessories-batch/covington-beige-ribbed-halfzip-sweater-m/original-2.webp",
             "rect": [
-              0.070313,
-              0.830078,
-              0.269531,
-              0.949219
+              0.06,
+              0.34,
+              0.94,
+              0.99
             ]
           }
         }
@@ -1549,19 +1570,19 @@
     "tricots-raphael-charcoal-sweater-m": {
       "crops": [
         {
-          "src": "assets/products/gallery-details/tricots-raphael-charcoal-sweater-m/detail-1.webp",
-          "full": "assets/products/gallery-details/tricots-raphael-charcoal-sweater-m/detail-1.webp",
+          "src": "assets/products/gallery-details/tricots-raphael-charcoal-sweater-m/fabric.webp",
+          "full": "assets/products/gallery-details/tricots-raphael-charcoal-sweater-m/fabric.webp",
           "label": {
-            "es": "Etiqueta · recorte del collage",
-            "en": "Label · collage crop"
+            "es": "Tejido y cuello acanalado · foto real",
+            "en": "Knit and ribbed collar · actual photo"
           },
           "crop": {
-            "source": "assets/products/ghost-studio-dec03/tricots-raphael-charcoal-sweater-m/collage.webp",
+            "source": "assets/products/mens-dec03/tricots-raphael-charcoal-sweater-m/original-2.webp",
             "rect": [
-              0.080078,
-              0.830078,
-              0.263672,
-              0.949219
+              0.1,
+              0.4,
+              0.9,
+              0.922
             ]
           }
         }
@@ -1570,19 +1591,19 @@
     "dockers-colorblock-sweater-sc": {
       "crops": [
         {
-          "src": "assets/products/gallery-details/dockers-colorblock-sweater-sc/detail-1.webp",
-          "full": "assets/products/gallery-details/dockers-colorblock-sweater-sc/detail-1.webp",
+          "src": "assets/products/gallery-details/dockers-colorblock-sweater-sc/fabric.webp",
+          "full": "assets/products/gallery-details/dockers-colorblock-sweater-sc/fabric.webp",
           "label": {
-            "es": "Etiqueta · recorte del collage",
-            "en": "Label · collage crop"
+            "es": "Punto y cuello redondo · foto real",
+            "en": "Knit and crewneck · actual photo"
           },
           "crop": {
-            "source": "assets/products/ghost-studio-dec03/dockers-colorblock-sweater-sc/collage.webp",
+            "source": "assets/products/mens-dec03/dockers-colorblock-sweater-sc/original-2.webp",
             "rect": [
-              0.121094,
-              0.830078,
-              0.220703,
-              0.949219
+              0.1,
+              0.275,
+              0.9,
+              0.93
             ]
           }
         }
@@ -1591,19 +1612,19 @@
     "tunnel-homme-fleece-vest-xl": {
       "crops": [
         {
-          "src": "assets/products/gallery-details/tunnel-homme-fleece-vest-xl/detail-1.webp",
-          "full": "assets/products/gallery-details/tunnel-homme-fleece-vest-xl/detail-1.webp",
+          "src": "assets/products/gallery-details/tunnel-homme-fleece-vest-xl/fabric.webp",
+          "full": "assets/products/gallery-details/tunnel-homme-fleece-vest-xl/fabric.webp",
           "label": {
-            "es": "Etiqueta · recorte del collage",
-            "en": "Label · collage crop"
+            "es": "Tela polar del cuello · foto real",
+            "en": "Fleece collar · actual photo"
           },
           "crop": {
-            "source": "assets/products/ghost-studio-dec03/tunnel-homme-fleece-vest-xl/collage.webp",
+            "source": "assets/products/mens-dec03/tunnel-homme-fleece-vest-xl/original-2.webp",
             "rect": [
-              0.064453,
-              0.830078,
-              0.277344,
-              0.949219
+              0.05,
+              0.19,
+              0.91,
+              0.532
             ]
           }
         }
@@ -3374,7 +3395,7 @@
         "es": "Tarjetero negro y rosa con llavero corazón",
         "en": "Black & Pink Cardholder with Heart Key Ring"
       },
-      "price": null,
+      "price": 20,
       "priceUnit": {
         "es": "",
         "en": ""
@@ -3386,8 +3407,8 @@
       },
       "quantity": 1,
       "stock": {
-        "es": "Con etiquetas · 1 disponible · precio por confirmar",
-        "en": "With tags · 1 available · price to be confirmed"
+        "es": "Con etiquetas · 1 disponible",
+        "en": "With tags · 1 available"
       },
       "description": {
         "es": "Tarjetero pequeño de Victoria’s Secret con frente negro, franjas rosa y crema, detalles metálicos y letras «Victoria’s Secret New York» visibles en la fotografía original. Incluye cadena y mosquetón dorado en forma de corazón. La foto también muestra una etiqueta comercial con precio original, que no equivale al precio de venta de Under the Bow.",
@@ -4160,8 +4181,9 @@
       galleryViewCount: 4,
       department: 'women', category: 'tops', brand: '32 Degrees HEAT',
       name: {es: 'Camisetas térmicas de manga larga', en: 'Long-Sleeve Thermal Insulating Tops'},
-      price: null, priceUnit: {es: 'por camiseta', en: 'per shirt'},
+      price: 20, priceUnit: {es: 'por camiseta', en: 'per shirt'},
       size: 'M (negro y morado; blanco por confirmar)',
+      sizeDisplay: {es: 'M en negro y morado, blanco por confirmar', en: 'M in black and purple, white size unconfirmed'},
       color: {es: 'Negro, blanco y morado jaspeado', en: 'Black, white and heather purple'},
       variantKind: 'style',
       variants: [
@@ -4171,8 +4193,8 @@
       ],
       stock: {es: '4 disponibles: 2 negras, 1 blanca y 1 morada', en: '4 available: 2 black, 1 white, 1 purple'},
       description: {
-        es: 'Camisetas térmicas 32 Degrees HEAT de manga larga y cuello redondo. Tres colores, cuatro prendas en total. Las etiquetas visibles de las versiones negra y morada indican talla M; la talla blanca queda pendiente de verificación. Precio individual pendiente de confirmación.',
-        en: '32 Degrees HEAT thermal tops with long sleeves and crew neckline. Three colors, four pieces total. Visible black and purple shirt labels show size M; the white shirt size still needs verification. Individual price to be confirmed.'
+        es: 'Camisetas térmicas 32 Degrees HEAT de manga larga y cuello redondo. Tres colores, cuatro prendas en total. Las etiquetas visibles de las versiones negra y morada indican talla M; la talla blanca queda pendiente de verificación.',
+        en: '32 Degrees HEAT thermal tops with long sleeves and crew neckline. Three colors, four pieces total. Visible black and purple shirt labels show size M; the white shirt size still needs verification.'
       },
       photoNote: {
         es: 'Collage y vistas por color con maniquí invisible, ilustrativas y creadas con IA a partir de fotografías originales. El acercamiento de la etiqueta negra proviene de la foto original. La composición textil, el ajuste exacto y la talla blanca no están verificados.',
@@ -4261,11 +4283,11 @@
     },
     {
       id: 'croft-barrow-classic-fit-grey-trousers-36x32', department: 'men', category: 'trousers', brand: "Croft & Barrow",
-      name: {"es":"Pantalón de vestir gris Classic Fit","en":"Gray Classic Fit Dress Trousers"}, price: null, priceUnit: noUnit, size: "36×32",
+      name: {"es":"Pantalón de vestir gris Classic Fit","en":"Gray Classic Fit Dress Trousers"}, price: 45, priceUnit: noUnit, size: "36×32",
       color: {"es":"Gris","en":"Gray"}, quantity: 1,
-      stock: {es:'1 disponible · precio por confirmar', en:'1 available · price to be confirmed'},
+      stock: {es:'1 disponible', en:'1 available'},
       description: {"es":"Pantalón de vestir masculino Croft & Barrow Classic Fit talla 36×32, con pliegues frontales, trabillas, cierre delantero y bajos doblados. Conserva etiqueta colgante original. Fotografías del frente y las etiquetas; la espalda no fue documentada.","en":"Men's Croft & Barrow Classic Fit gray dress trousers, size 36×32, with front pleats, belt loops, front closure and turned-up hems. Original hang tag remains. Front and label photographs supplied; back was not documented."},
-      photoNote: {es:"Vistas de catálogo en estilo maniquí invisible, generadas con IA a partir de referencias del artículo. Todas son ilustrativas; el collage incluye un detalle de una fotografía real. El ajuste, la textura y los ángulos reconstruidos pueden diferir de la prenda física.",en:"AI-assisted ghost-mannequin-style catalog views based on item references. All are illustrative; the collage includes a real photographic detail. Fit, texture and reconstructed angles may differ from the physical garment."},
+      photoNote: fabricPhotoNote,
       images: productImages('ghost-studio-dec03/croft-barrow-classic-fit-grey-trousers-36x32', [
         ['collage.webp?v=20261203-ghost-studio-4', 'Collage', 'Collage'],
         ['front.webp', 'Frente ilustrativo', 'Illustrative front'],
@@ -4278,8 +4300,8 @@
       name: {"es":"Suéter beige acanalado con cierre medio","en":"Beige Ribbed Half-Zip Sweater"}, price: 35, priceUnit: noUnit, size: "M",
       color: {"es":"Beige tostado","en":"Tan beige"}, quantity: 1,
       stock: {es:'1 disponible', en:'1 available'},
-      description: {"es":"Suéter masculino Covington talla M, de punto acanalado con franjas verticales en relieve, cuello alto con cierre medio y puños y bajo tejidos. Etiqueta interior indica fabricación en Bangladesh. Se incluyen fotos del frente, etiqueta y espalda.","en":"Men's Covington size M tan ribbed sweater with vertical raised knit bands, stand collar with half zipper, ribbed cuffs and hem. Interior label states made in Bangladesh. Front, tag and back photos included."},
-      photoNote: {es:"Vistas de catálogo en estilo maniquí invisible, generadas con IA a partir de referencias del artículo. Todas son ilustrativas; el collage incluye un detalle de una fotografía real. El ajuste, la textura y los ángulos reconstruidos pueden diferir de la prenda física.",en:"AI-assisted ghost-mannequin-style catalog views based on item references. All are illustrative; the collage includes a real photographic detail. Fit, texture and reconstructed angles may differ from the physical garment."},
+      description: {"es":"Suéter masculino Covington talla M, de punto acanalado con franjas verticales en relieve, cuello alto con cierre medio y puños y bajo tejidos. Etiqueta interior indica fabricación en Bangladesh.","en":"Men's Covington size M tan ribbed sweater with vertical raised knit bands, stand collar with half zipper, ribbed cuffs and hem. Interior label states made in Bangladesh."},
+      photoNote: fabricPhotoNote,
       images: productImages('ghost-studio-dec03/covington-beige-ribbed-halfzip-sweater-m', [
         ['collage.webp?v=20261203-ghost-studio-4', 'Collage', 'Collage'],
         ['front.webp', 'Frente ilustrativo', 'Illustrative front'],
@@ -4293,7 +4315,7 @@
       color: {"es":"Gris carbón","en":"Charcoal"}, quantity: 1,
       stock: {es: '1 disponible', en: '1 available'},
       description: {"es":"Suéter masculino Tricots St Raphaël talla M, de manga larga y cuello redondo con ribetes acanalados. Presenta líneas tejidas discretas y puños y cintura ajustados. La etiqueta indica fabricación en China.","en":"Men's Tricots St Raphaël size M long-sleeve crewneck sweater with ribbed neckline, cuffs and hem, and subtle knitted lines. Label indicates made in China."},
-      photoNote: {es:"Vistas de catálogo en estilo maniquí invisible, generadas con IA a partir de referencias del artículo. Todas son ilustrativas; el collage incluye un detalle de una fotografía real. El ajuste, la textura y los ángulos reconstruidos pueden diferir de la prenda física.",en:"AI-assisted ghost-mannequin-style catalog views based on item references. All are illustrative; the collage includes a real photographic detail. Fit, texture and reconstructed angles may differ from the physical garment."},
+      photoNote: fabricPhotoNote,
       images: productImages('ghost-studio-dec03/tricots-raphael-charcoal-sweater-m', [
         ['collage.webp?v=20261203-ghost-studio-4', 'Collage', 'Collage'],
         ['front.webp', 'Frente ilustrativo', 'Illustrative front'],
@@ -4307,7 +4329,7 @@
       color: {"es":"Gris, vino y camel","en":"Gray, burgundy and camel"}, quantity: 1,
       stock: {es: '1 disponible', en: '1 available'},
       description: {"es":"Suéter masculino Dockers con frente en bloques de gris, vino, marrón y camel, cuello redondo y mangas largas grises. Espalda gris lisa. La etiqueta indica talla S/C, composición 100 % acrílico y fabricación en China.","en":"Men's Dockers colorblock crewneck sweater, with gray, burgundy, brown and camel front panels and long gray sleeves. Plain gray back. Label reads S/C, 100% acrylic, made in China."},
-      photoNote: {es:"Vistas de catálogo en estilo maniquí invisible, generadas con IA a partir de referencias del artículo. Todas son ilustrativas; el collage incluye un detalle de una fotografía real. El ajuste, la textura y los ángulos reconstruidos pueden diferir de la prenda física.",en:"AI-assisted ghost-mannequin-style catalog views based on item references. All are illustrative; the collage includes a real photographic detail. Fit, texture and reconstructed angles may differ from the physical garment."},
+      photoNote: fabricPhotoNote,
       images: productImages('ghost-studio-dec03/dockers-colorblock-sweater-sc', [
         ['collage.webp?v=20261203-ghost-studio-4', 'Collage', 'Collage'],
         ['front.webp', 'Frente ilustrativo', 'Illustrative front'],
@@ -4317,11 +4339,11 @@
     },
     {
       id: 'tunnel-homme-fleece-vest-xl', department: 'men', category: 'vests', brand: "TUNNEL homme",
-      name: {"es":"Chaleco polar negro con cierre frontal","en":"Black Zip-Up Fleece Vest"}, price: null, priceUnit: noUnit, size: "XL",
+      name: {"es":"Chaleco polar negro con cierre frontal","en":"Black Zip-Up Fleece Vest"}, price: 35, priceUnit: noUnit, size: "XL",
       color: {"es":"Negro","en":"Black"}, quantity: 1,
-      stock: {es: '1 disponible · precio por confirmar', en: '1 available · price to be confirmed'},
+      stock: {es: '1 disponible', en: '1 available'},
       description: {"es":"Chaleco polar masculino TUNNEL homme talla XL, sin mangas, con cuello alto, cierre frontal completo, dos bolsillos delanteros verticales y cordón de ajuste en la parte inferior. Conserva etiqueta colgante; espalda lisa.","en":"Men's TUNNEL homme size XL sleeveless fleece vest, with stand collar, full-length zip, two vertical front pockets and adjustable drawcord at hem. Original hang tag attached; plain back."},
-      photoNote: {es:"Vistas de catálogo en estilo maniquí invisible, generadas con IA a partir de referencias del artículo. Todas son ilustrativas; el collage incluye un detalle de una fotografía real. El ajuste, la textura y los ángulos reconstruidos pueden diferir de la prenda física.",en:"AI-assisted ghost-mannequin-style catalog views based on item references. All are illustrative; the collage includes a real photographic detail. Fit, texture and reconstructed angles may differ from the physical garment."},
+      photoNote: fabricPhotoNote,
       images: productImages('ghost-studio-dec03/tunnel-homme-fleece-vest-xl', [
         ['collage.webp?v=20261203-ghost-studio-4', 'Collage', 'Collage'],
         ['front.webp', 'Frente ilustrativo', 'Illustrative front'],
@@ -6710,15 +6732,15 @@
         "es": "Vistas de catálogo en estilo maniquí invisible, creadas con IA a partir de las fotos de la prenda. El ajuste, la textura, los detalles gráficos y la vista lateral son ilustrativos. El collage incluye la etiqueta original.",
         "en": "AI-created ghost-mannequin-style catalog views based on the garment photographs. Fit, texture, graphic details and side view are illustrative. The collage includes the original label."
       },
-      "price": null,
+      "price": 25,
       "priceUnit": {
         "es": "",
         "en": ""
       },
       "quantity": 1,
       "stock": {
-        "es": "1 disponible · precio por confirmar",
-        "en": "1 available · price to be confirmed"
+        "es": "1 disponible",
+        "en": "1 available"
       },
       "images": [
         {
