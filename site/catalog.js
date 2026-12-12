@@ -6828,23 +6828,21 @@
         "es": "c/u",
         "en": "each"
       },
-      "size": "Por confirmar / To confirm",
-      "sizeDisplay": {
-        "es": "Por confirmar",
-        "en": "To confirm"
-      },
+      "size": "M",
+      "cut": {"es": "Hiphugger / Hipster", "en": "Hiphugger / Hipster"},
+      "material": {"es": "Cuerpo y refuerzo: 91 % poliamida, 9 % elastano. Pretina: 81 % poliamida, 18 % elastano, 1 % otras fibras.", "en": "Body and gusset: 91% polyamide, 9% elastane. Waistband: 81% polyamide, 18% elastane, 1% other fiber."},
       "color": {
         "es": "Azul marino",
         "en": "Navy blue"
       },
       "quantity": 1,
       "stock": {
-        "es": "1 disponible · talla por confirmar",
-        "en": "1 available · size to confirm"
+        "es": "1 disponible · talla M",
+        "en": "1 available · size M"
       },
       "description": {
-        "es": "Panty azul marino de pretina ancha con una sola inscripción VICTORIA’S SECRET en letras claras al frente, panel inferior acanalado y espalda lisa. Talla y composición por confirmar.",
-        "en": "Navy underwear with a wide waistband, one bold light-colored VICTORIA’S SECRET inscription on the front, ribbed lower front panel and plain back. Size and fiber content to confirm."
+        "es": "Panty azul marino de pretina ancha con una sola inscripción VICTORIA’S SECRET en letras claras al frente, panel inferior acanalado y espalda lisa. Corte hiphugger/hipster, talla M (170/72A), fabricado en China según etiqueta original.",
+        "en": "Navy underwear with a wide waistband, one bold light-colored VICTORIA’S SECRET inscription on the front, ribbed lower front panel and plain back. Hiphugger/hipster cut, size M (170/72A), made in China per original label."
       },
       "photoNote": {
         "es": "Vistas de catálogo ilustrativas con maniquí invisible, generadas con IA a partir de las fotografías originales; el collage incluye un detalle de la prenda real. La vista lateral y el ajuste son ilustrativos.",
