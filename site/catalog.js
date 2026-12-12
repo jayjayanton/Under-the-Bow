@@ -4400,20 +4400,82 @@
       ])
     },
     {
-      id: 'vs-purple-floral-lace-small', department: 'women', category: 'underwear', underwearStyle: 'lace',
-      material: {es: "Punto liso con pretina de encaje floral", en: "Smooth knit with floral lace waistband"},
-      brand: "Victoria’s Secret", name: {"es":"Panty morado con banda de encaje floral","en":"Purple Floral-Lace Waistband Underwear"},
-      price: 13, priceUnit: {es:'c/u',en:'each'}, size: 'S/P',
-      color: {"es":"Morado lavanda","en":"Lavender purple"}, quantity: 1,
-      stock: {es:'1 disponible · talla S/P',en:'1 available · size S/P'},
-      description: {"es":"Panty Victoria’s Secret de color morado con banda ancha de encaje floral y borde festoneado, panel inferior de punto liso y costuras visibles. Etiqueta talla S/P con etiqueta de cartón.","en":"Purple Victoria’s Secret underwear with a broad scalloped floral-lace waistband, smooth-knit lower panel and visible stitching. Size S/P with paper tag."},
-      photoNote: {es:"Vistas de catálogo en estilo maniquí invisible, generadas con IA a partir de referencias del artículo. Todas las vistas y los detalles del collage son ilustrativos. El encaje de la prenda real está en la cintura; algunas vistas anteriores pueden representar el borde de las piernas de forma imprecisa.",en:"AI-assisted ghost-mannequin-style catalog views based on item references. All views and collage details are illustrative. The actual garment has a wide lace waistband; some earlier views may depict the leg openings inaccurately."},
-      images: productImages('ghost-studio-dec03/vs-purple-floral-lace-small', [
-        ['collage-no-price-dec03.png', 'Collage', 'Collage'],
-        ['front.webp', 'Frente ilustrativo', 'Illustrative front'],
-        ['back.webp', 'Espalda ilustrativa', 'Illustrative back'],
-        ['side.webp', 'Lateral ilustrativo', 'Illustrative side']
-      ])
+      "id": "vs-purple-floral-lace-small",
+      "department": "women",
+      "category": "underwear",
+      "underwearStyle": "lace",
+      "cut": {
+        "es": "Hiphugger / Hipster",
+        "en": "Hiphugger / Hipster"
+      },
+      "material": {
+        "es": "Tejido de punto liso con pretina ancha de encaje floral; composición por confirmar",
+        "en": "Smooth knit with wide floral-lace waistband; fiber content unconfirmed"
+      },
+      "brand": "Victoria’s Secret",
+      "name": {
+        "es": "Panty Hiphugger morado con pretina de encaje floral",
+        "en": "Purple Floral-Lace Waistband Hiphugger"
+      },
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "size": "S/P/CH",
+      "color": {
+        "es": "Morado",
+        "en": "Purple"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible · talla S/P/CH",
+        "en": "1 available · size S/P/CH"
+      },
+      "description": {
+        "es": "Panty Hiphugger/Hipster morado con pretina ancha de encaje floral festoneado alrededor de toda la cintura y las caderas. Cuerpo de punto liso, aberturas de pierna con ribetes lisos cosidos, sin encaje en las piernas, y espalda lisa. Etiqueta original S/P/CH (170/68A), hecho en Sri Lanka.",
+        "en": "Purple Hiphugger/Hipster with a wide scalloped floral-lace waistband around the waist and hips. Smooth knit body, plain stitched leg bindings with no leg lace, and plain back. Original label S/P/CH (170/68A), made in Sri Lanka."
+      },
+      "photoNote": {
+        "es": "Vistas de catálogo ilustrativas con maniquí invisible generadas con IA a partir de las fotos originales. El collage incluye un recorte de la etiqueta real. La ubicación del encaje está corregida; el ajuste, el perfil y las costuras reconstruidas son aproximados.",
+        "en": "Illustrative AI-assisted ghost-mannequin catalog views based on original photos. The collage includes a crop of the actual label. Lace placement is corrected; fit, side profile and reconstructed seams are approximate."
+      },
+      "showCollageInGallery": true,
+      "galleryViewCount": 4,
+      "images": [
+        {
+          "src": "assets/products/underwear-dec12/vs-purple-floral-lace-small-corrected/collage.png",
+          "full": "assets/products/underwear-dec12/vs-purple-floral-lace-small-corrected/collage.png",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec12/vs-purple-floral-lace-small-corrected/front.png",
+          "full": "assets/products/underwear-dec12/vs-purple-floral-lace-small-corrected/front.png",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec12/vs-purple-floral-lace-small-corrected/back.png",
+          "full": "assets/products/underwear-dec12/vs-purple-floral-lace-small-corrected/back.png",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec12/vs-purple-floral-lace-small-corrected/side.png",
+          "full": "assets/products/underwear-dec12/vs-purple-floral-lace-small-corrected/side.png",
+          "label": {
+            "es": "Lateral ilustrativo",
+            "en": "Illustrative side"
+          }
+        }
+      ]
     },
     {
       id: 'pink-lilac-selfie-love-small', department: 'women', category: 'underwear', underwearStyle: 'print',
