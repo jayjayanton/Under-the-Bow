@@ -4137,7 +4137,7 @@
     },
     {
       id: 'jones-collection-burgundy-satin-knit-top',
-      galleryViewCount: 4,
+      galleryViewCount: 6,
       department: 'women', category: 'tops', brand: 'Jones New York Collection',
       name: {es: 'Top rojo sin mangas de satén y punto', en: 'Burgundy Satin-and-Knit Sleeveless Top'},
       price: 45, priceUnit: noUnit, size: 'M',
@@ -4152,7 +4152,13 @@
         es: 'Las vistas de maniquí invisible se crearon con IA a partir de fotos originales del frente y la espalda. El ajuste y el perfil son ilustrativos. La etiqueta reproducida es una fotografía original de esta misma prenda.',
         en: 'Ghost-mannequin views were AI-assisted using original front and back photographs. Fit and side view are illustrative. The label image is an original photo of this item.'
       },
-      images: garmentGallery('jones-collection-burgundy-satin-knit-top')
+      images: garmentGallery('jones-collection-burgundy-satin-knit-top', false).concat(
+        productImages('clothes/jones-collection-burgundy-satin-knit-top', [
+          ['front-detail.webp', 'Frente de satén · foto real', 'Satin front · actual photo'],
+          ['back-detail.webp', 'Espalda de punto · foto real', 'Knit back · actual photo'],
+          ['label.webp', 'Etiqueta original', 'Original label']
+        ])
+      )
     },
     {
       id: 'carters-whale-2way-zip-sleeper-9m',
