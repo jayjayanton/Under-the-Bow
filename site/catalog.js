@@ -1464,26 +1464,6 @@
         }
       ]
     },
-    "pink-love-leopard-tote": {
-      "extra": [
-        {
-          "src": "assets/products/accessories/pink-leopard/back.webp",
-          "full": "assets/products/accessories/pink-leopard/back.webp",
-          "label": {
-            "es": "Vista posterior",
-            "en": "Back view"
-          }
-        },
-        {
-          "src": "assets/products/accessories/pink-leopard/detail.webp",
-          "full": "assets/products/accessories/pink-leopard/detail.webp",
-          "label": {
-            "es": "Detalle de la prenda · foto original",
-            "en": "Garment detail · original photo"
-          }
-        }
-      ]
-    },
     "aeropostale-athletic-cream-brown-tote": {
       "extra": [
         {
@@ -2728,7 +2708,6 @@
     "assets/products/accessories/aeropostale-canvas-totes/verde-detail.webp": ["polygon", 141, 178, [[39, 87], [93, 82], [103, 122], [43, 134]]],
     "assets/products/accessories/aeropostale-canvas-totes/amarillo-detail.webp": ["polygon", 141, 178, [[43, 75], [99, 76], [96, 106], [43, 106]]],
     "assets/products/accessories/aeropostale-canvas-totes/gris-detail.webp": ["polygon", 141, 178, [[31, 84], [95, 87], [92, 115], [31, 115]]],
-    "assets/products/accessories/pink-leopard/detail.webp": ["polygon", 160, 178, [[44, 48], [113, 49], [112, 118], [44, 119]]],
     "assets/products/accessories/aero-athletic/label.webp": ["polygon", 160, 178, [[32, 78], [101, 73], [105, 111], [33, 122]]],
     "assets/products/accessories/pink-beach/detail.webp": ["polygon", 160, 178, [[51, 56], [110, 56], [110, 120], [51, 120]]],
     "assets/products/clothes/underwear-new-small/vs-navy-small/label.webp": ["polygon", 215, 161, [[36, 39], [76, 37], [112, 60], [112, 90], [79, 97], [34, 80]]],
@@ -2766,7 +2745,6 @@
     ["assets/products/clothes/bebe_abstract_print_skirt_M_view1.webp", "assets/products/studio-display/clothes/bebe_abstract_print_skirt_M_view1.webp"],
     ["assets/products/clothes/bebe_abstract_print_skirt_M_view2.webp", "assets/products/studio-display/clothes/bebe_abstract_print_skirt_M_view2.webp"],
     ["assets/products/accessories/pink-beach/back.webp", "assets/products/studio-display/accessories/pink-beach/back.webp"],
-    ["assets/products/accessories/pink-leopard/back.webp", "assets/products/studio-display/accessories/pink-leopard/back.webp"],
     ["assets/products/clothes/ann-petite-blue-tab-blouse/collage.webp", "assets/products/studio-display/clothes/ann-petite-blue-tab-blouse/collage.webp"],
     ["assets/products/clothes/jones-collection-fuchsia-draped-top/collage.webp", "assets/products/studio-display/clothes/jones-collection-fuchsia-draped-top/collage.webp"],
     ["assets/products/clothes/nyco-knit-cuff-blouse/collage.webp", "assets/products/studio-display/clothes/nyco-knit-cuff-blouse/collage.webp"],
@@ -4318,21 +4296,6 @@
       },
       photoNote: {es:'Imagen de estudio ilustrativa, reconstruida con IA a partir de fotografías del bolso original. Se presenta erguido, con volumen natural, sobre fondo blanco. Las proporciones y el calce pueden variar respecto al producto físico. No se muestran fotografías con el fondo de una habitación.', en:'Illustrative AI-assisted studio image based on photographs of the actual bag. Shown upright with natural volume on white; proportions and shape may differ from the physical item. No room-background photographs are shown.'},
       images: productImages('bags/studio-v2', [['aero-verde.webp?v=20261203-studio-bags-1', 'Verde salvia · foto de estudio', 'Sage green · studio view'], ['aero-amarillo.webp?v=20261203-studio-bags-1', 'Amarillo · foto de estudio', 'Yellow · studio view'], ['aero-gris.webp?v=20261203-studio-bags-1', 'Gris pizarra · foto de estudio', 'Slate gray · studio view']])
-     
-    },
-    {
-      id: 'pink-love-leopard-tote',
-      department: 'beauty', category: 'accessories', brand: 'Victoria’s Secret PINK',
-      name: {es: 'Bolso rosa LOVE PINK con estampado animal', en: 'LOVE PINK Leopard-Print Pink Tote'},
-      price: 26, priceUnit: noUnit, size: '',
-      color: {es: 'Rosa fucsia animal print', en: 'Hot pink leopard print'},
-      quantity: 1, stock: {es: '1 bolso disponible', en: '1 tote available'},
-      description: {
-        es: 'Bolso grande PINK con estampado animal en dos tonos de rosa, letras negras LOVE PINK en el frente, base de tela rosa intenso, asas estampadas y distintivo PINK cosido en el reverso. Una pieza disponible. Precio US$26, negociable.',
-        en: 'PINK tote with two-tone pink animal print, black LOVE PINK front lettering, solid hot-pink fabric base, printed handles and sewn PINK badge on the reverse. One available; asking price US$26, negotiable.'
-      },
-      photoNote: {es:'Imagen de estudio ilustrativa, reconstruida con IA a partir de fotografías del bolso original. Se presenta erguido, con volumen natural, sobre fondo blanco. Las proporciones y el calce pueden variar respecto al producto físico. No se muestran fotografías con el fondo de una habitación.', en:'Illustrative AI-assisted studio image based on photographs of the actual bag. Shown upright with natural volume on white; proportions and shape may differ from the physical item. No room-background photographs are shown.'},
-      images: productImages('bags/studio-v2', [['pink-love.webp?v=20261203-studio-bags-1', 'Frente · foto de estudio', 'Front · studio view']])
      
     },
     {
