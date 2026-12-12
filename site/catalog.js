@@ -6702,10 +6702,11 @@
         "es": "",
         "en": ""
       },
-      "quantity": 1,
+      "quantity": 0,
+      "status": "sold",
       "stock": {
-        "es": "1 disponible",
-        "en": "1 available"
+        "es": "Vendida",
+        "en": "Sold"
       },
       "images": [
         {
