@@ -101,16 +101,19 @@ test('the actual underwear offer combines quantities across styles with remainde
   assert.equal(seven.discount, 8);
 });
 
-test('three stocked Premium designs qualify for US$40', () => {
+test('all underwear costs US$13 and any three pairs cost US$35', () => {
+  for (const product of catalog.filter(p => p.category === 'underwear')) {
+    assert.equal(product.price, 13, product.id);
+    assert.equal(model.underwearOfferFor(product).total, 35);
+  }
   const ids = ['pink-red-love-pink-cheeky-small', 'pink-turquoise-rhinestone-vstring-small', 'pink-black-logo-waist-lace-small'];
   const lines = ids.map(id => selection(id));
   const summary = model.summarize(lines);
   assert.equal(summary.quantity, 3);
-  assert.equal(summary.regularSubtotal, 45);
-  assert.equal(summary.subtotal, 40);
-  assert.deepEqual(summary.underwearBundles.map(tier => [tier.id, tier.discount]), [['premium', 5]]);
-  // Two premium pairs plus one classic pair do not form a bundle.
-  assert.equal(model.summarize([lines[0], lines[1], selection('pink-blue-metallic-stars-medium')]).subtotal, 43);
+  assert.equal(summary.regularSubtotal, 39);
+  assert.equal(summary.subtotal, 35);
+  assert.deepEqual(summary.underwearBundles.map(tier => [tier.id, tier.discount]), [['underwear', 4]]);
+  assert.equal(model.summarize([lines[0], lines[1], selection('pink-blue-metallic-stars-medium')]).subtotal, 35);
 });
 
 test('each underwear tier mixes styles and sizes, prices remainders individually, and supports multiple bundles', () => {
@@ -120,7 +123,7 @@ test('each underwear tier mixes styles and sizes, prices remainders individually
     {id: 'premium-m', category: 'underwear', size: 'M', price: 15, quantity: 2},
     {id: 'premium-xs', category: 'underwear', size: 'XS', price: 15, quantity: 2}
   ];
-  const tiers = create(pieces, offers);
+  const tiers = create(pieces, [{id: 'classic', quantity: 3, unitPrice: 13, total: 35}, {id: 'premium', quantity: 3, unitPrice: 15, total: 40}]);
   assert.deepEqual(tiers.underwearOffers, [
     {id: 'classic', quantity: 3, unitPrice: 13, total: 35},
     {id: 'premium', quantity: 3, unitPrice: 15, total: 40}
@@ -163,7 +166,7 @@ test('only underwear at the exact current price participates; invalid or duplica
     {id: 'unset', category: 'underwear', price: null, quantity: 3},
     {id: 'repriced', category: 'underwear', price: 15, quantity: 3}
   ];
-  const tiers = create(pieces, offers);
+  const tiers = create(pieces, [{id: 'classic', quantity: 3, unitPrice: 13, total: 35}, {id: 'premium', quantity: 3, unitPrice: 15, total: 40}]);
   for (const item of pieces.slice(0, 4)) assert.equal(tiers.underwearOfferFor(item), null, item.id);
   const lines = pieces.map(item => ({...selection(item.id, 3), price: 13}));
   assert.equal(tiers.summarize(lines).discount, 5);
@@ -202,7 +205,7 @@ test('English inquiries carry offer savings and omit cosmetics language for garm
   const message = model.message([selection('victorias-secret-navy-logo-underwear'), selection('victorias-secret-white-lace-underwear', 2)], {language: 'en', baseURL});
   assert.match(message, /Victoria's Secret/);
   assert.match(message, /Size: M/);
-  assert.match(message, /Underwear discount · Classic \(1 × 3 pairs for US\$35\): −US\$4/);
+  assert.match(message, /Underwear discount · US\$13 \(1 × 3 pairs for US\$35\): −US\$4/);
   assert.match(message, /Product subtotal: US\$35/);
   assert.match(message, /payment, and delivery/);
   assert.doesNotMatch(message, /shelf life/);

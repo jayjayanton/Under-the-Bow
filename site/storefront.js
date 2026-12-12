@@ -29,7 +29,7 @@
       close: 'Cerrar', requestMessage: 'Tu mensaje', copyRequest: 'Copiar solicitud', copied: 'Solicitud copiada. Compártela con la tienda para continuar.', copyFallback: 'Selecciona y copia el mensaje para compartirlo con la tienda.', dialogNote: 'Copia el mensaje y compártelo con la persona de la tienda que te dio este catálogo. Preparar esta solicitud no envía un pedido ni realiza un pago.', whatsapp: 'Enviar por WhatsApp', email: 'Enviar por correo',
       titleHome: 'Moda, belleza y regalos', titleWomen: 'Ropa de mujer', titleMen: 'Ropa de hombre', titleBeauty: 'Belleza y accesorios', titleShop: 'La colección', titleHelp: 'Cómo comprar', titleProduct: 'Detalle del producto',
       titleUnderwear: 'Ropa interior', underwearTitle: 'Ropa interior', underwearIntro: 'Explora los modelos de Victoria’s Secret y PINK. Encuentra tu talla entre prendas lisas, de encaje y estampadas.', plain: 'Lisos', lace: 'Encaje', print: 'Estampados', style: 'estilo', styles: 'estilos', pairAvailable: 'par disponible', pairsAvailable: 'pares disponibles',
-      classic: 'Selección clásica', premium: 'Selección premium', classicShort: 'Clásica', premiumShort: 'Premium', comboRequest: 'Tu combo de ropa interior', comboPair: 'Par', comboStyle: 'Elige un estilo', comboSelectionHelp: 'Puedes repetir un estilo hasta su cantidad disponible.', comboAvailability: 'Disponibilidad y entrega por confirmar. La solicitud no reserva las prendas.'
+      comboRequest: 'Tu combo de ropa interior', comboPair: 'Par', comboStyle: 'Elige un estilo', comboSelectionHelp: 'Puedes repetir un estilo hasta su cantidad disponible.', comboAvailability: 'Disponibilidad y entrega por confirmar. La solicitud no reserva las prendas.'
     },
     en: {
       skip: 'Skip to content', announcement: 'Our entire collection comes from the U.S. Everything is already in Ecuador, packed and ready to ship.', searchLabel: 'Search products', searchPlaceholder: 'Find your next favorite', search: 'Search', departments: 'Departments', home: 'Home', women: 'Women', men: 'Men', kids: 'Kids', socks: 'Socks', apparel: 'Women’s apparel', sweaters: 'Sweaters', vests: 'Vests', beauty: 'Beauty', shopAll: 'Shop all', how: 'How to buy',
@@ -46,7 +46,7 @@
       close: 'Close', requestMessage: 'Your message', copyRequest: 'Copy inquiry', copied: 'Inquiry copied. Share it with the shop to continue.', copyFallback: 'Select and copy the message to share it with the shop.', dialogNote: 'Copy the message and share it with the person at the shop who gave you this catalog. Preparing this inquiry does not send an order or make a payment.', whatsapp: 'Send via WhatsApp', email: 'Send by email',
       titleHome: 'Fashion, beauty & gifts', titleWomen: 'Women’s clothing', titleMen: 'Men’s clothing', titleBeauty: 'Beauty & accessories', titleShop: 'The collection', titleHelp: 'How to buy', titleProduct: 'Product details',
       titleUnderwear: 'Underwear', underwearTitle: 'Underwear', underwearIntro: 'Explore Victoria’s Secret and PINK. Find your size in plain, lace and printed styles.', plain: 'Plain', lace: 'Lace trim', print: 'Prints', style: 'style', styles: 'styles', pairAvailable: 'pair available', pairsAvailable: 'pairs available',
-      classic: 'Classic selection', premium: 'Premium selection', classicShort: 'Classic', premiumShort: 'Premium', comboRequest: 'Your underwear combo', comboPair: 'Pair', comboStyle: 'Choose a style', comboSelectionHelp: 'You can repeat a style up to the quantity available.', comboAvailability: 'Availability and delivery must be confirmed. An inquiry does not reserve the items.'
+      comboRequest: 'Your underwear combo', comboPair: 'Pair', comboStyle: 'Choose a style', comboSelectionHelp: 'You can repeat a style up to the quantity available.', comboAvailability: 'Availability and delivery must be confirmed. An inquiry does not reserve the items.'
     }
   };
   // Keep purchase instructions and all cart interactions bilingual.
@@ -77,7 +77,7 @@
     request: 'Consultar disponibilidad', copyRequest: 'Copiar mensaje',
     helpIntro: 'Consulta la disponibilidad de uno o varios productos y coordina tu compra con la tienda por WhatsApp.',
     stepChooseTitle: 'Elige tus productos', stepChooseText: 'Explora las colecciones, revisa las fotos, la talla o el tono y añade al carrito los artículos que te interesen.',
-    stepCartTitle: 'Revisa tu carrito', stepCartText: 'Reúne varios artículos en una sola consulta, ajusta las cantidades disponibles o elimina productos. También puedes consultar por un solo artículo desde su página. En ropa interior, el carrito aplica la promoción por cada tres pares de la misma línea, aunque sean de distintas tallas.',
+    stepCartTitle: 'Revisa tu carrito', stepCartText: 'Reúne varios artículos en una sola consulta, ajusta las cantidades disponibles o elimina productos. También puedes consultar por un solo artículo desde su página. Cada par cuesta US$13. Combina estilos y tallas de ropa interior y paga US$35 por cada tres pares.',
     stepRequestTitle: 'Consulta por WhatsApp', stepRequestText: 'Al preparar una consulta o añadir productos, aparece el icono de WhatsApp en la esquina inferior derecha. Púlsalo para abrir el mensaje preparado, revísalo y toca «Enviar» en WhatsApp.',
     stepConfirmTitle: 'Confirma con la tienda', stepConfirmText: 'Confirma la disponibilidad, el precio final, la entrega y la forma de pago con la tienda antes de pagar. La tienda coordina contigo el enlace de pago de PayPhone.',
     helpNote: 'Añadir productos al carrito o enviar una consulta no reserva artículos ni realiza un pago. La mayoría de las piezas son únicas; revisa la cantidad disponible de cada producto. Esta web no procesa pagos.',
@@ -111,7 +111,7 @@
     request: 'Ask about availability', copyRequest: 'Copy message',
     helpIntro: 'Ask about availability for one or several products and arrange your purchase with the shop on WhatsApp.',
     stepChooseTitle: 'Choose your products', stepChooseText: 'Browse the collections, check the photos, size or shade, and add the items you like to your cart.',
-    stepCartTitle: 'Review your cart', stepCartText: 'Ask about several items together, adjust quantities or remove products. You can also ask about a single item from its page. For underwear, the cart applies the offer for every three pairs in the same price tier. You can mix sizes.',
+    stepCartTitle: 'Review your cart', stepCartText: 'Ask about several items together, adjust quantities or remove products. You can also ask about a single item from its page. Underwear is US$13 a pair or US$35 for any three. Mix and match styles and sizes.',
     stepRequestTitle: 'Ask on WhatsApp', stepRequestText: 'After you prepare an inquiry or add products, the WhatsApp icon appears in the bottom-right corner. Tap it to open the prepared message, review it and tap “Send” in WhatsApp.',
     stepConfirmTitle: 'Confirm with the shop', stepConfirmText: 'Confirm availability, the final price, delivery and payment with the shop before paying. The shop will arrange a PayPhone payment link with you.',
     helpNote: 'Adding products to the cart or sending an inquiry does not reserve items or make a payment. Most pieces are unique; check each product’s available quantity. This website does not process payments.',
@@ -190,14 +190,14 @@
     return tier && activeUnderwearOffers.has(tier.id) && cartModel.resolve({productId: product.id})?.available > 0 ? tier : null;
   };
   const tierName = offer => t(offer.id);
-  const tierBadge = offer => t(offer.id + 'Short') + ' · ' + bundleLabel(offer);
+  const tierBadge = offer => bundleLabel(offer);
   const offerSaving = offer => offer.quantity * offer.unitPrice - offer.total;
   const offerTitle = offer => language === 'es' ? `${offer.quantity} pares por ${money(offer.total)}` : `${offer.quantity} pairs for ${money(offer.total)}`;
   const bundleLabel = offer => language === 'es' ? `${offer.quantity} por ${money(offer.total)}` : `${offer.quantity} for ${money(offer.total)}`;
   const offerAction = offer => language === 'es' ? `Elige ${offer.quantity} pares` : `Choose ${offer.quantity} pairs`;
   const offerDescription = offer => language === 'es'
-    ? `Combina estilos y tallas entre los pares de ${money(offer.unitPrice)}. Ahorras ${money(offerSaving(offer))} por combo.`
-    : `Mix styles and sizes among the ${money(offer.unitPrice)} pairs. Save ${money(offerSaving(offer))} per bundle.`;
+    ? `Cada par cuesta ${money(offer.unitPrice)}. Combina estilos y tallas. Ahorras ${money(offerSaving(offer))} por combo.`
+    : `${money(offer.unitPrice)} per pair. Mix any styles and sizes. Save ${money(offerSaving(offer))} per bundle.`;
   const lipstickTarget = lipstickOffer && catalog.find(product => product.id === lipstickOffer.productId);
   const lipstickAvailable = () => Boolean(lipstickTarget && lipstickOffer?.variantIds?.length === 3 &&
     lipstickOffer.variantIds.every(id => cartModel.resolve({productId: lipstickTarget.id, variantId: id})?.available >= 1));
