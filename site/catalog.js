@@ -3986,6 +3986,32 @@
       images: mensImages('merona_striped_polo_navy_L')
     },
     {
+      id: 'alfani-striped-shirt-m',
+      department: 'men',
+      category: 'dressshirts',
+      brand: 'Alfani',
+      name: {es: 'Camisa de vestir de rayas finas', en: 'Fine Stripe Dress Shirt'},
+      price: 45,
+      priceUnit: noUnit,
+      size: 'M',
+      color: {es: 'Azul y gris oscuro', en: 'Blue and charcoal'},
+      quantity: 1,
+      stock: {es: '1 disponible', en: '1 available'},
+      description: {
+        es: 'Camisa Alfani de manga larga con cuello en punta, bolsillo con botón en el pecho y puños abotonados. Las rayas verticales cambian a horizontales en los puños y en la parte superior de la espalda.',
+        en: 'Long-sleeve Alfani shirt with a pointed collar, buttoned chest pocket and button cuffs. Fine vertical stripes run horizontally across the cuffs and back yoke.'
+      },
+      photoNote: fabricPhotoNote,
+      confirmShelfLife: false,
+      images: productImages('alfani-striped-shirt-m', [
+        ['collage.webp', 'Collage', 'Collage'],
+        ['front.webp', 'Frente ilustrativo', 'Illustrative front'],
+        ['back.webp', 'Espalda ilustrativa', 'Illustrative back'],
+        ['side.webp', 'Lateral ilustrativo', 'Illustrative side'],
+        ['fabric.webp', 'Tejido y bolsillo · foto real', 'Fabric and pocket · actual photo']
+      ])
+    },
+    {
       id: 'kirkland-gingham-dress-shirt',
       department: 'men',
       category: 'dressshirts',
