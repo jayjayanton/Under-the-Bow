@@ -7032,6 +7032,84 @@
           }
         }
       ]
+    },
+    {
+      "id": "vs-ivory-high-leg-medium",
+      "department": "women",
+      "category": "underwear",
+      "underwearStyle": "plain",
+      "brand": "Victoria’s Secret",
+      "name": {
+        "es": "Panty marfil de pierna alta con corazón rosa",
+        "en": "Ivory High-Leg Brief with Pink Heart"
+      },
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "size": "M",
+      "cut": {
+        "es": "Panty de pierna alta (High-Leg Brief)",
+        "en": "High-Leg Brief"
+      },
+      "material": {
+        "es": "95 % algodón, 5 % elastano",
+        "en": "95% cotton, 5% elastane"
+      },
+      "color": {
+        "es": "Blanco marfil",
+        "en": "Ivory white"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible · talla M",
+        "en": "1 available · size M"
+      },
+      "description": {
+        "es": "Panty de pierna alta Victoria’s Secret en blanco marfil, con pequeño emblema rosa VS y corazón en el frente, pretina elástica con logotipo y corazones a tono, ribetes lisos y espalda sin encaje. Talla M/M y fabricación en Sri Lanka según etiqueta original.",
+        "en": "Ivory Victoria’s Secret high-leg brief with a small pink VS heart emblem on the front, tonal logo-and-heart elastic waistband, smooth bound edges and a plain lace-free back. Original label indicates M/M and made in Sri Lanka."
+      },
+      "photoNote": {
+        "es": "Vistas de catálogo ilustrativas con maniquí invisible generadas con IA a partir de las fotos originales. El collage incluye un recorte de la etiqueta real. El detalle del logotipo, el ajuste y el perfil reconstruido son aproximados.",
+        "en": "Illustrative AI-assisted ghost-mannequin catalog views based on original photos. The collage includes a crop of the actual label. Logo detail, fit and reconstructed side profile are approximate."
+      },
+      "showCollageInGallery": true,
+      "galleryViewCount": 4,
+      "images": [
+        {
+          "src": "assets/products/underwear-dec12/vs-ivory-high-leg-medium/collage.png",
+          "full": "assets/products/underwear-dec12/vs-ivory-high-leg-medium/collage.png",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec12/vs-ivory-high-leg-medium/front.png",
+          "full": "assets/products/underwear-dec12/vs-ivory-high-leg-medium/front.png",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec12/vs-ivory-high-leg-medium/back.png",
+          "full": "assets/products/underwear-dec12/vs-ivory-high-leg-medium/back.png",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec12/vs-ivory-high-leg-medium/side.png",
+          "full": "assets/products/underwear-dec12/vs-ivory-high-leg-medium/side.png",
+          "label": {
+            "es": "Lateral ilustrativo",
+            "en": "Illustrative side"
+          }
+        }
+      ]
     }
   ].map(product => ({
     // Standard galleries store the collage first and the individual front next.
