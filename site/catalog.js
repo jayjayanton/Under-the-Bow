@@ -4590,10 +4590,11 @@
         "es": "Gris jaspeado y lila claro",
         "en": "Heather gray and pale lilac"
       },
-      "quantity": 1,
+      "quantity": 0,
+      "status": "sold",
       "stock": {
-        "es": "Nuevo · 1 disponible",
-        "en": "New · 1 available"
+        "es": "Vendida",
+        "en": "Sold"
       },
       "description": {
         "es": "Panty cheekster PINK de Victoria’s Secret de tejido gris jaspeado, paneles laterales delanteros de encaje floral lila claro, pequeño emblema blanco de perro y espalda gris lisa con costura central. Etiqueta M (170/72A).",
