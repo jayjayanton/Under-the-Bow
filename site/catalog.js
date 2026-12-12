@@ -4089,95 +4089,6 @@
       ])
     },
     {
-      id: 'lancome-set-maquillaje',
-      department: 'beauty',
-      category: 'makeup',
-      brand: 'Lancôme',
-      name: {es: 'Set de maquillaje Lancôme de 2 piezas', en: 'Lancôme 2-Piece Makeup Set'},
-      price: 35,
-      priceUnit: noUnit,
-      size: '',
-      color: noColor,
-      stock: {es: 'Nuevo, sin uso · 1 set', en: 'New, unused · 1 set'},
-      description: {
-        es: 'Set nuevo, sin uso, con cubiertas plásticas protectoras; ha permanecido guardado durante un tiempo. Incluye una paleta de cuatro sombras y un dúo para mejillas. Se entrega sin brocha ni aplicador.',
-        en: 'New, unused set with protective plastic covers; stored for some time. Includes a four-shade eyeshadow palette and a cheek duo. No brush or applicator is included.'
-      },
-      photoNote: {
-        es: 'Galería editada con IA a partir de fotos del set. El detalle original muestra el compartimento sin aplicador.',
-        en: 'Gallery images edited with AI from photos of this set. The original close-up shows the empty applicator slot.'
-      },
-      confirmShelfLife: false,
-      images: productImages('beauty/lancome-makeup-set', [
-        ['collage.webp?v=' + collageVersion, 'Collage del set', 'Makeup set collage'],
-        ['angle.webp', 'Vista en ángulo', 'Angled view'],
-        ['front.webp', 'Estuches cerrados', 'Closed cases'],
-        ['original.webp', 'Detalle original', 'Original close-up']
-      ])
-    },
-    {
-      id: 'lancome-juicy-tubes',
-      department: 'beauty',
-      category: 'lips',
-      brand: 'Lancôme',
-      name: {es: 'Dúo de brillos labiales Lancôme Juicy Tubes', en: 'Lancôme Juicy Tubes Lip Gloss Duo'},
-      price: 25,
-      priceUnit: noUnit,
-      size: '',
-      color: noColor,
-      stock: {es: 'Nuevos, sin uso · 1 dúo', en: 'New, unused · 1 duo'},
-      description: {
-        es: 'Dos brillos labiales nuevos, sin uso, de 15 mL cada uno; han permanecido guardados durante un tiempo. Bolole es un rojo con destellos y Hallucination es un nude durazno con destellos. Precio por el dúo.',
-        en: 'Two new, unused lip glosses, 15 mL each; stored for some time. Bolole is a shimmery red and Hallucination is a shimmery peach nude. Price is for both tubes.'
-      },
-      photoNote: {
-        es: 'Fotos de frente editadas con IA a partir de las fotos de los tubos. Las etiquetas se muestran en fotos originales recortadas.',
-        en: 'Front views edited with AI from photos of these tubes. The label photos are cropped originals.'
-      },
-      confirmShelfLife: false,
-      images: productImages('beauty/lancome-juicy-tubes', [
-        ['collage.webp?v=' + collageVersion, 'Collage de ambos tonos', 'Both shades · collage'],
-        ['duo-front.webp', 'Dúo de brillos · vista frontal', 'Lip gloss duo · front view'],
-        ['bolole.webp', 'Bolole', 'Bolole'],
-        ['hallucination.webp', 'Hallucination', 'Hallucination'],
-        ['bolole-label.webp', 'Etiqueta Bolole', 'Bolole label'],
-        ['hallucination-label.webp', 'Etiqueta Hallucination', 'Hallucination label']
-      ])
-    },
-    {
-      id: 'lancome-color-design',
-      department: 'beauty',
-      category: 'lips',
-      brand: 'Lancôme',
-      name: {es: 'Labiales Lancôme Color Design', en: 'Lancôme Color Design Lipsticks'},
-      price: 25,
-      variants: [
-        {id: 'debut', name: {es: 'Debut', en: 'Debut'}, quantity: 1, imageIndex: 1},
-        {id: 'sugared-maple', name: {es: 'Sugared Maple', en: 'Sugared Maple'}, quantity: 1, imageIndex: 1},
-        {id: 'visionary', name: {es: 'Visionary', en: 'Visionary'}, quantity: 1, imageIndex: 1}
-      ],
-      priceUnit: {es: 'c/u', en: 'each'},
-      size: '',
-      color: noColor,
-      stock: {es: 'Nuevos, sin uso · 1 por tono', en: 'New, unused · 1 per shade'},
-      description: {
-        es: 'Labiales nuevos, sin uso; han permanecido guardados durante un tiempo. Debut, Sugared Maple y Visionary, todos con acabado Sheen. Los estuches presentan leve desgaste en las etiquetas de la base. Oferta: lleva los tres tonos diferentes por US$60.',
-        en: 'New, unused lipsticks; stored for some time. Debut, Sugared Maple, and Visionary, all with a Sheen finish. The labels on the bottom show slight wear. Offer: get all three different shades for US$60.'
-      },
-      photoNote: {
-        es: 'Foto grupal editada con IA. Las etiquetas se muestran en fotos originales recortadas.',
-        en: 'Group photo edited with AI. The label photos are cropped originals.'
-      },
-      confirmShelfLife: false,
-      images: productImages('beauty/lancome-color-design', [
-        ['trio.webp?v=' + collageVersion, 'Collage de los tres tonos', 'Three-shade collage'],
-        ['closed-cases.webp', 'Los tres estuches cerrados', 'All three closed lipstick cases'],
-        ['debut-label.webp', 'Etiqueta de tono · Debut', 'Shade label · Debut'],
-        ['sugared-maple-label.webp', 'Etiqueta de tono · Sugared Maple', 'Shade label · Sugared Maple'],
-        ['visionary-label.webp', 'Etiqueta de tono · Visionary', 'Shade label · Visionary']
-      ])
-    },
-    {
       id: 'jones-collection-burgundy-satin-knit-top',
       galleryViewCount: 4,
       department: 'women', category: 'tops', brand: 'Jones New York Collection',
@@ -4364,9 +4275,9 @@
     },
     {
       id: 'covington-beige-ribbed-halfzip-sweater-m', department: 'men', category: 'sweaters', brand: "Covington",
-      name: {"es":"Suéter beige acanalado con cierre medio","en":"Beige Ribbed Half-Zip Sweater"}, price: null, priceUnit: noUnit, size: "M",
+      name: {"es":"Suéter beige acanalado con cierre medio","en":"Beige Ribbed Half-Zip Sweater"}, price: 35, priceUnit: noUnit, size: "M",
       color: {"es":"Beige tostado","en":"Tan beige"}, quantity: 1,
-      stock: {es:'1 disponible · precio por confirmar', en:'1 available · price to be confirmed'},
+      stock: {es:'1 disponible', en:'1 available'},
       description: {"es":"Suéter masculino Covington talla M, de punto acanalado con franjas verticales en relieve, cuello alto con cierre medio y puños y bajo tejidos. Etiqueta interior indica fabricación en Bangladesh. Se incluyen fotos del frente, etiqueta y espalda.","en":"Men's Covington size M tan ribbed sweater with vertical raised knit bands, stand collar with half zipper, ribbed cuffs and hem. Interior label states made in Bangladesh. Front, tag and back photos included."},
       photoNote: {es:"Vistas de catálogo en estilo maniquí invisible, generadas con IA a partir de referencias del artículo. Todas son ilustrativas; el collage incluye un detalle de una fotografía real. El ajuste, la textura y los ángulos reconstruidos pueden diferir de la prenda física.",en:"AI-assisted ghost-mannequin-style catalog views based on item references. All are illustrative; the collage includes a real photographic detail. Fit, texture and reconstructed angles may differ from the physical garment."},
       images: productImages('ghost-studio-dec03/covington-beige-ribbed-halfzip-sweater-m', [
@@ -4378,9 +4289,9 @@
     },
     {
       id: 'tricots-raphael-charcoal-sweater-m', department: 'men', category: 'sweaters', brand: "Tricots St Raphaël",
-      name: {"es":"Suéter gris carbón de punto con líneas discretas","en":"Charcoal Knit Sweater with Subtle Lines"}, price: null, priceUnit: noUnit, size: "M",
+      name: {"es":"Suéter gris carbón de punto con líneas discretas","en":"Charcoal Knit Sweater with Subtle Lines"}, price: 35, priceUnit: noUnit, size: "M",
       color: {"es":"Gris carbón","en":"Charcoal"}, quantity: 1,
-      stock: {es: '1 disponible · precio por confirmar', en: '1 available · price to be confirmed'},
+      stock: {es: '1 disponible', en: '1 available'},
       description: {"es":"Suéter masculino Tricots St Raphaël talla M, de manga larga y cuello redondo con ribetes acanalados. Presenta líneas tejidas discretas y puños y cintura ajustados. La etiqueta indica fabricación en China.","en":"Men's Tricots St Raphaël size M long-sleeve crewneck sweater with ribbed neckline, cuffs and hem, and subtle knitted lines. Label indicates made in China."},
       photoNote: {es:"Vistas de catálogo en estilo maniquí invisible, generadas con IA a partir de referencias del artículo. Todas son ilustrativas; el collage incluye un detalle de una fotografía real. El ajuste, la textura y los ángulos reconstruidos pueden diferir de la prenda física.",en:"AI-assisted ghost-mannequin-style catalog views based on item references. All are illustrative; the collage includes a real photographic detail. Fit, texture and reconstructed angles may differ from the physical garment."},
       images: productImages('ghost-studio-dec03/tricots-raphael-charcoal-sweater-m', [
@@ -4392,9 +4303,9 @@
     },
     {
       id: 'dockers-colorblock-sweater-sc', department: 'men', category: 'sweaters', brand: "Dockers",
-      name: {"es":"Suéter de bloques gris, vino y camel","en":"Gray Burgundy and Camel Colorblock Sweater"}, price: null, priceUnit: noUnit, size: "S/C",
+      name: {"es":"Suéter de bloques gris, vino y camel","en":"Gray Burgundy and Camel Colorblock Sweater"}, price: 35, priceUnit: noUnit, size: "S/C",
       color: {"es":"Gris, vino y camel","en":"Gray, burgundy and camel"}, quantity: 1,
-      stock: {es: '1 disponible · precio por confirmar', en: '1 available · price to be confirmed'},
+      stock: {es: '1 disponible', en: '1 available'},
       description: {"es":"Suéter masculino Dockers con frente en bloques de gris, vino, marrón y camel, cuello redondo y mangas largas grises. Espalda gris lisa. La etiqueta indica talla S/C, composición 100 % acrílico y fabricación en China.","en":"Men's Dockers colorblock crewneck sweater, with gray, burgundy, brown and camel front panels and long gray sleeves. Plain gray back. Label reads S/C, 100% acrylic, made in China."},
       photoNote: {es:"Vistas de catálogo en estilo maniquí invisible, generadas con IA a partir de referencias del artículo. Todas son ilustrativas; el collage incluye un detalle de una fotografía real. El ajuste, la textura y los ángulos reconstruidos pueden diferir de la prenda física.",en:"AI-assisted ghost-mannequin-style catalog views based on item references. All are illustrative; the collage includes a real photographic detail. Fit, texture and reconstructed angles may differ from the physical garment."},
       images: productImages('ghost-studio-dec03/dockers-colorblock-sweater-sc', [
@@ -6732,15 +6643,15 @@
         "es": "Vistas de catálogo en estilo maniquí invisible, creadas con IA a partir de las fotos de la prenda. El ajuste, la textura, los detalles gráficos y la vista lateral son ilustrativos. El collage incluye la etiqueta original.",
         "en": "AI-created ghost-mannequin-style catalog views based on the garment photographs. Fit, texture, graphic details and side view are illustrative. The collage includes the original label."
       },
-      "price": null,
+      "price": 40,
       "priceUnit": {
         "es": "",
         "en": ""
       },
       "quantity": 1,
       "stock": {
-        "es": "1 disponible · precio por confirmar",
-        "en": "1 available · price to be confirmed"
+        "es": "1 disponible",
+        "en": "1 available"
       },
       "images": [
         {
@@ -6854,8 +6765,6 @@
   window.BOW_UNDERWEAR_OFFERS = [
     {id: 'underwear', quantity: 3, unitPrice: 13, total: 35}
   ];
-  // Three different Lancôme Color Design shades, one of each: US$60 instead of US$75.
-  window.BOW_LIPSTICK_OFFER = {productId: 'lancome-color-design', variantIds: ['debut', 'sugared-maple', 'visionary'], quantity: 3, total: 60, unitPrice: 25};
 
   // Public customer-inquiry number supplied by the shop owner.
   window.BOW_PURCHASE_CONFIG = {sellerWhatsApp: '15404069434', sellerEmail: ''};
