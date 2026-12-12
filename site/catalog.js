@@ -2809,7 +2809,7 @@
     const isCollage = image => /(?:collage|\/trio\.webp)/i.test(key(image));
     const detail = image => /(?:label|detalle|detail|close.up|original cuff|original black label|original size label|zipper|etiqueta)/i.test(key(image) + ' ' + (image.label?.en || '')) && !isCollage(image);
     const required = new Set([product.primaryImageIndex, ...(product.variants || []).map(v => v.imageIndex)].filter(Number.isInteger));
-    let visible = original.slice(0, baseCount).filter((image,i) => !isCollage(image) || required.has(i));
+    let visible = original.slice(0, baseCount).filter((image,i) => product.showCollageInGallery || !isCollage(image) || required.has(i));
     if (!visible.length) visible = original.slice(0,1);
     const extras = galleryDetailSources[product.id] || {};
     const add = image => {if (!visible.some(v => key(v) === key(image))) visible.push(image);};
@@ -6804,6 +6804,229 @@
         {
           "src": "assets/products/dec04-final/aeropostale-turquoise-star-graphic-tee-medium/side.webp",
           "full": "assets/products/dec04-final/aeropostale-turquoise-star-graphic-tee-medium/side.webp",
+          "label": {
+            "es": "Lateral ilustrativo",
+            "en": "Illustrative side"
+          }
+        }
+      ]
+    }
+,
+    {
+      "id": "vs-navy-bold-waist",
+      "department": "women",
+      "category": "underwear",
+      "underwearStyle": "plain",
+      "brand": "Victoria’s Secret",
+      "name": {
+        "es": "Panty azul marino con logo frontal grande",
+        "en": "Navy Bold Front Logo Underwear"
+      },
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "size": "Por confirmar / To confirm",
+      "sizeDisplay": {
+        "es": "Por confirmar",
+        "en": "To confirm"
+      },
+      "color": {
+        "es": "Azul marino",
+        "en": "Navy blue"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible · talla por confirmar",
+        "en": "1 available · size to confirm"
+      },
+      "description": {
+        "es": "Panty azul marino de pretina ancha con una sola inscripción VICTORIA’S SECRET en letras claras al frente, panel inferior acanalado y espalda lisa. Talla y composición por confirmar.",
+        "en": "Navy underwear with a wide waistband, one bold light-colored VICTORIA’S SECRET inscription on the front, ribbed lower front panel and plain back. Size and fiber content to confirm."
+      },
+      "photoNote": {
+        "es": "Vistas de catálogo ilustrativas con maniquí invisible, generadas con IA a partir de las fotografías originales; el collage incluye un detalle de la prenda real. La vista lateral y el ajuste son ilustrativos.",
+        "en": "Illustrative AI-assisted ghost-mannequin catalog views based on original photographs; the collage includes a close-up of the real garment. Side view and fit are illustrative."
+      },
+      "showCollageInGallery": true,
+      "galleryViewCount": 4,
+      "images": [
+        {
+          "src": "assets/products/underwear-dec12/vs-navy-bold-waist/collage.webp",
+          "full": "assets/products/underwear-dec12/vs-navy-bold-waist/collage.webp",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec12/vs-navy-bold-waist/front.webp",
+          "full": "assets/products/underwear-dec12/vs-navy-bold-waist/front.webp",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec12/vs-navy-bold-waist/back.webp",
+          "full": "assets/products/underwear-dec12/vs-navy-bold-waist/back.webp",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec12/vs-navy-bold-waist/side.webp",
+          "full": "assets/products/underwear-dec12/vs-navy-bold-waist/side.webp",
+          "label": {
+            "es": "Lateral ilustrativo",
+            "en": "Illustrative side"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pink-black-front-logo",
+      "department": "women",
+      "category": "underwear",
+      "underwearStyle": "plain",
+      "brand": "Victoria’s Secret PINK",
+      "name": {
+        "es": "Panty PINK negro con logo frontal pequeño",
+        "en": "Black PINK Underwear with Small Front Logo"
+      },
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "size": "Por confirmar / To confirm",
+      "sizeDisplay": {
+        "es": "Por confirmar",
+        "en": "To confirm"
+      },
+      "color": {
+        "es": "Negro",
+        "en": "Black"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible · talla por confirmar",
+        "en": "1 available · size to confirm"
+      },
+      "description": {
+        "es": "Panty negro de tejido liso con un pequeño logo PINK claro cerca de un extremo de la pretina delantera, costuras visibles y espalda sin logo. Talla y composición por confirmar.",
+        "en": "Solid black underwear with a small light-colored PINK logo near one end of the front waistband, visible stitching and an unbranded back. Size and fiber content to confirm."
+      },
+      "photoNote": {
+        "es": "Vistas de catálogo ilustrativas con maniquí invisible, generadas con IA a partir de las fotografías originales; el collage incluye un detalle de la prenda real. La vista lateral y el ajuste son ilustrativos.",
+        "en": "Illustrative AI-assisted ghost-mannequin catalog views based on original photographs; the collage includes a close-up of the real garment. Side view and fit are illustrative."
+      },
+      "showCollageInGallery": true,
+      "galleryViewCount": 4,
+      "images": [
+        {
+          "src": "assets/products/underwear-dec12/pink-black-front-logo/collage.webp",
+          "full": "assets/products/underwear-dec12/pink-black-front-logo/collage.webp",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec12/pink-black-front-logo/front.webp",
+          "full": "assets/products/underwear-dec12/pink-black-front-logo/front.webp",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec12/pink-black-front-logo/back.webp",
+          "full": "assets/products/underwear-dec12/pink-black-front-logo/back.webp",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec12/pink-black-front-logo/side.webp",
+          "full": "assets/products/underwear-dec12/pink-black-front-logo/side.webp",
+          "label": {
+            "es": "Lateral ilustrativo",
+            "en": "Illustrative side"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pink-black-rear-tab",
+      "department": "women",
+      "category": "underwear",
+      "underwearStyle": "plain",
+      "brand": "Victoria’s Secret PINK",
+      "name": {
+        "es": "Panty PINK negro con etiqueta vertical posterior",
+        "en": "Black PINK Underwear with Vertical Rear Tab"
+      },
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "size": "Por confirmar / To confirm",
+      "sizeDisplay": {
+        "es": "Por confirmar",
+        "en": "To confirm"
+      },
+      "color": {
+        "es": "Negro",
+        "en": "Black"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible · talla por confirmar",
+        "en": "1 available · size to confirm"
+      },
+      "description": {
+        "es": "Panty negro liso, frente sin logo y pequeña etiqueta negra vertical con letras PINK rosadas en el centro de la pretina posterior. Talla y composición por confirmar.",
+        "en": "Plain black underwear with an unbranded front and a small vertical black tab with pink PINK lettering at the center of the back waistband. Size and fiber content to confirm."
+      },
+      "photoNote": {
+        "es": "Vistas de catálogo ilustrativas con maniquí invisible, generadas con IA a partir de las fotografías originales; el collage incluye un detalle de la prenda real. La vista lateral y el ajuste son ilustrativos.",
+        "en": "Illustrative AI-assisted ghost-mannequin catalog views based on original photographs; the collage includes a close-up of the real garment. Side view and fit are illustrative."
+      },
+      "showCollageInGallery": true,
+      "galleryViewCount": 4,
+      "images": [
+        {
+          "src": "assets/products/underwear-dec12/pink-black-rear-tab/collage.webp",
+          "full": "assets/products/underwear-dec12/pink-black-rear-tab/collage.webp",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec12/pink-black-rear-tab/front.webp",
+          "full": "assets/products/underwear-dec12/pink-black-rear-tab/front.webp",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec12/pink-black-rear-tab/back.webp",
+          "full": "assets/products/underwear-dec12/pink-black-rear-tab/back.webp",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec12/pink-black-rear-tab/side.webp",
+          "full": "assets/products/underwear-dec12/pink-black-rear-tab/side.webp",
           "label": {
             "es": "Lateral ilustrativo",
             "en": "Illustrative side"
