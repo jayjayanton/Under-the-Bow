@@ -415,18 +415,18 @@ test('knit socks are selected and priced by the pair with one unit per design', 
   }
 });
 
-test('each PINK mask has two units at US$5 with separate photos and inquiry lines', () => {
+test('each PINK mask has one unit at US$5 with separate photos and inquiry lines', () => {
   const id = 'pink-sheet-masks';
   const masks = catalog.find(p => p.id === id);
   assert.equal(masks.price, 5);
   assert.equal(model.resolve(selection(id)), null);
   for (const variant of masks.variants) {
-    assert.equal(variant.quantity, 2);
+    assert.equal(variant.quantity, 1);
     assert.ok(masks.images[variant.imageIndex].src.endsWith('/' + variant.id + '.webp'));
   }
   const lines = model.add(model.add([], id, 'unicorn-glow', 3), id, 'rose-water', 3);
-  assert.deepEqual(lines, [selection(id, 2, 'unicorn-glow'), selection(id, 2, 'rose-water')]);
-  assert.equal(model.summarize(lines).subtotal, 20);
+  assert.deepEqual(lines, [selection(id, 1, 'unicorn-glow'), selection(id, 1, 'rose-water')]);
+  assert.equal(model.summarize(lines).subtotal, 10);
   for (const [language, label] of [['es', 'Tipo de mascarilla'], ['en', 'Mask type']]) {
     const message = model.message(lines, {language, baseURL});
     assert.ok(message.includes(label + ': Unicorn Glow'));

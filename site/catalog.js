@@ -3187,10 +3187,10 @@
       color: noColor,
       variantKind: 'mask',
       variants: [
-        {id: 'unicorn-glow', name: {es: 'Unicorn Glow', en: 'Unicorn Glow'}, quantity: 2, imageIndex: 1},
-        {id: 'rose-water', name: {es: 'Rose Water Biocellulose', en: 'Rose Water Biocellulose'}, quantity: 2, imageIndex: 2}
+        {id: 'unicorn-glow', name: {es: 'Unicorn Glow', en: 'Unicorn Glow'}, quantity: 1, imageIndex: 1},
+        {id: 'rose-water', name: {es: 'Rose Water Biocellulose', en: 'Rose Water Biocellulose'}, quantity: 1, imageIndex: 2}
       ],
-      stock: {es: '2 de cada tipo · 4 en total', en: '2 of each type · 4 total'},
+      stock: {es: '1 de cada tipo · 2 en total', en: '1 of each type · 2 total'},
       description: {
         es: 'Cada sobre contiene una mascarilla facial. Elige Unicorn Glow Rainbow Sheet Mask (27 g) o Rose Water Biocellulose Mask (12 g). Se venden por separado.',
         en: 'Each packet contains one sheet mask. Choose Unicorn Glow Rainbow Sheet Mask (27 g) or Rose Water Biocellulose Mask (12 g). Sold individually.'
