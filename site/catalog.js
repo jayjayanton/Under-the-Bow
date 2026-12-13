@@ -4582,11 +4582,10 @@
         "es": "Azul con estrellas doradas y plateadas",
         "en": "Blue with gold and silver stars"
       },
-      "quantity": 0,
-      "status": "sold",
+      "quantity": 1,
       "stock": {
-        "es": "Vendida",
-        "en": "Sold"
+        "es": "Nuevo · 1 disponible",
+        "en": "New · 1 available"
       },
       "description": {
         "es": "Panty PINK de Victoria’s Secret azul con estrellas metálicas doradas y plateadas de varios tamaños, bordes ondulados y costura posterior central. Etiqueta M (170/72A).",
