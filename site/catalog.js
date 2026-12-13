@@ -7171,6 +7171,80 @@
           }
         }
       ]
+    },
+    {
+      "id": "pink-red-gold-stars-lace-medium",
+      "department": "women",
+      "category": "underwear",
+      "underwearStyle": "lace",
+      "brand": "Victoria’s Secret PINK",
+      "name": {
+        "es": "Panty rojo de encaje con cinco estrellas doradas",
+        "en": "Red Lace Panty with Five Gold Stars"
+      },
+      "price": 13,
+      "priceUnit": {
+        "es": "c/u",
+        "en": "each"
+      },
+      "size": "M",
+      "material": {
+        "es": "Tejido liso con encaje floral y apliques dorados",
+        "en": "Smooth fabric with floral lace and gold-tone studs"
+      },
+      "color": {
+        "es": "Rojo intenso y dorado",
+        "en": "Bright red and gold"
+      },
+      "quantity": 1,
+      "stock": {
+        "es": "1 disponible · talla M",
+        "en": "1 available · size M"
+      },
+      "description": {
+        "es": "Panty PINK rojo con cinco estrellas de cinco puntas formadas por pequeños apliques dorados en el frente de la pretina de encaje floral. Ribetes anchos de encaje en las aberturas de las piernas, panel central liso, interior rosa y espalda sin estrellas, con costura central y pequeña etiqueta PINK vertical centrada en la pretina posterior. Talla M (170/72A), hecho en Sri Lanka según etiqueta original. Composición exacta y denominación del corte no confirmadas.",
+        "en": "Red PINK panty with five five-point stars made of small gold-tone studs on the front floral-lace waistband. Wide lace leg trim, smooth center panel, pink interior and a star-free back with center seam and small vertical PINK tab at the center rear waistband. Original label size M (170/72A), made in Sri Lanka. Exact fiber content and official cut name unconfirmed."
+      },
+      "photoNote": {
+        "es": "Vistas de catálogo ilustrativas con maniquí invisible generadas con IA a partir de las fotografías originales; el collage incluye un recorte de la etiqueta real. El ajuste, el encaje y el perfil son aproximados.",
+        "en": "Illustrative AI-assisted ghost-mannequin catalog views based on original photographs; the collage includes a crop of the actual label. Fit, lace pattern and side profile are approximate."
+      },
+      "showCollageInGallery": true,
+      "galleryViewCount": 4,
+      "images": [
+        {
+          "src": "assets/products/underwear-dec12/pink-red-gold-stars-lace-medium/collage.png",
+          "full": "assets/products/underwear-dec12/pink-red-gold-stars-lace-medium/collage.png",
+          "label": {
+            "es": "Collage",
+            "en": "Collage"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec12/pink-red-gold-stars-lace-medium/front.png",
+          "full": "assets/products/underwear-dec12/pink-red-gold-stars-lace-medium/front.png",
+          "label": {
+            "es": "Frente ilustrativo",
+            "en": "Illustrative front"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec12/pink-red-gold-stars-lace-medium/back.png",
+          "full": "assets/products/underwear-dec12/pink-red-gold-stars-lace-medium/back.png",
+          "label": {
+            "es": "Espalda ilustrativa",
+            "en": "Illustrative back"
+          }
+        },
+        {
+          "src": "assets/products/underwear-dec12/pink-red-gold-stars-lace-medium/side.png",
+          "full": "assets/products/underwear-dec12/pink-red-gold-stars-lace-medium/side.png",
+          "label": {
+            "es": "Lateral ilustrativo",
+            "en": "Illustrative side"
+          }
+        }
+      ]
     }
   ].map(product => ({
     // Standard galleries store the collage first and the individual front next.
