@@ -3396,6 +3396,7 @@
         "en": "Black & Pink Cardholder with Heart Key Ring"
       },
       "price": 20,
+      "salePrice": 12,
       "priceUnit": {
         "es": "",
         "en": ""
