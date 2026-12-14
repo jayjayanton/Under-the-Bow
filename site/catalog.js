@@ -3405,10 +3405,11 @@
         "es": "Negro, rosa y crema · herrajes dorados",
         "en": "Black, pink and cream · gold-tone hardware"
       },
-      "quantity": 1,
+      "quantity": 0,
+      "status": "sold",
       "stock": {
-        "es": "Con etiquetas · 1 disponible",
-        "en": "With tags · 1 available"
+        "es": "Vendido",
+        "en": "Sold"
       },
       "description": {
         "es": "Tarjetero pequeño de Victoria’s Secret con frente negro, franjas rosa y crema, detalles metálicos y letras «Victoria’s Secret New York» visibles en la fotografía original. Incluye cadena y mosquetón dorado en forma de corazón. La foto también muestra una etiqueta comercial con precio original, que no equivale al precio de venta de Under the Bow.",
