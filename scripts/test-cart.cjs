@@ -113,7 +113,25 @@ test('all underwear costs US$13 and any three pairs cost US$35', () => {
   assert.equal(summary.regularSubtotal, 39);
   assert.equal(summary.subtotal, 35);
   assert.deepEqual(summary.underwearBundles.map(tier => [tier.id, tier.discount]), [['underwear', 4]]);
-  assert.equal(model.summarize([lines[0], lines[1], selection('pink-blue-metallic-stars-medium')]).subtotal, 35);
+  const incomplete = model.summarize([lines[0], lines[1], selection('pink-blue-metallic-stars-medium')]);
+  assert.equal(incomplete.quantity, 2);
+  assert.equal(incomplete.discount, 0);
+  assert.equal(incomplete.subtotal, 26);
+});
+
+test('sold blue metallic stars and VS cardholder stay out of new carts, restored carts and inquiries', () => {
+  for (const id of ['pink-blue-metallic-stars-medium', 'victorias-secret-new-york-heart-cardholder']) {
+    const product = catalog.find(item => item.id === id);
+    assert.equal(product.status, 'sold', id);
+    assert.equal(product.quantity, 0, id);
+    assert.equal(model.resolve(selection(id)).available, 0, id);
+    const stale = [selection(id), selection(id, 2)];
+    assert.deepEqual(model.add([], id), [], id);
+    assert.deepEqual(model.add(stale, id), [], id);
+    assert.deepEqual(model.setQuantity(stale, model.key(id), 3), [], id);
+    assert.deepEqual(model.sanitize(stale), [], id);
+    for (const language of ['es', 'en']) assert.equal(model.message(stale, {language, baseURL}), '', id);
+  }
 });
 
 test('each underwear tier mixes styles and sizes, prices remainders individually, and supports multiple bundles', () => {
@@ -329,9 +347,9 @@ test('newly priced products use the posted prices in the cart, including each th
     selection('aeropostale-turquoise-star-graphic-tee-medium')
   ];
   const summary = model.summarize(lines);
-  assert.deepEqual(summary.lines.map(line => line.unitPrice), [20, 20, 20, 45, 35, 25]);
+  assert.deepEqual(summary.lines.map(line => line.unitPrice), [20, 20, 45, 35, 25]);
   assert.equal(summary.unknownPriceCount, 0);
-  assert.equal(summary.subtotal, 185);
+  assert.equal(summary.subtotal, 165);
   assert.deepEqual(model.sanitize([selection("32-degrees-heat-thermal-shirts", 1, "morado")]), []);
 });
 
@@ -375,7 +393,7 @@ test('refreshed covers lead galleries with verified sizes, original photos and t
     assert.ok(p, id);
     assert.equal(p.size, size);
     assert.equal(p.price, id === 'victorias-secret-new-york-heart-cardholder' ? 20 : 40);
-    assert.equal(p.quantity, 1);
+    if (p.category === 'skirts') assert.equal(p.quantity, 1);
     assert.equal(p.images.length, imageCount);
     assert.equal(p.images[0].label.en, 'Collage');
     if (p.category === 'skirts') {
