@@ -120,7 +120,7 @@ test('all underwear costs US$13 and any three pairs cost US$35', () => {
 });
 
 test('sold items stay out of new carts, restored carts and inquiries', () => {
-  for (const id of ["pink-blue-metallic-stars-medium","victorias-secret-new-york-heart-cardholder","american-eagle-favorite-t-long-sleeve","pink-zebra-bow-lace-small","pink-purple-love-pink-thong-small","pink-powder-blue-lace-hipster-small","pink-black-floral-lace-trim-small","pink-peach-floral-lace-thong-small","pink-leopard-bows-cheekster-small","pink-orange-heather-lace-back-small","ambiance-turquoise-sleeveless-top-small","vs-pastel-striped-lace-hiphugger-small","vs-mauve-floral-lace-small"]) {
+  for (const id of ["pink-black-rear-tab","pink-blue-metallic-stars-medium","victorias-secret-new-york-heart-cardholder","american-eagle-favorite-t-long-sleeve","pink-zebra-bow-lace-small","pink-purple-love-pink-thong-small","pink-powder-blue-lace-hipster-small","pink-black-floral-lace-trim-small","pink-peach-floral-lace-thong-small","pink-leopard-bows-cheekster-small","pink-orange-heather-lace-back-small","ambiance-turquoise-sleeveless-top-small","vs-pastel-striped-lace-hiphugger-small","vs-mauve-floral-lace-small"]) {
     const product = catalog.find(item => item.id === id);
     assert.equal(product.status, 'sold', id);
     assert.equal(product.quantity, 0, id);

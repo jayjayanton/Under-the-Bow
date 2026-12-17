@@ -7070,10 +7070,12 @@
         "es": "Negro",
         "en": "Black"
       },
-      "quantity": 1,
+      "quantity": 0,
+      "status": "sold",
+      "saleReportedOn": "2026-12-17",
       "stock": {
-        "es": "1 disponible · talla por confirmar",
-        "en": "1 available · size to confirm"
+        "es": "Vendida",
+        "en": "Sold"
       },
       "description": {
         "es": "Panty negro liso, frente sin logo y pequeña etiqueta negra vertical con letras PINK rosadas en el centro de la pretina posterior. Talla y composición por confirmar.",
