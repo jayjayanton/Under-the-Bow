@@ -3185,19 +3185,15 @@
       priceUnit: {es: 'por mascarilla', en: 'per mask'},
       size: '',
       color: noColor,
-      variantKind: 'mask',
-      variants: [
-        {id: 'unicorn-glow', name: {es: 'Unicorn Glow', en: 'Unicorn Glow'}, quantity: 1, imageIndex: 1},
-        {id: 'rose-water', name: {es: 'Rose Water Biocellulose', en: 'Rose Water Biocellulose'}, quantity: 1, imageIndex: 2}
-      ],
-      stock: {es: '1 de cada tipo · 2 en total', en: '1 of each type · 2 total'},
+      quantity: 1,
+      stock: {es: '1 disponible · diseño por confirmar', en: '1 available · design to confirm'},
       description: {
-        es: 'Cada sobre contiene una mascarilla facial. Elige Unicorn Glow Rainbow Sheet Mask (27 g) o Rose Water Biocellulose Mask (12 g). Se venden por separado.',
-        en: 'Each packet contains one sheet mask. Choose Unicorn Glow Rainbow Sheet Mask (27 g) or Rose Water Biocellulose Mask (12 g). Sold individually.'
+        es: 'Queda una sola mascarilla facial PINK. Confirma por WhatsApp si el sobre disponible es Unicorn Glow Rainbow Sheet Mask (27 g) o Rose Water Biocellulose Mask (12 g).',
+        en: 'Only one PINK sheet mask remains. Confirm via WhatsApp whether the available packet is Unicorn Glow Rainbow Sheet Mask (27 g) or Rose Water Biocellulose Mask (12 g).'
       },
       photoNote: {
-        es: 'Las fotos muestran el frente de los dos sobres originales con el nombre y el peso impresos.',
-        en: 'The photos show the fronts of the original packets with their printed names and weights.'
+        es: 'Las fotos muestran ambos diseños originales como referencia; solo queda un sobre en total.',
+        en: 'Both original designs are pictured for reference; only one packet remains in total.'
       },
       images: productImages('beauty/pink-sheet-masks', [
         ['collage.webp?v=' + collageVersion, 'Ambas mascarillas', 'Both masks'],

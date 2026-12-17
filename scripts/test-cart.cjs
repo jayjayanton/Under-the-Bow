@@ -433,23 +433,21 @@ test('knit socks are selected and priced by the pair with one unit per design', 
   }
 });
 
-test('each PINK mask has one unit at US$5 with separate photos and inquiry lines', () => {
+test('only one PINK mask remains; previous design selections cannot be ordered', () => {
   const id = 'pink-sheet-masks';
   const masks = catalog.find(p => p.id === id);
   assert.equal(masks.price, 5);
-  assert.equal(model.resolve(selection(id)), null);
-  for (const variant of masks.variants) {
-    assert.equal(variant.quantity, 1);
-    assert.ok(masks.images[variant.imageIndex].src.endsWith('/' + variant.id + '.webp'));
+  assert.equal(masks.quantity, 1);
+  assert.equal(model.resolve(selection(id)).available, 1);
+  assert.deepEqual(model.add([], id, '', 3), [selection(id)]);
+  assert.deepEqual(model.add([selection(id)], id, '', 1), [selection(id)]);
+  assert.deepEqual(model.setQuantity([selection(id)], model.key(id), 3), [selection(id)]);
+  for (const variant of ['unicorn-glow', 'rose-water']) {
+    assert.equal(model.resolve(selection(id, 1, variant)), null);
+    assert.deepEqual(model.add([], id, variant), []);
+    assert.deepEqual(model.sanitize([selection(id, 1, variant)]), []);
   }
-  const lines = model.add(model.add([], id, 'unicorn-glow', 3), id, 'rose-water', 3);
-  assert.deepEqual(lines, [selection(id, 1, 'unicorn-glow'), selection(id, 1, 'rose-water')]);
-  assert.equal(model.summarize(lines).subtotal, 10);
-  for (const [language, label] of [['es', 'Tipo de mascarilla'], ['en', 'Mask type']]) {
-    const message = model.message(lines, {language, baseURL});
-    assert.ok(message.includes(label + ': Unicorn Glow'));
-    assert.ok(message.includes(label + ': Rose Water Biocellulose'));
-  }
+  assert.equal(model.summarize([selection(id, 3)]).subtotal, 5);
 });
 
 test('the two new skirts are US$40 and the exact fixed-price exceptions are preserved', () => {
