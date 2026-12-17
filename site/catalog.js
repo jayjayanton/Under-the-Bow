@@ -3518,8 +3518,11 @@
       priceUnit: noUnit,
       size: 'S/P/CH',
       color: {es: 'Gris claro jaspeado con rosa coral', en: 'Light heather gray with coral pink'},
-      quantity: 1,
-      stock: {es: 'Nueva · 1 disponible', en: 'New · 1 available'},
+      quantity: 0,
+      status: 'sold',
+      saleReportedOn: '2026-12-17',
+      salePrice: 25,
+      stock: {es: 'Vendida', en: 'Sold'},
       description: {
         es: 'Camiseta American Eagle Favorite T de manga larga raglán, con cuerpo gris claro jaspeado y cuello y puños en gris más oscuro. Gráfico frontal de letras delineadas en rosa coral, distribuido en tres líneas: AMER / ICAN / EAGLE. Espalda lisa y silueta relajada. Etiqueta interior estampada S/P/CH (talla S); hecha en China. Se vende por separado.',
         en: 'American Eagle Favorite T with long raglan sleeves, a light heather-gray body, and darker gray neckline and cuffs. Coral-pink outlined front lettering is arranged in three lines: AMER / ICAN / EAGLE. Plain back and a relaxed silhouette. Printed inner-neck label S/P/CH (Small); made in China. Sold separately.'
@@ -4799,10 +4802,12 @@
         "es": "c/u",
         "en": "each"
       },
-      "quantity": 1,
+      "quantity": 0,
+      "status": "sold",
+      "saleReportedOn": "2026-12-17",
       "stock": {
-        "es": "1 disponible · talla S/P",
-        "en": "1 available · size S/P"
+        "es": "Vendida",
+        "en": "Sold"
       },
       "photoNote": {
         "es": "Vistas de catálogo sobre maniquí invisible generadas con IA a partir de las fotos de la prenda. Las proporciones, textura, forma y vista lateral son ilustrativas. Marca y talla verificadas en las etiquetas originales.",
@@ -4869,10 +4874,12 @@
         "es": "c/u",
         "en": "each"
       },
-      "quantity": 1,
+      "quantity": 0,
+      "status": "sold",
+      "saleReportedOn": "2026-12-17",
       "stock": {
-        "es": "1 disponible · talla S/P/CH",
-        "en": "1 available · size S/P/CH"
+        "es": "Vendida",
+        "en": "Sold"
       },
       "photoNote": {
         "es": "Vistas de catálogo sobre maniquí invisible generadas con IA a partir de las fotos de la prenda. Las proporciones, textura, forma y vista lateral son ilustrativas. Marca y talla verificadas en las etiquetas originales.",
@@ -5218,10 +5225,12 @@
         "es": "c/u",
         "en": "each"
       },
-      "quantity": 1,
+      "quantity": 0,
+      "status": "sold",
+      "saleReportedOn": "2026-12-17",
       "stock": {
-        "es": "1 disponible · talla S/P",
-        "en": "1 available · size S/P"
+        "es": "Vendida",
+        "en": "Sold"
       },
       "images": [
         {
@@ -5350,10 +5359,12 @@
         "es": "c/u",
         "en": "each"
       },
-      "quantity": 1,
+      "quantity": 0,
+      "status": "sold",
+      "saleReportedOn": "2026-12-17",
       "stock": {
-        "es": "1 disponible · talla S/P",
-        "en": "1 available · size S/P"
+        "es": "Vendida",
+        "en": "Sold"
       },
       "images": [
         {
@@ -5596,10 +5607,12 @@
         "es": "c/u",
         "en": "each"
       },
-      "quantity": 1,
+      "quantity": 0,
+      "status": "sold",
+      "saleReportedOn": "2026-12-17",
       "stock": {
-        "es": "1 disponible",
-        "en": "1 available"
+        "es": "Vendida",
+        "en": "Sold"
       },
       "photoNote": {
         "es": "Visualizaciones de catálogo generadas con IA. La forma, el ajuste y los detalles del encaje son aproximados. La vista trasera muestra el panel delantero interior visible a ambos lados de la tira central.",
@@ -5797,10 +5810,12 @@
         "es": "c/u",
         "en": "each"
       },
-      "quantity": 1,
+      "quantity": 0,
+      "status": "sold",
+      "saleReportedOn": "2026-12-17",
       "stock": {
-        "es": "1 disponible",
-        "en": "1 available"
+        "es": "Vendida",
+        "en": "Sold"
       },
       "photoNote": {
         "es": "Visualizaciones ilustrativas de catálogo con IA; detalles de fotografías originales en el collage. Ajuste, perfil y distribución exacta del estampado o encaje son aproximados.",
@@ -6006,10 +6021,12 @@
         "es": "c/u",
         "en": "each"
       },
-      "quantity": 1,
+      "quantity": 0,
+      "status": "sold",
+      "saleReportedOn": "2026-12-17",
       "stock": {
-        "es": "1 disponible",
-        "en": "1 available"
+        "es": "Vendida",
+        "en": "Sold"
       },
       "photoNote": {
         "es": "Visualizaciones de catálogo sobre maniquí invisible generadas con IA a partir de fotografías originales. Ajuste, perfil, tono, cobertura y detalles de confección son ilustrativos. Los tres detalles inferiores del collage son recreaciones ilustrativas con IA. La orientación de la etiqueta posterior es aproximada.",
@@ -6281,10 +6298,12 @@
         "es": "c/u",
         "en": "each"
       },
-      "quantity": 1,
+      "quantity": 0,
+      "status": "sold",
+      "saleReportedOn": "2026-12-17",
       "stock": {
-        "es": "1 disponible",
-        "en": "1 available"
+        "es": "Vendida",
+        "en": "Sold"
       },
       "photoNote": {
         "es": "Visualizaciones de catálogo generadas con IA a partir de fotografías originales. Las vistas muestran una prenda continua con maniquí invisible; el perfil lateral, el ajuste y la ubicación exacta de algunos detalles del estampado y del encaje son ilustrativos.",
@@ -6351,10 +6370,12 @@
         "es": "c/u",
         "en": "each"
       },
-      "quantity": 1,
+      "quantity": 0,
+      "status": "sold",
+      "saleReportedOn": "2026-12-17",
       "stock": {
-        "es": "1 disponible",
-        "en": "1 available"
+        "es": "Vendida",
+        "en": "Sold"
       },
       "photoNote": {
         "es": "Visualizaciones de catálogo generadas con IA a partir de fotografías originales, con maniquí invisible. El perfil lateral, el ajuste y la ubicación exacta de algunos detalles del tejido, estampado y encaje son ilustrativos.",
@@ -6701,10 +6722,12 @@
         "es": "",
         "en": ""
       },
-      "quantity": 1,
+      "quantity": 0,
+      "status": "sold",
+      "saleReportedOn": "2026-12-17",
       "stock": {
-        "es": "1 disponible · talla S",
-        "en": "1 available · size S"
+        "es": "Vendida",
+        "en": "Sold"
       },
       "images": [
         {
