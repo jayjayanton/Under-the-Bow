@@ -106,7 +106,7 @@ test('all underwear costs US$13 and any three pairs cost US$35', () => {
     assert.equal(product.price, 13, product.id);
     assert.equal(model.underwearOfferFor(product).total, 35);
   }
-  const ids = ['pink-red-love-pink-cheeky-small', 'pink-turquoise-rhinestone-vstring-small', 'pink-black-logo-waist-lace-small'];
+  const ids = ['pink-red-love-pink-cheeky-small', 'pink-turquoise-rhinestone-vstring-small', 'victorias-secret-white-lace-underwear'];
   const lines = ids.map(id => selection(id));
   const summary = model.summarize(lines);
   assert.equal(summary.quantity, 3);
@@ -120,7 +120,7 @@ test('all underwear costs US$13 and any three pairs cost US$35', () => {
 });
 
 test('sold items stay out of new carts, restored carts and inquiries', () => {
-  for (const id of ["pink-black-rear-tab","pink-blue-metallic-stars-medium","victorias-secret-new-york-heart-cardholder","american-eagle-favorite-t-long-sleeve","pink-zebra-bow-lace-small","pink-purple-love-pink-thong-small","pink-powder-blue-lace-hipster-small","pink-black-floral-lace-trim-small","pink-peach-floral-lace-thong-small","pink-leopard-bows-cheekster-small","pink-orange-heather-lace-back-small","ambiance-turquoise-sleeveless-top-small","vs-pastel-striped-lace-hiphugger-small","vs-mauve-floral-lace-small"]) {
+  for (const id of ["vs-heather-gray-logo-waist-shortie","pink-black-logo-waist-lace-small","vs-navy-bold-waist","pink-black-rear-tab","pink-blue-metallic-stars-medium","victorias-secret-new-york-heart-cardholder","american-eagle-favorite-t-long-sleeve","pink-zebra-bow-lace-small","pink-purple-love-pink-thong-small","pink-powder-blue-lace-hipster-small","pink-black-floral-lace-trim-small","pink-peach-floral-lace-thong-small","pink-leopard-bows-cheekster-small","pink-orange-heather-lace-back-small","ambiance-turquoise-sleeveless-top-small","vs-pastel-striped-lace-hiphugger-small","vs-mauve-floral-lace-small"]) {
     const product = catalog.find(item => item.id === id);
     assert.equal(product.status, 'sold', id);
     assert.equal(product.quantity, 0, id);
@@ -132,6 +132,11 @@ test('sold items stay out of new carts, restored carts and inquiries', () => {
     assert.deepEqual(model.sanitize(stale), [], id);
     for (const language of ['es', 'en']) assert.equal(model.message(stale, {language, baseURL}), '', id);
   }
+});
+
+test('the three newly sold garments are hidden from the storefront catalogue', () => {
+  const visible = catalog.filter(product => !product.hiddenFromCatalog);
+  for (const id of ["vs-heather-gray-logo-waist-shortie","pink-black-logo-waist-lace-small","vs-navy-bold-waist"]) assert.equal(visible.some(product => product.id === id), false, id);
 });
 
 test('each underwear tier mixes styles and sizes, prices remainders individually, and supports multiple bundles', () => {

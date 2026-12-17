@@ -6156,10 +6156,13 @@
         "es": "c/u",
         "en": "each"
       },
-      "quantity": 1,
+      "quantity": 0,
+      "status": "sold",
+      "hiddenFromCatalog": true,
+      "saleReportedOn": "2026-12-17",
       "stock": {
-        "es": "1 disponible",
-        "en": "1 available"
+        "es": "Vendida",
+        "en": "Sold"
       },
       "photoNote": {
         "es": "Visualizaciones de catálogo generadas con IA a partir de fotografías originales. Las vistas muestran una prenda continua con maniquí invisible; el perfil lateral, el ajuste y la ubicación exacta de algunos detalles del estampado y del encaje son ilustrativos.",
@@ -6438,10 +6441,13 @@
         "es": "c/u",
         "en": "each"
       },
-      "quantity": 1,
+      "quantity": 0,
+      "status": "sold",
+      "hiddenFromCatalog": true,
+      "saleReportedOn": "2026-12-17",
       "stock": {
-        "es": "1 disponible",
-        "en": "1 available"
+        "es": "Vendida",
+        "en": "Sold"
       },
       "photoNote": {
         "es": "Visualizaciones de catálogo generadas con IA a partir de fotografías originales, con maniquí invisible. El perfil lateral, el ajuste y la ubicación exacta de algunos detalles del tejido, estampado y encaje son ilustrativos.",
@@ -6918,10 +6924,13 @@
         "es": "Azul marino",
         "en": "Navy blue"
       },
-      "quantity": 1,
+      "quantity": 0,
+      "status": "sold",
+      "hiddenFromCatalog": true,
+      "saleReportedOn": "2026-12-17",
       "stock": {
-        "es": "1 disponible · talla M",
-        "en": "1 available · size M"
+        "es": "Vendida",
+        "en": "Sold"
       },
       "description": {
         "es": "Panty azul marino de pretina ancha con una sola inscripción VICTORIA’S SECRET en letras claras al frente, panel inferior acanalado y espalda lisa. Corte hiphugger/hipster, talla M (170/72A), fabricado en China según etiqueta original.",

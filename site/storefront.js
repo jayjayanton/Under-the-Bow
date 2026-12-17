@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  const catalog = window.BOW_CATALOG || [];
+  const catalog = (window.BOW_CATALOG || []).filter(product => !product.hiddenFromCatalog);
   const purchaseConfig = window.BOW_PURCHASE_CONFIG || {};
   const underwearOffers = window.BOW_UNDERWEAR_OFFERS;
   const lipstickOffer = window.BOW_LIPSTICK_OFFER;
