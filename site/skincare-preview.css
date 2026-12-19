@@ -1,0 +1,15 @@
+/* Pre-launch skincare: separate from the available inventory and cart. */
+.skincare-preview-link { display: inline-block; margin: 0 0 24px; }
+.skincare-preview { background: var(--soft); border: 1px solid var(--line); padding: clamp(20px, 4vw, 44px); margin: 48px 0 36px; scroll-margin-top: 20px; }
+.skincare-preview h2 { font: 400 clamp(1.8rem, 3vw, 2.6rem)/1.15 var(--serif); color: var(--ink); letter-spacing: -.025em; }
+.skincare-preview-note { color: var(--muted); max-width: 720px; line-height: 1.6; margin: 12px 0 24px; }
+.skincare-preview-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 14px; }
+.skincare-preview-card { display: flex; flex-direction: column; min-width: 0; background: #fff; border: 1px solid var(--line); padding: 18px; overflow-wrap: anywhere; }
+.skincare-preview-brand { color: var(--wine); font-weight: 700; font-size: .78rem; letter-spacing: .055em; text-transform: uppercase; }
+.skincare-preview-card h3 { margin: 7px 0 5px; color: var(--ink); font-size: 1.03rem; font-weight: 600; line-height: 1.4; }
+.skincare-preview-size { font-size: .86rem; color: var(--muted); }
+.skincare-preview-description { font-size: .87rem; color: var(--muted); margin: 10px 0 16px; }
+.skincare-preview-price { border-top: 1px solid var(--line); padding-top: 12px; margin-top: auto; font-size: 1.15rem; font-weight: 700; color: var(--wine); }
+@media (max-width: 1000px) { .skincare-preview-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 500px) { .skincare-preview { margin: 30px 0 24px; padding: 15px; } .skincare-preview-grid { gap: 9px; } .skincare-preview-card { padding: 12px; } .skincare-preview-card h3 { font-size: .95rem; } .skincare-preview-description { font-size: .80rem; } }
+@media (max-width: 340px) { .skincare-preview-grid { grid-template-columns: 1fr; } }

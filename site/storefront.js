@@ -49,6 +49,37 @@
       comboRequest: 'Your underwear combo', comboPair: 'Pair', comboStyle: 'Choose a style', comboSelectionHelp: 'You can repeat a style up to the quantity available.', comboAvailability: 'Availability and delivery must be confirmed. An inquiry does not reserve the items.'
     }
   };
+  // The skincare preview is informational only. It is deliberately outside BOW_CATALOG and cart stock.
+  Object.assign(copy.es, {
+  "announcementStock": "Los artículos disponibles ya están en Ecuador, empacados y listos para enviar.",
+  "beautyIntro": "Mascarillas, maquillaje y accesorios disponibles. Descubre también nuestra próxima selección de skincare.",
+  "skincarePreviewLink": "Ver próximos productos de skincare",
+  "skincarePreviewTitle": "Próximamente: cuidado de la piel",
+  "skincarePreviewNote": "Selección en evaluación · Precios de venta previstos en USD. Aún sin stock en Ecuador; no se aceptan pedidos ni reservas.",
+  "skincareDescription1": "Hidratante facial y crema para el contorno de ojos",
+  "skincareDescription2": "Crema hidratante facial",
+  "skincareDescription3": "Limpiador, sérum y emulsión hidratante",
+  "skincareDescription4": "Hidratante facial ligero",
+  "skincareDescription5": "Crema hidratante para rostro y cuerpo",
+  "skincareDescription6": "Crema facial hidratante intensiva",
+  "skincareDescription7": "Crema hidratante corporal",
+  "skincareDescription8": "Crema facial hidratante"
+});
+  Object.assign(copy.en, {
+  "announcementStock": "Available items are already in Ecuador, packed and ready to ship.",
+  "beautyIntro": "Shop face masks, makeup and accessories. Preview our upcoming skincare selection too.",
+  "skincarePreviewLink": "Preview upcoming skincare",
+  "skincarePreviewTitle": "Coming soon: skincare",
+  "skincarePreviewNote": "Selection under consideration · Expected retail prices in USD. Not yet in stock in Ecuador; orders and reservations are not accepted.",
+  "skincareDescription1": "Face moisturizer and eye cream",
+  "skincareDescription2": "Daily facial moisturizer",
+  "skincareDescription3": "Cleanser, serum and hydrating emulsion",
+  "skincareDescription4": "Lightweight facial moisturizer",
+  "skincareDescription5": "Face and body moisturizer",
+  "skincareDescription6": "Intensive facial moisturizer",
+  "skincareDescription7": "Body moisturizer",
+  "skincareDescription8": "Hydrating facial cream"
+});
   // Keep purchase instructions and all cart interactions bilingual.
   Object.assign(copy.es, {
     brandLabel: 'Marca', materialLabel: 'Material', stockLabel: 'Disponibilidad', unconfirmed: 'Por confirmar',
