@@ -63,7 +63,9 @@
   "skincareDescription5": "Crema hidratante para rostro y cuerpo",
   "skincareDescription6": "Crema facial hidratante intensiva",
   "skincareDescription7": "Crema hidratante corporal",
-  "skincareDescription8": "Crema facial hidratante"
+  "skincareDescription8": "Crema facial hidratante",
+  "skincareDescription9": "Mascarilla facial hidratante nocturna",
+  "skincareDescription10": "Exfoliante facial líquido con ácido salicílico"
 });
   Object.assign(copy.en, {
   "announcementStock": "Available items are already in Ecuador, packed and ready to ship.",
@@ -78,7 +80,9 @@
   "skincareDescription5": "Face and body moisturizer",
   "skincareDescription6": "Intensive facial moisturizer",
   "skincareDescription7": "Body moisturizer",
-  "skincareDescription8": "Hydrating facial cream"
+  "skincareDescription8": "Hydrating facial cream",
+  "skincareDescription9": "Overnight hydrating facial mask",
+  "skincareDescription10": "Liquid facial exfoliant with salicylic acid"
 });
   // Keep purchase instructions and all cart interactions bilingual.
   Object.assign(copy.es, {
